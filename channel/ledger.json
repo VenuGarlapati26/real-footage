@@ -272,5 +272,32 @@
     "videoId": "KbyZ8_jEXy8",
     "url": "https://youtube.com/shorts/KbyZ8_jEXy8",
     "publishAt": "2026-11-28T07:00:00.000Z"
+  },
+  {
+    "date": "2026-11-29",
+    "episode": "E015",
+    "job": "short",
+    "title": "Why Empires Bled for Black Pepper #Shorts",
+    "status": "scheduled",
+    "topic": "food",
+    "voice": "synthetic",
+    "slot": "19:30",
+    "videoId": "vohqtXIQifE",
+    "url": "https://youtube.com/shorts/vohqtXIQifE",
+    "publishAt": "2026-11-29T14:00:00.000Z"
+  },
+  {
+    "date": "2026-11-29",
+    "episode": "E012",
+    "job": "long",
+    "title": "The Hidden Fire Beneath Our Oceans",
+    "status": "scheduled",
+    "topic": "extreme-earth",
+    "voice": "synthetic",
+    "slot": "20:30",
+    "thumbStyle": "frame",
+    "videoId": "PWxW747D2m0",
+    "url": "https://youtu.be/PWxW747D2m0",
+    "publishAt": "2026-11-29T15:00:00.000Z"
   }
 ]

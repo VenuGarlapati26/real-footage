@@ -1,0 +1,1506 @@
+{
+  "id": "E015",
+  "status": "approved",
+  "topic": "food",
+  "title": {
+    "en": "Why Empires Bled for Black Pepper",
+    "hi": "काली मिर्च के लिए सल्तनतें क्यों लड़ीं?",
+    "es": "Por qué los imperios sangraron por la pimienta negra",
+    "pt": "Por que impérios sangraram pela pimenta-do-reino"
+  },
+  "thumb": {
+    "en": "THE BLACK GOLD EMPIRE",
+    "hi": "काले सोने का साम्राज्य",
+    "es": "EL IMPERIO DEL ORO NEGRO",
+    "pt": "O IMPÉRIO DO OURO NEGRO"
+  },
+  "look": "golden",
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Almost nobody tells you black pepper cost lives before fourteen ninety-eight, but why?",
+        "hi": "चौदह सौ अठानवे से पहले काली मिर्च के लिए जानें जाती थीं, यह लगभग कोई नहीं बताता, पर क्यों?",
+        "es": "Casi nadie te dice que la pimienta costaba vidas antes de mil cuatrocientos noventa y ocho, ¿por qué?",
+        "pt": "Quase ninguém te conta que pimenta-do-reino custava vidas antes de mil quatrocentos e noventa e oito, mas por quê?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up crushing black peppercorn",
+          "id": "32736554",
+          "takes": [
+            [
+              6,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up crushing black peppercorn",
+          "id": "32736557",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up crushing black peppercorn"
+        },
+        {
+          "provider": "pixabay",
+          "q": "extreme close up peppercorns falling slow motion"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "black pepper berries close up"
+        }
+      ],
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "The Ancient Black Gold",
+            "hi": "प्राचीन काला सोना",
+            "es": "El antiguo oro negro",
+            "pt": "O antigo ouro negro"
+          },
+          "sub": {
+            "en": "Piper nigrum",
+            "hi": "पाइपर नाइग्रम",
+            "es": "Piper nigrum",
+            "pt": "Piper nigrum"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "For centuries, the entire world depended on a single rainforest coast in India for black pepper.",
+        "hi": "सदियों तक, पूरी दुनिया काली मिर्च के लिए भारत के केवल एक तटीय वर्षावन पर निर्भर थी।",
+        "es": "Durante siglos, el mundo entero dependió de una sola costa selvática en la India para obtener pimienta.",
+        "pt": "Por séculos, o mundo inteiro dependeu de uma única costa de floresta tropical na Índia para ter pimenta."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone lush tropical rainforest mist",
+          "id": "31469886",
+          "takes": [
+            [
+              0,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone lush tropical rainforest mist",
+          "id": "28701878",
+          "takes": [
+            [
+              0,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone lush tropical rainforest mist"
+        },
+        {
+          "provider": "pixabay",
+          "q": "panning shot kerala western ghats greenery"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Malabar Coast rainforest landscape"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "map",
+          "geo": {
+            "lat": 11.2588,
+            "lon": 75.7804
+          },
+          "text": {
+            "en": "Malabar Coast, India",
+            "hi": "मालाबार तट, भारत",
+            "es": "Costa de Malabar, India",
+            "pt": "Costa do Malabar, Índia"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "It was prized as black gold, inspiring trade routes across oceans and dominating ancient banquets.",
+        "hi": "इसे काले सोने का दर्जा हासिल था, जिसने समुद्री व्यापार मार्गों को जन्म दिया और शाही दावतों पर राज किया।",
+        "es": "Era codiciada como oro negro, inspirando rutas a través de océanos y dominando banquetes antiguos.",
+        "pt": "Era valorizada como ouro negro, inspirando rotas marítimas e dominando banquetes antigos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "golden spice market stalls tracking shot",
+          "id": "36147273",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "golden spice market stalls tracking shot",
+          "id": "40927170",
+          "takes": [
+            [
+              4,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "golden spice market stalls tracking shot"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro shot spices drying wooden table"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "spices piled in sacks market"
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "In fourteen ninety-eight, sailors risked treacherous oceans just to break the Mediterranean monopoly and seize the source.",
+        "hi": "चौदह सौ अठानवे में, नाविकों ने इसके स्रोत तक पहुँचने के लिए ख़तरनाक महासागरों को पार किया।",
+        "es": "En mil cuatrocientos noventa y ocho, navegantes desafiaron océanos traicioneros para romper el monopolio mediterráneo.",
+        "pt": "Em mil quatrocentos e noventa e oito, marinheiros desafiaram mares revoltos para quebrar o monopólio do Mediterrâneo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "stormy sea waves splashing cinematic wide",
+          "id": "5853064",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "stormy sea waves splashing cinematic wide",
+          "id": "4009789",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "stormy sea waves splashing cinematic wide"
+        },
+        {
+          "provider": "pixabay",
+          "q": "caravel wooden ship sailing ocean horizon"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "vintage tall sailing ship heavy swell"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Ocean Crossing",
+            "hi": "समुद्री यात्रा",
+            "es": "Cruce oceánico",
+            "pt": "Travessia oceânica"
+          },
+          "sub": {
+            "en": "Route to India",
+            "hi": "भारत का मार्ग",
+            "es": "Ruta a la India",
+            "pt": "Rota para a Índia"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "Today, this humble berry still accounts for one-fifth of the entire global spice trade.",
+        "hi": "आज भी यह छोटा सा दाना दुनिया भर के कुल मसाला व्यापार का पाँचवाँ हिस्सा है।",
+        "es": "Hoy, este modesto fruto todavía representa una quinta parte de todo el comercio mundial de especias.",
+        "pt": "Hoje, este modesto grão ainda responde por um quinto de todo o comércio global de especiarias."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot cargo container ship ocean",
+          "id": "39045741",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot cargo container ship ocean",
+          "id": "26893760",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot cargo container ship ocean"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro slow motion black pepper grinder"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "peppercorns heap macro rotation"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "20%",
+            "hi": "20%",
+            "es": "20%",
+            "pt": "20%"
+          },
+          "sub": {
+            "en": "of all spice imports",
+            "hi": "कुल मसाला आयात का हिस्सा",
+            "es": "de importaciones de especias",
+            "pt": "das importações de especiarias"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "Yet every time you grind it at dinner, an ancient story repeats...",
+        "hi": "और हर बार जब आप इसे पीसते हैं, वही पुरानी कहानी फिर शुरू होती है...",
+        "es": "Y cada vez que la mueles en la cena, una vieja historia se repite...",
+        "pt": "E cada vez que você mói ela no jantar, uma história antiga se repete..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion wooden pepper mill grinding",
+          "id": "6693828",
+          "takes": [
+            [
+              16,
+              26
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion wooden pepper mill grinding",
+          "id": "3195369",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion wooden pepper mill grinding"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro ground black pepper flakes falling"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "black pepper cracked macro table"
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "Deep inside the tropical evergreen forests of southwestern India, wild pepper vines naturally flourish. Heavy monsoon rains create the ideal climate across the Western Ghats, where wild vines once climbed untamed forest canopies from Goa down to Kerala.",
+        "hi": "दक्षिण-पश्चिम भारत के सदाबहार वर्षावनों में काली मिर्च की जंगली बेलें प्राकृतिक रूप से पनपती हैं। पश्चिमी घाट की भारी मानसूनी बारिश इनके लिए आदर्श माहौल बनाती है, जहाँ ये गोवा से लेकर केरल तक जंगलों में फैलती थीं।",
+        "es": "En lo profundo de los bosques tropicales del suroeste de la India, las vides silvestres prosperan de forma natural. Las intensas lluvias monzónicas crean el clima ideal en los Ghats occidentales, donde antes trepaban sin límites desde Goa hasta Kerala.",
+        "pt": "Nas profundezas das florestas tropicais do sudoeste da Índia, as videiras selvagens florescem naturalmente. As fortes monções criam o clima ideal nos Gates Ocidentais, onde as videiras outrora cobriam as copas das florestas de Goa até Querala."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "dense tropical rainforest canopy drone wide",
+          "id": "11534489",
+          "takes": [
+            [
+              8,
+              13.53
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dense tropical rainforest canopy drone wide",
+          "id": "5915633",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dense tropical rainforest canopy drone wide",
+          "id": "36965355",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dense tropical rainforest canopy drone wide",
+          "id": "36153126",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dense tropical rainforest canopy drone wide",
+          "id": "36965355",
+          "takes": [
+            [
+              35,
+              40
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dense tropical rainforest canopy drone wide"
+        },
+        {
+          "provider": "pixabay",
+          "q": "heavy monsoon rain falling jungle leaves"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Western Ghats evergreen forest mist"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Wild Vine",
+            "hi": "जंगली बेल",
+            "es": "La vid silvestre",
+            "pt": "A videira selvagem"
+          },
+          "sub": {
+            "en": "01",
+            "hi": "01",
+            "es": "01",
+            "pt": "01"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "The pepper plant is a perennial woody vine growing up to four meters in height. Cultivators tie cuttings up to neighbouring rough-bark trees, letting leafy runners climb toward the light while pruning shoots twice every year to boost growth.",
+        "hi": "काली मिर्च की बेल चार मीटर तक ऊँची हो सकती है। किसान इसकी कलमों को खुरदरी छाल वाले पेड़ों से बाँधते हैं ताकि वे रोशनी की ओर बढ़ सकें, और अच्छी पैदावार के लिए साल में दो बार उनकी छंटाई करते हैं।",
+        "es": "La planta de pimienta es una vid leñosa perenne que alcanza hasta cuatro metros de altura. Los cultivadores atan esquejes a árboles de corteza rugosa, permitiendo que trepen hacia la luz mientras podan los brotes dos veces al año.",
+        "pt": "A pimenteira é uma videira lenhosa perene que chega a quatro metros de altura. Os agricultores amarram estacas em árvores de casca rugosa, deixando-as subir em direção à luz enquanto podam os brotos duas vezes ao ano."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot pepper vines growing tree",
+          "id": "15533303",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot pepper vines growing tree",
+          "id": "15533302",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot pepper vines growing tree",
+          "id": "7332185",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot pepper vines growing tree",
+          "id": "7332185",
+          "takes": [
+            [
+              4,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot pepper vines growing tree",
+          "id": "7332191",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot pepper vines growing tree"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up climbing vine leaves forest"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Piper nigrum cultivation plantation tree"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "4",
+            "hi": "4",
+            "es": "4",
+            "pt": "4"
+          },
+          "sub": {
+            "en": "meters maximum vine height",
+            "hi": "मीटर तक बेल की ऊँचाई",
+            "es": "metros de altura de la vid",
+            "pt": "metros de altura da videira"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "Young pepper plants require diligent watering every other day during dry seasons for the first three years. Farmers wait patiently until the fourth or fifth year for the vines to finally bear fruit, producing harvest spikes for seven years.",
+        "hi": "शुरुआती तीन सालों तक सूखे मौसम में हर दूसरे दिन नए पौधों की सिंचाई ज़रूरी होती है। किसान चार से पाँच साल तक फल आने का इंतज़ार करते हैं, जिसके बाद बेल अगले सात वर्षों तक उपज देती है।",
+        "es": "Las plantas jóvenes requieren riego cada dos días durante la estación seca en sus primeros tres años. Los agricultores esperan pacientemente hasta el cuarto o quinto año para que florezcan, produciendo cosechas constantes durante siete años.",
+        "pt": "As mudas jovens exigem rega a cada dois dias nas épocas secas durante os primeiros três anos. Os agricultores aguardam pacientemente até o quarto ou quinto ano para que frutifiquem, colhendo espigas por sete anos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "farmer hands watering green plantation crops",
+          "id": "35036265",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "farmer hands watering green plantation crops",
+          "id": "4684277",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "farmer hands watering green plantation crops",
+          "id": "4683883",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "farmer hands watering green plantation crops",
+          "id": "19494106",
+          "takes": [
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "farmer hands watering green plantation crops",
+          "id": "35036265",
+          "takes": [
+            [
+              12,
+              17
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "farmer hands watering green plantation crops"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro water droplets on green leaves"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "agricultural irrigation plantation field morning"
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "Harvesting begins the moment berries at the spike base turn red before full maturity. If left too long, the fruits lose pungency and drop off. Spread under intense tropical sun, the green skin rapidly shrinks into wrinkled black peppercorns.",
+        "hi": "जैसे ही गुच्छे के निचले दाने लाल होने लगते हैं, कटाई शुरू हो जाती है। ज़्यादा पकने पर इनका तीखापन कम हो जाता है। तेज़ धूप में सुखाने पर इनकी हरी त्वचा सिकुड़कर झुर्रीदार काली मिर्च बन जाती है।",
+        "es": "La cosecha inicia cuando los frutos en la base de la espiga enrojecen antes de madurar por completo. Al extenderse bajo el sol tropical, la piel verde se encoge rápidamente hasta convertirse en granos negros y arrugados.",
+        "pt": "A colheita começa assim que os frutos na base da espiga avermelham antes da maturação completa. Ao serem estendidos sob o sol tropical, a casca verde encolhe rapidamente, transformando-se em grãos negros e enrugados."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "close up hands harvesting pepper berries",
+          "id": "7332175",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up hands harvesting pepper berries",
+          "id": "11354641",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up hands harvesting pepper berries",
+          "id": "8745434",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up hands harvesting pepper berries",
+          "id": "39209569",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up hands harvesting pepper berries",
+          "id": "11354641",
+          "takes": [
+            [
+              8,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up hands harvesting pepper berries"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse drying peppercorns in sun"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "drying black pepper grains courtyard"
+        }
+      ],
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Colours of Fire",
+            "hi": "रंगों का तीखापन",
+            "es": "Los colores del fuego",
+            "pt": "As cores do fogo"
+          },
+          "sub": {
+            "en": "02",
+            "hi": "02",
+            "es": "02",
+            "pt": "02"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "Different peppercorn colours originate from the exact same plant. White pepper requires soaking fully ripe red berries in water for about a week. After retting softens the flesh, farmers rub away outer layers to dry the clean inner seed.",
+        "hi": "सफ़ेद और काली मिर्च एक ही पौधे से मिलती हैं। सफ़ेद मिर्च बनाने के लिए पके लाल दानों को लगभग एक हफ़्ते पानी में भिगोया जाता है। छिलका गलने के बाद उसे रगड़कर हटा दिया जाता है और अंदरूनी बीज सुखाया जाता है।",
+        "es": "Los distintos colores de pimienta proceden de la misma planta. La pimienta blanca requiere remojar bayas rojas maduras durante una semana. Tras ablandar la pulpa, se frotan las capas exteriores para secar la semilla interior limpia.",
+        "pt": "As diferentes cores de pimenta vêm exatamente da mesma planta. A pimenta-branca exige deixar os frutos vermelhos maduros de molho por cerca de uma semana, retirando a polpa para secar apenas a semente interna."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "white and black peppercorns bowl macro",
+          "id": "32736557",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "white and black peppercorns bowl macro",
+          "id": "32736554",
+          "takes": [
+            [
+              4,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "white and black peppercorns bowl macro",
+          "id": "32736557",
+          "takes": [
+            [
+              6,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "white and black peppercorns bowl macro",
+          "id": "32736560",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "white and black peppercorns bowl macro",
+          "id": "32736545",
+          "takes": [
+            [
+              3,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "white and black peppercorns bowl macro"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion washing grains in water"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "white peppercorns drying process table"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "The Same Plant",
+            "hi": "एक ही पौधा",
+            "es": "La misma planta",
+            "pt": "A mesma planta"
+          },
+          "sub": {
+            "en": "Black, white and green",
+            "hi": "काली, सफेद और हरी",
+            "es": "Negra, blanca y verde",
+            "pt": "Preta, branca e verde"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "The distinctive kick of black pepper comes from a chemical compound called piperine, which tastes completely different from chilli capsaicin. The dark outer fruit skin also holds citrusy terpenes like limonene and pinene, lending delicate floral aromas.",
+        "hi": "काली मिर्च की अनोखी गर्माहट पाइपरिन नामक तत्व से आती है, जो मिर्च के कैप्साइसिन से बिल्कुल अलग है। इसके छिलके में मौजूद लिमोनेन और पाइनीन जैसे सुगंधित तत्व इसे हल्की खट्टी और ताज़ा खुशबू देते हैं।",
+        "es": "El picante distintivo de la pimienta negra proviene de un compuesto químico llamado piperina, diferente a la capsaicina del chile. La piel exterior también contiene terpenos como limoneno y pineno, que aportan sutiles aromas cítricos y florales.",
+        "pt": "A picância distinta da pimenta-do-reino vem de um composto químico chamado piperina, diferente da capsaicina das pimentas comuns. A casca externa também contém terpenos como limoneno e pineno, conferindo aromas cítricos e florais."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro shot grinding fresh black peppercorns",
+          "id": "32736560",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot grinding fresh black peppercorns",
+          "id": "32736554",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot grinding fresh black peppercorns",
+          "id": "32736554",
+          "takes": [
+            [
+              9,
+              13.64
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot grinding fresh black peppercorns",
+          "id": "6501763",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot grinding fresh black peppercorns",
+          "id": "32736560",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot grinding fresh black peppercorns"
+        },
+        {
+          "provider": "pixabay",
+          "q": "extreme close up spice oils surface"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "black pepper essential oil bottle laboratory"
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "Black pepper has seasoned Indian cooking since at least two thousand BCE. Ancient merchant fleets sailed from Muziris, a legendary Chera dynasty port, carrying aromatic cargo across the Arabian Sea to Mesopotamia, Egypt, and the grand palaces of Rome.",
+        "hi": "काली मिर्च ईसा पूर्व दो हज़ार साल से भारतीय खानपान का हिस्सा रही है। प्राचीन चेर राजवंश के मुज़िरिस बंदरगाह से व्यापारी जहाज़ अरब सागर पार कर मेसोपोटामिया, मिस्र और रोम के महलों तक यह सुगंधित ख़ज़ाना पहुँचाते थे।",
+        "es": "La pimienta negra ha condimentado la cocina india desde al menos el dos mil antes de Cristo. Flotas antiguas zarparon de Muziris, un legendario puerto de la dinastía Chera, transportando cargamentos aromáticos hacia Mesopotamia, Egipto y Roma.",
+        "pt": "A pimenta-do-reino tempera a culinária indiana desde pelo menos dois mil antes de Cristo. Frotas antigas partiam de Muzíris, porto histórico da dinastia Chera, levando cargas aromáticas pelo Mar Arábico até o Egito e Roma."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot ancient stone ruins coastal",
+          "id": "34303939",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot ancient stone ruins coastal",
+          "id": "9981368",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot ancient stone ruins coastal",
+          "id": "30615779",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot ancient stone ruins coastal",
+          "id": "34303939",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot ancient stone ruins coastal",
+          "id": "17801490",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot ancient stone ruins coastal"
+        },
+        {
+          "provider": "pixabay",
+          "q": "dramatic golden sunset over ocean waves"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Roman cooking vessel terracotta artifacts"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Trade and Empires",
+            "hi": "व्यापार और साम्राज्य",
+            "es": "Comercio e imperios",
+            "pt": "Comércio e impérios"
+          },
+          "sub": {
+            "en": "03",
+            "hi": "03",
+            "es": "03",
+            "pt": "03"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "In imperial Rome, pepper became an obsession and an essential ingredient in wealthy culinary feasts. Centuries later in China, custom officers recorded that forty-three loads entered the bustling city of Kinsay every single day for royal and local banquets.",
+        "hi": "रोमन साम्राज्य में काली मिर्च रईसों के शाही भोज का अनिवार्य हिस्सा बन गई थी। सदियों बाद चीन में, सीमा शुल्क अधिकारियों ने दर्ज़ किया कि किनसाय शहर में रोज़ाना तैंतालीस भार काली मिर्च लाई जाती थी।",
+        "es": "En la Roma imperial, la pimienta se convirtió en una obsesión para los banquetes de la élite. Siglos después en China, funcionarios aduaneros registraron que cuarenta y tres cargas ingresaban a la ciudad de Kinsay cada día.",
+        "pt": "Na Roma imperial, a pimenta tornou-se uma obsessão gastronômica nos banquetes da elite. Séculos depois na China, fiscais da alfândega registraram que quarenta e três cargas entravam diariamente na cidade de Kinsay."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "antique roman stone columns architecture sunset",
+          "id": "31293614",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "antique roman stone columns architecture sunset",
+          "id": "29390153",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "antique roman stone columns architecture sunset",
+          "id": "11345413",
+          "takes": [
+            [
+              4,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "antique roman stone columns architecture sunset",
+          "id": "34465657",
+          "takes": [
+            [
+              6,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "antique roman stone columns architecture sunset"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro antique spice merchant scales brass"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "ancient Chinese merchant harbour painting scroll"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "43",
+            "hi": "43",
+            "es": "43",
+            "pt": "43"
+          },
+          "sub": {
+            "en": "daily loads consumed in Kinsay",
+            "hi": "दैनिक भार किनसाय में खपत",
+            "es": "cargas diarias en Kinsay",
+            "pt": "cargas diárias em Kinsay"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Venetian merchants once maintained a lucrative chokehold over European spice imports, driving prices to staggering heights. In fourteen ninety-eight, Portuguese explorer Vasco da Gama circumnavigated Africa to reach Calicut, ruthlessly establishing a spice monopoly lasting one hundred fifty years.",
+        "hi": "वेनिस के व्यापारियों ने यूरोपीय मसालों पर एकाधिकार बना रखा था। चौदह सौ अठानवे में, पुर्तगाली नाविक वास्को द गामा अफ़्रीका का चक्कर काटकर कोझिकोड पहुँचा और अगले डेढ़ सौ सालों के लिए इस व्यापार पर अपना दबदबा कायम किया।",
+        "es": "Los venecianos mantenían un lucrativo control sobre las especias europeas. En mil cuatrocientos noventa y ocho, el portugués Vasco da Gama rodeó África hasta Calicut, estableciendo un monopolio que duraría ciento cincuenta años.",
+        "pt": "Os mercadores venezianos mantinham um controle rígido sobre o comércio de especiarias. Em mil quatrocentos e noventa e oito, Vasco da Gama contornou a África até Calicute, estabelecendo um monopólio de cento e cinquenta anos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cinematic sailing vessel ocean waves spray",
+          "id": "37346609",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic sailing vessel ocean waves spray",
+          "id": "7649033",
+          "takes": [
+            [
+              6,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic sailing vessel ocean waves spray",
+          "id": "3491910",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic sailing vessel ocean waves spray",
+          "id": "9429441",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic sailing vessel ocean waves spray",
+          "id": "7649033",
+          "takes": [
+            [
+              24,
+              30
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic sailing vessel ocean waves spray"
+        },
+        {
+          "provider": "pixabay",
+          "q": "antique nautical navigation compass old map"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "historical Portuguese caravel open ocean voyage"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "A Century of Power",
+            "hi": "सत्ता की एक सदी",
+            "es": "Un siglo de poder",
+            "pt": "Um século de poder"
+          },
+          "sub": {
+            "en": "Spice Trade Monopoly",
+            "hi": "मसाला व्यापार एकाधिकार",
+            "es": "Monopolio de especias",
+            "pt": "Monopólio de especiarias"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "By the seventeenth century, fierce competition erupted across the Indian Ocean as Dutch forces wrested control of Malabar pepper ports. As shipping routes multiplied and global supplies surged, the once-unreachable luxury transformed into an everyday seasoning for ordinary households.",
+        "hi": "सत्रहवीं सदी में डच सेना ने मालाबार के बंदरगाहों पर कब्ज़ा कर लिया। जैसे-जैसे नए समुद्री मार्ग खुले और आपूर्ति बढ़ी, कभी अमीरों की शान रही यह कीमती चीज़ आम परिवारों के रोज़मर्रा के खाने का हिस्सा बन गई।",
+        "es": "Hacia el siglo diecisiete, la rivalidad estalló en el océano Índico cuando fuerzas holandesas tomaron los puertos de Malabar. Al multiplicarse los envíos, este antiguo lujo inalcanzable se transformó en un condimento cotidiano accesible.",
+        "pt": "No século dezessete, intensas disputas eclodiram no Oceano Índico quando forças holandesas assumiram os portos do Malabar. Com o aumento da oferta marítima, o luxo antes inacessível transformou-se no tempero diário de lares comuns."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial view ocean coastline waves breaking",
+          "id": "5192710",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view ocean coastline waves breaking",
+          "id": "8438416",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view ocean coastline waves breaking",
+          "id": "18986541",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view ocean coastline waves breaking",
+          "id": "4190496",
+          "takes": [
+            [
+              1,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view ocean coastline waves breaking",
+          "id": "5192710",
+          "takes": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view ocean coastline waves breaking"
+        },
+        {
+          "provider": "pixabay",
+          "q": "old colonial port stone fortress sea"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "historical Dutch sailing vessels sea battle"
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "In twenty twenty-three, world production of black peppercorns reached eight hundred fifty-five thousand one hundred five tonnes. Vietnam leads global cultivation, while Brazil, Indonesia, and India cultivate massive harvests to season tables across every continent on Earth.",
+        "hi": "साल दो हज़ार तेईस में दुनिया भर में काली मिर्च का उत्पादन आठ लाख पचपन हज़ार एक सौ पाँच टन तक पहुँच गया। आज वियतनाम इसमें सबसे आगे है, जबकि ब्राज़ील, इंडोनेशिया और भारत भी बड़े पैमाने पर इसकी खेती करते हैं।",
+        "es": "En dos mil veintitrés, la producción mundial de pimienta alcanzó ochocientas cincuenta y cinco mil ciento cinco toneladas. Vietnam lidera el cultivo, mientras Brasil, Indonesia e India cosechan toneladas para sazonar mesas en todo el planeta.",
+        "pt": "Em dois mil e vinte e três, a produção global de pimenta atingiu oitocentas e cinquenta e cinco mil cento e cinco toneladas. O Vietnã lidera a produção, enquanto Brasil, Indonésia e Índia abastecem mesas em todos os continentes."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot vast modern pepper farm",
+          "id": "28891608",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot vast modern pepper farm",
+          "id": "10847025",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot vast modern pepper farm",
+          "id": "6165914",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot vast modern pepper farm",
+          "id": "6165916",
+          "takes": [
+            [
+              16,
+              22
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot vast modern pepper farm",
+          "id": "28891608",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot vast modern pepper farm"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up sorting dried black peppercorns"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "large pepper processing factory conveyor belt"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "855,105",
+            "hi": "855,105",
+            "es": "855.105",
+            "pt": "855.105"
+          },
+          "sub": {
+            "en": "tonnes produced worldwide in 2023",
+            "hi": "टन काली मिर्च का उत्पादन 2023 में",
+            "es": "toneladas producidas en 2023",
+            "pt": "toneladas produzidas em 2023"
+          },
+          "at": 1
+        },
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: FAO / International Spice Data",
+            "hi": "स्रोत: FAO / अंतर्राष्ट्रीय मसाला डेटा",
+            "es": "Fuente: FAO / Datos internacionales de especias",
+            "pt": "Fonte: FAO / Dados internacionais de especiarias"
+          },
+          "at": 2.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    }
+  ],
+  "music": {
+    "mood": "upbeat",
+    "styles": [
+      "driving acoustic percussion",
+      "rich brass accents",
+      "dynamic orchestral rhythm"
+    ],
+    "peak": "s4"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Black pepper",
+      "url": "https://en.wikipedia.org/wiki/Black_pepper",
+      "claims": [
+        "Black pepper is indigenous to the tropical evergreen forests of the Malabar Coast in southwestern India",
+        "Serving as the ancient world's sole geographic source of the spice, the Malabar region became the epicenter of the early global spice trade, exporting this highly prized \"black gold\" to the Middle East and Roman Empire.",
+        "The pepper plant is a perennial woody vine growing up to 4 m (13 ft) in height on supporting trees, poles, or trellises.",
+        "The shoots are trimmed twice a year.",
+        "On dry soils, the young plants require watering every other day during the dry season for the first three years.",
+        "The plants bear fruit from the fourth or fifth year, and then typically for seven years.",
+        "Harvesting begins as soon as one or two fruits at the base of the spikes begin to turn red, and before the fruit is fully mature, and still hard; if allowed to ripen completely, the fruits lose pungency, and ultimately fall off and are lost.",
+        "where fully ripe red pepper berries are soaked in water for about a week so the flesh of the peppercorn softens and decomposes; rubbing then removes what remains of the fruit, and the naked seed is dried.",
+        "Its spiciness is due to the chemical compound piperine, which is a different kind of spiciness from that of capsaicin characteristic of chilli peppers.",
+        "limonene (10%), pinene (10%)",
+        "Black pepper has been known to Indian cooking since at least 2000 BCE.",
+        "Muziris of the Chera Dynasty, famous for exporting black pepper and various other spices, is mentioned in a number of classical historical sources for its trade with the Roman Empire, Egypt, Mesopotamia, Levant, and Yemen.",
+        "amounted to 43 loads, each load being equal to 223 lb [101 kg].",
+        "In 1498, Vasco da Gama became the first person to reach India by sailing around Africa",
+        "However, the Portuguese monopolised the spice trade for 150 years.",
+        "in the 17th century, the Portuguese lost most of their valuable Indian Ocean trade to the Dutch and the English",
+        "Today, pepper accounts for one-fifth of the world's spice trade.",
+        "In 2023, world production of black peppercorns was 855,105 tonnes, led by Vietnam with 30% of the total, and Brazil, Indonesia, and India as secondary producers.",
+        "Peppercorns are among the most widely traded spices in the world, accounting for 20% of all spice imports."
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Did you know black and white pepper come from the exact same plant?",
+      "hi": "क्या आपको पता था कि काली और सफ़ेद मिर्च एक ही पौधे से आती हैं?",
+      "es": "¿Sabías que la pimienta negra y la blanca vienen de la misma planta?",
+      "pt": "Você sabia que a pimenta preta e a branca vêm da mesma planta?"
+    },
+    "hookText": {
+      "en": "ANCIENT *BLACK* GOLD",
+      "hi": "प्राचीन *काला* सोना",
+      "es": "ANTIGUO *ORO* NEGRO",
+      "pt": "ANTIGO *OURO* NEGRO"
+    },
+    "loop": {
+      "en": "Yet every time you grind it at dinner, an ancient story repeats...",
+      "hi": "और हर बार जब आप इसे पीसते हैं, वही पुरानी कहानी फिर शुरू होती है...",
+      "es": "Y cada vez que la mueles en la cena, una vieja historia se repite...",
+      "pt": "E cada vez que você mói ela no jantar, uma história antiga se repete..."
+    },
+    "share": {
+      "en": "Bet you didn't know white pepper is just naked black pepper. Send it to a foodie friend.",
+      "hi": "शायद ही किसी को पता हो कि सफ़ेद मिर्च बस बिना छिलके वाली काली मिर्च है। अपने फूडी दोस्त को भेजो।",
+      "es": "Seguro no sabías que la pimienta blanca es solo la negra sin piel. Pásalo a tu amigo foodie.",
+      "pt": "Aposto que você não sabia que pimenta branca é só a preta sem casca. Manda pro seu amigo que ama cozinhar."
+    }
+  }
+}
