@@ -1,0 +1,1221 @@
+{
+  "id": "E016",
+  "status": "approved",
+  "topic": "body",
+  "title": {
+    "en": "Inside Your 86 Billion Neuron Engine (Real Anatomy)",
+    "hi": "आपके 86 अरब न्यूरॉन्स वाला इंजन: असली शरीर विज्ञान",
+    "es": "Dentro de tu motor de 86 mil millones de neuronas",
+    "pt": "Dentro do seu motor de 86 bilhões de neurônios"
+  },
+  "thumb": {
+    "en": "86 BILLION NEURONS",
+    "hi": "86 अरब न्यूरॉन्स",
+    "es": "86 MIL MILLONES DE NEURONAS",
+    "pt": "86 BILHÕES DE NEURÔNIOS"
+  },
+  "look": "earth",
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before your thoughts stop, eighty-six billion neurons in your brain risk complete collapse. How?",
+        "hi": "इससे पहले कि आपके विचार रुक जाएं, आपके मस्तिष्क में छियासी अरब न्यूरॉन्स पूर्ण विफलता का जोखिम उठाते हैं। कैसे?",
+        "es": "Antes de que tus pensamientos se detengan, ochenta y seis mil millones de neuronas corren riesgo de colapso. ¿Cómo?",
+        "pt": "Antes que seus pensamentos parem, oitenta e seis bilhões de neurônios em seu cérebro arriscam colapso. Como?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up glowing biological neural network connections",
+          "id": "36088245",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up glowing biological neural network connections",
+          "id": "39227545",
+          "takes": [
+            [
+              3,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up glowing biological neural network connections",
+          "id": "35062982",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up glowing biological neural network connections"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot intricate synaptic nerve fire impulse glowing"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "human brain tissue microscopic view"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "86 Billion Neurons",
+            "hi": "86 अरब न्यूरॉन्स",
+            "es": "86 mil millones de neuronas",
+            "pt": "86 bilhões de neurônios"
+          },
+          "sub": {
+            "en": "The Central Nervous System",
+            "hi": "केंद्रीय तंत्रिका तंत्र",
+            "es": "El sistema nervioso central",
+            "pt": "O sistema nervoso central"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "This central organ weighs on average about one point two to one point four kilograms, yet it controls everything you do.",
+        "hi": "यह केंद्रीय अंग औसतन लगभग एक दशमलव दो से एक दशमलव चार किलोग्राम का होता है, फिर भी यह आपके हर काम को नियंत्रित करता है।",
+        "es": "Este órgano central pesa en promedio entre uno punto dos y uno punto cuatro kilogramos, pero controla todo lo que haces.",
+        "pt": "Este órgão central pesa em média cerca de um ponto dois a um ponto quatro quilogramas, mas controla tudo o que você faz."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide establishing slow pan medical lab glass brain model",
+          "id": "8485801",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing slow pan medical lab glass brain model",
+          "id": "7230300",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing slow pan medical lab glass brain model",
+          "id": "9373595",
+          "takes": [
+            [
+              4,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing slow pan medical lab glass brain model"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro focus pull optical microscope lens biological tissue"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "human brain specimen medical study"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1.2–1.4",
+            "hi": "1.2–1.4",
+            "es": "1,2–1,4",
+            "pt": "1,2–1,4"
+          },
+          "sub": {
+            "en": "kg average weight",
+            "hi": "किग्रा औसत वजन",
+            "es": "kg de peso promedio",
+            "pt": "kg de peso médio"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "Remarkably, that organ makes up only about two percent of your total body weight.",
+        "hi": "अद्भुत रूप से, यह अंग आपके शरीर के कुल वजन का केवल लगभग दो प्रतिशत ही बनाता है।",
+        "es": "Sorprendentemente, ese órgano representa solo alrededor del dos por ciento del peso total de tu cuerpo.",
+        "pt": "Surpreendentemente, esse órgão representa apenas cerca de dois por cento do peso total do seu corpo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking camera move down anatomical human body outline rendering",
+          "id": "17827958",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking camera move down anatomical human body outline rendering"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up detail spinning water droplet reflecting bright laboratory light"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "human body anatomy medical diagram"
+        }
+      ],
+      "shots": 1,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "slowmo": true,
+      "vo": {
+        "en": "Surrounded by protective fluids, the living human brain is incredibly soft, possessing a gel-like consistency similar to soft tofu.",
+        "hi": "सुरक्षात्मक तरल पदार्थों से घिरा, जीवित मानव मस्तिष्क अविश्वसनीय रूप से नरम होता है, जिसकी बनावट नरम टोफू जैसी होती है।",
+        "es": "Rodeado de fluidos protectores, el cerebro humano vivo es increíblemente blando, con una consistencia similar a la del tofu blando.",
+        "pt": "Cercado por fluidos protetores, o cérebro humano vivo é incrivelmente macio, possuindo uma consistência semelhante ao tofu macio."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion macro crystal clear liquid droplet falling into water",
+          "id": "9667529",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion macro crystal clear liquid droplet falling into water",
+          "id": "6755832",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion macro crystal clear liquid droplet falling into water"
+        },
+        {
+          "provider": "pixabay",
+          "q": "extreme close up gel texture shifting gently under soft lighting"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "cerebrospinal fluid circulation diagram"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "2%",
+            "hi": "2%",
+            "es": "2%",
+            "pt": "2%"
+          },
+          "sub": {
+            "en": "of total body weight",
+            "hi": "कुल शरीर का वजन",
+            "es": "del peso corporal total",
+            "pt": "do peso corporal total"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "Its outer surface, the neocortex, forms complex networks constructed from six neuronal layers that process every thought you experience.",
+        "hi": "इसकी बाहरी सतह, नियोकोर्टेक्स, छह न्यूरोनल परतों से निर्मित जटिल नेटवर्क बनाती है जो आपके हर विचार को प्रोसेस करती है।",
+        "es": "Su superficie exterior, la neocorteza, forma complejas redes compuestas por seis capas neuronales que procesan cada pensamiento.",
+        "pt": "Sua superfície externa, o neocórtex, forma redes complexas construídas a partir de seis camadas neuronais que processam cada pensamento."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro shot glowing fiber optic cables firing pulsing signals",
+          "id": "29070793",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot glowing fiber optic cables firing pulsing signals",
+          "id": "8817471",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot glowing fiber optic cables firing pulsing signals",
+          "id": "33717724",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot glowing fiber optic cables firing pulsing signals"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial drone view winding labyrinth carved into green forest"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "cerebral cortex six layers diagram"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia - Human Brain",
+            "hi": "स्रोत: विकिपीडिया - मानव मस्तिष्क",
+            "es": "Fuente: Wikipedia - Cerebro humano",
+            "pt": "Fonte: Wikipédia - Cérebro humano"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "And right now, behind your eyes, those eighty-six billion cells are working to answer...",
+        "hi": "और अभी, आपकी आँखों के पीछे, वे छियासी अरब कोशिकाएँ उत्तर देने के लिए काम कर रही हैं...",
+        "es": "Y justo ahora, detrás de tus ojos, esas ochenta y seis mil millones de células están trabajando para responder...",
+        "pt": "E agora mesmo, atrás dos seus olhos, essas oitenta e seis bilhões de células estão trabalhando para responder..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "extreme close up pulsing optical fiber lights in darkness",
+          "id": "29070793",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up pulsing optical fiber lights in darkness",
+          "id": "33717724",
+          "takes": [
+            [
+              1,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up pulsing optical fiber lights in darkness",
+          "id": "29840470",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up pulsing optical fiber lights in darkness"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro pan across glowing electric synapses flashing rapidly"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "human brain neural network illustration"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "The human brain is the central organ of the nervous system, and with the spinal cord, comprises the central nervous system. It consists of the cerebrum, the brainstem and the cerebellum, coordinating every signal sent throughout your body.",
+        "hi": "मानव मस्तिष्क तंत्रिका तंत्र का केंद्रीय अंग है, और रीढ़ की हड्डी के साथ मिलकर केंद्रीय तंत्रिका तंत्र बनाता है। इसमें सेरेब्रम, ब्रेनस्टेम और सेरेबेलम होते हैं, जो आपके पूरे शरीर में भेजे जाने वाले हर सिग्नल का समन्वय करते हैं।",
+        "es": "El cerebro humano es el órgano central del sistema nervioso y, junto con la médula espinal, constituye el sistema nervioso central. Consta del cerebro, el tronco encefálico y el cerebelo, coordinando cada señal enviada a través del cuerpo.",
+        "pt": "O cérebro humano é o órgão central do sistema nervoso e, com a medula espinhal, compreende o sistema nervoso central. Ele consiste no cérebro, no tronco cerebral e no cerebelo, coordenando cada sinal enviado pelo seu corpo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide shot backlit anatomical spinal cord display model",
+          "id": "6739383",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot backlit anatomical spinal cord display model",
+          "id": "18068665",
+          "takes": [
+            [
+              3,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot backlit anatomical spinal cord display model",
+          "id": "7691428",
+          "takes": [
+            [
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot backlit anatomical spinal cord display model"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro glide shot neural pathway glass tubes illuminated blue"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "central nervous system overview diagram"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Gross Anatomy",
+            "hi": "स्थूल शरीर रचना",
+            "es": "Anatomía general",
+            "pt": "Anatomia geral"
+          },
+          "sub": {
+            "en": "01",
+            "hi": "01",
+            "es": "01",
+            "pt": "01"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "The cerebrum, the largest part of the human brain, consists of two cerebral hemispheres. Each hemisphere has an inner core composed of white matter, and an outer surface – the cerebral cortex – composed of grey matter.",
+        "hi": "सेरेब्रम, मानव मस्तिष्क का सबसे बड़ा हिस्सा, दो सेरेब्रल गोलार्द्धों से बना है। प्रत्येक गोलार्द्ध में सफेद पदार्थ से बना एक आंतरिक कोर और भूरे पदार्थ से बनी एक बाहरी सतह होती है।",
+        "es": "El cerebro, la parte más grande del cerebro humano, consta de dos hemisferios cerebrales. Cada hemisferio tiene un núcleo interno compuesto de sustancia blanca y una superficie exterior compuesta de sustancia gris.",
+        "pt": "O cérebro, a maior parte do cérebro humano, consiste em dois hemisférios cerebrais. Cada hemisfério tem um núcleo interno composto de substância branca e uma superfície externa composta de substância cinzenta."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro rotating view symmetrical biological hemispheres specimen model",
+          "id": "10642944",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro rotating view symmetrical biological hemispheres specimen model",
+          "id": "10642945",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro rotating view symmetrical biological hemispheres specimen model"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot contrast between dark granite and white marble layers"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "human brain cross section white grey matter"
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "The outer part of the cerebrum is the cerebral cortex, made up of grey matter arranged in layers. It is two to four millimetres thick, and deeply folded to give a convoluted appearance across its entire surface.",
+        "hi": "सेरेब्रम का बाहरी हिस्सा सेरेब्रल कोर्टेक्स है, जो परतों में व्यवस्थित ग्रे मैटर से बना है। यह 2 से 4 मिलीमीटर मोटा होता है, और सतह पर गहराई से मुड़ा हुआ होता है।",
+        "es": "La parte exterior del cerebro es la corteza cerebral, formada por sustancia gris dispuesta en capas. Tienes de 2 a 4 milímetros de grosor y está profundamente plegada para dar una apariencia convolucionada.",
+        "pt": "A parte externa do cérebro é o córtex cerebral, feito de substância cinzenta disposta em camadas. Tem 2 a 4 milímetros de espessura e é profundamente dobrado para dar uma aparência convoluta."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro camera slider along deeply folded canyon rock face",
+          "id": "9037881",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro camera slider along deeply folded canyon rock face",
+          "id": "7695349",
+          "takes": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro camera slider along deeply folded canyon rock face",
+          "id": "8970314",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro camera slider along deeply folded canyon rock face"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up slow pan layered sandstone sedimentary rock strata"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "human brain cortical sulci gyri"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "2–4",
+            "hi": "2–4",
+            "es": "2–4",
+            "pt": "2–4"
+          },
+          "sub": {
+            "en": "mm cortex thickness",
+            "hi": "मिमी कॉर्टेक्स मोटाई",
+            "es": "mm de grosor de la corteza",
+            "pt": "mm de espessura do córtex"
+          },
+          "at": 0.9
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "Each hemisphere is divided into four main lobes – the frontal, parietal, temporal, and occipital lobes. The frontal lobe is associated with executive functions like planning and reasoning, while the occipital lobe is dedicated entirely to vision.",
+        "hi": "प्रत्येक गोलार्द्ध को चार मुख्य पालियों में विभाजित किया गया है - फ्रंटल, पार्श्विका, टेम्पोरल और ओसीसीपिटल। फ्रंटल लोब योजना बनाने और तर्क जैसे कार्यों से जुड़ा है, जबकि ओसीसीपिटल लोब दृष्टि के लिए समर्पित है।",
+        "es": "Cada hemisferio se divide en cuatro lóbulos principales: frontal, parietal, temporal y occipital. El lóbulo frontal se asocia con funciones ejecutivas como la planificación, mientras que el lóbulo occipital está dedicado a la visión.",
+        "pt": "Cada hemisfério é dividido em quatro lobos principais – os lobos frontal, parietal, temporal e occipital. O lobo frontal está associado a funções executivas como planejamento, enquanto o lobo occipital é dedicado à visão."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cinematic light beam shining through crystal prism splitting colors",
+          "id": "30879511",
+          "takes": [
+            [
+              0,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic light beam shining through crystal prism splitting colors",
+          "id": "19465586",
+          "takes": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic light beam shining through crystal prism splitting colors",
+          "id": "8515272",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic light beam shining through crystal prism splitting colors"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro tracking shot segmented glowing glass globe map"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "brain lobes diagram frontal occipital temporal parietal"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "The cerebral cortex is mapped into about fifty functional areas known as Brodmann's areas. These specialized regions receive signals from sensory nerves, processing perception, complex thought, and rapid decision-making every single second of your life.",
+        "hi": "सेरेब्रल कोर्टेक्स को लगभग पचास कार्यात्मक क्षेत्रों में विभाजित करके मैप किया जाता है जिन्हें ब्रॉडमैन के क्षेत्र कहा जाता है। ये विशेष क्षेत्र संवेदी तंत्रिकाओं से संकेत प्राप्त करते हैं, जो सोच और निर्णय को संसाधित करते हैं।",
+        "es": "La corteza cerebral se mapea en aproximadamente cincuenta áreas funcionales conocidas como áreas de Brodmann. Estas regiones especializadas reciben señales de los nervios sensoriales para procesar pensamientos.",
+        "pt": "O córtex cerebral é mapeado em cerca de cinquenta áreas funcionais conhecidas como áreas de Brodmann. Essas regiões especializadas recebem sinais de nervos sensoriais, processando pensamentos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro pan across glowing grid mesh map projected on sphere",
+          "id": "40541811",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro pan across glowing grid mesh map projected on sphere",
+          "id": "3129785",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro pan across glowing grid mesh map projected on sphere",
+          "id": "38530178",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro pan across glowing grid mesh map projected on sphere"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up detail high tech circuit board traces pulsing green"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Brodmann areas brain map diagram"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "The brainstem lies beneath the cerebrum and consists of the midbrain, pons and medulla oblongata. Ten of the twelve pairs of cranial nerves emerge directly from the brainstem, controlling essential processes including breathing and balance.",
+        "hi": "ब्रेनस्टेम सेरेब्रम के नीचे स्थित होता है और इसमें मिडब्रेन, पोन्स और मेडुला ओबलोंगाटा होते हैं। कपाल तंत्रिकाओं के बारह जोड़ों में से दस सीधे ब्रेनस्टेम से निकलते हैं, जो सांस लेने और संतुलन को नियंत्रित करते हैं।",
+        "es": "El tronco encefálico se encuentra debajo del cerebro y consta del mesencéfalo, la protuberancia y la médula oblonga. Diez de los doce pares de nervios craneales emergen directamente del tronco encefálico.",
+        "pt": "O tronco cerebral fica sob o cérebro e consiste no mesencéfalo, ponte e bulbo. Dez dos doze pares de nervos cranianos emergem diretamente do tronco cerebral, controlando processos essenciais como respiração."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro focus pull tree trunk base showing major root branches",
+          "id": "3700346",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro focus pull tree trunk base showing major root branches",
+          "id": "10224180",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro focus pull tree trunk base showing major root branches",
+          "id": "2958503",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro focus pull tree trunk base showing major root branches"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking camera move down metallic suspension cable tower"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "human brainstem cranial nerves anatomy"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Deep Brain Structures",
+            "hi": "मस्तिष्क की गहरी संरचनाएं",
+            "es": "Estructuras profundas del cerebro",
+            "pt": "Estruturas profundas do cérebro"
+          },
+          "sub": {
+            "en": "02",
+            "hi": "02",
+            "es": "02",
+            "pt": "02"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "slowmo": true,
+      "longOnly": true,
+      "vo": {
+        "en": "Behind the brainstem sits the cerebellum, known in Latin as the little brain. It consists of an inner medulla of white matter and a richly folded outer cortex of grey matter that coordinates complex physical motor movements.",
+        "hi": "ब्रेनस्टेम के पीछे सेरेबेलम होता है, जिसे लैटिन में छोटा दिमाग कहा जाता है। इसमें सफेद पदार्थ का एक आंतरिक मेडुला और एक मुड़ा हुआ बाहरी ग्रे कॉर्टेक्स होता है जो जटिल मोटर गतिविधियों को सुचारू बनाता है।",
+        "es": "Detrás del tronco encefálico se encuentra el cerebelo, conocido en latín como el pequeño cerebro. Contiene una médula interna de sustancia blanca y una corteza gris exterior ricamente plegada.",
+        "pt": "Atrás do tronco cerebral fica o cerebelo, conhecido em latim como o pequeno cérebro. Ele contém uma medula interna de substância branca e um córtex cinzento externo ricamente dobrado."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion macro water droplet splashing on calm pond surface",
+          "id": "2603661",
+          "takes": [
+            [
+              40,
+              48
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion macro water droplet splashing on calm pond surface",
+          "id": "2603666",
+          "takes": [
+            [
+              40,
+              48
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion macro water droplet splashing on calm pond surface",
+          "id": "9667529",
+          "takes": [
+            [
+              16,
+              24
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion macro water droplet splashing on calm pond surface"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking camera follow precision pendulum swinging smoothly back forth"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "human cerebellum anatomical drawing"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "Within the cerebrum lies the ventricular system, consisting of four interconnected ventricles in which cerebrospinal fluid is continuously produced and circulated. This fluid suspends the living brain and protects it from sudden mechanical impacts.",
+        "hi": "सेरेब्रम के भीतर वेंट्रिकुलर सिस्टम होता है, जिसमें चार आपस में जुड़े वेंट्रिकल होते हैं जिनमें सेरेब्रोस्पाइनल द्रव लगातार बनता है और प्रसारित होता है। यह द्रव पूरे मस्तिष्क को सुरक्षित रखता है।",
+        "es": "Dentro del cerebro se encuentra el sistema ventricular, compuesto por cuatro ventrículos interconectados en los que el líquido cefalorraquídeo se produce y circula continuamente, suspendiendo todo el cerebro.",
+        "pt": "Dentro do cérebro fica o sistema ventricular, consistindo em quatro ventrículos interconectados nos quais o líquido cefalorraquidiano é continuamente produzido e circulado, suspendendo todo o cérebro."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro fluid flow pattern illuminated inside glass conduit",
+          "id": "3947193",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro fluid flow pattern illuminated inside glass conduit",
+          "id": "37352447",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro fluid flow pattern illuminated inside glass conduit",
+          "id": "4195556",
+          "takes": [
+            [
+              112,
+              122
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro fluid flow pattern illuminated inside glass conduit"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up view clear water circulating inside glass sphere"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "ventricular system human brain diagram"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "slowmo": true,
+      "longOnly": true,
+      "vo": {
+        "en": "At the microscopic scale, the adult human brain contains an estimated eighty-six billion neurons, with a roughly equal number of non-neuronal support cells called glia. Out of these neurons, sixteen billion are located in the cerebral cortex.",
+        "hi": "सूक्ष्म पैमाने पर, वयस्क मानव मस्तिष्क में अनुमानित छियासी अरब न्यूरॉन्स होते हैं, जिनमें समान संख्या में गैर-न्यूरोनल समर्थन कोशिकाएं होती हैं। इनमें से, सोलह अरब सीधे सेरेब्रल कोर्टेक्स में स्थित हैं।",
+        "es": "A escala microscópica, se estima que el cerebro humano adulto contiene ochenta y seis mil millones de neuronas. De estas, dieciséis mil millones se encuentran directamente en la corteza cerebral.",
+        "pt": "Em escala microscópica, estima-se que o cérebro humano adulto contenha oitenta e seis bilhões de neurônios. Desses, dezesseis bilhões estão localizados diretamente no córtex cerebral."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion particle cloud drifting through glowing light beam",
+          "id": "12920671",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion particle cloud drifting through glowing light beam",
+          "id": "6070866",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion particle cloud drifting through glowing light beam",
+          "id": "10296178",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion particle cloud drifting through glowing light beam"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro slide track biological laboratory fluorescence microscopy glow"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "neurons and glial cells microscope view"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Microanatomy & Networks",
+            "hi": "सूक्ष्म शरीर रचना और नेटवर्क",
+            "es": "Microanatomía y redes",
+            "pt": "Microanatomia e redes"
+          },
+          "sub": {
+            "en": "03",
+            "hi": "03",
+            "es": "03",
+            "pt": "03"
+          },
+          "at": 0.5
+        },
+        {
+          "kind": "stat",
+          "text": {
+            "en": "16",
+            "hi": "16",
+            "es": "16",
+            "pt": "16"
+          },
+          "sub": {
+            "en": "billion cortex neurons",
+            "hi": "अरब कॉर्टेक्स न्यूरॉन्स",
+            "es": "mil millones de neuronas corticales",
+            "pt": "bilhões de neurônios no córtex"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "Brain activity is made possible by interconnections of neurons and their release of neurotransmitters in response to nerve impulses. These neurons form complex pathways and network systems that process every single memory and emotion you experience.",
+        "hi": "मस्तिष्क की गतिविधि न्यूरॉन्स के अंतर्संबंधों और तंत्रिका आवेगों के जवाब में न्यूरोट्रांसमीटर की रिहाई से संचालित होती है। ये न्यूरॉन्स जटिल रास्ते बनाते हैं जो आपकी हर याददाश्त को प्रोसेस करते हैं।",
+        "es": "La actividad cerebral está impulsada por las interconexiones de las neuronas y la liberación de neurotransmisores en respuesta a impulsos nerviosos. Estas neuronas forman vías complejas y redes elaboradas.",
+        "pt": "A atividade cerebral é impulsionada pelas interconexões dos neurônios e pela liberação de neurotransmissores em resposta a impulsos nervosos. Esses neurônios formam caminhos complexos e sistemas de redes."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro pan electric sparks pulsing along connected copper wires",
+          "id": "34906235",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro pan electric sparks pulsing along connected copper wires",
+          "id": "36043633",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro pan electric sparks pulsing along connected copper wires",
+          "id": "31997065",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro pan electric sparks pulsing along connected copper wires"
+        },
+        {
+          "provider": "pixabay",
+          "q": "extreme close up crystal branching patterns forming under light"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "synapse neurotransmitter release animation"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "The brain is isolated from the bloodstream by the blood-brain barrier, yet it remains susceptible to damage from trauma or stroke. Understanding how these neural circuits function remains one of the greatest challenges in modern neuroscience.",
+        "hi": "मस्तिष्क सुरक्षात्मक रक्त-मस्तिष्क बाधा द्वारा रक्तप्रवाह से अलग रहता है, फिर भी यह चोट या स्ट्रोक के नुकसान के प्रति संवेदनशील है। इन न्यूरल सर्किटों को समझना आधुनिक न्यूरोसाइंस की सबसे बड़ी चुनौतियों में से एक है।",
+        "es": "El cerebro está aislado del torrente sanguíneo por la barrera hematoencefálica, pero sigue siendo vulnerable a traumatismos o accidentes cerebrovasculares. Comprender estos circuitos neuronales sigue siendo un gran desafío.",
+        "pt": "O cérebro é isolado da corrente sanguínea pela barreira hematoencefálica, mas permanece vulnerável a traumas ou derrames. Compreender como esses circuitos neuronais funcionam continua sendo um grande desafio."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro tracking shot shield glass surface blocking red liquid stream",
+          "id": "36408448",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro tracking shot shield glass surface blocking red liquid stream",
+          "id": "34410284",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro tracking shot shield glass surface blocking red liquid stream",
+          "id": "11052878",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro tracking shot shield glass surface blocking red liquid stream"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up detail precision pulse monitor wave moving steady"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "blood brain barrier capillary diagram"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "music": {
+    "mood": "investigate",
+    "styles": [
+      "deep pulsating synth",
+      "ambient cello drone",
+      "subtle rhythmic electronic pulses"
+    ],
+    "peak": "s5"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Human brain",
+      "url": "https://en.wikipedia.org/wiki/Human_brain",
+      "claims": [
+        "There are more than 86 billion neurons in the brain, and a more or less equal number of other cells.",
+        "The adult human brain weighs on average about 1.2–1.4 kg (2.6–3.1 lb) which is about 2% of the total body weight",
+        "with a volume of around 1260 cm3 in men and 1130 cm3 in women.",
+        "standard reference range for men being 1,180–1,620 g (2.60–3.57 lb) and for women 1,030–1,400 g (2.27–3.09 lb).",
+        "The neocortex is made up of six neuronal layers, while the allocortex has three or four.",
+        "Each hemisphere is divided into four main lobes – the frontal lobe, parietal lobe, temporal lobe, and occipital lobe.",
+        "It is 2 to 4 millimetres (0.079 to 0.157 in) thick, and deeply folded to give a convoluted appearance.",
+        "The cortex is mapped by divisions into about fifty different functional areas known as Brodmann's areas.",
+        "Ten of the twelve pairs of cranial nerves emerge directly from the brainstem.",
+        "The adult human brain is estimated to contain 86±8 billion neurons, with a roughly equal number (85±10 billion) of non-neuronal cells.",
+        "Out of these neurons, 16 billion (19%) are located in the cerebral",
+        "The white matter of the brain makes up about half of the total brain volume."
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Did you know your brain has the same soft texture as tofu?",
+      "hi": "क्या आप जानते हैं कि आपके मस्तिष्क की बनावट भी नरम टोफू जैसी ही होती है?",
+      "es": "¿Sabías que tu cerebro tiene la misma textura blanda que el tofu?",
+      "pt": "Você sabia que seu cérebro tem a mesma textura macia do tofu?"
+    },
+    "hookText": {
+      "en": "INSIDE YOUR *ENGINE*",
+      "hi": "आपके इंजन के *अंदर*",
+      "es": "DENTRO DE TU *MOTOR*",
+      "pt": "DENTRO DO SEU *MOTOR*"
+    },
+    "loop": {
+      "en": "And right now, behind your eyes, those eighty-six billion cells are working to answer...",
+      "hi": "और अभी, आपकी आँखों के पीछे, वे छियासी अरब कोशिकाएँ उत्तर देने के लिए काम कर रही हैं...",
+      "es": "Y justo ahora, detrás de tus ojos, esas ochenta y seis mil millones de células están trabajando para responder...",
+      "pt": "E agora mesmo, atrás dos seus olhos, essas oitenta e seis bilhões de células estão trabalhando para responder..."
+    },
+    "share": {
+      "en": "Send this to someone who loves cool biology facts.",
+      "hi": "इसे किसी ऐसे व्यक्ति को भेजें जो जीव विज्ञान के मजेदार तथ्यों को पसंद करता है।",
+      "es": "Envía esto a alguien a quien le gusten los datos curiosos de biología.",
+      "pt": "Envie isso para alguém que adora fatos legais sobre biologia."
+    }
+  }
+}
