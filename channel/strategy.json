@@ -1,7 +1,107 @@
 {
   "topicWeights": {
-    "extreme-earth": 1.5,
-    "space": 0.5
+    "extreme-earth": 0.71,
+    "space": 0.84,
+    "tech": 1.04,
+    "cities": 0.51,
+    "engineering": 1.5,
+    "history": 0.56,
+    "wildlife": 0.5,
+    "money": 1.2
   },
-  "updated": "2026-11-19T19:10:41.703Z"
+  "updated": "2026-11-30T20:35:47.592Z",
+  "angles": {
+    "mystery": {
+      "short": {
+        "n": 1,
+        "score": 0
+      },
+      "long": {
+        "n": 1,
+        "score": 0
+      }
+    },
+    "what-if": {
+      "short": {
+        "n": 1,
+        "score": 19
+      },
+      "long": {
+        "n": 1,
+        "score": 0
+      }
+    },
+    "then-now": {
+      "short": {
+        "n": 1,
+        "score": 0
+      },
+      "long": {
+        "n": 0,
+        "score": 0
+      }
+    }
+  },
+  "pillars": {
+    "space": {
+      "short": {
+        "n": 4,
+        "score": 2.086
+      },
+      "long": {
+        "n": 1,
+        "score": 0
+      }
+    },
+    "extreme-earth": {
+      "short": {
+        "n": 1,
+        "score": 12.138
+      },
+      "long": {
+        "n": 0,
+        "score": 0
+      }
+    },
+    "body": {
+      "short": {
+        "n": 1,
+        "score": 0
+      },
+      "long": {
+        "n": 1,
+        "score": 0
+      }
+    },
+    "history": {
+      "short": {
+        "n": 1,
+        "score": 0.328
+      },
+      "long": {
+        "n": 1,
+        "score": 0
+      }
+    },
+    "ocean": {
+      "short": {
+        "n": 1,
+        "score": 0
+      },
+      "long": {
+        "n": 0,
+        "score": 0
+      }
+    },
+    "wildlife": {
+      "short": {
+        "n": 1,
+        "score": 1
+      },
+      "long": {
+        "n": 1,
+        "score": 0
+      }
+    }
+  }
 }

@@ -1,0 +1,1072 @@
+{
+  "id": "E017",
+  "status": "approved",
+  "topic": "space",
+  "angle": "what-if",
+  "look": "documentary",
+  "title": {
+    "en": "What Happens When a Movie Pretends to Be Lost Evidence?",
+    "hi": "जब कोई फिल्म खोए हुए सबूत का नाटक करती है तो क्या होता है?",
+    "es": "¿Qué pasa cuando una película finge ser evidencia perdida?",
+    "pt": "O que acontece quando um filme finge ser evidência perdida?"
+  },
+  "thumb": {
+    "en": "REAL OR FAKE",
+    "hi": "असली या नकली",
+    "es": "REAL O FALSO",
+    "pt": "REAL OU FALSO"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "What if your camera recorded something before you lose control, but nobody could stop it?",
+        "hi": "क्या होगा अगर नियंत्रण खोने से पहले आपके कैमरे ने कुछ रिकॉर्ड कर लिया, और कोई इसे रोक न सके?",
+        "es": "¿Y si tu cámara grabó algo antes de perder el control, pero nadie pudo detenerlo?",
+        "pt": "E se sua câmera gravou algo antes de você perder o controle, mas ninguém pôde parar?"
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "shaky camera night vision",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "dark forest trees night",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              20,
+              25
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "static television noise screen",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              30,
+              35
+            ]
+          ]
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Found Footage",
+            "hi": "फाउंड फुटेज",
+            "es": "Metraje encontrado",
+            "pt": "Imagens encontradas"
+          },
+          "sub": {
+            "en": "The cinematic technique",
+            "hi": "सिनेमाई तकनीक",
+            "es": "La técnica cinematográfica",
+            "pt": "A técnica cinematográfica"
+          },
+          "at": 2.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "All or a substantial part of the work is presented as if it were film recorded by characters.",
+        "hi": "काम का सारा या एक बड़ा हिस्सा ऐसे प्रस्तुत किया जाता है जैसे कि इसे पात्रों द्वारा रिकॉर्ड किया गया हो।",
+        "es": "Todo o una parte sustancial de la obra se presenta como si fuera filmada por personajes.",
+        "pt": "Todo ou uma parte substancial do trabalho é apresentada como se fosse filme gravado por personagens."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "vintage movie projector running",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              40,
+              45
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "old magnetic tape reel",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              50,
+              55
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "handheld camera shaking movement",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              60,
+              65
+            ]
+          ]
+        }
+      ],
+      "shots": 3,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "The events on screen are seen through the camera of one or more characters involved.",
+        "hi": "स्क्रीन पर होने वाली घटनाएं शामिल एक या अधिक पात्रों के कैमरे से देखी जाती हैं।",
+        "es": "Los eventos en pantalla se ven a través de la cámara de uno o más personajes involucrados.",
+        "pt": "Os eventos na tela são vistos através da câmera de um ou mais personagens envolvidos."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "pov walking through woods",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              70,
+              75
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "camcorder viewfinder display view",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              80,
+              85
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "flashlight beam in dark",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              90,
+              95
+            ]
+          ]
+        }
+      ],
+      "shots": 3,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "For added realism, shaky camera work, improvisation and naturalistic acting are routinely employed.",
+        "hi": "अतिरिक्त यथार्थवाद के लिए, हिलते हुए कैमरे का काम, सुधार और स्वाभाविक अभिनय का नियमित रूप से उपयोग किया जाता है।",
+        "es": "Para mayor realismo, se emplea rutinariamente el trabajo de cámara temblorosa, la improvisación y la actuación naturalista.",
+        "pt": "Para maior realismo, trabalho de câmera trêmulo, improvisação e atuação naturalista são rotineiramente empregados."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "actors running with camera",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              100,
+              105
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "blurry movement light streaks",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              110,
+              115
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "This technique is most commonly associated with horror films, particularly Cannibal Holocaust.",
+        "hi": "यह तकनीक आमतौर पर हॉरर फिल्मों से जुड़ी है, विशेष रूप से कैनिबल होलोकॉस्ट।",
+        "es": "Esta técnica se asocia más comúnmente con películas de terror, particularmente Holocausto Caníbal.",
+        "pt": "Esta técnica é mais comumente associada a filmes de terror, particularmente Cannibal Holocaust."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "creepy jungle canopy shadows",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              120,
+              125
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "old film grain texture",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              130,
+              135
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "dark shadowy hallway corner",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              140,
+              145
+            ]
+          ]
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia",
+            "hi": "स्रोत: विकिपीडिया",
+            "es": "Fuente: Wikipedia",
+            "pt": "Fonte: Wikipédia"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false,
+      "longOnly": true
+    },
+    {
+      "id": "s6",
+      "vo": {
+        "en": "After Cannibal Holocaust in nineteen eighty, there were a few found footage films, but they were mostly obscure. Early examples include Manson Family Movies.",
+        "hi": "उन्नीस सौ अस्सी में कैनिबल होलोकॉस्ट के बाद, कुछ फाउंड फुटेज फिल्में थीं, लेकिन वे ज्यादातर अस्पष्ट थीं। शुरुआती उदाहरणों में मैंसन फैमिली मूवीज शामिल हैं।",
+        "es": "Después de Holocausto Caníbal en mil novecientos ochenta, hubo algunas películas de metraje encontrado, pero eran principalmente oscuras. Los primeros ejemplos incluyen Manson Family Movies.",
+        "pt": "Depois de Cannibal Holocaust em mil novecentos e oitenta, houve alguns filmes de imagens encontradas, mas eles eram principalmente obscuros. Os primeiros exemplos incluem Manson Family Movies."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "retro television set glowing",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "vhs tape cassette macro",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              20,
+              25
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1980",
+            "hi": "1980",
+            "es": "1980",
+            "pt": "1980"
+          },
+          "sub": {
+            "en": "Cannibal Holocaust release",
+            "hi": "कैनिबल होलोकॉस्ट रिलीज",
+            "es": "Estreno de Holocausto Caníbal",
+            "pt": "Lançamento de Cannibal Holocaust"
+          },
+          "at": 0.5
+        },
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Early Years",
+            "hi": "शुरुआती वर्ष",
+            "es": "Los primeros años",
+            "pt": "Os primeiros anos"
+          },
+          "at": 0.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false,
+      "longOnly": true
+    },
+    {
+      "id": "s7",
+      "vo": {
+        "en": "The Blair Witch Project brought found footage horror into the mainstream when it was released in nineteen ninety-nine.",
+        "hi": "द ब्लेयर विच प्रोजेक्ट ने फाउंड फुटेज हॉरर को मुख्यधारा में ला दिया जब इसे उन्नीस सौ निनावे में रिलीज किया गया था।",
+        "es": "The Blair Witch Project trajo el terror de metraje encontrado a la corriente principal cuando se estrenó en mil novecientos noventa y nueve.",
+        "pt": "The Blair Witch Project trouxe o terror de imagens encontradas para o mainstream quando foi lançado em mil novecentos e noventa e nove."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "dense misty forest trees",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              30,
+              35
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "woods at dusk shadows",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              40,
+              45
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1999",
+            "hi": "1999",
+            "es": "1999",
+            "pt": "1999"
+          },
+          "sub": {
+            "en": "The Blair Witch Project",
+            "hi": "द ब्लेयर विच प्रोजेक्ट",
+            "es": "The Blair Witch Project",
+            "pt": "The Blair Witch Project"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false,
+      "longOnly": true
+    },
+    {
+      "id": "s8",
+      "vo": {
+        "en": "Found footage is also well suited to low-budget filmmaking, as its rough amateur video aesthetic helps give authenticity.",
+        "hi": "फाउंड फुटेज कम बजट की फिल्म निर्माण के लिए भी बहुत उपयुक्त है, क्योंकि इसकी खुरदरी शौकिया वीडियो सौंदर्यशास्त्र प्रामाणिकता देने में मदद करती है।",
+        "es": "El metraje encontrado también se adapta bien a la realización de películas de bajo presupuesto, ya que su estética de video aficionado áspero ayuda a dar autenticidad.",
+        "pt": "Imagens encontradas também são bem adequadas para produções de baixo orçamento, pois sua estética de vídeo amador áspera ajuda a dar autenticidad."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "handheld digital camera screen",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              50,
+              55
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "grainy video noise static",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              60,
+              65
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false,
+      "longOnly": true
+    },
+    {
+      "id": "s9",
+      "vo": {
+        "en": "Film scholar David Bordwell has criticized the term found footage for fictional films, noting it was used for pre-existing material.",
+        "hi": "फिल्म विद्वान डेविड बोर्डवेल ने काल्पनिक फिल्मों के लिए फाउंड फुटेज शब्द की आलोचना की है, यह ध्यान देते हुए कि इसका उपयोग पहले से मौजूद सामग्री के लिए किया गया था।",
+        "es": "El estudioso del cine David Bordwell ha criticado el término metraje encontrado para películas de ficción, señalando que se usaba para material preexistente.",
+        "pt": "O estudioso de cinema David Bordwell criticou o termo imagens encontradas para filmes de ficção, observando que ele era usado para material pré-existente."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "library books shelves old",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              70,
+              75
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "archival film reels stacked",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              80,
+              85
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Academic Debate",
+            "hi": "शैक्षणिक बहस",
+            "es": "Debate académico",
+            "pt": "Debate acadêmico"
+          },
+          "at": 0.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false,
+      "longOnly": true
+    },
+    {
+      "id": "s10",
+      "vo": {
+        "en": "He uses discovered footage for fictional works like The Blair Witch Project and Cloverfield, comparing it to the found manuscript.",
+        "hi": "वह द ब्लेयर विच प्रोजेक्ट और क्लोवरफील्ड जैसे काल्पनिक कार्यों के लिए खोजी गई फुटेज का उपयोग करता है, इसकी तुलना पाई गई पांडुलिपि से करता है।",
+        "es": "Usa metraje descubierto para obras de ficción como The Blair Witch Project y Cloverfield, comparándolo con el manuscrito encontrado.",
+        "pt": "Ele usa imagens descobertas para obras de ficção como The Blair Witch Project e Cloverfield, comparando-o com o manuscrito encontrado."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "ancient paper manuscript writing",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              90,
+              95
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "city skyline at night dark",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              100,
+              105
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false,
+      "longOnly": true
+    },
+    {
+      "id": "s11",
+      "vo": {
+        "en": "In a sixteen article, film scholar Cecilia Sayad argues that found footage horror plays with the boundary between fiction and reality.",
+        "hi": "एक सोलह लेख में, फिल्म विद्वान सेसिलिया सायाद का तर्क है कि फाउंड फुटेज हॉरर कल्पना और वास्तविकता के बीच की सीमा के साथ खेलता है।",
+        "es": "En un artículo de dieciséis, la estudiosa de cine Cecilia Sayad argumenta que el terror de metraje encontrado juega con el límite entre la ficción y la realidad.",
+        "pt": "Em um artigo de dezesseis, a estudiosa de cinema Cecilia Sayad argumenta que o terror de imagens encontradas brinca com o limite entre a ficção e a realidade."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "abstract mirror reflection glass",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              110,
+              115
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "security camera monitor static",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              120,
+              125
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "2016",
+            "hi": "2016",
+            "es": "2016",
+            "pt": "2016"
+          },
+          "sub": {
+            "en": "Cinema Journal article",
+            "hi": "सिनेमा जर्नल लेख",
+            "es": "Artículo de Cinema Journal",
+            "pt": "Artigo do Cinema Journal"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false,
+      "longOnly": true
+    },
+    {
+      "id": "s12",
+      "vo": {
+        "en": "Discussing the Paranormal Activity films, Sayad notes that timestamps and cameras placed throughout homes give viewers access to extra space.",
+        "hi": "पैरानॉर्मल एक्टिविटी फिल्मों पर चर्चा करते हुए, सायाद ने नोट किया कि घरों में रखे टाइमस्टैम्प और कैमरे दर्शकों को अतिरिक्त स्थान तक पहुंच प्रदान करते हैं।",
+        "es": "Discutiendo las películas de Paranormal Activity, Sayad señala que las marcas de tiempo y las cámaras colocadas en las casas dan a los espectadores acceso a espacio adicional.",
+        "pt": "Discutindo os filmes de Paranormal Activity, Sayad observa que os registros de data e hora e as câmeras colocadas pelas casas dão aos espectadores acesso a espaço extra."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "home security camera view",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              130,
+              135
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "dark bedroom security lens",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              140,
+              145
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false,
+      "longOnly": true
+    },
+    {
+      "id": "s13",
+      "vo": {
+        "en": "At the same time, the limits of the frame leave viewers watching for threats that may remain unseen in the dark.",
+        "hi": "साथ ही, फ्रेम की सीमाएं दर्शकों को उन खतरों पर नजर रखने के लिए छोड़ देती हैं जो अंधेरे में अनदेखे रह सकते हैं।",
+        "es": "Al mismo tiempo, los límites del marco dejan a los espectadores buscando amenazas que puedan permanecer invisibles en la oscuridad.",
+        "pt": "Ao mesmo tempo, os limites do quadro deixam os espectadores à procura de ameaças que possam permanecer invisíveis no escuro."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "shadows moving in dark room",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "empty hallway night vision",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              20,
+              25
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false,
+      "longOnly": true
+    },
+    {
+      "id": "s14",
+      "vo": {
+        "en": "As a storytelling technique, found footage has precedents in literature, particularly in the epistolary novel and found manuscript.",
+        "hi": "कथा तकनीक के रूप में, फाउंड फुटेज के साहित्य में मिसालें हैं, विशेष रूप से एपिस्टोलरी उपन्यास और मिली हुई पांडुलिपि में।",
+        "es": "Como técnica narrativa, el metraje encontrado tiene precedentes en la literatura, particularmente en la novela epistolar y el manuscrito encontrado.",
+        "pt": "Como técnica narrativa, imagens encontradas têm precedentes na literatura, particularmente no romance epistolar e no manuscrito encontrado."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "vintage book pages turning",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              30,
+              35
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "ink quill writing letter",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              40,
+              45
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Literary Origins",
+            "hi": "साहित्यिक मूल",
+            "es": "Orígenes literarios",
+            "pt": "Origens literárias"
+          },
+          "at": 0.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false,
+      "longOnly": true
+    },
+    {
+      "id": "s15",
+      "vo": {
+        "en": "Both Dracula and Frankenstein are epistolary novels, using diary entries purportedly written by characters central to the events.",
+        "hi": "ड्रैकुला और फ्रेंकस्टीन दोनों एपिस्टोलरी उपन्यास हैं, जिसमें घटनाओं के केंद्र में पात्रों द्वारा कथित तौर पर लिखी गई डायरी प्रविष्टियों का उपयोग किया जाता है।",
+        "es": "Tanto Dracula como Frankenstein son novelas epistolares y usan entradas de diario supuestamente escritas por personajes centrales.",
+        "pt": "Tanto Drácula quanto Frankenstein são romances epistolares, usando entradas de diário supostamente escritas por personagens centrais."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "old leather bound journal",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              50,
+              55
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "candle burning on desk",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              60,
+              65
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false,
+      "longOnly": true
+    },
+    {
+      "id": "s16",
+      "vo": {
+        "en": "Earlier films used versions of the device, like Shirley Clarke presenting her work as footage shot by a documentary crew.",
+        "hi": "शुरुआती फिल्मों ने इस उपकरण के संस्करणों का उपयोग किया, जैसे कि शर्लिन क्लार्क ने अपने काम को एक वृत्तचित्र दल द्वारा शूट की गई फुटेज के रूप में प्रस्तुत किया।",
+        "es": "Las películas anteriores usaban versiones del dispositivo, como Shirley Clarke presentando su obra como metraje filmado por un equipo documental.",
+        "pt": "Filmes anteriores usaram versões do dispositivo, como Shirley Clarke apresentando seu trabalho como imagens filmadas por uma equipe de documentário."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "vintage film camera rolling",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              70,
+              75
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "black and white motion",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              80,
+              85
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false,
+      "longOnly": true
+    },
+    {
+      "id": "s17",
+      "vo": {
+        "en": "Michael Gingold described the film Americas Deadliest Home Video as an early example of the format in horror and crime cinema.",
+        "hi": "माइकल गिंगोल्ड ने हॉरर और क्राइम सिनेमा में इस प्रारूप के शुरुआती उदाहरण के रूप में अमरीकास डेडलिएस्ट होम वीडियो फिल्म का वर्णन किया।",
+        "es": "Michael Gingold describió la película Americas Deadliest Home Video como un ejemplo temprano del formato en el cine de terror y crimen.",
+        "pt": "Michael Gingold descreveu o filme Americas Deadliest Home Video como um exemplo inicial do formato no cinema de terror e crime."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "vhs cassette tape close",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              90,
+              95
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "television static grain",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              100,
+              105
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false,
+      "longOnly": true
+    },
+    {
+      "id": "s18",
+      "shortOnly": true,
+      "vo": {
+        "en": "And right now, your camera is recording something before you lose control...",
+        "hi": "और अभी, नियंत्रण खोने से पहले आपका कैमरा कुछ रिकॉर्ड कर रहा है...",
+        "es": "Y ahora mismo, tu cámara está grabando algo antes de que pierdas el control...",
+        "pt": "E agora mesmo, sua câmera está gravando algo antes de você perder o controle..."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "camcorder recording indicator blinking",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              30,
+              35
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "static noise glitch screen",
+          "file": "Earth_Illuminated-_ISS_Time-lapse_Photography.webm",
+          "height": 720,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              40,
+              45
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    }
+  ],
+  "music": {
+    "mood": "tension",
+    "styles": [
+      "dark ambient drones",
+      "distorted vhs hum",
+      "suspenseful string pulses"
+    ],
+    "peak": "s7"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Found footage film",
+      "url": "https://en.wikipedia.org/wiki/Found_footage_film",
+      "claims": [
+        "Found footage is a cinematic technique and film genre in which all or a substantial part of the work is presented as if it were film or video recordings recorded by characters in the story",
+        "The events on screen are typically seen through the camera of one or more of the characters involved",
+        "shaky camera work, improvisation and naturalistic acting are routinely employed",
+        "Cannibal Holocaust (1980) is widely regarded as a foundational work of the found-footage form",
+        "Early examples include the films Manson Family Movies (1984)",
+        "The Blair Witch Project (1999) brought found-footage horror into the mainstream",
+        "Found footage is also well suited to low-budget filmmaking, as its rough, amateur-video aesthetic can help give the images a sense of authenticity",
+        "Film scholar David Bordwell has criticized the term \"found footage\" for fictional films, noting that it had already been used for films assembled from pre-existing material",
+        "He uses \"discovered footage\" for films such as The Blair Witch Project and Cloverfield, comparing the device to the literary tradition of the found manuscript",
+        "In a 2016 Cinema Journal article, film scholar Cecilia Sayad argues that found-footage horror plays with the boundary between fiction and reality",
+        "Discussing the Paranormal Activity films, Sayad notes that timestamps and cameras placed throughout the characters' homes give viewers access to time and space beyond that of a conventional narrative film",
+        "At the same time, the limits of the frame leave viewers watching for threats that may remain unseen",
+        "As a storytelling technique, found footage has precedents in literature, particularly in the trope of found manuscript, as well as epistolary novel",
+        "Both Dracula and Frankenstein are epistolary novels, as is The Call of Cthulhu by H. P. Lovecraft",
+        "Earlier films used versions of the device. Shirley Clarke's The Connection (1961) presents itself as footage shot by a documentary crew",
+        "Michael Gingold of Fangoria has described the 1993 film America's Deadliest Home Video as an early example of the format in horror and crime cinema"
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Would you watch a movie shot entirely on a lost phone?",
+      "hi": "क्या आप खोए हुए फोन पर पूरी तरह से बनी फिल्म देखेंगे?",
+      "es": "¿Verías una película filmada enteramente en un teléfono perdido?",
+      "pt": "Você assistiria a um filme gravado inteiramente em um celular perdido?"
+    },
+    "hookText": {
+      "en": "IS THIS *REAL*?",
+      "hi": "क्या यह *असली* है?",
+      "es": "¿ES *REAL*?",
+      "pt": "ISSO É *REAL*?"
+    },
+    "loop": {
+      "en": "And right now, your camera is recording something before you lose control...",
+      "hi": "और अभी, नियंत्रण खोने से पहले आपका कैमरा कुछ रिकॉर्ड कर रहा है...",
+      "es": "Y ahora mismo, tu cámara está grabando algo antes de que pierdas el control...",
+      "pt": "E agora mesmo, sua câmera está gravando algo antes de você perder o controle..."
+    },
+    "share": {
+      "en": "text this to a friend who loves scary movies",
+      "hi": "यह किसी ऐसे दोस्त को भेजें जिसे डरावनी फिल्में पसंद हैं",
+      "es": "envíaselo a un amigo que ame las películas de terror",
+      "pt": "mande isso para um amigo que ama filmes de terror"
+    }
+  }
+}

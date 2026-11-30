@@ -1,0 +1,1524 @@
+{
+  "id": "E020",
+  "status": "approved",
+  "topic": "food",
+  "angle": "timeline",
+  "look": "golden",
+  "title": {
+    "en": "How a Single Leaf Sparked Global Empires",
+    "hi": "कैसे एक अकेली पत्ती ने वैश्विक साम्राज्यों को जन्म दिया",
+    "es": "Cómo una sola hoja desató imperios globales",
+    "pt": "Como uma única folha deu início a impérios globais"
+  },
+  "thumb": {
+    "en": "CONQUERING THE WORLD",
+    "hi": "दुनिया पर विजय",
+    "es": "CONQUISTANDO EL MUNDO",
+    "pt": "CONQUISTANDO O MUNDO"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "You might lose your focus today, but seventeen seventy-three tea taxes sparked a revolution that nobody expected. How?",
+        "hi": "आज आप अपना ध्यान खो सकते हैं, लेकिन सत्रह सौ तिहत्तर के चाय करों ने एक ऐसी क्रांति को जन्म दिया जिसकी किसी को उम्मीद नहीं थी। कैसे?",
+        "es": "Podrías perder la concentración hoy, pero los impuestos al té de 1773 desataron una revolución que nadie esperaba. ¿Cómo?",
+        "pt": "Você pode perder o foco hoje, mas os impostos sobre o chá de 1773 iniciaram uma revolução que ninguém esperava. Como?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up steaming tea cup",
+          "id": "4290129",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion pouring hot water tea",
+          "id": "8507753",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up steaming tea cup",
+          "id": "5556392",
+          "takes": [
+            [
+              14,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up steaming tea cup"
+        },
+        {
+          "provider": "pixabay",
+          "q": "misty green tea plantation hills aerial"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion pouring hot water tea"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "The global history of tea",
+            "hi": "चाय का वैश्विक इतिहास",
+            "es": "La historia global del té",
+            "pt": "A história global do chá"
+          },
+          "sub": {
+            "en": "2737 BC to Modern Era",
+            "hi": "2737 ईसा पूर्व से आधुनिक युग",
+            "es": "2737 a.C. a la Era Moderna",
+            "pt": "2737 a.C. até a Era Moderna"
+          },
+          "at": 2.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "Chinese legends attribute the invention of tea to the mythical Shennong in twenty-seven thirty-seven BC.",
+        "hi": "चीनी किंवदंतियाँ चाय के आविष्कार का श्रेय सत्ताईस सौ सैंतीस ईसा पूर्व के पौराणिक शेननोंग को देती हैं।",
+        "es": "Las leyendas chinas atribuyen la invención del té al mítico Shennong en el año veintisiete treinta y siete antes de Cristo.",
+        "pt": "Lendas chinesas atribuem a invenção do chá ao mítico Shennong em vinte e sete trinta e sete antes de Cristo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "ancient chinese temple architecture misty",
+          "id": "33010231",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "ancient chinese temple architecture misty",
+          "id": "19939484",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "traditional tea ceremony steaming pot",
+          "id": "9789839",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "ancient chinese temple architecture misty"
+        },
+        {
+          "provider": "pixabay",
+          "q": "hand picking green tea leaves"
+        },
+        {
+          "provider": "pexels",
+          "q": "traditional tea ceremony steaming pot"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Origins",
+            "hi": "उत्पत्ति",
+            "es": "Orígenes",
+            "pt": "Origens"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "Early credible records of tea drinking date to the third century AD in a Chinese medical text.",
+        "hi": "चाय पीने के शुरुआती विश्वसनीय रिकॉर्ड तीसरी शताब्दी ईस्वी के एक चीनी चिकित्सा ग्रंथ में मिलते हैं।",
+        "es": "Los primeros registros confiables de consumo de té datan del siglo III d.C. en un texto médico chino.",
+        "pt": "Os primeiros registros confiáveis de consumo de chá datam do século III d.C. em um texto médico chinês."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "ancient scroll parchment calligraphy brush",
+          "id": "38975575",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "ancient scroll parchment calligraphy brush",
+          "id": "7344549",
+          "takes": [
+            [
+              8,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "brewing herbal medicine steaming pot",
+          "id": "19537776",
+          "takes": [
+            [
+              8,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "ancient scroll parchment calligraphy brush"
+        },
+        {
+          "provider": "pixabay",
+          "q": "asian mountain bamboo forest mist"
+        },
+        {
+          "provider": "pexels",
+          "q": "brewing herbal medicine steaming pot"
+        }
+      ],
+      "shots": 3,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "By the seventeenth century, drinking tea became fashionable in Western Europe as part of the rise of Chinoiserie influence.",
+        "hi": "सत्रहवीं शताब्दी तक, चीन के प्रभाव के बढ़ने के साथ पश्चिमी यूरोप में चाय पीना फैशनेबल हो गया।",
+        "es": "Para el siglo XVII, beber té se puso de moda en Europa occidental como parte del auge de la influencia de la Chinoiserie.",
+        "pt": "No século XVII, beber chá tornou-se moda na Europa Ocidental como parte da ascensão da influência da Chinoiserie."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "vintage european palace interior luxury",
+          "id": "36883800",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "vintage european palace interior luxury",
+          "id": "36883805",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "historic london street architecture fog",
+          "id": "39618428",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "vintage european palace interior luxury"
+        },
+        {
+          "provider": "pixabay",
+          "q": "antique porcelain teacup ornate gold"
+        },
+        {
+          "provider": "pexels",
+          "q": "historic london street architecture fog"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "European Spread",
+            "hi": "यूरोपीय प्रसार",
+            "es": "Expansión europea",
+            "pt": "Expansão europeia"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "And right now, somewhere around the world, another hot cup is being poured...",
+        "hi": "और अभी, दुनिया में कहीं न कहीं, एक और गर्म प्याला डाला जा रहा है...",
+        "es": "Y ahora mismo, en algún lugar del mundo, se está sirviendo otra taza caliente...",
+        "pt": "E agora mesmo, em algum lugar do mundo, outra xícara quente está sendo servida..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "modern cafe window raindrops steaming",
+          "id": "8549579",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "modern cafe window raindrops steaming"
+        },
+        {
+          "provider": "pixabay",
+          "q": "modern cafe window raindrops steaming"
+        }
+      ],
+      "shots": 1,
+      "shortOnly": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "vo": {
+        "en": "The Mongolian Khan donated to Tsar Michael I four poods of tea in sixteen thirty-eight, introducing the beverage to Russia.",
+        "hi": "मंगोल खान ने सोलह सौ अड़तीस में त्सार माइकल प्रथम को चार पूड चाय दान की, जिससे रूस में इस पेय का परिचय हुआ।",
+        "es": "El Kan mongol donó al zar Miguel I cuatro poods de té en 1638, introduciendo la bebida en Rusia.",
+        "pt": "O Khan mongol doou ao czar Mikhail I quatro poods de chá em 1638, introduzindo a bebida na Rússia."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "horse riding through winter snow",
+          "id": "35671496",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "snowy russian winter forest landscape",
+          "id": "35548240",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "horse riding through winter snow",
+          "id": "35061458",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "snowy russian winter forest landscape"
+        },
+        {
+          "provider": "pixabay",
+          "q": "samovar tea steaming traditional brass"
+        },
+        {
+          "provider": "pexels",
+          "q": "horse riding through winter snow"
+        }
+      ],
+      "shots": 3,
+      "longOnly": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "vo": {
+        "en": "Catherine of Braganza took the tea-drinking habit to the English court when she married Charles the Second in sixteen sixty-two.",
+        "hi": "कैथरीन ऑफ़ ब्रैगांज़ा ने सोलह सौ बासठ में चार्ल्स द्वितीय से विवाह करने पर अंग्रेजी दरबार में चाय पीने की आदत डाली।",
+        "es": "Catalina de Braganza llevó el hábito de beber té a la corte inglesa cuando se casó con Carlos Segundo en 1662.",
+        "pt": "Catarina de Braganza levou o hábito de beber chá para a corte inglesa quando se casou com Carlos Segundo em 1662."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aristocratic portrait oil painting style",
+          "id": "6752414",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "london thames river historic bridge",
+          "id": "7197889",
+          "takes": [
+            [
+              4,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aristocratic portrait oil painting style",
+          "id": "6752229",
+          "takes": [
+            [
+              20,
+              24
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "london thames river historic bridge"
+        },
+        {
+          "provider": "pixabay",
+          "q": "royal palace ballroom chandeliers golden"
+        },
+        {
+          "provider": "pexels",
+          "q": "aristocratic portrait oil painting style"
+        }
+      ],
+      "shots": 3,
+      "longOnly": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "vo": {
+        "en": "The British government removed the tax on tea, thereby eliminating the smuggling trade, by seventeen eighty-five.",
+        "hi": "ब्रिटिश सरकार ने सत्रह सौ पचासी तक चाय पर कर हटा दिया, जिससे तस्करी का व्यापार समाप्त हो गया।",
+        "es": "El gobierno británico eliminó el impuesto al té, erradicando así el comercio de contrabando, hacia 1785.",
+        "pt": "O governo britânico removeu o imposto sobre o chá, eliminando assim o comércio de contrabando, por volta de 1785."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "historic 18th century port dock",
+          "id": "32367095",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "old ledger book quill pen ink",
+          "id": "20451819",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "historic 18th century port dock",
+          "id": "9465987",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "historic 18th century port dock"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wooden sailing ship mast ropes"
+        },
+        {
+          "provider": "pexels",
+          "q": "old ledger book quill pen ink"
+        }
+      ],
+      "shots": 3,
+      "longOnly": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "vo": {
+        "en": "Consuming tea played a role in historical events when the Tea Act of seventeen seventy-three provoked the Boston Tea Party.",
+        "hi": "चाय के सेवन ने ऐतिहासिक घटनाओं में भूमिका निभाई जब सत्रह सौ तिहत्तर के चाय अधिनियम ने बोस्टन टी पार्टी को भड़काया।",
+        "es": "El consumo de té jugó un papel en eventos históricos cuando la Ley del Té de 1773 provocó el Motín del Té de Boston.",
+        "pt": "O consumo de chá desempenhou um papel em eventos históricos quando a Lei do Chá de 1773 provocou a Festa do Chá de Boston."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "ocean waves crashing rocky shore",
+          "id": "12465390",
+          "takes": [
+            [
+              50,
+              55
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "antique wooden crates stacked port",
+          "id": "9498583",
+          "takes": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "ocean waves crashing rocky shore",
+          "id": "33851894",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "ocean waves crashing rocky shore"
+        },
+        {
+          "provider": "pixabay",
+          "q": "colonial port town harbor fog"
+        },
+        {
+          "provider": "pexels",
+          "q": "antique wooden crates stacked port"
+        }
+      ],
+      "shots": 3,
+      "longOnly": true,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Revolution",
+            "hi": "क्रांति",
+            "es": "Revolución",
+            "pt": "Revolução"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "vo": {
+        "en": "The Qing Kangxi Emperor had banned foreign products from being sold in China, decreeing in sixteen eighty-five that all goods bought from China must be paid for in silver coin.",
+        "hi": "किंग कांग्शी सम्राट ने चीन में विदेशी उत्पादों की बिक्री पर प्रतिबंध लगा दिया था, और सोलह सौ पचासी में यह आदेश दिया कि चीन से खरीदी गई सभी वस्तुओं का भुगतान चांदी के सिक्कों में किया जाना चाहिए।",
+        "es": "El emperador Qing Kangxi había prohibido la venta de productos extranjeros en China, decretando en 1685 que todos los bienes comprados en China debían pagarse en moneda de plata.",
+        "pt": "O imperador Qing Kangxi havia proibido a venda de produtos estrangeiros na China, decretando em 1685 que todos os bens comprados da China deveriam ser pagos em moeda de prata."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "forbidden city palace roof detail",
+          "id": "36465325",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "forbidden city palace roof detail",
+          "id": "36415511",
+          "takes": [
+            [
+              1,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "traditional Asian market lantern glow",
+          "id": "35182259",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "forbidden city palace roof detail"
+        },
+        {
+          "provider": "pixabay",
+          "q": "ancient chinese coin currency silver"
+        },
+        {
+          "provider": "pexels",
+          "q": "traditional Asian market lantern glow"
+        }
+      ],
+      "shots": 3,
+      "longOnly": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "vo": {
+        "en": "Chinese small-leaf-type tea was introduced into India in eighteen thirty-six by the British in an attempt to break the Chinese monopoly on tea.",
+        "hi": "चाय पर चीनी एकाधिकार को तोड़ने के प्रयास में अंग्रेजों द्वारा अठारह सौ छत्तीस में भारत में चीनी छोटी पत्ती वाली चाय पेश की गई थी।",
+        "es": "El té chino de hoja pequeña fue introducido en India en 1836 por los británicos en un intento por romper el monopolio chino del té.",
+        "pt": "O chá chinês de folha pequena foi introduzido na Índia em 1836 pelos britânicos em uma tentativa de quebrar o monopólio chinês sobre o chá."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "lush green tea gardens india aerial",
+          "id": "4120588",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "lush green tea gardens india aerial",
+          "id": "19669267",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "mountain tea estate landscape drone",
+          "id": "38474891",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "lush green tea gardens india aerial"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tea plantation workers misty morning"
+        },
+        {
+          "provider": "pexels",
+          "q": "mountain tea estate landscape drone"
+        }
+      ],
+      "shots": 3,
+      "longOnly": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "vo": {
+        "en": "In eighteen forty-one, Archibald Campbell brought seeds of Chinese tea from the Kumaun region to experiment with cultivation.",
+        "hi": "अठारह सौ इकतालीस में, आर्चीबाल्ड कैंपबेल खेती के साथ प्रयोग करने के लिए कुमाऊँ क्षेत्र से चीनी चाय के बीज लाए।",
+        "es": "En 1841, Archibald Campbell trajo semillas de té chino de la región de Kumaun para experimentar con el cultivo.",
+        "pt": "Em 1841, Archibald Campbell trouxe sementes de chá chinês da região de Kumaun para experimentar o cultivo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "himalayan mountain range sunrise peaks",
+          "id": "37049689",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "green plant sprout growing soil",
+          "id": "30252372",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "green plant sprout growing soil",
+          "id": "6510772",
+          "takes": [
+            [
+              3,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "himalayan mountain range sunrise peaks"
+        },
+        {
+          "provider": "pixabay",
+          "q": "botanical seeds close up wooden table"
+        },
+        {
+          "provider": "pexels",
+          "q": "green plant sprout growing soil"
+        }
+      ],
+      "shots": 3,
+      "longOnly": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "vo": {
+        "en": "After plain drinking water, tea became the most widely consumed beverage in the world across all levels of society.",
+        "hi": "सादे पीने के पानी के बाद, चाय समाज के सभी स्तरों पर दुनिया में सबसे अधिक सेवन किया जाने वाला पेय बन गई।",
+        "es": "Después del agua potable simple, el té se convirtió en la bebida más consumida del mundo en todos los niveles de la sociedad.",
+        "pt": "Depois da água potável simples, o chá tornou-se a bebida mais consumida do mundo em todos os níveis da sociedade."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "modern city skyline sunrise time lapse",
+          "id": "34453065",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "diverse people drinking tea together cafe",
+          "id": "27362708",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "diverse people drinking tea together cafe",
+          "id": "34290097",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "diverse people drinking tea together cafe"
+        },
+        {
+          "provider": "pixabay",
+          "q": "steaming hot tea cup pouring milk"
+        },
+        {
+          "provider": "pexels",
+          "q": "modern city skyline sunrise time lapse"
+        }
+      ],
+      "shots": 3,
+      "longOnly": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "vo": {
+        "en": "Today, endless varieties exist from green and black to oolong, shaping global culture daily.",
+        "hi": "आज, हरी और काली से लेकर ऊलोंग तक अनगिनत किस्में मौजूद हैं, जो रोजमर्रा की वैश्विक संस्कृति को आकार देती हैं।",
+        "es": "Hoy en día, existen infinitas variedades desde el té verde y negro hasta el oolong, moldeando la cultura global diariamente.",
+        "pt": "Hoje, existem variedades infinitas, do chá verde e preto ao oolong, moldando a cultura global diariamente."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "assorted tea leaves bowls overhead shot",
+          "id": "8107667",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "assorted tea leaves bowls overhead shot",
+          "id": "6540437",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "assorted tea leaves bowls overhead shot",
+          "id": "6540260",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "assorted tea leaves bowls overhead shot"
+        },
+        {
+          "provider": "pixabay",
+          "q": "matcha green tea powder whisk ceramic bowl"
+        },
+        {
+          "provider": "pexels",
+          "q": "iced bubble tea colorful layers close up"
+        }
+      ],
+      "shots": 3,
+      "longOnly": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "vo": {
+        "en": "From ancient medicinal brews to modern cups shared worldwide, the simple leaf's journey never stops.",
+        "hi": "प्राचीन औषधीय काढ़े से लेकर दुनिया भर में साझा की जाने वाली आधुनिक प्यालियों तक, इस साधारण पत्ते की यात्रा कभी नहीं रुकती।",
+        "es": "Desde infusiones medicinales antiguas hasta tazas modernas compartidas en todo el mundo, el viaje de la simple hoja nunca se detiene.",
+        "pt": "De antigas infusões medicinais a xícaras modernas compartilhadas no mundo todo, a jornada da simples folha nunca para."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "sunlight shining through tea garden leaves",
+          "id": "37465877",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "sunlight shining through tea garden leaves",
+          "id": "26159125",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "hot tea cup steam rising sunset",
+          "id": "4290129",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "sunlight shining through tea garden leaves"
+        },
+        {
+          "provider": "pixabay",
+          "q": "sunset over vast green tea plantation"
+        },
+        {
+          "provider": "pexels",
+          "q": "hot tea cup steam rising sunset"
+        }
+      ],
+      "shots": 3,
+      "longOnly": true,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia",
+            "hi": "स्रोत: विकिपीडिया",
+            "es": "Fuente: Wikipedia",
+            "pt": "Fonte: Wikipédia"
+          },
+          "at": 1.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "vo": {
+        "en": "People in ancient East Asia ate tea for centuries, sometimes fermenting and chewing the leaves before ever drinking them as hot water infusions.",
+        "hi": "प्राचीन पूर्वी एशिया में लोगों ने सदियों तक चाय खाई, कभी-कभी गर्म पानी के अर्क के रूप में पीने से पहले पत्तियों को किण्वित करके चबाया।",
+        "es": "La gente en el antiguo este de Asia comía té durante siglos, a veces fermentando y masticando las hojas antes de beberlas como infusiones.",
+        "pt": "Pessoas no antigo Leste Asiático comiam chá há séculos, às vezes fermentando e mastigando as folhas antes de bebê-las como infusões."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "traditional green tea leaves drying tray",
+          "id": "15527987",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "traditional green tea leaves drying tray",
+          "id": "32719048",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "traditional green tea leaves drying tray",
+          "id": "32718995",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "traditional green tea leaves drying tray"
+        },
+        {
+          "provider": "pixabay",
+          "q": "hands preparing tea leaves wooden table"
+        },
+        {
+          "provider": "pexels",
+          "q": "ancient chinese herbal medicine market"
+        }
+      ],
+      "shots": 3,
+      "longOnly": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "vo": {
+        "en": "During the Tang dynasty, tea was consumed as a recreational and social beverage while ceramic styles and preparation methods evolved rapidly.",
+        "hi": "तांग राजवंश के दौरान, चाय का सेवन एक मनोरंजक और सामाजिक पेय के रूप में किया गया जबकि सिरेमिक शैलियाँ और तैयारी के तरीके तेजी से विकसित हुए।",
+        "es": "Durante la dinastía Tang, el té se consumía como bebida recreativa y social mientras los estilos de cerámica evolucionaban rápidamente.",
+        "pt": "Durante a dinastia Tang, o chá era consumido como bebida recreativa e social enquanto os estilos de cerâmica evoluíam rapidamente."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "asian antique porcelain tea cups display",
+          "id": "6540512",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "chinese vintage teapot pouring tea ceramic cup",
+          "id": "6691563",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "chinese vintage teapot pouring tea ceramic cup",
+          "id": "6540260",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "chinese vintage teapot pouring tea ceramic cup"
+        },
+        {
+          "provider": "pixabay",
+          "q": "traditional tea set wooden table bowl"
+        },
+        {
+          "provider": "pexels",
+          "q": "asian antique porcelain tea cups display"
+        }
+      ],
+      "shots": 3,
+      "longOnly": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s18",
+      "vo": {
+        "en": "By the Song dynasty, loose-leaf tea was developed and became common, replacing compressed cakes and changing everyday brewing habits entirely.",
+        "hi": "सोंग राजवंश तक, ढीली पत्तियों वाली चाय विकसित हुई और आम हो गई, जिसने संपीड़ित केक की जगह ली और रोजमर्रा की बनाने की आदतों को पूरी तरह बदल दिया।",
+        "es": "Para la dinastía Song, el té de hoja suelta se desarrolló y se volvió común, reemplazando los pasteles comprimidos.",
+        "pt": "Para a dinastia Song, o chá de folhas soltas foi desenvolvido e tornou-se comum, substituindo os bolos comprimidos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "green loose tea leaves falling bowl macro",
+          "id": "6540554",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "pouring hot water over tea leaves slow motion",
+          "id": "8507753",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "pouring hot water over tea leaves slow motion",
+          "id": "4794521",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "green loose tea leaves falling bowl macro"
+        },
+        {
+          "provider": "pixabay",
+          "q": "dry tea leaves wooden spoon close up"
+        },
+        {
+          "provider": "pexels",
+          "q": "pouring hot water over tea leaves slow motion"
+        }
+      ],
+      "shots": 3,
+      "longOnly": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s19",
+      "vo": {
+        "en": "During the Yuan and Ming dynasties, unoxidized tea leaves were first stirred in a hot dry pan to create green tea.",
+        "hi": "युआन और मिंग राजवंशों के दौरान, हरी चाय बनाने के लिए बिना ऑक्सीकृत चाय की पत्तियों को पहली बार एक गर्म सूखी पैन में हिलाया गया था।",
+        "es": "Durante las dinastías Yuan y Ming, las hojas de té no oxidadas se revolvieron por primera vez en una sartén caliente y seca para crear té verde.",
+        "pt": "Durante as dinastias Yuan e Ming, as folhas de chá não oxidadas foram mexidas pela primeira vez em uma panela quente e seca para criar o chá verde."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "chef stirring tea leaves hot pan wok",
+          "id": "36985383",
+          "takes": [
+            [
+              0,
+              13
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dry tea leaves roasting traditional method",
+          "id": "15527987",
+          "takes": [
+            [
+              0,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dry tea leaves roasting traditional method",
+          "id": "32719198",
+          "takes": [
+            [
+              40,
+              55
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "chef stirring tea leaves hot pan wok"
+        },
+        {
+          "provider": "pixabay",
+          "q": "steam rising from green tea roasting pan"
+        },
+        {
+          "provider": "pexels",
+          "q": "dry tea leaves roasting traditional method"
+        }
+      ],
+      "shots": 3,
+      "longOnly": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s20",
+      "vo": {
+        "en": "Traders sought other products like opium to sell to China to earn back the silver required to pay for their massive tea imports.",
+        "hi": "व्यापारियों ने अपने भारी चाय आयात के भुगतान के लिए आवश्यक चांदी वापस कमाने के लिए चीन को बेचने के लिए अफीम जैसे अन्य उत्पादों की तलाश की।",
+        "es": "Los comerciantes buscaron otros productos como el opio para vender a China y recuperar la plata necesaria para pagar sus importaciones de té.",
+        "pt": "Os comerciantes procuraram outros produtos como o ópio para vender à China e recuperar a prata necessária para pagar suas importações de chá."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "historic sailing ships ocean waves old map",
+          "id": "7431509",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "historic sailing ships ocean waves old map",
+          "id": "10904397",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "foggy harbor cargo port 19th century style",
+          "id": "6190784",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "historic sailing ships ocean waves old map"
+        },
+        {
+          "provider": "pixabay",
+          "q": "antique wooden merchant chest coins gold"
+        },
+        {
+          "provider": "pexels",
+          "q": "foggy harbor cargo port 19th century style"
+        }
+      ],
+      "shots": 3,
+      "longOnly": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s21",
+      "vo": {
+        "en": "Chinese small-leaf tea is estimated to have diverged from Assam tea around twenty-two thousand years ago during the last glacial maximum.",
+        "hi": "अंतिम हिमनद अधिकतम के दौरान लगभग बाइस हज़ार साल पहले चीनी छोटी पत्ती वाली चाय असमिया चाय से अलग हो गई थी।",
+        "es": "Se estima que el té chino de hoja pequeña se separó del té de Assam hace unos veintidós mil años durante el último máximo glacial.",
+        "pt": "Estima-se que o chá chinês de folha pequena tenha divergido do chá de Assam há cerca de vinte e dois mil anos, durante o último máximo glacial."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "snow covered mountain glacier aerial drone",
+          "id": "30090905",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "frozen landscape cold winter morning",
+          "id": "15907911",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "frozen landscape cold winter morning",
+          "id": "31807892",
+          "takes": [
+            [
+              20,
+              26
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "snow covered mountain glacier aerial drone"
+        },
+        {
+          "provider": "pixabay",
+          "q": "misty forest mountain peak sunrise"
+        },
+        {
+          "provider": "pexels",
+          "q": "frozen landscape cold winter morning"
+        }
+      ],
+      "shots": 3,
+      "longOnly": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s22",
+      "vo": {
+        "en": "Chinese Assam-type tea and Indian Assam-type tea diverged twenty-eight hundred years ago according to genetic research.",
+        "hi": "आनुवंशिक अनुसंधान के अनुसार चीनी असम-प्रकार की चाय और भारतीय असम-प्रकार की चाय अट्ठाईस सौ साल पहले अलग हो गई थीं।",
+        "es": "El té tipo Assam chino y el té tipo Assam indio divergieron hace veintiocho años según la investigación genética.",
+        "pt": "O chá tipo Assam chinês e o chá tipo Assam indiano divergiram há vinte e oito séculos, de acordo com pesquisas genéticas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "ancient plant roots soil macro shot",
+          "id": "38390292",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "scientific laboratory microscope close up detail",
+          "id": "9373397",
+          "takes": [
+            [
+              3,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "scientific laboratory microscope close up detail",
+          "id": "9244192",
+          "takes": [
+            [
+              12,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "scientific laboratory microscope close up detail"
+        },
+        {
+          "provider": "pixabay",
+          "q": "green leaves macro shot sunlight background"
+        },
+        {
+          "provider": "pexels",
+          "q": "ancient plant roots soil macro shot"
+        }
+      ],
+      "shots": 3,
+      "longOnly": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s23",
+      "vo": {
+        "en": "In fifteen forty-five, Venetian Giambattista Ramusio wrote the earliest European reference to tea using the term chiai.",
+        "hi": "पंद्रह सौ पैंतालीस में, वेनिस के गिआम्बातिस्ता रामूसियो ने चियाई शब्द का उपयोग करते हुए चाय का सबसे शुरुआती यूरोपीय संदर्भ लिखा।",
+        "es": "En 1545, el veneciano Giambattista Ramusio escribió la referencia europea más antigua al té utilizando el término chiai.",
+        "pt": "Em 1545, o veneziano Giambattista Ramusio escreveu a referência europeia mais antiga ao chá usando o termo chiai."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "old Venetian canal gondola historic architecture",
+          "id": "18953492",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "old Venetian canal gondola historic architecture",
+          "id": "36328561",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "historic quill writing on parchment paper",
+          "id": "11137423",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "old Venetian canal gondola historic architecture"
+        },
+        {
+          "provider": "pixabay",
+          "q": "ancient book pages turning old library"
+        },
+        {
+          "provider": "pexels",
+          "q": "historic quill writing on parchment paper"
+        }
+      ],
+      "shots": 3,
+      "longOnly": true,
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "music": {
+    "mood": "upbeat",
+    "styles": [
+      "warm acoustic guitar",
+      "gentle rhythmic percussion",
+      "uplifting cinematic strings"
+    ],
+    "peak": "s9"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Tea",
+      "url": "https://en.wikipedia.org/wiki/Tea",
+      "claims": [
+        "Chinese legends attribute the invention of tea to the mythical Shennong (in central and northern China) in 2737 BC",
+        "Early credible record of tea drinking dates to the 3rd century AD, in a Chinese medical text written by Eastern Han dynasty physician Hua Tuo",
+        "During the 17th century, drinking tea became fashionable in Western Europe as part of the rise of Chinoiserie influence",
+        "The Mongolian Khan donated to Tsar Michael I four poods (65–70 kg) of tea in 1638.",
+        "Catherine of Braganza took the tea-drinking habit to the English court when she married Charles II in 1662",
+        "The British government removed the tax on tea, thereby eliminating the smuggling trade, by 1785",
+        "the Tea Act of 1773 provoked the Boston Tea Party that escalated into the American Revolution",
+        "The Qing Kangxi Emperor had banned foreign products from being sold in China, decreeing in 1685 that all goods bought from China must be paid for in silver coin or bullion",
+        "Chinese small-leaf-type tea was introduced into India in 1836 by the British in an attempt to break the Chinese monopoly on tea",
+        "In 1841, Archibald Campbell brought seeds of Chinese tea from the Kumaun region and experimented w",
+        "After plain drinking water, tea is the most widely consumed beverage in the world",
+        "People in ancient East Asia ate tea for centuries, perhaps even millennia, before ever consuming it as a beverage",
+        "Tea was consumed as a recreational and social beverage during the Tang dynasty",
+        "By the Song dynasty, loose-leaf tea was developed and became common",
+        "During the Yuan and Ming dynasties, unoxidized tea leaves were first stirred in a hot dry pan",
+        "Traders from other nations then sought to find another product, in this case opium, to sell to China to earn back the silver",
+        "Chinese small-leaf tea is estimated to have diverged from Assam tea around 22,000 years ago",
+        "Assuming a generation of 12 years, Chinese small-leaf tea is estimated to have diverged from Assam tea around 22,000 years ago, while Chinese Assam tea and Indian Assam tea diverged 2,800 years ago.",
+        "Delle navigationi e viaggi written by Venetian Giambattista Ramusio in 1545"
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "How many cups of tea do you drink every day?",
+      "hi": "आप हर दिन कितने कप चाय पीते हैं?",
+      "es": "¿Cuántas tazas de té te bebes cada día?",
+      "pt": "Quantas xícaras de chá você bebe todo dia?"
+    },
+    "hookText": {
+      "en": "THE *LEAF* THAT CONQUERED",
+      "hi": "वह *पत्ती* जिसने दुनिया जीती",
+      "es": "LA *HOJA* QUE CONQUISTÓ",
+      "pt": "A *FOLHA* QUE CONQUISTOU"
+    },
+    "loop": {
+      "en": "Before your morning cup, you lose billions to a leaf...",
+      "hi": "अपनी सुबह की चाय से पहले, आप एक पत्ती पर अरबों गँवा देते हैं...",
+      "es": "Antes de tu taza matutina, pierdes miles de millones por una hoja...",
+      "pt": "Antes da sua xícara matinal, você perde bilhões para uma folha..."
+    },
+    "share": {
+      "en": "Send this to your tea-loving friends.",
+      "hi": "इसे अपने चाय प्रेमी दोस्तों को भेजें।",
+      "es": "Envíaselo a tus amigos amantes del té.",
+      "pt": "Mande isso para seus amigos que gostam de chá."
+    }
+  }
+}

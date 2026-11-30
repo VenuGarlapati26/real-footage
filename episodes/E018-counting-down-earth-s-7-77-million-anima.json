@@ -1,0 +1,1323 @@
+{
+  "id": "E018",
+  "status": "approved",
+  "topic": "wildlife",
+  "angle": "countdown",
+  "look": "earth",
+  "title": {
+    "en": "Counting Down Earth's 7.77 Million Animal Species",
+    "hi": "धरती की 77.7 लाख जीव प्रजातियों की उल्टी गिनती",
+    "es": "Cuenta regresiva de las 7,77 millones de especies de la Tierra",
+    "pt": "Contagem regressiva das 7,77 milhões de espécies da Terra"
+  },
+  "thumb": {
+    "en": "SECRETS OF WILDLIFE",
+    "hi": "वन्यजीवों के रहस्य",
+    "es": "SECRETOS DE LA FAUNA",
+    "pt": "SEGREDO DA VIDA SELVAGEM"
+  },
+  "music": {
+    "mood": "upbeat",
+    "styles": [
+      "percussive tribal groove",
+      "cinematic orchestral brass",
+      "driving acoustic pulse"
+    ],
+    "peak": "s4"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before you die, seven point seven seven million animal species will outlive us, but how?",
+        "hi": "आपके मरने से पहले, सतहत्तर लाख सत्तर हज़ार जीव प्रजातियाँ हमें पछाड़ देंगी, पर कैसे?",
+        "es": "Antes de que mueras, siete millones de especies nos sobrevivirán, ¿pero cómo?",
+        "pt": "Antes de você morrer, sete milhões de espécies vão nos sobreviver, mas como?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone blue whale surfacing",
+          "id": "14146687",
+          "takes": [
+            [
+              40,
+              44
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone blue whale surfacing",
+          "id": "27941815",
+          "takes": [
+            [
+              34,
+              38
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone blue whale surfacing",
+          "id": "8906187",
+          "takes": [
+            [
+              6,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone blue whale surfacing"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up chameleon eye"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater tracking shot coral reef"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "The Hidden Majority",
+            "hi": "अदृश्य साम्राज्य",
+            "es": "La mayoría oculta",
+            "pt": "A maioria oculta"
+          },
+          "sub": {
+            "en": "Species Countdown",
+            "hi": "प्रजाति उलटी गिनती",
+            "es": "Cuenta regresiva de especies",
+            "pt": "Contagem de espécies"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "At number three, every lion, whale, bird, and human combined forms the vertebrates: around sixty-five thousand species.",
+        "hi": "तीसरे नंबर पर, हर शेर, व्हेल, पक्षी और इंसान मिलकर रीढ़धारी बनाते हैं: लगभग पैंसठ हज़ार प्रजातियाँ।",
+        "es": "En el puesto tres, cada león, ballena, ave y humano forman los vertebrados: alrededor de sesenta y cinco mil especies.",
+        "pt": "No número três, cada leão, baleia, pássaro e humano formam os vertebrados: cerca de sessenta e cinco mil espécies."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot cheetah sprinting savannah",
+          "id": "34752100",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot cheetah sprinting savannah",
+          "id": "39157030",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot cheetah sprinting savannah",
+          "id": "34743200",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot cheetah sprinting savannah"
+        },
+        {
+          "provider": "pixabay",
+          "q": "cinematic wide shot elephant herd"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "low angle shot flying eagle"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "No. 3",
+            "hi": "नंबर 3",
+            "es": "N.º 3",
+            "pt": "Nº 3"
+          },
+          "sub": {
+            "en": "Vertebrates",
+            "hi": "कशेरुकी (रीढ़धारी)",
+            "es": "Vertebrados",
+            "pt": "Vertebrados"
+          },
+          "at": 0.2
+        },
+        {
+          "kind": "stat",
+          "text": {
+            "en": "65,000",
+            "hi": "65,000",
+            "es": "65.000",
+            "pt": "65.000"
+          },
+          "sub": {
+            "en": "living species",
+            "hi": "जीवित प्रजातियाँ",
+            "es": "especies vivas",
+            "pt": "espécies vivas"
+          },
+          "at": 1.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "Number two dwarfs them completely. Crawling through every forest and soil, around one point zero five million are insects.",
+        "hi": "दूसरे नंबर के आगे सब फीके हैं। हर जंगल और मिट्टी में मौजूद, लगभग दस लाख पचास हज़ार कीड़े-मकोड़े हैं।",
+        "es": "El número dos los supera por completo. En cada bosque y suelo, alrededor de un millón cincuenta mil son insectos.",
+        "pt": "O número dois os supera completamente. Rastejando por florestas e solos, cerca de um milhão e cinquenta mil são insetos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro extreme close up beetle",
+          "id": "12603183",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro extreme close up beetle",
+          "id": "37573684",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro extreme close up beetle",
+          "id": "31844563",
+          "takes": [
+            [
+              1,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro extreme close up beetle"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro panning shot leafcutter ants"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "slow motion flying honeybee nectar"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "No. 2",
+            "hi": "नंबर 2",
+            "es": "N.º 2",
+            "pt": "Nº 2"
+          },
+          "sub": {
+            "en": "Insects",
+            "hi": "कीट पतंगे",
+            "es": "Insectos",
+            "pt": "Insetos"
+          },
+          "at": 0.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "At number one, scientists estimate there are as many as seven point seven seven million animal species on Earth.",
+        "hi": "नंबर एक पर, वैज्ञानिकों का अनुमान है कि धरती पर सतहत्तर लाख सत्तर हज़ार जीव प्रजातियाँ हैं।",
+        "es": "En el puesto número uno, los científicos estiman hasta siete coma setenta y siete millones de especies animales en la Tierra.",
+        "pt": "No número um, os cientistas estimam que existam até sete vírgula setenta e sete milhões de espécies animais na Terra."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial dramatic drone rainforest canopy",
+          "id": "11534489",
+          "takes": [
+            [
+              7,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial dramatic drone rainforest canopy",
+          "id": "5915633",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial dramatic drone rainforest canopy",
+          "id": "36965355",
+          "takes": [
+            [
+              35,
+              41
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial dramatic drone rainforest canopy"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion flock birds flying"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater deep sea bioluminescent creature"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "No. 1",
+            "hi": "नंबर 1",
+            "es": "N.º 1",
+            "pt": "Nº 1"
+          },
+          "sub": {
+            "en": "Global Diversity",
+            "hi": "वैश्विक जैव विविधता",
+            "es": "Diversidad global",
+            "pt": "Diversidade global"
+          },
+          "at": 0.2
+        },
+        {
+          "kind": "stat",
+          "text": {
+            "en": "7.77M",
+            "hi": "7.77M",
+            "es": "7,77M",
+            "pt": "7,77M"
+          },
+          "sub": {
+            "en": "estimated species",
+            "hi": "अनुमानित प्रजातियाँ",
+            "es": "especies estimadas",
+            "pt": "espécies estimadas"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "Over one point five million living animal species have been described, leaving millions still waiting in the dark.",
+        "hi": "पंद्रह लाख से अधिक जीवित पशु प्रजातियों का विवरण दर्ज है, लेकिन लाखों अभी भी अंधेरे में छिपी हैं।",
+        "es": "Más de un millón quinientas mil especies han sido descritas, dejando millones aún esperando en la oscuridad.",
+        "pt": "Mais de um milhão e quinhentas mil espécies já foram descritas, deixando milhões ainda ocultas no escuro."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse misty temperate jungle",
+          "id": "6451154",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse misty temperate jungle",
+          "id": "27861394",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse misty temperate jungle"
+        },
+        {
+          "provider": "pixabay",
+          "q": "underwater coral reef marine life"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Biological Taxonomy",
+            "hi": "स्रोत: जैविक वर्गीकरण",
+            "es": "Fuente: Taxonomía biológica",
+            "pt": "Fonte: Taxonomia biológica"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "Which means before you step outside, an unseen empire is watching...",
+        "hi": "यानी इससे पहले कि आप बाहर कदम रखें, एक अनदेखा साम्राज्य आपको देख रहा है...",
+        "es": "Lo que significa que antes de salir, un imperio oculto te observa...",
+        "pt": "O que significa que antes de pisar lá fora, um império oculto vigia..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro tracking shot tiger eyes",
+          "id": "39005170",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro tracking shot tiger eyes",
+          "id": "11461333",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro tracking shot tiger eyes"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial shot dense rainforest mist"
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "To understand this scale, look beyond the land. In oceans and rivers, over eighty-five thousand are molluscs, from giant squid to reef snails. Meanwhile, around twenty-five thousand to twenty-seven thousand species of nematodes have been described in global sediments.",
+        "hi": "इस पैमाने को समझने के लिए ज़मीन से आगे देखिए। महासागरों और नदियों में, विशाल स्क्विड से लेकर घोंघों तक, पचासी हज़ार से अधिक मोलस्क हैं। इस बीच, दुनिया भर की तलछट में लगभग पच्चीस हज़ार से सत्ताईस हज़ार नेमाटोड प्रजातियों का विवरण दर्ज किया गया है।",
+        "es": "Para comprender esta escala, mira más allá de la tierra. En océanos y ríos, más de ochenta y cinco mil son moluscos, desde calamares gigantes hasta caracoles. Además, alrededor de veinticinco mil a veintisiete mil especies de nematodos han sido descritas en sedimentos globales.",
+        "pt": "Para entender essa escala, olhe além da terra firme. Em oceanos e rios, mais de oitenta e cinco mil são moluscos, de lulas gigantes a caracóis. Enquanto isso, cerca de vinte e cinco mil a vinte e sete mil espécies de nematódeos foram descritas globalmente."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "underwater close up octopus swimming",
+          "id": "15623348",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater close up octopus swimming",
+          "id": "11334970",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater close up octopus swimming",
+          "id": "34375354",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater close up octopus swimming"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro shot marine sea slug"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "microscope footage nematode worm crawling"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Unseen Phyla",
+            "hi": "अनदेखे संघ",
+            "es": "Los filos ocultos",
+            "pt": "Os filos ocultos"
+          },
+          "at": 0.3
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "Physical size stretches across an impossible spectrum. In open oceans, the blue whale reigns as the largest creature ever, weighing up to one hundred ninety tonnes and measuring up to thirty-three point six metres long, powered by massive internal chambers.",
+        "hi": "शारीरिक आकार अकल्पनीय सीमाओं तक फैला है। खुले समुद्रों में, ब्लू व्हेल अब तक का सबसे बड़ा जीव है, जिसका वज़न एक सौ नब्बे टन तक और लंबाई तैंतीस दशमलव छह मीटर तक होती है, जो विशाल आंतरिक अंगों से संचालित होती है।",
+        "es": "El tamaño corporal abarca un espectro descomunal. En mar abierto, la ballena azul reina como el ser más grande de la historia, con un peso de hasta ciento noventa toneladas y midiendo hasta treinta y tres coma seis metros de largo.",
+        "pt": "O tamanho físico abrange um espectro impressionante. Em mar aberto, a baleia-azul reina como o maior animal da história, pesando até cento e noventa toneladas e medindo até trinta e três vírgula seis metros de comprimento."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion blue whale diving",
+          "id": "10377084",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion blue whale diving"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial cinematic blue whale tail"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater tracking shot whale calf"
+        }
+      ],
+      "shots": 1,
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "190",
+            "hi": "190",
+            "es": "190",
+            "pt": "190"
+          },
+          "sub": {
+            "en": "tonnes max weight",
+            "hi": "अधिकतम वज़न टन",
+            "es": "toneladas peso máx",
+            "pt": "toneladas peso máx"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "On land today, the African bush elephant leads, weighing up to twelve point two five tonnes and measuring up to ten point six seven metres long. Yet prehistoric Argentinosaurus weighed as much as seventy-three tonnes, while Supersaurus reached thirty-nine metres.",
+        "hi": "आज ज़मीन पर, अफ़्रीकी हाथी सबसे आगे है, जिसका वज़न बारह दशमलव दो पाँच टन और लंबाई दस दशमलव छह सात मीटर तक होती है। फिर भी प्रागैतिहासिक अर्जेंटीनासॉरस का वज़न तिहत्तर टन तक था, जबकि सुपरसॉरस उनतालीस मीटर तक लंबा था।",
+        "es": "En tierra hoy en día, el elefante africano lidera, pesando hasta doce coma veinticinco toneladas y midiendo diez coma sesenta y siete metros. Sin embargo, el prehistórico Argentinosaurus pesaba hasta setenta y tres toneladas, mientras que Supersaurus alcanzaba treinta y nueve metros.",
+        "pt": "Na terra hoje, o elefante-da-savana lidera, pesando até doze vírgula vinte e cinco toneladas e medindo dez vírgula sessenta e sete metros. Mas o pré-histórico Argentinosaurus pesava até setenta e três toneladas, enquanto o Supersaurus atingia trinta e nove metros."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "telephoto tracking shot bull elephant walking",
+          "id": "20741731",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "telephoto tracking shot bull elephant walking",
+          "id": "33660357",
+          "takes": [
+            [
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "telephoto tracking shot bull elephant walking",
+          "id": "31444170",
+          "takes": [
+            [
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "telephoto tracking shot bull elephant walking"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial tracking shot elephant dust"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "museum tracking shot sauropod dinosaur skeleton"
+        }
+      ],
+      "shots": 3,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "At the microscopic edge, animal bodies shrink into invisible dimensions. Parasitic Myxobolus szekeli is no more than eight point five micrometres when fully grown. In fact, animal body lengths range from eight point five micrometres to thirty-three point six metres.",
+        "hi": "सूक्ष्म छोर पर, जीवों का शरीर अदृश्य आकारों में सिमट जाता है। परजीवी मिक्सीबोलस ज़ेकेली पूरी तरह विकसित होने पर आठ दशमलव पाँच माइक्रोमीटर से अधिक नहीं होता। वास्तव में, जीवों की लंबाई आठ दशमलव पाँच माइक्रोमीटर से लेकर तैंतीस दशमलव छह मीटर तक होती है।",
+        "es": "En el extremo microscópico, los cuerpos animales se reducen a dimensiones invisibles. El parásito Myxobolus szekeli no mide más de ocho coma cinco micrómetros al crecer. De hecho, las longitudes animales van desde ocho coma cinco micrómetros hasta treinta y tres coma seis metros.",
+        "pt": "No limite microscópico, os corpos encolhem para dimensões invisíveis. O parasita Myxobolus szekeli não passa de oito vírgula cinco micrômetros quando adulto. Na verdade, os comprimentos variam de oito vírgula cinco micrômetros a trinta e três vírgula seis metros."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "microscope darkfield plankton microorganisms swimming",
+          "id": "36043708",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "microscope darkfield plankton microorganisms swimming",
+          "id": "5254562",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "microscope darkfield plankton microorganisms swimming",
+          "id": "8739082",
+          "takes": [
+            [
+              100,
+              106
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "microscope darkfield plankton microorganisms swimming"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro scientific microscope cellular motion"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "laboratory microscope parasite spore view"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "8.5",
+            "hi": "8.5",
+            "es": "8,5",
+            "pt": "8,5"
+          },
+          "sub": {
+            "en": "μm minimum size",
+            "hi": "माइक्रोमीटर न्यूनतम आकार",
+            "es": "μm tamaño mínimo",
+            "pt": "μm tamanho mínimo"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "Every creature on Earth traces back to a shared ancient origin. Across all living animals, six thousand three hundred thirty-one groups of genes have been identified that may have arisen from a single common ancestor that lived about six hundred fifty million years ago.",
+        "hi": "धरती का हर जीव एक साझा प्राचीन पूर्वज से जुड़ा है। सभी जीवित प्राणियों में, छह हज़ार तीन सौ इकतीस जीन समूहों की पहचान की गई है, जो लगभग पैंसठ करोड़ साल पहले रहने वाले एक ही पूर्वज से पैदा हुए हो सकते हैं।",
+        "es": "Cada criatura de la Tierra se remonta a un origen compartido. En todos los animales vivos, se han identificado seis mil trescientos treinta y un grupos de genes que pudieron surgir de un único ancestro común hace unos seiscientos cincuenta millones de años.",
+        "pt": "Cada criatura da Terra descende de uma origem ancestral comum. Em todos os animais vivos, seis mil trezentos e trinta e um grupos de genes foram identificados, podendo ter surgido de um único ancestral comum que viveu há cerca de seiscentos e cinquenta milhões de anos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cinematic macro jellyfish undulating dark",
+          "id": "15047020",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic macro jellyfish undulating dark",
+          "id": "12709622",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic macro jellyfish undulating dark",
+          "id": "8314045",
+          "takes": [
+            [
+              12,
+              22
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic macro jellyfish undulating dark"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion translucent sea creature"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater ancient sea sponge reef"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Deep Ancestry",
+            "hi": "प्राचीन पूर्वज",
+            "es": "Linaje profundo",
+            "pt": "Ancestralidade profunda"
+          },
+          "at": 0.3
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "Geological strata preserve the faint footprints of this early dawn. Mysterious fossils appearing in six hundred sixty-five million year old rocks of the Trezona Formation of South Australia are interpreted by palaeontologists as the planet's earliest primitive sponge colonies.",
+        "hi": "भूवैज्ञानिक परतें इस शुरुआती सुबह के निशान संजोए हुए हैं। दक्षिण ऑस्ट्रेलिया के ट्रेज़ोना फॉर्मेशन की छांसठ करोड़ पचास लाख साल पुरानी चट्टानों में दिखने वाले रहस्यमय जीवाश्मों को वैज्ञानिक धरती की सबसे पहली स्पंज कॉलोनियां मानते हैं।",
+        "es": "Los estratos geológicos conservan las huellas de este antiguo amanecer. Fósiles misteriosos en rocas de seiscientos sesenta y cinco millones de años en la Formación Trezona del sur de Australia son interpretados como las primeras esponjas primitivas del planeta.",
+        "pt": "As camadas geológicas preservam os vestígios desse despertar antigo. Fósseis misteriosos em rochas de seiscentos e sessenta e cinco milhões de anos na Formação Trezona, no sul da Austrália, são interpretados como as primeiras esponjas primitivas do planeta."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone outback red rock canyon",
+          "id": "40688722",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone outback red rock canyon",
+          "id": "40688743",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone outback red rock canyon",
+          "id": "40688779",
+          "takes": [
+            [
+              12,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone outback red rock canyon"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro tracking shot fossil limestone strata"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "close up ancient sedimentary rock layers"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "map",
+          "text": {
+            "en": "Trezona Formation",
+            "hi": "ट्रेज़ोना फॉर्मेशन",
+            "es": "Formación Trezona",
+            "pt": "Formação Trezona"
+          },
+          "geo": {
+            "lat": -31.3,
+            "lon": 138.6
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "Then came the defining burst of complex life: the Cambrian explosion, which began around five hundred thirty-nine million years ago. Armoured predators, complex eyes, and bilateral skeletons erupted across prehistoric marine floors, establishing almost every major modern animal phylum.",
+        "hi": "फिर जटिल जीवन का ऐतिहासिक विस्फोट हुआ: कैम्ब्रियन विस्फोट, जो लगभग तिरपन करोड़ नब्बे लाख साल पहले शुरू हुआ था। बख्तरबंद शिकारी, जटिल आँखें और द्विपक्षीय कंकाल प्राचीन समुद्री तल पर उभरे, जिससे आधुनिक जीव जगत की नींव पड़ी।",
+        "es": "Luego llegó el estallido definitivo de la vida compleja: la explosión cámbrica, que comenzó hace unos quinientos treinta y nueve millones de años. Depredadores acorazados, ojos complejos y esqueletos bilaterales surgieron en los fondos marinos prehistóricos.",
+        "pt": "Então ocorreu a grande explosão da vida complexa: a explosão cambriana, que começou há cerca de quinhentos e trinta e nove milhões de anos. Predadores encouraçados, olhos complexos e esqueletos bilaterais surgiram nos mares pré-históricos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "underwater coral reef crab crawling",
+          "id": "38565569",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater coral reef crab crawling",
+          "id": "4788506",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater coral reef crab crawling",
+          "id": "34617576",
+          "takes": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater coral reef crab crawling"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up horseshoe crab walking"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater nautilus swimming dark ocean"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "539",
+            "hi": "539",
+            "es": "539",
+            "pt": "539"
+          },
+          "sub": {
+            "en": "million years ago",
+            "hi": "दस लाख साल पहले",
+            "es": "millones de años atrás",
+            "pt": "milhões de anos atrás"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "Unlike plants that produce energy from sunlight, animals consume organic material, breathe oxygen, have muscle cells, and grow from a hollow sphere of cells called a blastula. Flexible extracellular matrices allow their cells to move, migrate, and build intricate organs.",
+        "hi": "सूरज की रोशनी से ऊर्जा बनाने वाले पौधों के विपरीत, जीव कार्बनिक पदार्थ खाते हैं, ऑक्सीजन लेते हैं, मांसपेशियों की कोशिकाएं रखते हैं, और ब्लास्टुला नामक कोशिकाओं के खोखले गोले से विकसित होते हैं। लचीली कोशिका संरचनाएं जटिल अंगों का निर्माण करती हैं।",
+        "es": "A diferencia de las plantas que generan energía con la luz solar, los animales consumen materia orgánica, respiran oxígeno, tienen células musculares y crecen a partir de una esfera hueca llamada blástula. Sus matrices flexibles permiten crear órganos complejos.",
+        "pt": "Diferente das plantas que produzem energia pela luz solar, animais consomem matéria orgánica, respiram oxigênio, têm células musculares e crescem a partir de uma esfera oca chamada blástula. Matrizes celulares flexíveis constroem órgãos complexos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro time lapse embryo cell division",
+          "id": "35419786",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro time lapse embryo cell division",
+          "id": "34913408",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro time lapse embryo cell division"
+        },
+        {
+          "provider": "pixabay",
+          "q": "microscope fluorescent cellular tissue structure"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "scientific animation blastula cell development"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Living Machine",
+            "hi": "जीवित तंत्र",
+            "es": "La máquina viva",
+            "pt": "A máquina viva"
+          },
+          "at": 0.3
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Yet despite dominating our attention, animals form a tiny fraction of global life. Of the five hundred fifty gigatons of carbon biomass on Earth, animals account for two gigatons. Plants and microscopic organisms hold the vast majority of our living planet.",
+        "hi": "फिर भी हमारा सारा ध्यान खींचने के बावजूद, जानवर वैश्विक जीवन का एक छोटा सा हिस्सा हैं। पृथ्वी पर मौजूद पाँच सौ पचास गीगाटन कार्बन बायोमास में से, जानवरों का हिस्सा केवल दो गीगाटन है। पेड़-पौधे और सूक्ष्मजीव ही धरती का असली भार हैं।",
+        "es": "A pesar de captar toda nuestra atención, los animales representan una pequeña fracción de la biosfera. De las quinientas cincuenta gigatoneladas de biomasa de carbono en la Tierra, los animales representan dos gigatoneladas. Las plantas retienen la gran mayoría.",
+        "pt": "Apesar de dominarem nossa atenção, os animais são uma fração minúscula da vida global. Das quinhentas e cinquenta gigatoneladas de biomassa de carbono na Terra, os animais somam duas gigatoneladas. As plantas retêm a vasta maioria."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone vast green boreal forest",
+          "id": "17960865",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone vast green boreal forest",
+          "id": "32481885",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone vast green boreal forest",
+          "id": "9862265",
+          "takes": [
+            [
+              12,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone vast green boreal forest"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide tracking shot ancient redwood canopy"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "time lapse phytoplankton green ocean bloom"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "2",
+            "hi": "2",
+            "es": "2",
+            "pt": "2"
+          },
+          "sub": {
+            "en": "gigatons animal carbon",
+            "hi": "गीगाटन पशु कार्बन",
+            "es": "gigatoneladas de carbono animal",
+            "pt": "gigatoneladas carbono animal"
+          },
+          "at": 1.3
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "Making sense of this vast kingdom took centuries of scientific observation. Carl Linnaeus created the first hierarchical biological classification for animals in seventeen fifty-eight, which expanded into fourteen phyla by eighteen o nine, before Ernst Haeckel divided the kingdom in eighteen seventy-four.",
+        "hi": "इस विशाल साम्राज्य को समझना सदियों के वैज्ञानिक अध्ययन का परिणाम है। कार्ल लिनिअस ने सत्रह सौ अट्ठावन में जानवरों का पहला व्यवस्थित जैविक वर्गीकरण तैयार किया, जो अठारह सौ नौ तक चौदह संघों में विस्तारित हुआ, जिसके बाद अर्न्स्ट हेकेल ने इसका पुनर्गठन किया।",
+        "es": "Organizar este vasto reino requirió siglos de observación científica. Carl Linnaeus creó la primera clasificación biológica jerárquica para animales en mil setecientos cincuenta y ocho, que se expandió a catorce filos en mil ochocientos nueve, antes de la división de Haeckel.",
+        "pt": "Compreender este vasto reino exigiu séculos de estudo. Carl Linnaeus criou a primeira classificação biológica hierárquica em mil setecentos e cinquenta e oito, que se expandiu para catorze filos em mil oitocentos e nove, antes da divisão de Ernst Haeckel."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up antique biological drawings",
+          "id": "10237731",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up antique biological drawings",
+          "id": "6980366",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up antique biological drawings",
+          "id": "38651113",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up antique biological drawings"
+        },
+        {
+          "provider": "pixabay",
+          "q": "panning shot historic museum animal specimens"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "close up preserved marine specimens jars"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Naming the Wild",
+            "hi": "प्रजातियों का नामकरण",
+            "es": "Nombrando lo salvaje",
+            "pt": "Nomeando o selvagem"
+          },
+          "at": 0.3
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "Animals occupy virtually every pocket of the globe, yet very few can survive at constant temperatures above fifty degrees Celsius. With as many as seven point seven seven million animal species on Earth, the vast majority of living wonders remain entirely unexplored.",
+        "hi": "जीव धरती के लगभग हर कोने में रहते हैं, फिर भी बहुत कम पचास डिग्री सेल्सियस से अधिक के तापमान पर जीवित रह सकते हैं। दुनिया में सतहत्तर लाख सत्तर हज़ार प्रजातियों के साथ, जीवित चमत्कारों का विशाल हिस्सा अभी भी खोजा जाना बाकी है।",
+        "es": "Los animales ocupan casi cada rincón del planeta, pero muy pocos sobreviven a temperaturas constantes sobre cincuenta grados Celsius. Con hasta siete coma setenta y siete millones de especies en la Tierra, la gran mayoría de estas maravillas sigue sin explorarse.",
+        "pt": "Os animais ocupam quase todos os cantos do globo, mas pouquíssimos sobrevivem a temperaturas constantes acima de cinquenta graus Celsius. Com até sete vírgula setenta e sete milhões de espécies na Terra, a grande maioria permanece inexplorada."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot hydrothermal vent volcanic steam",
+          "id": "30054517",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot hydrothermal vent volcanic steam",
+          "id": "11423716",
+          "takes": [
+            [
+              20,
+              28
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot hydrothermal vent volcanic steam",
+          "id": "32463194",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot hydrothermal vent volcanic steam"
+        },
+        {
+          "provider": "pixabay",
+          "q": "cinematic tracking shot desert sand dunes"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater deep abyss marine creatures drifting"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Biological Diversity Records",
+            "hi": "स्रोत: जैव विविधता रिकॉर्ड",
+            "es": "Fuente: Registros de diversidad biológica",
+            "pt": "Fonte: Registros de diversidade biológica"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Where do you think the rarest animal on Earth is hiding?",
+      "hi": "आपके अनुसार धरती का सबसे दुर्लभ जीव कहाँ छिपा है?",
+      "es": "¿Dónde crees que se oculta el animal más raro de la Tierra?",
+      "pt": "Onde você acha que o animal mais raro da Terra está escondido?"
+    },
+    "hookText": {
+      "en": "WE DO *NOT* RULE",
+      "hi": "हमारा *राज* नहीं",
+      "es": "NO SOMOS *DUEÑOS*",
+      "pt": "NÃO SOMOS *LÍDERES*"
+    },
+    "loop": {
+      "en": "Which means before you step outside, an unseen empire is watching...",
+      "hi": "यानी इससे पहले कि आप बाहर कदम रखें, एक अनदेखा साम्राज्य आपको देख रहा है...",
+      "es": "Lo que significa que antes de salir, un imperio oculto te observa...",
+      "pt": "O que significa que antes de pisar lá fora, um império oculto vigia..."
+    },
+    "share": {
+      "en": "Text this to anyone curious about nature.",
+      "hi": "इसे प्रकृति के बारे में जानने के इच्छुक किसी भी व्यक्ति को भेजें।",
+      "es": "Mándale esto a cualquiera que sienta curiosidad por la naturaleza.",
+      "pt": "Mande isso para quem é curioso sobre a natureza."
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Animal",
+      "url": "https://en.wikipedia.org/wiki/Animal",
+      "claims": [
+        "around 65,000 are vertebrates",
+        "around 1.05 million are insects",
+        "over 85,000 are molluscs",
+        "around 25,000–27,000 species of nematodes have been described",
+        "Over 1.5 million living animal species have been described",
+        "as many as 7.77 million animal species on Earth",
+        "Animal body lengths range from 8.5 μm (0.00033 in) to 33.6 m (110 ft)",
+        "weighing up to 190 tonnes and measuring up to 33.6 metres (110 ft) long",
+        "weighing up to 12.25 tonnes and measuring up to 10.67 metres (35.0 ft) long",
+        "weighed as much as 73 tonnes",
+        "Supersaurus which may have reached 39 metres",
+        "no more than 8.5 μm when fully grown",
+        "never grow larger than 20 μm",
+        "Cambrian explosion, which began around 539 million years ago (Mya)",
+        "6,331 groups of genes have been identified that may have arisen from a single common ancestor that lived about 650 Mya",
+        "665-million-year-old rocks of the Trezona Formation of South Australia",
+        "Animals consume organic material, breathe oxygen, have muscle cells, can reproduce sexually, and grow from a hollow sphere of cells, the blastula",
+        "Of the 550 gigatons of carbon biomass on Earth, animals account for 2 gigatons",
+        "Carl Linnaeus created the first hierarchical biological classification for animals in 1758",
+        "14 phyla by 1809",
+        "In 1874, Ernst Haeckel divided the animal kingdom",
+        "survive at constant temperatures above 50 °C (122 °F)"
+      ]
+    }
+  ]
+}

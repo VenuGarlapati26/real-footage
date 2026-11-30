@@ -1,0 +1,968 @@
+{
+  "id": "E019",
+  "status": "approved",
+  "topic": "space",
+  "angle": "what-if",
+  "look": "documentary",
+  "music": {
+    "mood": "investigate",
+    "styles": [
+      "dark ambient pulse",
+      "analog tape hum",
+      "suspenseful string drone"
+    ],
+    "peak": "s5"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Found footage film",
+      "url": "https://en.wikipedia.org/wiki/Found_footage_film",
+      "claims": [
+        "found footage is a cinematic technique and film genre in which all or a substantial part of the work is presented as if it were film or video recordings recorded by characters in the story",
+        "the cinematography may be done by the actors themselves as they perform",
+        "Cannibal Holocaust (1980) is widely regarded as a foundational work of the found-footage form",
+        "The Blair Witch Project (1999) brought found-footage horror into the mainstream",
+        "film scholar David Bordwell has criticized the term \"found footage\" for fictional films, noting that it had already been used for films assembled from pre-existing material",
+        "the Unnamed Footage Festival in San Francisco uses the broader term \"in-world camera\" for films in which the recording device exists within the fictional world",
+        "timestamps and cameras placed throughout the characters' homes give viewers access to time and space beyond that of a conventional narrative film",
+        "Shirley Clarke's The Connection (1961) presents itself as footage shot by a documentary crew",
+        "the 1993 film America's Deadliest Home Video as an early example of the format in horror and crime cinema",
+        "the epistolary technique has often been employed in horror fiction",
+        "the genre's growth in the 2000s and 2010s to the popularity of slasher films in the 1980s",
+        "found footage is also well suited to low-budget filmmaking",
+        "the technique is most commonly associated with horror films",
+        "Alien Abduction: Incident in Lake County (1998) – UPN aired a 60-minute version with more interviews",
+        "As a storytelling technique, found footage has precedents in literature, particularly in the trope of found manuscript",
+        "Les Documents Interdits (1989–1991) used many of the techniques later associated with found footage",
+        "As a storytelling technique, found footage has precedents in literature, particularly in the trope of found manuscript, as well as epistolary novel",
+        "Early examples include the films Manson Family Movies (1984) and The Last Broadcast (1998)"
+      ]
+    }
+  ],
+  "title": {
+    "en": "What If a Movie Was Recorded by the Characters?",
+    "hi": "क्या होगा अगर कोई फिल्म खुद किरदारों ने रिकॉर्ड की हो?",
+    "es": "¿Qué pasaría si una película fuera grabada por los personajes?",
+    "pt": "E se um filme fosse gravado pelos personagens?"
+  },
+  "thumb": {
+    "en": "CAMERAS IN THE WOODS",
+    "hi": "जंगल में कैमरे",
+    "es": "CÁMARAS EN EL BOSQUE",
+    "pt": "CÂMERAS NA FLORESTA"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before your screen flickers, what if a single movie risk cost every character until nobody survived?",
+        "hi": "इससे पहले कि आपकी स्क्रीन टिमटिमाए, क्या होगा अगर एक ही फिल्म का जोखिम हर किरदार को तब तक पड़े जब तक कोई न बचे?",
+        "es": "Antes de que tu pantalla parpadee, ¿qué pasaría si una sola película costara tanto que nadie sobreviviera?",
+        "pt": "Antes da sua tela piscar, e se um único filme custasse tanto que ninguém sobrevive?"
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "shaky camcorder footage night forest",
+          "file": "The_Blair_Witch_Project_trailer_trailer.ogv",
+          "height": 720,
+          "credit": "Haxan Films (Wikimedia Commons)",
+          "license": "Fair use context",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "vintage VHS static noise loop",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "handheld flashlight beam dark room",
+          "file": "The_Blair_Witch_Project_trailer_trailer.ogv",
+          "height": 720,
+          "credit": "Haxan Films (Wikimedia Commons)",
+          "license": "Fair use context",
+          "takes": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "What if the camera is the character?",
+            "hi": "क्या होगा अगर कैमरा ही किरदार हो?",
+            "es": "¿Y si la cámara es el personaje?",
+            "pt": "E se a câmera for o personagem?"
+          },
+          "sub": {
+            "en": "Found Footage Origin",
+            "hi": "फाउंड फुटेज की उत्पत्ति",
+            "es": "Origen del metraje encontrado",
+            "pt": "Origem do found footage"
+          },
+          "at": 1.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "What happens if an entire movie is presented as if video recordings were made by characters inside the story?",
+        "hi": "क्या होता है अगर पूरी फिल्म ऐसे पेश की जाए मानो वीडियो रिकॉर्डिंग कहानी के अंदर के किरदारों ने की हो?",
+        "es": "¿Qué pasa si toda una película se presenta como si las grabaciones de video hubieran sido hechas por personajes dentro de la historia?",
+        "pt": "O que acontece se um filme inteiro for apresentado como se as gravações de vídeo tivessem sido feitas por personagens dentro da história?"
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "vintage camcorder view finding woods",
+          "file": "The_Blair_Witch_Project_trailer_trailer.ogv",
+          "height": 720,
+          "credit": "Haxan Films (Wikimedia Commons)",
+          "license": "Fair use context",
+          "takes": [
+            [
+              15,
+              19
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "CCTV security camera recording interior",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "analog tape glitch static frame",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              2,
+              5
+            ]
+          ]
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1980",
+            "hi": "1980",
+            "es": "1980",
+            "pt": "1980"
+          },
+          "sub": {
+            "en": "found footage foundation year",
+            "hi": "फाउंड फुटेज स्थापना वर्ष",
+            "es": "año de fundación del metraje encontrado",
+            "pt": "ano de fundação do found footage"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "For added realism, the cinematography may even be done by the actors themselves as they perform.",
+        "hi": "अतिरिक्त यथार्थवाद के लिए, छायांकन स्वयं अभिनेताओं द्वारा उनके प्रदर्शन के दौरान किया जा सकता है।",
+        "es": "Para mayor realismo, la cinematografía puede ser hecha por los propios actores mientras actúan.",
+        "pt": "Para maior realism, a cinematografia pode ser feita pelos próprios atores enquanto atuam."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "actor holding camera selfie mode shaky",
+          "file": "The_Blair_Witch_Project_trailer_trailer.ogv",
+          "height": 720,
+          "credit": "Haxan Films (Wikimedia Commons)",
+          "license": "Fair use context",
+          "takes": [
+            [
+              20,
+              24
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "documentary crew filming on location 1960s",
+          "file": "The_Blair_Witch_Project_trailer_trailer.ogv",
+          "height": 720,
+          "credit": "Haxan Films (Wikimedia Commons)",
+          "license": "Fair use context",
+          "takes": [
+            [
+              25,
+              28
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "What happens if this raw style breaks boundaries, bringing low-budget filmmaking straight into the mainstream?",
+        "hi": "क्या होता है अगर यह कच्ची शैली सीमाओं को तोड़ती है, और कम बजट की फिल्म निर्माण को सीधे मुख्यधारा में ले आती है?",
+        "es": "¿Qué pasa si este estilo crudo rompe fronteras y lleva el cine de bajo presupuesto directamente al mainstream?",
+        "pt": "O que acontece se esse estilo cru quebrar fronteiras, trazendo o cinema de baixo orçamento direto para o mainstream?"
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "cinema audience dark room glowing screen",
+          "file": "The_Blair_Witch_Project_trailer_trailer.ogv",
+          "height": 720,
+          "credit": "Haxan Films (Wikimedia Commons)",
+          "license": "Fair use context",
+          "takes": [
+            [
+              30,
+              34
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "vintage home video tape running",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              1,
+              4
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "And what happens if timestamps and fixed cameras give viewers access to spaces beyond a conventional narrative?",
+        "hi": "और क्या होता है अगर टाइमस्टैम्प और स्थिर कैमरे दर्शकों को पारंपरिक कथा से परे स्थानों तक पहुँच प्रदान करते हैं?",
+        "es": "¿Y qué pasa si las marcas de tiempo y las cámaras fijas dan a los espectadores acceso a espacios más allá de una narrativa convencional?",
+        "pt": "E o que acontece se marcas de tempo e câmeras fixas dão aos espectadores acesso a espaços além de uma narrativa convencional?"
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "home security camera digital timestamp overlay",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "infrared night vision security footage hallway",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              1,
+              4
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "Before your screen flickers, what if a single movie risk cost every character until nobody survived?",
+        "hi": "इससे पहले कि आपकी स्क्रीन टिमटिमाए, क्या होगा अगर एक ही फिल्म का जोखिम हर किरदार को तब तक पड़े जब तक कोई न बचे?",
+        "es": "Antes de que tu pantalla parpadee, ¿qué pasaría si una sola película costara tanto que nadie sobreviviera?",
+        "pt": "Antes da sua tela piscar, e se um único filme custasse tanto que ninguém sobrevive?"
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "vintage VHS static noise loop",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "provider": "nasa",
+          "q": "vintage VHS static noise loop"
+        }
+      ],
+      "shots": 1,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "As a storytelling technique, found footage has deep precedents in literature, particularly in the trope of found manuscript as well as the epistolary novel, which typically consists of either correspondence or diary entries purportedly written by a character central to the events.",
+        "hi": "कथा तकनीक के रूप में, फाउंड फुटेज के साहित्य में गहरे पूर्ववर्ती हैं, विशेष रूप से फाउंड पांडुलिपि के ट्रॉप के साथ-साथ एपिस्टोलरी उपन्यास में, जिसमें आमतौर पर पत्राचार या डायरी प्रविष्टियाँ होती हैं जो कथित तौर पर घटनाओं के केंद्र में एक चरित्र द्वारा लिखी जाती हैं।",
+        "es": "Como técnica narrativa, el metraje encontrado tiene profundos precedentes en la literatura, particularmente en el tropo de manuscrito encontrado, así como en la novela epistolar, que típicamente consiste en correspondencia o entradas de diario supuestamente escritas por un personaje central de los eventos.",
+        "pt": "Como técnica narrativa, o material encontrado tem profundos precedentes na literatura, particularmente no tropo de manuscrito encontrado, bem como no romance epistolar, que normalmente consiste em correspondência ou entradas de diário supostamente escritas por um personagem central dos eventos."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "old antique book pages flipping macro",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "vintage handwritten diary pages turning",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              1,
+              5
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "Like found footage, this epistolary technique has often been employed in horror fiction, where foundational books like Dracula and Frankenstein use letters and logs to frame their terrifying accounts for readers.",
+        "hi": "फाउंड फुटेज की तरह, इस एपिस्टोलरी तकनीक को अक्सर हॉरर फिक्शन में नियोजित किया गया है, जहाँ ड्रैकुला और फ्रेंकस्टीन जैसी बुनियादी किताबें पाठकों के लिए अपने भयानक खातों को तैयार करने के लिए पत्रों और लॉग का उपयोग करती हैं।",
+        "es": "Al igual que el metraje encontrado, esta técnica epistolar se ha empleado a menudo en la ficción de terror, donde libros fundacionales como Drácula y Frankenstein utilizan cartas y registros para enmarcar sus aterradores relatos para los lectores.",
+        "pt": "Assim como o material encontrado, essa técnica epistolar tem sido frequentemente empregada na ficção de terror, onde livros fundamentais como Dracula e Frankenstein usam cartas e registros para enquadrar seus relatos aterrorizantes para os leitores."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "gothic vintage library books shelf pan",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "candlelight flickering on old parchment paper",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              2,
+              5
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "Earlier films used early versions of this device, such as Shirley Clarke's The Connection presenting itself as footage shot by a documentary crew, while Cannibal Holocaust is widely regarded as a foundational work of the form.",
+        "hi": "पूर्व की फिल्मों ने इस उपकरण के शुरुआती संस्करणों का उपयोग किया, जैसे कि शर्ली क्लार्क की द कनेक्शन ने खुद को एक वृत्तचित्र दल द्वारा शूट की गई फुटेज के रूप में प्रस्तुत किया, जबकि कैनिबल होलोकॉस्ट को व्यापक रूप से इस रूप का एक मूलभूत काम माना जाता है।",
+        "es": "Las películas anteriores utilizaron versiones tempranas de este dispositivo, como The Connection de Shirley Clarke presentándose como metraje filmado por un equipo documental, mientras que Cannibal Holocaust es ampliamente considerada como una obra fundacional de la forma.",
+        "pt": "Filmes anteriores usaram versões iniciais deste dispositivo, como The Connection de Shirley Clarke apresentando-se como filmagem feita por uma equipe de documentário, enquanto Cannibal Holocaust é amplamente considerado uma obra fundamental da forma."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "retro 1960s film projector running grain",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "vintage movie camera lens close up",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              1,
+              4
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "Later, the 1993 film America's Deadliest Home Video emerged as an early example of the format in horror and crime cinema, before The Blair Witch Project brought found-footage horror completely into the mainstream.",
+        "hi": "बाद में, 1993 की फिल्म अमेरिका डेडलिएस्ट होम वीडियो हॉरर और क्राइम सिनेमा में प्रारूप के शुरुआती उदाहरण के रूप में उभरी, इससे पहले कि द ब्लेयर विच प्रोजेक्ट ने फाउंड-फुटेज हॉरर को पूरी तरह से मुख्यधारा में ला दिया।",
+        "es": "Más tarde, la película de 1993 America's Deadliest Home Video emergió como un ejemplo temprano del formato en el cine de terror y crimen, antes de que The Blair Witch Project trajese el terror de metraje encontrado completamente al mainstream.",
+        "pt": "Mais tarde, o filme de 1993 America's Deadliest Home Video emergiu como um exemplo inicial do formato no cinema de terror e crime, antes que The Blair Witch Project trouxesse o terror de found footage completamente para o mainstream."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "90s camcorder tape playback screen glitch",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "dark woods tree canopy shaky camera pan",
+          "file": "The_Blair_Witch_Project_trailer_trailer.ogv",
+          "height": 720,
+          "credit": "Haxan Films (Wikimedia Commons)",
+          "license": "Fair use context",
+          "takes": [
+            [
+              5,
+              9
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "Reviewing V/H/S, critics compared the rapid growth of this genre in the two thousand and tens to the massive popularity of slasher films seen during the nineteen eighties.",
+        "hi": "वी/एच/एस की समीक्षा करते हुए, समीक्षकों ने दो हजार और दस के दशक में इस शैली की तेजी से वृद्धि की तुलना उन्नीस सौ अस्सी के दशक के दौरान देखी गई स्लेशर फिल्मों की भारी लोकप्रियता से की।",
+        "es": "Al revisar V/H/S, los críticos compararon el rápido crecimiento de este género en los dos mil y diez con la masiva popularidad de las películas slasher vistas durante los años ochenta.",
+        "pt": "Ao revisar V/H/S, os críticos compararam o rápido crescimento desse gênero nos anos dois mil e dez com a enorme popularidade dos filmes slasher vistos durante os anos oitenta."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "VHS tape collection video store shelf",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "crt television static distortion dark room",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              2,
+              5
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "Film scholar David Bordwell criticized the term found footage for fictional films, noting that it had already been used for pre-existing compilation films, suggesting discovered footage instead for titles like Cloverfield.",
+        "hi": "फिल्म विद्वान डेविड बोर्डवेल ने काल्पनिक फिल्मों के लिए फाउंड फुटेज शब्द की आलोचना की, यह नोट करते हुए कि इसका उपयोग पहले से मौजूद संकलन फिल्मों के लिए किया जा चुका है, और क्लोवरफील्ड जैसे शीर्षकों के लिए इसके बजाय डिस्कवर्ड फुटेज का सुझाव दिया।",
+        "es": "El estudioso del cine David Bordwell criticó el término metraje encontrado para películas de ficción, señalando que ya se había utilizado para películas de compilación preexistentes, sugiriendo en su lugar metraje descubierto para títulos como Cloverfield.",
+        "pt": "O acadêmico de cinema David Bordwell criticou o termo found footage para filmes de ficção, observando que ele já havia sido usado para filmes de compilação pré-existentes, sugerindo footage descoberto em vez disso para títulos como Cloverfield."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "university lecture hall projector screen empty",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "monster movie shaky camera chaos street",
+          "file": "The_Blair_Witch_Project_trailer_trailer.ogv",
+          "height": 720,
+          "credit": "Haxan Films (Wikimedia Commons)",
+          "license": "Fair use context",
+          "takes": [
+            [
+              10,
+              14
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "Meanwhile, the Unnamed Footage Festival uses the broader term in-world camera for films where the recording device exists inside the fictional universe, covering formats like screenlife and faux documentaries.",
+        "hi": "इस बीच, अननेमड फुटेज फेस्टिवल उन फिल्मों के लिए व्यापक शब्द इन-वर्ल्ड का उपयोग करता है जहाँ रिकॉर्डिंग डिवाइस काल्पनिक ब्रह्मांड के अंदर मौजूद है, जिसमें स्क्रीनलाइफ और फॉक्स डॉक्यूमेंट्री जैसे प्रारूप शामिल हैं।",
+        "es": "Mientras tanto, el Unnamed Footage Festival utiliza el término más amplio de cámara en el mundo para películas donde el dispositivo de grabación existe dentro del universo ficticio, cubriendo formatos como screenlife y falsos documentales.",
+        "pt": "Enquanto isso, o Unnamed Footage Festival usa o termo mais amplo câmera no mundo para filmes onde o dispositivo de gravação existe dentro do universo fictício, cobrindo formatos como screenlife e falsos documentários."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "computer webcam interface recording window",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "digital screen recording glitch aesthetic",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              1,
+              4
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "In a Cinema Journal article, film scholar Cecilia Sayad argues that these horror works play with the boundary between fiction and reality through framing, contrasting them with self-conscious films like Scream.",
+        "hi": "सिनेमा जर्नल के एक लेख में, फिल्म विद्वान सेसिलिया सायाद का तर्क है कि ये हॉरर काम फ़्रेमिंग के माध्यम से कथा और वास्तविकता के बीच की सीमा के साथ खेलते हैं, और उनकी तुलना चीख जैसी आत्म-सचेत फिल्मों से करते हैं।",
+        "es": "En un artículo de Cinema Journal, la estudiosa del cine Cecilia Sayad argumenta que estas obras de terror juegan con el límite entre la ficción y la realidad a través del encuadre, contrastándolas con películas autoconscientes como Scream.",
+        "pt": "Em um artigo do Cinema Journal, a acadêmica de cinema Cecilia Sayad argumenta que essas obras de terror brincam com o limite entre ficção e realidade através do enquadramento, contrastando-as com filmes autoconscientes como Scream."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "academic book pages turning close up",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              2,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "dark shadowy hallway camera surveillance",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              1,
+              4
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Additionally, television specials like Alien Abduction: Incident in Lake County aired on UPN with extended interviews, showing how early broadcasts experimented with the boundaries of documented reality on screen.",
+        "hi": "इसके अलावा, एलियन अपहरण जैसी टेलीविजन विशेष: लेक काउंटी में घटना विस्तारित साक्षात्कारों के साथ यूपीएन पर प्रसारित हुई, जिससे पता चलता है कि शुरुआती प्रसारणों ने स्क्रीन पर प्रलेखित वास्तविकता की सीमाओं के साथ कैसे प्रयोग किया।",
+        "es": "Además, los especiales de televisión como Alien Abduction: Incident in Lake County se emitieron en UPN con entrevistas extendidas, mostrando cómo las primeras transmisiones experimentaron con los límites de la realidad documentada en pantalla.",
+        "pt": "Além disso, especiais de televisão como Alien Abduction: Incident in Lake County foram exibidos na UPN com entrevistas estendidas, mostrando como as primeiras transmissões experimentaram os limites da realidade documentada na tela."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "old television broadcast static snow screen",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "vintage vhs tracking error lines static",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              0,
+              3
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "Because found footage is well suited to low-budget filmmaking, its rough and amateur aesthetic helps give the captured images an undeniable sense of raw authenticity for viewers watching at home.",
+        "hi": "चूँकि फाउंड फुटेज कम बजट की फिल्म निर्माण के लिए बहुत उपयुक्त है, इसकी खुरदरी और शौकिया सौंदर्यशास्त्र घर पर देखने वाले दर्शकों के लिए कैप्चर की गई छवियों को कच्ची प्रामाणिकता की एक अचूक भावना देने में मदद करता है।",
+        "es": "Debido a que el metraje encontrado se adapta bien al cine de bajo presupuesto, su estética áspera y aficionada ayuda a dar a las imágenes capturadas una innegable sensación de autenticidad cruda para los espectadores en casa.",
+        "pt": "Como o found footage se adapta bem ao cinema de baixo orçamento, sua estética áspera e amadora ajuda a dar às imagens capturadas uma inegável sensação de autenticidade crua para quem assiste em casa."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "handheld camera shaky walk woods night",
+          "file": "The_Blair_Witch_Project_trailer_trailer.ogv",
+          "height": 720,
+          "credit": "Haxan Films (Wikimedia Commons)",
+          "license": "Fair use context",
+          "takes": [
+            [
+              6,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "grainy 16mm film projection static",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              1,
+              4
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "Before mainstream hits arrived, early underground projects like Les Documents Interdits experimented with unsettling broadcast styles to blur the line between actual news reports and fictional terror.",
+        "hi": "मुख्यधारा के हिट आने से पहले, ले्स डॉक्यूमेंट्स इंटरडिट्स जैसी शुरुआती भूमिगत परियोजनाओं ने वास्तविक समाचार रिपोर्टों और काल्पनिक आतंक के बीच की रेखा को धुंधला करने के लिए परेशान करने वाली प्रसारण शैलियों के साथ प्रयोग किया।",
+        "es": "Antes de que llegaran los éxitos comerciales, proyectos clandestinos tempranos como Les Documents Interdits experimentaron con estilos de transmisión inquietantes para difuminar la línea entre noticias reales y terror de ficción.",
+        "pt": "Antes dos sucessos comerciais chegarem, projetos underground iniciais como Les Documents Interdits experimentaram estilos de transmissão perturbadores para borrar a linha entre notícias reais e terror ficcional."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "old television static noise screen glitch",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "grainy vintage film static black and white",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              1,
+              4
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s18",
+      "longOnly": true,
+      "vo": {
+        "en": "Other rare indie titles such as Manson Family Movies and The Last Broadcast also paved the way, proving that low-tech cameras could capture compelling narratives before digital equipment took over.",
+        "hi": "मेंसन फैमिली मूवीज़ और द लास्ट ब्रॉडकास्ट जैसे अन्य दुर्लभ इंडी शीर्षकों ने भी रास्ता साफ किया, यह साबित करते हुए कि डिजिटल उपकरण आने से पहले लो-टेक कैमरे सम्मोहक कथाएँ कैद कर सकते थे।",
+        "es": "Otros títulos independientes raros como Manson Family Movies y The Last Broadcast también abrieron el camino, demostrando que las cámaras de baja tecnología podían capturar narrativas convincentes antes de que llegara el equipo digital.",
+        "pt": "Outros títulos independentes raros como Manson Family Movies e The Last Broadcast também abriram caminho, provando que câmeras de baixa tecnologia podiam capturar narrativas envolventes antes do equipamento digital assumir."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "vintage camcorder tape playing static lines",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "analog video tape fast forward glitches",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              0,
+              3
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s19",
+      "longOnly": true,
+      "vo": {
+        "en": "By turning ordinary household recording devices into storytelling tools, these filmmakers transformed everyday environments into stages for suspense that continue to influence modern thrillers today.",
+        "hi": "सामान्य घरेलू रिकॉर्डिंग उपकरणों को कहानी कहने के उपकरणों में बदलकर, इन फिल्म निर्माताओं ने रोजमर्रा के वातावरण को सस्पेंस के मंच में बदल दिया जो आज भी आधुनिक थ्रिलर को प्रभावित करते हैं।",
+        "es": "Al convertir dispositivos de grabación domésticos comunes en herramientas narrativas, estos cineastas transformaron entornos cotidianos en escenarios de suspense que continúan influenciando los thrillers modernos hoy.",
+        "pt": "Ao transformar dispositivos de gravação domésticos comuns em ferramentas narrativas, esses cineastas transformaram ambientes cotidianos em palcos de suspense que continuam influenciando os thrillers modernos hoje."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "modern home security camera angle interior room",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              2,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "digital camcorder viewfinder screen blinking red",
+          "file": "Static_video_noise.ogv",
+          "height": 480,
+          "credit": "Wikimedia Commons",
+          "license": "Public domain",
+          "takes": [
+            [
+              0,
+              3
+            ]
+          ]
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Would you watch a found footage movie alone tonight?",
+      "hi": "क्या आप आज रात अकेले फाउंड फुटेज फिल्म देखेंगे?",
+      "es": "¿Verías una película de metraje encontrado solo esta noche?",
+      "pt": "Você assistiria a um filme de found footage sozinho hoje à noite?"
+    },
+    "hookText": {
+      "en": "IS IT *REAL*?",
+      "hi": "क्या यह *सच* है?",
+      "es": "¿ES *REAL*?",
+      "pt": "É *REAL*?"
+    },
+    "loop": {
+      "en": "Before your screen flickers, what if a single movie risk cost every character until nobody survived?",
+      "hi": "इससे पहले कि आपकी स्क्रीन टिमटिमाए, क्या होगा अगर एक ही फिल्म का जोखिम हर किरदार को तब तक पड़े जब तक कोई न बचे?",
+      "es": "Antes de que tu pantalla parpadee, ¿qué pasaría si una sola película costara tanto que nadie sobreviviera?",
+      "pt": "Antes da sua tela piscar, e se um único filme custasse tanto que ninguém sobrevive?"
+    },
+    "share": {
+      "en": "this gave me chills",
+      "hi": "इसे देखकर मेरे रोंगटे खड़े हो गए",
+      "es": "esto me dio escalofríos",
+      "pt": "isso me deu arrepios"
+    }
+  }
+}
