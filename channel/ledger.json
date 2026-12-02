@@ -356,5 +356,33 @@
     "videoId": "AjALyJR1dT0",
     "url": "https://youtube.com/shorts/AjALyJR1dT0",
     "publishAt": "2026-12-02T02:00:00.000Z"
+  },
+  {
+    "date": "2026-12-02",
+    "episode": "E018",
+    "job": "short",
+    "title": "Counting Down Earth's 7.77 Million Animal Species #Shorts",
+    "status": "scheduled",
+    "topic": "wildlife",
+    "angle": "countdown",
+    "voice": "synthetic",
+    "slot": "07:30",
+    "videoId": "5eYvPsjXGd0",
+    "url": "https://youtube.com/shorts/5eYvPsjXGd0",
+    "publishAt": "2026-12-03T02:00:00.000Z"
+  },
+  {
+    "date": "2026-12-02",
+    "episode": "E014",
+    "job": "long",
+    "title": "Why Venezuela Hit 833,997% Inflation",
+    "status": "scheduled",
+    "topic": "money",
+    "voice": "synthetic",
+    "slot": "20:30",
+    "thumbStyle": "frame",
+    "videoId": "mcWe1M4ospY",
+    "url": "https://youtu.be/mcWe1M4ospY",
+    "publishAt": "2026-12-02T15:00:00.000Z"
   }
 ]
