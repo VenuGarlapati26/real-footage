@@ -384,5 +384,19 @@
     "videoId": "mcWe1M4ospY",
     "url": "https://youtu.be/mcWe1M4ospY",
     "publishAt": "2026-12-02T15:00:00.000Z"
+  },
+  {
+    "date": "2026-12-03",
+    "episode": "E020",
+    "job": "short",
+    "title": "How a Single Leaf Sparked Global Empires #Shorts",
+    "status": "scheduled",
+    "topic": "food",
+    "angle": "timeline",
+    "voice": "synthetic",
+    "slot": "07:30",
+    "videoId": "esg5yAHOCXc",
+    "url": "https://youtube.com/shorts/esg5yAHOCXc",
+    "publishAt": "2026-12-04T02:00:00.000Z"
   }
 ]
