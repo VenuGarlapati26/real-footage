@@ -403,5 +403,19 @@
     "videoId": "esg5yAHOCXc",
     "url": "https://youtube.com/shorts/esg5yAHOCXc",
     "publishAt": "2026-12-04T02:00:00.000Z"
+  },
+  {
+    "date": "2026-12-05",
+    "episode": "E021",
+    "job": "short",
+    "title": "What Happens When a 10-Million-Ton Iceberg Flips? #Shorts",
+    "status": "scheduled",
+    "topic": "extreme-earth",
+    "angle": "what-if",
+    "voice": "synthetic",
+    "slot": "12:30",
+    "videoId": "lWU7Q4pCmLs",
+    "url": "https://youtube.com/shorts/lWU7Q4pCmLs",
+    "publishAt": "2026-12-05T07:00:00.000Z"
   }
 ]
