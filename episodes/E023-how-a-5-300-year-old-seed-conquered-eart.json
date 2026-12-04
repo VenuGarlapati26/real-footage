@@ -1,0 +1,1344 @@
+{
+  "id": "E023",
+  "status": "approved",
+  "topic": "food",
+  "title": {
+    "en": "How a 5,300-Year-Old Seed Conquered Earth",
+    "hi": "5,300 साल पुराने बीज ने दुनिया को कैसे जीता",
+    "es": "Cómo una semilla de 5.300 años conquistó la Tierra",
+    "pt": "Como uma semente de 5.300 anos conquistou a Terra"
+  },
+  "thumb": {
+    "en": "BITTER ANCIENT REVOLUTION",
+    "hi": "कड़वी प्राचीन क्रांति",
+    "es": "REVOLUCIÓN AMARGA ANTIGUA",
+    "pt": "REVOLUÇÃO AMARGA ANTIGA"
+  },
+  "look": "golden",
+  "angle": "timeline",
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before your morning coffee, how did Ecuador almost lose its ancient cacao five thousand years ago?",
+        "hi": "आपकी सुबह की कॉफ़ी से पहले, पाँच हज़ार साल पहले इक्वाडोर ने अपना प्राचीन कोको कैसे लगभग खो दिया था?",
+        "es": "Antes de tu café matutino, ¿cómo casi pierde Ecuador su cacao antiguo hace cinco mil años?",
+        "pt": "Antes do seu café da manhã, como o Equador quase perdeu seu cacau antigo há cinco mil anos?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro extreme close up melting dark chocolate liquid splash",
+          "id": "4458598",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro extreme close up melting dark chocolate liquid splash",
+          "id": "4458593",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro extreme close up melting dark chocolate liquid splash",
+          "id": "39167175",
+          "takes": [
+            [
+              1,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro extreme close up melting dark chocolate liquid splash"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion pouring melted hot chocolate cinematic light"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "cacao pod ripe harvesting Amazon rainforest"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "A 5,300-Year History",
+            "hi": "5,300 साल पुराना इतिहास",
+            "es": "Una historia de 5.300 años",
+            "pt": "Uma história de 5.300 anos"
+          },
+          "sub": {
+            "en": "5300 BP - Present Day",
+            "hi": "5300 बीपी - वर्तमान तक",
+            "es": "5300 a. C. - Presente",
+            "pt": "5300 a.C. - Presente"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "It all started in ancient South America, where local tribes turned bitter jungle seeds into liquid gold.",
+        "hi": "यह सब प्राचीन दक्षिण अमेरिका में शुरू हुआ, जहाँ स्थानीय जनजातियों ने कड़वे बीजों को तरल सोने में बदल दिया।",
+        "es": "Todo comenzó en la antigua América del Sur, donde tribus locales convirtieron semillas amargas en oro líquido.",
+        "pt": "Tudo começou na antiga América do Sul, onde tribos locais transformaram sementes amargas em ouro líquido."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial tracking shot Amazon rainforest canopy green river",
+          "id": "38996148",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot tropical jungle trees sunlight",
+          "id": "4443744",
+          "takes": [
+            [
+              3,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot tropical jungle trees sunlight",
+          "id": "37009941",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial tracking shot Amazon rainforest canopy green river"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up hands opening fresh raw cacao pod seeds"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot tropical jungle trees sunlight"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "map",
+          "text": {
+            "en": "Ecuador",
+            "hi": "इक्वाडोर",
+            "es": "Ecuador",
+            "pt": "Equador"
+          },
+          "geo": {
+            "lat": -1.8312,
+            "lon": -78.1834
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "In fifteen eighty-five, the first official shipment of cocoa beans reached Europe, transforming it into royalty's favorite luxury.",
+        "hi": "पंद्रह सौ पचासी में, कोको बीजों की पहली आधिकारिक खेप यूरोप पहुँची, जिसने इसे राजाओं का पसंदीदा लक्ज़री बना दिया।",
+        "es": "En quince ochenta y cinco, el primer envío oficial de granos de cacao llegó a Europa, convirtiéndolo en el lujo favorito de los reyes.",
+        "pt": "Em quinze oitenta e cinco, a primeira remessa oficial de grãos de cacau chegou à Europa, tornando-o o luxo favorito da realeza."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "detail close up antique burlap sack filled cocoa beans",
+          "id": "4821690",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "detail close up antique burlap sack filled cocoa beans",
+          "id": "2849947",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "detail close up antique burlap sack filled cocoa beans",
+          "id": "12000309",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide tracking shot wooden sailing ship storm waves"
+        },
+        {
+          "provider": "pexels",
+          "q": "detail close up antique burlap sack filled cocoa beans"
+        },
+        {
+          "provider": "pixabay",
+          "q": "cinematic tilt up ancient European stone palace interior"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1585",
+            "hi": "1585",
+            "es": "1585",
+            "pt": "1585"
+          },
+          "sub": {
+            "en": "First European shipment",
+            "hi": "यूरोप में पहली आधिकारिक खेप",
+            "es": "Primer envío a Europa",
+            "pt": "Primeira remessa para a Europa"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "Then in eighteen twenty-eight, a new hydraulic press unlocked solid chocolate bars for the entire world.",
+        "hi": "फिर अठारह सौ अट्ठाईस में, एक नई हाइड्रोलिक प्रेस ने पूरी दुनिया के लिए ठोस चॉकलेट बार के रास्ते खोल दिए।",
+        "es": "Luego, en dieciocho veintiocho, una nueva prensa hidráulica abrió paso a las barras de chocolate sólido para todo el mundo.",
+        "pt": "Depois, em dezoito vinte e oito, uma nova prensa hidráulica abriu caminho para as barras de chocolate sólido para o mundo inteiro."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion heavy industrial iron gears turning pressure",
+          "id": "10040029",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion heavy industrial iron gears turning pressure",
+          "id": "3826844",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion heavy industrial iron gears turning pressure",
+          "id": "32403310",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion heavy industrial iron gears turning pressure"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up golden cocoa butter pressing drop"
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic tilt down vintage machinery factory cogwheels"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Industrial Press Patent",
+            "hi": "औद्योगिक प्रेस पेटेंट",
+            "es": "Patente de prensa industrial",
+            "pt": "Patente de prensa industrial"
+          },
+          "sub": {
+            "en": "Year 1828",
+            "hi": "वर्ष 1828",
+            "es": "Año 1828",
+            "pt": "Ano 1828"
+          },
+          "at": 0.3
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "Today, West Africa supplies sixty percent of global cocoa, fueling our shared obsession.",
+        "hi": "आज, पश्चिम अफ्रीका वैश्विक कोको की साठ प्रतिशत आपूर्ति करता है, जो हमारे पसंदीदा स्वाद को चलाता है।",
+        "es": "Hoy en día, África Occidental aporta el sesenta por ciento del cacao mundial, alimentando nuestra obsesión compartida.",
+        "pt": "Hoje em dia, a África Ocidental fornece sessenta por cento do cacau mundial, alimentando nossa paixão por chocolate."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone footage sunlit cocoa plantation landscape",
+          "id": "34997757",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone footage sunlit cocoa plantation landscape",
+          "id": "36325714",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion pouring rich glossy melted liquid chocolate",
+          "id": "4458591",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone footage sunlit cocoa plantation landscape"
+        },
+        {
+          "provider": "pixabay",
+          "q": "extreme macro close up dark chocolate bar snapping"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion pouring rich glossy melted liquid chocolate"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "60%",
+            "hi": "60%",
+            "es": "60%",
+            "pt": "60%"
+          },
+          "sub": {
+            "en": "Global cocoa supply",
+            "hi": "वैश्विक कोको आपूर्ति",
+            "es": "Suministro mundial de cacao",
+            "pt": "Fornecimento mundial de cacau"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "And right now, somewhere near you, another batch is turning into chocolate...",
+        "hi": "और अभी, आपके पास कहीं, एक और बैच चॉकलेट में बदल रहा है...",
+        "es": "Y ahora mismo, cerca de ti, otro lote se está convirtiendo en chocolate...",
+        "pt": "E agora mesmo, perto de você, outro lote está virando chocolate..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up shiny chocolate truffles rolling cocoa powder",
+          "id": "9797115",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up shiny chocolate truffles rolling cocoa powder",
+          "id": "11186313",
+          "takes": [
+            [
+              6,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up shiny chocolate truffles rolling cocoa powder"
+        },
+        {
+          "provider": "pixabay",
+          "q": "cinematic dark chocolate pouring swirl background"
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "The story of chocolate began long before modern candy stores existed. Archeological findings show that cacao was domesticated at least five thousand three hundred years ago in present-day Ecuador by the Mayo-Chinchipe culture, deep in the Amazon basin.",
+        "hi": "चॉकलेट की कहानी आधुनिक कैंडी स्टोर के अस्तित्व में आने से बहुत पहले शुरू हुई थी। पुरातात्विक निष्कर्षों से पता चलता है कि अमेज़न बेसिन में, वर्तमान इक्वाडोर में मायो-चिंचिपे संस्कृति द्वारा कम से कम पाँच हज़ार तीन सौ साल पहले कोको उगाया गया था।",
+        "es": "La historia del chocolate comenzó mucho antes de las tiendas de dulces modernas. Hallazgos arqueológicos muestran que el cacao fue cultivado hace al menos cinco mil trescientos años en el actual Ecuador por la cultura Mayo-Chinchipe.",
+        "pt": "A história do chocolate começou muito antes das lojas de doces modernas. Descobertas arqueológicas mostram que o cacau foi cultivado há pelo menos cinco mil e trezentos anos no atual Equador pela cultura Mayo-Chinchipe."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide aerial misty Amazon rain forest river morning light",
+          "id": "25920876",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide aerial misty Amazon rain forest river morning light",
+          "id": "38996148",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic tracking shot ancient stone artifacts exhibition",
+          "id": "7492694",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide aerial misty Amazon rain forest river morning light"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up wild cacao pod on tree branch"
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic tracking shot ancient stone artifacts exhibition"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Ancient Sacred Roots",
+            "hi": "प्राचीन पवित्र जड़ें",
+            "es": "Orígenes sagrados",
+            "pt": "Origens sagradas"
+          },
+          "sub": {
+            "en": "01",
+            "hi": "01",
+            "es": "01",
+            "pt": "01"
+          },
+          "at": 0.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "To Mesoamerican civilizations like the Mayans and Aztecs, cocoa was far more than simple nourishment. They considered cacao a divine gift from the gods, using the valuable beans as currency, ceremonial offerings, and medicinal remedies for their leaders.",
+        "hi": "माया और एज़्टेक जैसी मेसोअमेरिकन सभ्यताओं के लिए, कोको साधारण भोजन से कहीं अधिक था। वे कोको को देवताओं का उपहार मानते थे, और मूल्यवान बीजों का उपयोग मुद्रा, औपचारिक भेट और अपने नेताओं के इलाज के लिए करते थे।",
+        "es": "Para civilizaciones como los mayas y aztecas, el cacao era mucho más que alimento. Lo consideraban un regalo divino de los dioses, usando los valiosos granos como moneda, ofrenda ceremonial y medicina.",
+        "pt": "Para civilizações como os maias e astecas, o cacau era muito mais que alimento. Consideravam o cacau um presente divino dos deuses, usando os grãos valiosos como moeda, oferenda cerimonial e remédio."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide shot ancient Mayan stone temple ruins pyramid",
+          "id": "19315886",
+          "takes": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot ancient Mayan stone temple ruins pyramid",
+          "id": "16981458",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic smoke rising mystical golden museum artifacts",
+          "id": "7575445",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot ancient Mayan stone temple ruins pyramid"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up hands holding dried cacao beans stack"
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic smoke rising mystical golden museum artifacts"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia, Chocolate",
+            "hi": "स्रोत: विकिपीडिया, चॉकलेट",
+            "es": "Fuente: Wikipedia, Chocolate",
+            "pt": "Fonte: Wikipedia, Chocolate"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "Back then, nobody ate sweet chocolate. People drank it as a bitter, spicy liquid mixed with chili and vanilla, topped with a thick dark foam made by pouring the drink back and forth between tall pots.",
+        "hi": "उस दौर में कोई मीठी चॉकलेट नहीं खाता था। लोग इसे मिर्च और वैनिला के साथ मिलाकर एक कड़वे, मसालेदार पेय के रूप में पीते थे, जिसे ऊँचे बर्तनों के बीच डालकर गाढ़े झाग से ढका जाता था।",
+        "es": "En ese entonces, nadie comía chocolate dulce. Lo bebían como un líquido amargo y picante mezclado con chile y vainilla, rematado con una densa espuma lograda al verter el líquido entre vasijas.",
+        "pt": "Naquela época, ninguém comia chocolate doce. Bebiam como um líquido amargo e apimentado misturado com pimenta e baunilha, coberto por uma espuma espessa criada ao despejar o líquido entre jarros."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion pouring liquid dark drink clay vessel foam",
+          "id": "19826636",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic lighting dark liquid bubbling close up",
+          "id": "4139987",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion pouring liquid dark drink clay vessel foam",
+          "id": "4752638",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion pouring liquid dark drink clay vessel foam"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up dried red chili peppers and vanilla beans"
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic lighting dark liquid bubbling close up"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "5,300",
+            "hi": "5,300",
+            "es": "5.300",
+            "pt": "5.300"
+          },
+          "sub": {
+            "en": "Years of history",
+            "hi": "इतिहास के वर्ष",
+            "es": "Años de historia",
+            "pt": "Anos de história"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "Everything changed when European explorers encountered cacao. Spanish conquistador Hernán Cortés observed chocolate in the court of Moctezuma II in fifteen twenty, marking the first recorded encounter between Europe and this Mesoamerican creation.",
+        "hi": "जब यूरोपीय खोजकर्ताओं ने कोको को देखा तो सब कुछ बदल गया। स्पेनिश विजेता हर्नान कोर्टेस ने पंद्रह सौ बीस में मोक्टेज़ुमा द्वितीय के दरबार में चॉकलेट देखी, जो यूरोप और इस रचना के बीच पहली दर्ज मुलाकात थी।",
+        "es": "Todo cambió cuando los exploradores europeos encontraron el cacao. El conquistador español Hernán Cortés observó el chocolate en la corte de Moctezuma II en quince veinte, marcando el primer contacto con Europa.",
+        "pt": "Tudo mudou quando os exploradores europeus encontraram o cacau. O conquistador espanhol Hernán Cortés observou o chocolate na corte de Moctezuma II em quinze vinte, marcando o primeiro contato com a Europa."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro detail gold coins ancient treasure historic",
+          "id": "7348172",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide cinematic view ancient wooden ocean caravel sailing"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro detail gold coins ancient treasure historic"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot interior historic European stone arches castle"
+        }
+      ],
+      "shots": 1,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Royal Encounter",
+            "hi": "शाही मुलाकात",
+            "es": "El encuentro real",
+            "pt": "O encontro real"
+          },
+          "sub": {
+            "en": "02",
+            "hi": "02",
+            "es": "02",
+            "pt": "02"
+          },
+          "at": 0.3
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "By the seventeenth century, chocolate had spread across European royal courts. Sweetened with sugar and flavored with spices, it stayed an expensive luxury drink reserved for wealthy aristocrats and made entirely by hand.",
+        "hi": "सत्रहवीं शताब्दी तक, चॉकलेट यूरोपीय शाही दरबारों में फैल गई थी। चीनी से मीठा और मसालों से सुवासित, यह महंगे लक्ज़री पेय के रूप में बना रहा जो विशेष रूप से धनी अभिजात वर्ग के लिए आरक्षित था।",
+        "es": "Para el siglo diecisiete, el chocolate se había extendido por las cortes reales europeas. Endulzado con azúcar y especias, siguió siendo una bebida costosa reservada para la élite rica.",
+        "pt": "No século dezessete, o chocolate havia se espalhado pelas cortes reais europeias. Adoçado com açúcar e especiarias, continuou sendo uma bebida cara reservada exclusivamente à elite rica."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cinematic tilt up elegant historic palace dining table candle",
+          "id": "6718800",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot steaming hot chocolate served porcelain cup",
+          "id": "6030349",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot steaming hot chocolate served porcelain cup",
+          "id": "6495999",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic tilt up elegant historic palace dining table candle"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up cinnamon sticks sugar crystals dark background"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot steaming hot chocolate served porcelain cup"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "17th Century Luxury",
+            "hi": "17वीं सदी की विलासिता",
+            "es": "Lujo del siglo XVII",
+            "pt": "Luxo do século XVII"
+          },
+          "sub": {
+            "en": "European Royal Courts",
+            "hi": "यूरोपीय शाही दरबार",
+            "es": "Cortes reales europeas",
+            "pt": "Cortes reais europeias"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "The big turning point arrived in eighteen twenty-eight. Coenraad Johannes van Houten patented a hydraulic press that separated cocoa butter from chocolate liquor, creating smooth cocoa powder and starting the modern solid chocolate industry.",
+        "hi": "बड़ा बदलाव अठारह सौ अट्ठाईस में आया। कॉनराड जोहान्स वान हाउटन ने एक हाइड्रोलिक प्रेस का पेटेंट कराया जिसने चॉकलेट लिकर से कोको मक्खन को अलग कर दिया, जिससे आधुनिक ठोस चॉकलेट उद्योग की शुरुआत हुई।",
+        "es": "El gran cambio llegó en dieciocho veintiocho. Coenraad Johannes van Houten patentó una prensa hidráulica que separaba la manteca de cacao del licor de chocolate, iniciando la industria moderna.",
+        "pt": "A grande mudança chegou em dezoito vinte e oito. Coenraad Johannes van Houten patenteou uma prensa hidráulica que separava a manteiga de cacau do licor de chocolate, iniciando a indústria moderna."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cinematic close up heavy iron machine gears pressing oil",
+          "id": "5846384",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic close up heavy iron machine gears pressing oil",
+          "id": "29906418",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot solid chocolate bar smooth surface sheen",
+          "id": "4226091",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic close up heavy iron machine gears pressing oil"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro extreme close up fine cocoa powder falling slow motion"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot solid chocolate bar smooth surface sheen"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Industrial Age",
+            "hi": "औद्योगिक युग",
+            "es": "La era industrial",
+            "pt": "A era industrial"
+          },
+          "sub": {
+            "en": "03",
+            "hi": "03",
+            "es": "03",
+            "pt": "03"
+          },
+          "at": 0.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "New machines boosted production speed beyond belief. Records show that a worker in eighteen ninety could produce fifty times more chocolate with the same labor than they could before the Industrial Revolution.",
+        "hi": "नई मशीनों ने उत्पादन की गति को अभूतपूर्व रूप से बढ़ा दिया। रिकॉर्ड बताते हैं कि अठारह सौ नब्बे में एक कार्यकर्ता औद्योगिक क्रांति से पहले की तुलना में समान श्रम से पचास गुना अधिक चॉकलेट बना सकता था।",
+        "es": "Las nuevas máquinas aumentaron la producción. Los registros muestran que un trabajador en dieciocho noventa podía producir cincuenta veces más chocolate con el mismo trabajo que antes de la Revolución Industrial.",
+        "pt": "As novas máquinas aumentaram a produção. Registros mostram que um trabalhador em dezoito noventa podia produzir cinquenta vezes mais chocolate com o mesmo trabalho do que antes da Revolução Industrial."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot vintage steam engine pistons moving fast",
+          "id": "29254905",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot vintage steam engine pistons moving fast",
+          "id": "30146337",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic tilt down stacked finished chocolate bars grid",
+          "id": "5152004",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot vintage steam engine pistons moving fast"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up liquid chocolate conveyor belt factory"
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic tilt down stacked finished chocolate bars grid"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1890",
+            "hi": "1890",
+            "es": "1890",
+            "pt": "1890"
+          },
+          "sub": {
+            "en": "Industrial production surge",
+            "hi": "औद्योगिक उत्पादन में उछाल",
+            "es": "Aumento de producción industrial",
+            "pt": "Aumento da produção industrial"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "Engineers also perfected the texture through conching. Grinding machines crushed cocoa and sugar particles down until they were typically around twenty micrometers, making them so small that your tongue feels only silky smoothness.",
+        "hi": "इंजीनियरों ने कॉचिंग के माध्यम से बनावट को भी सही किया। पीसने वाली मशीनों ने कोको और चीनी के कणों को आमतौर पर लगभग बीस माइक्रोमीटर तक छोटा कर दिया, जिससे आपकी जीभ केवल रेशमी चिकनाई महसूस करती है।",
+        "es": "Los ingenieros también perfeccionaron la textura con el conchado. Las máquinas molían las partículas de cacao y azúcar hasta unos veinte micrómetros, logrando una suavidad sedosa en la lengua.",
+        "pt": "Engenheiros também aperfeiçoaram a textura com a conchagem. Máquinas moíam as partículas de cacau e açúcar até cerca de vinte micrómetros, criando uma sensação suave na língua."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro extreme close up liquid chocolate stirring smooth machine",
+          "id": "4458593",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro extreme close up liquid chocolate stirring smooth machine",
+          "id": "4458587",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro extreme close up liquid chocolate stirring smooth machine",
+          "id": "4458592",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro extreme close up liquid chocolate stirring smooth machine"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion thick glossy melted chocolate stream dripping"
+        },
+        {
+          "provider": "pexels",
+          "q": "detail shot dark polished chocolate slab light reflection"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Microscopic Smoothness",
+            "hi": "सूक्ष्म चिकनाई",
+            "es": "Suavidad microscópica",
+            "pt": "Suavidade microscópica"
+          },
+          "sub": {
+            "en": "Particles around 20 μm",
+            "hi": "लगभग 20 μm के कण",
+            "es": "Partículas cerca de 20 μm",
+            "pt": "Partículas cerca de 20 μm"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Making premium chocolate comes down to physics. Precise tempering locks in exact crystal patterns inside cocoa butter, giving every bar its signature gloss and that satisfying, sharp snap when you break off a piece.",
+        "hi": "प्रीमियम चॉकलेट बनाना भौतिकी पर निर्भर करता है। सटीक टेम्परिंग कोको बटर के भीतर क्रिस्टल पैटर्न बनाती है, जिससे हर बार को अपनी खास चमक और टुकड़ा तोड़ते समय एक संतोषजनक स्नैप मिलता है।",
+        "es": "Elaborar chocolate prémium depende de la física. El atemperado preciso fija patrones de cristal en la manteca de cacao, dándole a cada barra su brillo característico y un chasquido firme al romperla.",
+        "pt": "Fazer chocolate artesanal depende da física. A temperagem precisa fixa os padrões de cristal na manteiga de cacau, dando a cada barra seu brilho característico e um estalo firme ao quebrá-la."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cinematic shot shiny molded chocolate pralines display",
+          "id": "4458661",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion breaking dark chocolate bar crisp snap",
+          "id": "5152004",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion breaking dark chocolate bar crisp snap",
+          "id": "4061791",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion breaking dark chocolate bar crisp snap"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro detail chocolate tempering spatula marble slab"
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic shot shiny molded chocolate pralines display"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Science of Perfection",
+            "hi": "पूर्णता का विज्ञान",
+            "es": "La ciencia de la perfección",
+            "pt": "A ciência da perfeição"
+          },
+          "sub": {
+            "en": "04",
+            "hi": "04",
+            "es": "04",
+            "pt": "04"
+          },
+          "at": 0.3
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "Over the twentieth century, cacao farming moved across the globe. Today, Ivory Coast and Ghana contribute about sixty percent of the world's cocoa supply, keeping global sweet cravings alive every single day.",
+        "hi": "बीसवीं शताब्दी में, कोको की खेती दुनिया भर में फैल गई। आज, आइवरी कोस्ट और घाना दुनिया की कुल कोको आपूर्ति में लगभग साठ प्रतिशत का योगदान करते हैं, जो हर दिन वैश्विक मीठे की चाह को पूरा करते हैं।",
+        "es": "Durante el siglo veinte, el cultivo de cacao se extendió por el mundo. Hoy, Costa de Marfil y Ghana aportan cerca del sesenta por ciento del cacao mundial, alimentando el consumo global.",
+        "pt": "Durante o século vinte, o cultivo de cacau se espalhou pelo mundo. Hoje, Costa do Marfim e Gana fornecem cerca de sessenta por cento do cacau mundial, alimentando o consumo global."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial view sunlit green farming landscape fields",
+          "id": "8745960",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view sunlit green farming landscape fields",
+          "id": "4311407",
+          "takes": [
+            [
+              12,
+              17
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot chocolate candy wrapping machinery fast",
+          "id": "4458588",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view sunlit green farming landscape fields"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up drying cocoa beans spreading under sun"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot chocolate candy wrapping machinery fast"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "60%",
+            "hi": "60%",
+            "es": "60%",
+            "pt": "60%"
+          },
+          "sub": {
+            "en": "World cocoa contribution",
+            "hi": "वैश्विक कोको योगदान",
+            "es": "Aporte mundial de cacao",
+            "pt": "Contribuição mundial de cacau"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "Storing chocolate requires tight temperature control. Ideal storage temperatures are between fifteen and seventeen degrees Celsius. If temperature swings, cocoa butter rises to the surface, forming a harmless white coating known as fat bloom.",
+        "hi": "चॉकलेट को स्टोर करने के लिए तापमान नियंत्रण की आवश्यकता होती है। आदर्श भंडारण तापमान पंद्रह से सत्रह डिग्री सेल्सियस के बीच होता है। यदि तापमान बदलता है, तो कोको बटर सतह पर आ जाता है और सफेद परत बना लेता है।",
+        "es": "Almacenar chocolate exige control de temperatura. Las temperaturas ideales están entre quince y diecisiete grados Celsius. Si la temperatura varía, la manteca sube a la superficie creando una fina capa blanca.",
+        "pt": "Armazenar chocolate exige controle de temperatura. As temperaturas ideais ficam entre quinze e dezessete graus Celsius. Se a temperatura oscilar, a manteiga sobe para a superfície formando uma fina camada branca."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion breaking perfect dark chocolate bar stack",
+          "id": "4061791",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion breaking perfect dark chocolate bar stack",
+          "id": "5152004",
+          "takes": [
+            [
+              3,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro detail shot white chocolate bloom crystal surface",
+          "id": "36426743",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro detail shot white chocolate bloom crystal surface"
+        },
+        {
+          "provider": "pixabay",
+          "q": "cinematic close up wrapped chocolate gift boxes arrangement"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion breaking perfect dark chocolate bar stack"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia, Chocolate",
+            "hi": "स्रोत: विकिपीडिया, चॉकलेट",
+            "es": "Fuente: Wikipedia, Chocolate",
+            "pt": "Fonte: Wikipedia, Chocolate"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "music": {
+    "mood": "upbeat",
+    "styles": [
+      "driving acoustic groove",
+      "warm organic percussion",
+      "cinematic rhythmic brass"
+    ],
+    "peak": "s4"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Chocolate",
+      "url": "https://en.wikipedia.org/wiki/Chocolate",
+      "claims": [
+        "at least 5,300 years ago",
+        "It proved to be an acquired taste, and it took until 1585 for the first official recording of a shipment of cocoa beans to Europe.",
+        "In 1828, Coenraad Johannes van Houten patented a hydraulic press that separated cocoa butter from chocolate liquor",
+        "meant a worker in 1890 could produce fifty times more chocolate with the same labor than they could before the Industrial Revolution",
+        "contribute about 60% of the world's cocoa supply",
+        "observed it in the court of Moctezuma II in 1520",
+        "typically around 20 μm",
+        "Ideal storage temperatures are between 15 and 17 °C"
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Did you know ancient chocolate was drunk bitter with chili peppers?",
+      "hi": "क्या आप जानते हैं कि प्राचीन चॉकलेट चीनी के बजाय मिर्च के साथ कड़वी पी जाती थी?",
+      "es": "¿Sabías que el chocolate antiguo se bebía amargo y con chiles?",
+      "pt": "Você sabia que o chocolate antigo era bebido amargo e com pimenta?"
+    },
+    "hookText": {
+      "en": "BITTER *REVOLUTION*",
+      "hi": "कड़वी *क्रांति*",
+      "es": "REVOLUCIÓN *AMARGA*",
+      "pt": "REVOLUÇÃO *AMARGA*"
+    },
+    "loop": {
+      "en": "And right now, somewhere near you, another batch is turning into chocolate...",
+      "hi": "और अभी, आपके पास कहीं, एक और बैच चॉकलेट में बदल रहा है...",
+      "es": "Y ahora mismo, cerca de ti, otro lote se está convirtiendo en chocolate...",
+      "pt": "E agora mesmo, perto de você, outro lote está virando chocolate..."
+    },
+    "share": {
+      "en": "Forward this to your favorite snack partner.",
+      "hi": "इसे अपने पसंदीदा स्नैक पार्टनर को फॉरवर्ड करें।",
+      "es": "Reenvía esto a tu compañero favorito de meriendas.",
+      "pt": "Encaminhe para o seu parceiro favorito de lanches."
+    }
+  }
+}

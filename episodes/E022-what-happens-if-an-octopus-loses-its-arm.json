@@ -1,0 +1,1117 @@
+{
+  "id": "E022",
+  "status": "approved",
+  "topic": "wildlife",
+  "angle": "what-if",
+  "look": "earth",
+  "title": {
+    "en": "What Happens If an Octopus Loses Its Arm?",
+    "hi": "क्या होगा अगर एक ऑक्टोपस अपनी बांह खो दे?",
+    "es": "¿Qué pasa si un pulpo pierde un brazo?",
+    "pt": "O que acontece se um polvo perder um braço?"
+  },
+  "thumb": {
+    "en": "3 HEARTS 8 MINDS",
+    "hi": "3 दिल 8 दिमाग",
+    "es": "3 CORAZONES 8 MENTES",
+    "pt": "3 CORAÇÕES 8 MENTES"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "You would fail with blue blood and three hearts, but an octopus never stops. Why?",
+        "hi": "आप नीले खून और तीन दिलों के साथ असफल हो जाएंगे, लेकिन ऑक्टोपस कभी नहीं रुकता। क्यों?",
+        "es": "Fallarías con sangre azul y tres corazones, pero un pulpo nunca se detiene. ¿Por qué?",
+        "pt": "Você falharia com sangue azul e três corações, mas um polvo nunca para. Por quê?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up octopus tentacle moving",
+          "id": "11334970",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up octopus tentacle moving",
+          "id": "39027961",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up octopus tentacle moving"
+        },
+        {
+          "provider": "pixabay",
+          "q": "underwater shot octopus swimming reef"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot octopus seabed crawling"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Mind of Its Own",
+            "hi": "खुद का दिमाग",
+            "es": "Mente propia",
+            "pt": "Mente própria"
+          },
+          "sub": {
+            "en": "Distributed Nervous System",
+            "hi": "वितरित तंत्रिका तंत्र",
+            "es": "Sistema nervioso distribuido",
+            "pt": "Sistema nervoso distribuído"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "Deep beneath the waves, an octopus operates with over five hundred million neurons distributed across its body, matching the raw neural power of a domestic dog.",
+        "hi": "लहरों की गहराई में, एक ऑक्टोपस अपने शरीर में फैले पाँच सौ मिलियन से अधिक न्यूरॉन्स के साथ काम करता है, जो एक पालतू कुत्ते की न्यूरल शक्ति के बराबर है।",
+        "es": "En las profundidades, un pulpo funciona con más de quinientos millones de neuronas distribuidas por su cuerpo, igualando la potencia neuronal de un perro.",
+        "pt": "Nas profundezas do oceano, um polvo opera com mais de quinhentos milhões de neurônios distribuídos pelo corpo, igualando a força neural de um cão."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide establishing underwater ocean reef",
+          "id": "35569887",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing underwater ocean reef",
+          "id": "38777606",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing underwater ocean reef",
+          "id": "34385458",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing underwater ocean reef"
+        },
+        {
+          "provider": "pixabay",
+          "q": "extreme close up octopus eye"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "slow motion octopus camouflage coral"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "500 million",
+            "hi": "500 million",
+            "es": "500 millones",
+            "pt": "500 milhões"
+          },
+          "sub": {
+            "en": "neurons total",
+            "hi": "कुल न्यूरॉन्स",
+            "es": "neuronas en total",
+            "pt": "neurônios no total"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "Remarkably, two-thirds of those neurons are located inside the nerve cords of its eight limbs, rather than inside its central brain.",
+        "hi": "अद्भुत रूप से, उनमें से दो-तिहाई न्यूरॉन्स इसके केंद्रीय मस्तिष्क के बजाय इसकी आठ बाहों की तंत्रिका डोरियों में स्थित होते हैं।",
+        "es": "Sorprendentemente, dos tercios de esas neuronas están ubicadas en los cordones nerviosos de sus ocho brazos, y no en su cerebro central.",
+        "pt": "Surpreendentemente, dois terços desses neurônios estão localizados nos cordões nervosos de seus oito braços, e não no cérebro central."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up octopus suckers detailed",
+          "id": "36810630",
+          "takes": [
+            [
+              12,
+              16.87
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up octopus suckers detailed",
+          "id": "34516355",
+          "takes": [
+            [
+              10,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up octopus suckers detailed",
+          "id": "7234026",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up octopus suckers detailed"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot octopus crawling sand"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater shot octopus ocean floor"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "slowmo": true,
+      "vo": {
+        "en": "So what happens if an arm becomes severed? It can still crawl across the sand, touch objects, and respond to external stimuli completely on its own!",
+        "hi": "तो क्या होता है अगर एक बांह कट जाए? यह अभी भी रेत पर रेंग सकती है, वस्तुओं को छू सकती है और पूरी तरह से खुद बाहरी उत्तेजनाओं का जवाब दे सकती है!",
+        "es": "Entonces, ¿qué pasa si se le corta un brazo? Todavía puede arrastrarse por la arena, tocar objetos y responder a estímulos externos de forma independiente.",
+        "pt": "Então o que acontece se um braço for decepado? Ele ainda pode se arrastar pela areia, tocar objetos e responder a estímulos externos sozinho!"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion octopus jetting ocean",
+          "id": "17841948",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion octopus jetting ocean"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up octopus limb reaching rock"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial shot coral reef clear water"
+        }
+      ],
+      "shots": 1,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "shortOnly": true,
+      "vo": {
+        "en": "And if you ever wonder how eight arms make their own choices, remember...",
+        "hi": "और अगर आप कभी सोचते हैं कि आठ बाहें अपने फैसले खुद कैसे लेती हैं, तो याद रखें...",
+        "es": "Y si alguna vez te preguntas cómo ocho brazos toman sus propias decisiones, recuerda...",
+        "pt": "E se você se perguntar como oito braços tomam suas próprias decisões, lembre-se..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro shot octopus eyes detailed underwater",
+          "id": "34588190",
+          "takes": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot octopus eyes detailed underwater",
+          "id": "38763766",
+          "takes": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot octopus eyes detailed underwater",
+          "id": "39604920",
+          "takes": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot octopus eyes detailed underwater"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot octopus swimming deep sea"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "close up octopus camouflage movement"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens if an octopus tries to swim away at top speed from a predator? It quickly gets exhausted and has to stop. That is because this ocean creature depends on three hearts to circulate blood, and high-speed swimming puts immense physical strain on its body.",
+        "hi": "क्या होता है जब एक ऑक्टोपस शिकारी से तेज गति से तैरकर भागने की कोशिश करता है? वह जल्दी थक जाता है। ऐसा इसलिए है क्योंकि यह जीव रक्त संचार के लिए तीन दिलों पर निर्भर करता है, और तेज तैरना उसके तंत्र पर बहुत दबाव डालता है।",
+        "es": "¿Qué pasa si un pulpo intenta nadar a toda velocidad para huir de un depredador? Se agota rápidamente y debe detenerse. Esto se debe a que depende de tres corazones y el nado rápido ejerce una presión enorme.",
+        "pt": "O que acontece se um polvo tentar nadar a toda velocidade para fugir de um predador? Ele se esgota rapidamente e precisa parar. Isso ocorre porque ele depende de três corações, e nadar rápido causa grande esforço."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot octopus swimming fast",
+          "id": "34375354",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot octopus swimming fast",
+          "id": "15623348",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot octopus swimming fast",
+          "id": "6430081",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot octopus swimming fast"
+        },
+        {
+          "provider": "pixabay",
+          "q": "underwater shot shark chasing octopus reef"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "slow motion octopus jet propulsion ocean"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Three Hearts",
+            "hi": "तीन दिल",
+            "es": "Tres corazones",
+            "pt": "Três corações"
+          },
+          "sub": {
+            "en": "01",
+            "hi": "01",
+            "es": "01",
+            "pt": "01"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "One main systemic heart pumps blood throughout the entire body, while two specialized branchial hearts force blood through the gills. However, the moment an octopus begins swimming, its main systemic heart becomes completely inactive, forcing the animal to lose energy rapidly.",
+        "hi": "एक मुख्य सिस्टमिक दिल पूरे शरीर में रक्त पंप करता है, जबकि दो विशेष ब्रैंकियल दिल गिल के माध्यम से रक्त भेजते हैं। हालांकि, जिस क्षण एक ऑक्टोपस तैरना शुरू करता है, उसका मुख्य दिल पूरी तरह से निष्क्रिय हो जाता है।",
+        "es": "Un corazón sistémico principal bombea sangre por todo el cuerpo, mientras que dos corazones branquiales la impulsan por las branquias. Sin embargo, al nadar, el corazón principal se inactiva por completo.",
+        "pt": "Um coração sistêmico principal bombeia sangue por todo o corpo, enquanto dois corações branquiais o impulsionam pelas brânquias. No entanto, ao nadar, o coração principal fica completamente inativo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up octopus mantle breathing",
+          "id": "11334970",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up octopus mantle breathing"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot octopus jetting underwater"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater video octopus gills movement"
+        }
+      ],
+      "shots": 1,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "Because its main heart shuts down during swimming, the octopus relies primarily on crawling along the ocean floor. Pumping its viscous, copper-rich blue blood requires substantial force, generating internal blood pressures that can surpass seventy-five millimetres of mercury.",
+        "hi": "क्योंकि तैरने के दौरान इसका मुख्य दिल बंद हो जाता है, ऑक्टोपस मुख्य रूप से समुद्र तल पर रेंगने पर निर्भर रहता है। इसके तांबे से भरपूर नीले रक्त को पंप करने के लिए भारी दबाव की आवश्यकता होती है, जो 75 मिमी मरकरी से अधिक हो सकता है।",
+        "es": "Como su corazón principal se apaga al nadar, el pulpo prefiere arrastrarse por el fondo marino. Bombear su sangre azul rica en cobre requiere una gran fuerza, superando los setenta y cinco milímetros de mercurio.",
+        "pt": "Como seu coração principal desliga ao nadar, o polvo prefere se arrastar pelo fundo do mar. Bombear seu sangue azul rico em cobre exige grande força, superando setenta e cinco milímetros de mercúrio."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot octopus crawling on rocks",
+          "id": "6430081",
+          "takes": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot octopus crawling on rocks",
+          "id": "15623348",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot octopus crawling on rocks",
+          "id": "36924657",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot octopus crawling on rocks"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up octopus tentacles suction"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide shot underwater seabed marine life"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "75",
+            "hi": "75",
+            "es": "75",
+            "pt": "75"
+          },
+          "sub": {
+            "en": "mmHg blood pressure",
+            "hi": "मिमी एचजी रक्तचाप",
+            "es": "mmHg presión sanguínea",
+            "pt": "mmHg pressão sanguínea"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "slowmo": true,
+      "vo": {
+        "en": "What happens if an octopus needs to hide inside a narrow rock crevice? Lacking any internal skeleton or rigid bones, even larger species can radically deform their soft body structure to squeeze through a gap little more than two point five centimetres in diameter.",
+        "hi": "क्या होता है अगर एक ऑक्टोपस को संकीर्ण चट्टान की दरार में छिपना पड़े? किसी भी आंतरिक कंकाल या हड्डियों की कमी के कारण, बड़ी प्रजातियाँ भी 2.5 सेमी से अधिक चौड़ी दरार से निकलने के लिए अपने शरीर को ढाल सकती हैं।",
+        "es": "¿Qué pasa si un pulpo necesita esconderse en una grieta estrecha? Al no tener esqueleto interno ni huesos, incluso las especies más grandes se deforman para pasar por agujeros de poco más de dos coma cinco centímetros.",
+        "pt": "O que acontece se um polvo precisar se esconder em uma fresta estreita? Sem esqueleto interno ou ossos, até as maiores espécies se deformam para passar por aberturas de pouco mais de dois vírgula cinco centímetros."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion octopus squeezing into rock hole"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro shot octopus crawling reef gap"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater close up octopus hiding cave"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Shape Shifter",
+            "hi": "रूप बदलने वाला",
+            "es": "Cambiante de forma",
+            "pt": "Mestre dos disfarces"
+          },
+          "sub": {
+            "en": "02",
+            "hi": "02",
+            "es": "02",
+            "pt": "02"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "Consider the giant Pacific octopus as a prime example of this extreme flexibility. The largest specimen ever scientifically documented reached a live mass of seventy-one kilograms, yet it can still compress its muscular body to slip through shockingly small openings.",
+        "hi": "इस चरम लचीलेपन के उदाहरण के रूप में विशाल प्रशांत ऑक्टोपस को देखें। वैज्ञानिक रूप से प्रलेखित सबसे बड़ा नमूना 71 किलोग्राम का था, फिर भी यह छोटे छिद्रों से निकलने के लिए अपने शरीर को संपीड़ित कर सकता है।",
+        "es": "El pulpo gigante del Pacífico es un gran ejemplo de esta flexibilidad. El ejemplar más grande documentado alcanzó los setenta y un kilogramos, pero aún puede comprimirse para deslizarse por aberturas minúsculas.",
+        "pt": "Considere o polvo-gigante-do-Pacífico como exemplo dessa flexibilidade. O maior espécime documentado atingiu setenta e um quilos, mas ainda consegue se comprimir para passar por aberturas minúsculas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot giant pacific octopus swimming",
+          "id": "38744797",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot giant pacific octopus swimming",
+          "id": "34007742",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot giant pacific octopus swimming",
+          "id": "6430081",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot giant pacific octopus swimming"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion giant octopus expanding arms"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater shot giant octopus deep sea reef"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "71",
+            "hi": "71",
+            "es": "71",
+            "pt": "71"
+          },
+          "sub": {
+            "en": "kg record weight",
+            "hi": "किग्रा रिकॉर्ड वजन",
+            "es": "kg peso récord",
+            "pt": "kg peso recorde"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "At the opposite end of the size spectrum sits Octopus wolfi. This tiny marine invertebrate measures around two point five centimetres in total length and weighs less than one gram, making it officially the smallest known octopus species on Earth.",
+        "hi": "आकार के दूसरे छोर पर ऑक्टोपस वोल्फी है। यह छोटा समुद्री जीव कुल लंबाई में लगभग 2.5 सेंटीमीटर मापता है और इसका वजन एक ग्राम से भी कम होता है, जिससे यह पृथ्वी पर सबसे छोटा ज्ञात ऑक्टोपस बन जाता है।",
+        "es": "En el extremo opuesto está Octopus wolfi. Este diminuto invertebrado mide alrededor de dos coma cinco centímetros de largo y pesa menos de un gramo, siendo la especie de pulpo más pequeña del planeta.",
+        "pt": "No outro extremo do tamanho está o Octopus wolfi. Este minúsculo invertebrado mede cerca de dois vírgula cinco centímetros e pesa menos de um grama, sendo a menor espécie de polvo conhecida na Terra."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up tiny octopus coral",
+          "id": "34617582",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up tiny octopus coral"
+        },
+        {
+          "provider": "pixabay",
+          "q": "underwater shot small octopus crawling shell"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "macro shot miniature octopus finger size"
+        }
+      ],
+      "shots": 1,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens if an octopus rests quietly on the seabed after hunting? Its respiration pattern changes dramatically. While resting, around forty-one percent of total oxygen absorption occurs directly through its skin, but that skin absorption drops down to three percent after a heavy meal.",
+        "hi": "क्या होता है अगर कोई ऑक्टोपस शिकार करने के बाद समुद्र तल पर शांति से आराम करता है? इसका श्वसन पैटर्न बदल जाता है। आराम करते समय, 41% ऑक्सीजन का अवशोषण त्वचा से होता है, लेकिन भोजन के बाद यह घटकर 3% रह जाता है।",
+        "es": "¿Qué pasa si un pulpo descansa en el fondo tras cazar? Su respiración cambia drásticamente. Al descansar, el cuarenta y uno por ciento del oxígeno se absorbe por la piel, pero baja al tres por ciento tras comer.",
+        "pt": "O que acontece se um polvo descansar no fundo após caçar? Sua respiração muda drasticamente. Ao descansar, cerca de quarenta e um por cento do oxigênio é absorvido pela pele, caindo para três por cento após comer."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro shot octopus skin texture movement",
+          "id": "3947230",
+          "takes": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot octopus skin texture movement",
+          "id": "7234906",
+          "takes": [
+            [
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot octopus skin texture movement",
+          "id": "3968200",
+          "takes": [
+            [
+              122,
+              130
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot octopus skin texture movement"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot octopus resting sand floor"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater view octopus expanding mantle ocean"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Breathing Skin",
+            "hi": "साँस लेती त्वचा",
+            "es": "Piel que respira",
+            "pt": "Pele respiratória"
+          },
+          "sub": {
+            "en": "03",
+            "hi": "03",
+            "es": "03",
+            "pt": "03"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "During active movement, its specialized gill structure takes over, achieving high oxygen uptake of up to sixty-five percent in water at twenty degrees Celsius. At the same time, skin absorption adjusts to thirty-three percent whenever the octopus swims.",
+        "hi": "सक्रिय आंदोलन के दौरान, इसकी विशेष गिल संरचना काम संभालती है, जो बीस डिग्री सेल्सियस पर पानी में 65% तक ऑक्सीजन अवशोषण प्राप्त करती है। जब ऑक्टोपस तैरता है, तो त्वचा अवशोषण 33% हो जाता है।",
+        "es": "Al moverse, sus branquias logran una absorción de oxígeno de hasta el sesenta y cinco por ciento en agua a veinte grados Celsius. Mientras tanto, la absorción por la piel se ajusta al treinta y tres por ciento al nadar.",
+        "pt": "Durante o movimento, suas brânquias especializadas assumem a absorção de oxigênio de até sessenta e cinco por cento em água a vinte graus Celsius. A absorção pela pele ajusta-se a trinta e três por cento ao nadar."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot octopus swimming tropical water",
+          "id": "34375354",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot octopus swimming tropical water",
+          "id": "38729857",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot octopus swimming tropical water",
+          "id": "34158791",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot octopus swimming tropical water"
+        },
+        {
+          "provider": "pixabay",
+          "q": "underwater shot blue sea current octopus"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "close up octopus siphon expelling water"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "65",
+            "hi": "65",
+            "es": "65",
+            "pt": "65"
+          },
+          "sub": {
+            "en": "% oxygen uptake",
+            "hi": "% ऑक्सीजन अवशोषण",
+            "es": "% absorción de oxígeno",
+            "pt": "% absorção de oxigênio"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens if acoustic vibrations travel through the surrounding ocean water? The common octopus is not deaf; it can actually hear sound frequencies between four hundred hertz and one thousand hertz, and sensory tests reveal it hears best at six hundred hertz.",
+        "hi": "क्या होता है अगर ध्वनि तरंगें आसपास के समुद्र के पानी से गुजरती हैं? ऑक्टोपस बहरा नहीं है; यह वास्तव में 400 हर्ट्ज़ और 1000 हर्ट्ज़ के बीच ध्वनि आवृत्तियों को सुन सकता है, और 600 हर्ट्ज़ पर सबसे अच्छा सुनता है।",
+        "es": "¿Qué pasa si las vibraciones acústicas viajan por el agua? El pulpo común no es sordo; puede escuchar frecuencias de entre cuatrocientos y mil hercios, y escucha mejor a seiscientos hercios.",
+        "pt": "O que acontece se vibrações sonoras viajarem pela água do mar? O polvo comum não é surdo; ele pode ouvir frequências entre quatrocentos e mil hertz, e ouve melhor em seiscentos hertz."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "underwater shot ocean waves ripple sunlight",
+          "id": "38867672",
+          "takes": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater shot ocean waves ripple sunlight",
+          "id": "13408629",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater shot ocean waves ripple sunlight",
+          "id": "38867672",
+          "takes": [
+            [
+              28,
+              36
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater shot ocean waves ripple sunlight"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up octopus statocyst head"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot octopus reacting sound wave"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Underwater Sound",
+            "hi": "पानी के अंदर आवाज",
+            "es": "Sonido submarino",
+            "pt": "Som subaquático"
+          },
+          "sub": {
+            "en": "04",
+            "hi": "04",
+            "es": "04",
+            "pt": "04"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Every individual suction cup covering its arms is packed with chemoreceptors, allowing the animal to taste everything it touches. Furthermore, automatic chemical sensors prevent self-attachment, so these semi-independent limbs never accidentally grab the octopus's own skin while hunting.",
+        "hi": "इसकी बाहों को ढकने वाला हर सक्शन कप कीमोरिसेप्टर्स से भरा होता है, जिससे जीव छूने वाली हर चीज का स्वाद ले सकता है। इसके अलावा, रासायनिक सेंसर स्व-लगाव को रोकते हैं, इसलिए बाहें कभी खुद को नहीं पकड़तीं।",
+        "es": "Cada ventosa de sus brazos está repleta de quimiorreceptores, permitiéndole saborear lo que toca. Además, sensores químicos evitan que sus brazos se adhieran a su propia piel por accidente.",
+        "pt": "Cada ventosa em seus braços está repleta de quimiorreceptores, permitindo saborear o que toca. Além disso, sensores químicos evitam que seus braços se prendam acidentalmente à própria pele."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up octopus suction cups touching rock",
+          "id": "11334970",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up octopus suction cups touching rock",
+          "id": "34617590",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up octopus suction cups touching rock",
+          "id": "38475214",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up octopus suction cups touching rock"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot octopus arms hunting crab"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater video octopus arm reaching coral"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "Ultimately, what happens inside an octopus is a remarkable process of nature. With two-thirds of its nervous system operating inside its tentacles, the brain gives high-level orders while eight individual arms execute complex choices completely on their own.",
+        "hi": "अंततः, एक ऑक्टोपस के भीतर जो होता है वह प्रकृति की एक अद्भुत प्रक्रिया है। इसके दो-तिहाई तंत्रिका तंत्र के काम करने के साथ, मस्तिष्क आदेश देता है जबकि आठ बाहें खुद जटिल निर्णय लेती हैं।",
+        "es": "En última instancia, lo que ocurre en un pulpo es un proceso increíble de la naturaleza. Con dos tercios de su sistema nervioso en los tentáculos, el cerebro da órdenes generales mientras los brazos deciden por sí solos.",
+        "pt": "Em última análise, o que acontece dentro de um polvo é um processo incrível da natureza. Com dois terços do sistema nervoso nos tentáculos, o cérebro dá ordens enquanto os braços decidem sozinhos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide establishing octopus swimming into deep blue",
+          "id": "17841948",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing octopus swimming into deep blue",
+          "id": "34293687",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing octopus swimming into deep blue",
+          "id": "38729857",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing octopus swimming into deep blue"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up octopus eyes staring camera"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial shot coral reef ocean sun rays"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia",
+            "hi": "स्रोत: विकिपीडिया",
+            "es": "Fuente: Wikipedia",
+            "pt": "Fonte: Wikipédia"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "music": {
+    "mood": "upbeat",
+    "styles": [
+      "rhythmic ocean pulse",
+      "marimba arpeggios",
+      "cinematic synth groove"
+    ],
+    "peak": "s4"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Octopus",
+      "url": "https://en.wikipedia.org/wiki/Octopus",
+      "claims": [
+        "containing over 500 million neurons",
+        "Two-thirds of the neurons are in the nerve cords of its arms",
+        "at the centre point of the eight limbs",
+        "If an octopus arm becomes severed it can still move and respond to stimuli",
+        "They have three hearts; a systemic or main heart that circulates blood around the body and two branchial or gill hearts that pump it through the two gills",
+        "The systemic heart becomes inactive when the animal is swimming",
+        "blood pressures can surpass 75 mmHg (10 kPa)",
+        "even the larger species can pass through a gap little more than 2.5 cm (1 in) in diameter",
+        "The largest specimen of this species to be scientifically documented reached a live mass of 71 kg (157 lb)",
+        "The smallest species is Octopus wolfi, which is around 2.5 cm (1 in) and weighs less than 1 g (0.035 oz)",
+        "around 41% of oxygen absorption is through the skin, reduced to 33% when the octopus swims",
+        "resting after a meal, skin absorption can drop to 3%",
+        "up to 65% in water at 20 °C (68 °F)",
+        "can hear sounds between 400 Hz and 1000 Hz, and hears best at 600 Hz"
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "If your arms could think for themselves, what would you let them do?",
+      "hi": "यदि आपकी बाहें खुद सोच सकतीं, तो आप उन्हें क्या करने देते?",
+      "es": "Si tus brazos pudieran pensar por sí mismos, ¿qué les dejarías hacer?",
+      "pt": "Se seus braços pudessem pensar por conta própria, o que você os deixaria fazer?"
+    },
+    "hookText": {
+      "en": "8 *ARMS*, 0 BRAIN?",
+      "hi": "8 *बाहें*, 0 दिमाग?",
+      "es": "8 *BRAZOS*, ¿0 CEREBRO?",
+      "pt": "8 *BRAÇOS*, 0 CÉREBRO?"
+    },
+    "loop": {
+      "en": "And if you ever wonder how eight arms make their own choices, remember...",
+      "hi": "और अगर आप कभी सोचते हैं कि आठ बाहें अपने फैसले खुद कैसे लेती हैं, तो याद रखें...",
+      "es": "Y si alguna vez te preguntas cómo ocho brazos toman sus propias decisiones, recuerda...",
+      "pt": "E se você se perguntar como oito braços tomam suas próprias decisões, lembre-se..."
+    },
+    "share": {
+      "en": "Check this out if you did not know octopuses have three hearts.",
+      "hi": "इसे देखें अगर आपको नहीं पता था कि ऑक्टोपस के तीन दिल होते हैं।",
+      "es": "Mira esto si no sabías que los pulpos tienen tres corazones.",
+      "pt": "Confira isso se você não sabia que os polvos têm três corações."
+    }
+  }
+}

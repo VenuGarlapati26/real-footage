@@ -1,0 +1,1277 @@
+{
+  "id": "E021",
+  "status": "approved",
+  "topic": "extreme-earth",
+  "angle": "what-if",
+  "title": {
+    "en": "What Happens When a 10-Million-Ton Iceberg Flips?",
+    "hi": "क्या होगा जब 10 मिलियन टन का हिमखंड पलट जाए?",
+    "es": "¿Qué pasa cuando un iceberg de 10 millones de toneladas gira?",
+    "pt": "O que acontece quando um iceberg de 10 milhões de toneladas capota?"
+  },
+  "thumb": {
+    "en": "HIDDEN TSUNAMI RISK",
+    "hi": "छिपा हुआ सुनामी खतरा",
+    "es": "RIESGO DE TSUNAMI OCULTO",
+    "pt": "RISCO DE TSUNAMI OCULTO"
+  },
+  "look": "arctic",
+  "music": {
+    "mood": "tension",
+    "styles": [
+      "deep ocean sub bass",
+      "chilling atmospheric drone",
+      "cinematic icy percussion"
+    ],
+    "peak": "s5"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "You will lose everything before a hundred-metre iceberg in Antarctica capsizes without warning. How...",
+        "hi": "अंटार्कटिका में बिना किसी चेतावनी के सौ मीटर का हिमखंड पलटने से पहले आप सब कुछ खो देंगे। कैसे...",
+        "es": "Lo perderás todo antes de que un iceberg de cien metros en la Antártida se vuelque sin previo aviso. Cómo...",
+        "pt": "Você vai perder tudo antes que um iceberg de cem metros na Antártica capote sem aviso. Como..."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "aerial drone footage iceberg ocean"
+        },
+        {
+          "provider": "nasa",
+          "q": "antarctica ice shelf ocean aerial"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Antarctic Ocean Hazard",
+            "hi": "अंटार्कटिक महासागर का खतरा",
+            "es": "Peligro en el Océano Antártico",
+            "pt": "Perigo no Oceano Antártico"
+          },
+          "sub": {
+            "en": "Extreme Stability Collapse",
+            "hi": "चरम स्थिरता पतन",
+            "es": "Colapso extremo de estabilidad",
+            "pt": "Colapso extremo de estabilidade"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "Typically, only about one-tenth of the volume of an iceberg is visible floating above the ocean water.",
+        "hi": "आमतौर पर, हिमखंड के आयतन का केवल दसवां हिस्सा ही समुद्र के पानी के ऊपर तैरता हुआ दिखाई देता है।",
+        "es": "Por lo general, solo cerca de una décima parte del volumen de un iceberg es visible flotando sobre el agua.",
+        "pt": "Geralmente, apenas cerca de um décimo do volume de um iceberg é visível flutuando sobre a água."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "underwater shot ice melting structure",
+          "id": "41189976",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater detail close up iceberg base"
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater shot ice melting structure"
+        },
+        {
+          "provider": "pixabay",
+          "q": "deep blue sea underwater glacier"
+        }
+      ],
+      "shots": 1,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1/10",
+            "hi": "1/10",
+            "es": "1/10",
+            "pt": "1/10"
+          },
+          "sub": {
+            "en": "volume above water",
+            "hi": "पानी के ऊपर आयतन",
+            "es": "volumen sobre el agua",
+            "pt": "volume acima da água"
+          },
+          "at": 0.3
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "These frozen giants reach heights over one hundred metres above the surface and weigh ten million tonnes.",
+        "hi": "बर्फ़ के ये विशालकाय ढाँचे सतह से एक सौ मीटर से अधिक ऊँचे हो सकते हैं और इनका वज़न दस मिलियन टन तक हो सकता है।",
+        "es": "Estos gigantes congelados alcanzan alturas de más de cien metros sobre la superficie y pesan diez millones de toneladas.",
+        "pt": "Estes gigantes congelados atingem alturas superiores a cem metros acima da superfície e pesam dez milhões de toneladas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot massive glacier wall",
+          "id": "32881615",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot massive glacier wall",
+          "id": "32881621",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot massive glacier wall",
+          "id": "32881652",
+          "takes": [
+            [
+              6,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot icebreaker vessel icebergs"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot massive glacier wall"
+        },
+        {
+          "provider": "nasa",
+          "q": "aerial imagery antarctic ice sea"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "100",
+            "hi": "100",
+            "es": "100",
+            "pt": "100"
+          },
+          "sub": {
+            "en": "metres height above water",
+            "hi": "पानी के ऊपर मीटर ऊंचाई",
+            "es": "metros de altura sobre el agua",
+            "pt": "metros de altura sobre a água"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "slowmo": true,
+      "vo": {
+        "en": "As warming water melts the underwater base, the center of gravity shifts until the massive mountain rolls.",
+        "hi": "जैसे-जैसे गर्म पानी पानी के नीचे के आधार को पिघलाता है, गुरुत्वाकर्षण केंद्र तब तक बदलता है जब तक कि पूरा पहाड़ पलट न जाए।",
+        "es": "A medida que el agua tibia derrite la base sumergida, el centro de gravedad cambia hasta que la montaña gira.",
+        "pt": "À medida que a água quente derrete a base submersa, o centro de gravidade se desloca até que a montanha capote."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion wave crashing ocean ice",
+          "id": "18680290",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion wave crashing ocean ice",
+          "id": "11835633",
+          "takes": [
+            [
+              16,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion wave crashing ocean ice",
+          "id": "33091589",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "time lapse iceberg calving capsize"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion wave crashing ocean ice"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot melting sea ice"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Center of Gravity Shift",
+            "hi": "गुरुत्वाकर्षण केंद्र में बदलाव",
+            "es": "Cambio de centro de gravedad",
+            "pt": "Mudança no centro de gravidade"
+          },
+          "sub": {
+            "en": "Unpredictable Rotation",
+            "hi": "अनपेक्षित घूर्णन",
+            "es": "Rotación impredecible",
+            "pt": "Rotação imprevisível"
+          },
+          "at": 0.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "When a massive iceberg flips against a glacier face, it can generate as much energy as an atomic bomb.",
+        "hi": "जब एक विशाल हिमखंड ग्लेशियर के सामने पलटता है, तो यह परमाणु बम जितनी ऊर्जा पैदा कर सकता है।",
+        "es": "Cuando un iceberg masivo se da la vuelta contra el frente de un glaciar, puede generar tanta energía como una bomba atómica.",
+        "pt": "Quando um iceberg massivo capota contra a face de uma geleira, ele pode gerar tanta energia quanto uma bomba atômica."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide angle shot dramatic wave ocean",
+          "id": "5968030",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle shot dramatic wave ocean",
+          "id": "6194884",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle shot dramatic wave ocean",
+          "id": "4938208",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial drone glacier wall collapse waves"
+        },
+        {
+          "provider": "nasa",
+          "q": "polar ice sheet glacier breakup"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle shot dramatic wave ocean"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Glacial Earthquakes",
+            "hi": "ग्लेशियल भूकंप",
+            "es": "Terremotos glaciares",
+            "pt": "Terremotos glaciais"
+          },
+          "sub": {
+            "en": "Atomic Energy Equivalent",
+            "hi": "परमाणु ऊर्जा के बराबर",
+            "es": "Equivalente a energía atómica",
+            "pt": "Equivalente a energia atômica"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "And if your ship gets caught right beside it, everything changes in seconds...",
+        "hi": "और अगर आपका जहाज़ ठीक इसके बगल में फँस जाता है, तो सेकंडों में सब कुछ बदल जाता है...",
+        "es": "Y si tu barco queda atrapado justo a su lado, todo cambia en segundos...",
+        "pt": "E se o seu navio for pego bem ao lado dele, tudo muda em segundos..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial view ocean vessel icebergs",
+          "id": "29541528",
+          "takes": [
+            [
+              24,
+              32
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view ocean vessel icebergs",
+          "id": "8318834",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view ocean vessel icebergs",
+          "id": "8016859",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide tracking shot ship sailing sea ice"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view ocean vessel icebergs"
+        },
+        {
+          "provider": "nasa",
+          "q": "antarctica coast water aerial shot"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "To understand what causes these massive stability collapses, we must look at how icebergs are formed. Glacier ice builds over thousands of years as falling snow compresses into dense firn, driving out air before calving into the polar ocean.",
+        "hi": "इन विशाल ढहनों के कारणों को समझने के लिए, हमें यह देखना होगा कि हिमखंड कैसे बनते हैं। ग्लेशियर की बर्फ़ हज़ारों वर्षों में बनती है जब गिरती बर्फ़ घने फ़र्न में दब जाती है, और ध्रुवीय महासागर के पानी में टूटने से पहले हवा को बाहर निकाल देती है।",
+        "es": "Para comprender qué causa estos colapsos masivos de estabilidad, debemos examinar cómo se forman los icebergs. El hielo glaciar se forma a lo largo de miles de años a medida que la nieve se comprime en firn denso antes de desprenderse al océano.",
+        "pt": "Para entender o que causa esses colapsos massivos de estabilidade, devemos examinar como os icebergs são formados. O gelo glacial se forma ao longo de milhares de anos à medida que a neve cai e se comprime em firn denso antes de se soltar no oceano."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up frozen glacier texture",
+          "id": "8318645",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up frozen glacier texture",
+          "id": "6620500",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up frozen glacier texture",
+          "id": "36426743",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide establishing shot greenland fjord ice"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up frozen glacier texture"
+        },
+        {
+          "provider": "nasa",
+          "q": "aerial shot polar ice shelf landscape"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Birth of Ice Mountains",
+            "hi": "बर्फ़ के पहाड़ों का जन्म",
+            "es": "El nacimiento de las montañas de hielo",
+            "pt": "O nascimento das montanhas de gelo"
+          },
+          "sub": {
+            "en": "01",
+            "hi": "01",
+            "es": "01",
+            "pt": "01"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "The physical law keeping these monsters afloat is Archimedes principle. The density of pure ice is about nine hundred twenty kilograms per cubic metre, while seawater sits at one thousand twenty-five. Because these densities are close, most of the ice remains submerged.",
+        "hi": "इन दैत्यों को तैरते रखने वाला भौतिक नियम आर्किमिडीज का सिद्धांत है। शुद्ध बर्फ़ का घनत्व लगभग नौ सौ बीस किलोग्राम प्रति घन मीटर होता है, जबकि समुद्री जल का घनत्व एक हज़ार पच्चीस होता है। चूंकि ये घनत्व करीब हैं, इसलिए अधिकांश बर्फ़ पानी में डूबी रहती है।",
+        "es": "La ley física que mantiene a flote a estos monstruos es el principio de Arquímedes. La densidad del hielo puro es de unos novecientos veinte kilogramos por metro cúbico, mientras que la del agua de mar es de mil veinticinco. Dado que son cercanas, casi todo permanece sumergido.",
+        "pt": "A lei física que mantém esses monstros flutuando é o princípio de Arquimedes. A densidade do gelo puro é de cerca de novecentos e vinte quilogramas por metro cúbico, enquanto a água do mar é de mil e vinte e cinco. Como são próximas, a maior parte do gelo permanece submersa."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "underwater shot iceberg deep ocean blue",
+          "id": "17035382",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater shot iceberg deep ocean blue",
+          "id": "38865258",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater shot iceberg deep ocean blue",
+          "id": "7318087",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater shot iceberg deep ocean blue"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "detail close up ocean surface clear water"
+        },
+        {
+          "provider": "nasa",
+          "q": "space view southern ocean ice"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "920",
+            "hi": "920",
+            "es": "920",
+            "pt": "920"
+          },
+          "sub": {
+            "en": "kg/m3 density of pure ice",
+            "hi": "किग्रा/मी3 शुद्ध बर्फ का घनत्व",
+            "es": "kg/m3 densidad del hielo puro",
+            "pt": "kg/m3 densidade do gelo puro"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "The scale of floating ice can be staggering. In the year two thousand, a giant iceberg named B-15 calved off Antarctica. It measured nearly three hundred by forty kilometres, making it one of the largest single structures ever tracked by satellites.",
+        "hi": "तैरती हुई बर्फ़ का पैमाना आश्चर्यजनक हो सकता है। सन दो हज़ार में, B-15 नामक एक विशाल हिमखंड अंटार्कटिका से अलग हुआ। इसका माप लगभग तीन सौ बाय चालीस किलोमीटर था, जिससे यह उपग्रहों द्वारा ट्रैक की गई सबसे बड़ी संरचनाओं में से एक बन गया।",
+        "es": "La escala del hielo flotante puede ser asombrosa. En el año dos mil, un iceberg gigante llamado B-15 se desprendió de la Antártida. Medía casi trescientos por cuarenta kilómetros, siendo una de las estructuras más grandes jamás rastreadas.",
+        "pt": "A escala do gelo flutuante pode ser impressionante. No ano dois mil, um iceberg gigante chamado B-15 separou-se da Antártica. Medindo quase trezentos por quarenta quilômetros, tornou-se uma das maiores estruturas rastreadas por satélites."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot frozen ocean polar",
+          "id": "8318607",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot frozen ocean polar",
+          "id": "6887987",
+          "takes": [
+            [
+              10,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot frozen ocean polar",
+          "id": "29541109",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "nasa",
+          "q": "satellite perspective antarctic ice shelf"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial view massive tabular iceberg"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot frozen ocean polar"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "300",
+            "hi": "300",
+            "es": "300",
+            "pt": "300"
+          },
+          "sub": {
+            "en": "km length of iceberg B-15",
+            "hi": "किमी B-15 हिमखंड की लंबाई",
+            "es": "km de longitud del iceberg B-15",
+            "pt": "km de comprimento do iceberg B-15"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "Yet B-15 was not the largest in recorded history. In nineteen fifty-six, an Antarctic tabular iceberg was measured at three hundred thirty-five by ninety-seven kilometres near Scott Island. That single block of floating ice was actually larger than Belgium.",
+        "hi": "फिर भी B-15 दर्ज इतिहास में सबसे बड़ा नहीं था। उन्नीस सौ छप्पन में, स्कॉट द्वीप के पास तीन सौ पैंतीस बाय सत्तानवे किलोमीटर के अंटार्कटिक हिमखंड का माप लिया गया था। तैरती हुई बर्फ़ का वह अकेला टुकड़ा बेल्जियम देश से भी बड़ा था।",
+        "es": "Sin embargo, B-15 no fue el más grande registrado. En mil novecientos cincuenta y seis, se midió un iceberg de trescientos treinta y cinco por noventa y siete kilómetros cerca de la isla Scott. Ese bloque flotante era más grande que Bélgica.",
+        "pt": "No entanto, o B-15 não foi o maior da história. Em novecentos e cinquenta e seis, um iceberg medindo trezentos e trinta e cinco por noventa e sete quilômetros foi avistado perto da Ilha Scott. Aquele bloco era maior que a Bélgica."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot arctic horizon ice",
+          "id": "40302756",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot arctic horizon ice",
+          "id": "8318784",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot arctic horizon ice",
+          "id": "35360322",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot antarctic tabular iceberg ocean"
+        },
+        {
+          "provider": "nasa",
+          "q": "orbit aerial view polar ice ocean"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot arctic horizon ice"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "map",
+          "text": {
+            "en": "Scott Island, Antarctica",
+            "hi": "स्कॉट द्वीप, अंटार्कटिका",
+            "es": "Isla Scott, Antártida",
+            "pt": "Ilha Scott, Antártica"
+          },
+          "geo": {
+            "lat": -67.4,
+            "lon": -179.9
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "As an iceberg floats and melts, it produces a distinct crackling sound called Bergie Seltzer. This sound happens because frozen icebergs can contain up to ten percent air bubbles by volume, pressurized under extreme weight over thousands of years.",
+        "hi": "जैसे ही कोई हिमखंड तैरता और पिघलता है, यह एक विशेष चटकने की आवाज पैदा करता है जिसे बर्गी सेल्टज़र कहा जाता है। यह ध्वनि इसलिए होती है क्योंकि हिमखंडों के आयतन में दस प्रतिशत तक हवा के बुलबुले हो सकते हैं, जो अत्यधिक दबाव में जमा हुए होते हैं।",
+        "es": "A medida que un iceberg flota y se derrite, produce un sonido crujiente llamado Bergie Seltzer. Esto sucede porque los icebergs contienen hasta un diez por ciento de burbujas de aire por volumen, presurizadas bajo un peso extremo.",
+        "pt": "À medida que um iceberg flutua e derrete, ele produz um som estaladiço chamado Bergie Seltzer. Esse som acontece porque os icebergs contêm até dez por cento de bolhas de ar por volume, pressurizadas sob peso extremo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up ice fizzing water bubbles",
+          "id": "10187862",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up ice fizzing water bubbles",
+          "id": "4174008",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up ice fizzing water bubbles",
+          "id": "10187862",
+          "takes": [
+            [
+              12,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up ice fizzing water bubbles"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "detail close up melting ice surface"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot blue water crystal ice"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Bergie Seltzer & Air Traps",
+            "hi": "बर्गी सेल्टज़र और फँसी हवा",
+            "es": "Bergie Seltzer y burbujas de aire",
+            "pt": "Bergie Seltzer e bolhas de ar"
+          },
+          "sub": {
+            "en": "02",
+            "hi": "02",
+            "es": "02",
+            "pt": "02"
+          },
+          "at": 0.3
+        },
+        {
+          "kind": "stat",
+          "text": {
+            "en": "10",
+            "hi": "10",
+            "es": "10",
+            "pt": "10"
+          },
+          "sub": {
+            "en": "percent air bubbles contained",
+            "hi": "प्रतिशत हवा के बुलबुले",
+            "es": "por ciento de burbujas de aire",
+            "pt": "por cento de bolhas de ar"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "slowmo": true,
+      "vo": {
+        "en": "Melting is driven primarily by ocean warmth and aggressive wave action carving deep notches along the waterline. As waves erode the edges, the structure loses mass rapidly, destabilizing its underwater balance until the frozen mountain suddenly capsizes.",
+        "hi": "पिघलना मुख्य रूप से समुद्र की गर्मी और पानी की रेखा के साथ गहरी खरोंचें बनाने वाली लहरों से होता है। जैसे-जैसे लहरें किनारों को काटती हैं, यह ढांचा तेज़ी से द्रव्यमान खो देता है, जिससे इसका पानी के नीचे का संतुलन तब तक अस्थिर रहता है जब तक कि यह अचानक पलट न जाए।",
+        "es": "El derretimiento es impulsado principalmente por el calor del océano y el oleaje que talla muescas a lo largo de la línea flotante. A medida que las olas erosionan los bordes, la estructura pierde masa rápidamente hasta que la montaña helada se vuelca.",
+        "pt": "O derretimento é impulsionado pelo calor do oceano e pelas ondas que escavam entalhes ao longo da linha d'água. À medida que as ondas corroem as bordas, a estrutura perde massa rapidamente até que a montanha congelada capota de repente."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion wave crashing against iceberg",
+          "id": "6255498",
+          "takes": [
+            [
+              8,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion wave crashing against iceberg",
+          "id": "18680290",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion wave crashing against iceberg",
+          "id": "33091589",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion wave crashing against iceberg"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "time lapse water erosion glacier ice"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial shot wave hitting arctic ice"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "When that balance breaks, the consequences are immediate. As the center of gravity shifts, millions of tonnes of ice rotate through the water column, creating massive displacement waves that can capsize nearby vessels without any warning.",
+        "hi": "जब वह संतुलन टूटता है, तो परिणाम तुरंत सामने आते हैं। जैसे ही गुरुत्वाकर्षण केंद्र स्थानांतरित होता है, लाखों टन बर्फ़ पानी के भीतर घूम जाती है, जिससे विशाल विस्थापन लहरें उठती हैं जो बिना किसी पूर्व चेतावनी के पास के जहाजों को डुबो सकती हैं।",
+        "es": "Cuando ese equilibrio se rompe, las consecuencias son inmediatas. Al cambiar el centro de gravedad, millones de toneladas de hielo giran en el agua, creando olas masivas que pueden volcar barcos cercanos sin previo aviso.",
+        "pt": "Quando esse equilíbrio se quebra, as consequências são imediatas. Conforme o centro de gravidade se desloca, milhões de toneladas de gelo giram na água, criando ondas gigantescas capazes de virar navios próximos sem aviso prévio."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot turbulent ocean water waves",
+          "id": "6943300",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot turbulent ocean water waves",
+          "id": "9806390",
+          "takes": [
+            [
+              24,
+              32
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot turbulent ocean water waves",
+          "id": "15814631",
+          "takes": [
+            [
+              44,
+              52
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial view iceberg capsizing flipping ocean"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot turbulent ocean water waves"
+        },
+        {
+          "provider": "nasa",
+          "q": "aerial footage arctic sea ice movement"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Catastrophic Tsunami Risk",
+            "hi": "विनाशकारी सुनामी का खतरा",
+            "es": "Riesgo de tsunami catastrófico",
+            "pt": "Risco de tsunami catastrófico"
+          },
+          "sub": {
+            "en": "Ocean Displacement Waves",
+            "hi": "समुद्री विस्थापन लहरें",
+            "es": "Olas de desplazamiento oceánico",
+            "pt": "Ondas de deslocamento oceânico"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "The danger of these floating ice hazards changed human history. In April nineteen twelve, the liner RMS Titanic struck an iceberg, leading to the deaths of around fifteen hundred people and launching international ice tracking patrols.",
+        "hi": "बर्फ़ के इन खतरों ने मानव इतिहास को बदल दिया। अप्रैल उन्नीस सौ बारह में, आरएमएस टाइटैनिक एक हिमखंड से टकरा गया, जिससे लगभग पंद्रह सौ लोगों की मौत हो गई और अंतर्राष्ट्रीय बर्फ़ ट्रैकिंग गश्त शुरू हुई।",
+        "es": "El peligro de estos desastres cambió la historia humana. En abril de mil novecientos doce, el RMS Titanic chocó contra un iceberg, provocando la muerte de unas mil quinientas personas y creando patrullas de hielo.",
+        "pt": "O perigo desses obstáculos mudou a história humana. Em abril de mil novecentos e doze, o RMS Titanic colidiu com um iceberg, levando à morte de cerca de mil e quinhentas pessoas e criando patrulhas de monitoramento."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot North Atlantic ocean dark",
+          "id": "16764714",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot North Atlantic ocean dark",
+          "id": "31011168",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot North Atlantic ocean dark",
+          "id": "16502833",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "historical archive tracking ocean sea ice night"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot North Atlantic ocean dark"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot vessel sailing through cold sea"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Disaster & Global Monitoring",
+            "hi": "आपदा और वैश्विक निगरानी",
+            "es": "Desastre y monitoreo global",
+            "pt": "Desastre e monitoramento global"
+          },
+          "sub": {
+            "en": "03",
+            "hi": "03",
+            "es": "03",
+            "pt": "03"
+          },
+          "at": 0.2
+        },
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1,500",
+            "hi": "1,500",
+            "es": "1.500",
+            "pt": "1.500"
+          },
+          "sub": {
+            "en": "lives lost in April 1912",
+            "hi": "अप्रैल 1912 में गँवाई जान",
+            "es": "vidas perdidas en abril de 1912",
+            "pt": "vidas perdidas em abril de 1912"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Today, tracking icebergs relies on advanced space technology. Polar orbiting satellites equipped with synthetic aperture radar send microwave signals down to Earth, mapping ocean ice day and night through heavy clouds and dense polar winter storms.",
+        "hi": "आज, हिमखंडों को ट्रैक करना उन्नत अंतरिक्ष तकनीक पर निर्भर करता है। सिंथेटिक एपर्चर रडार से लैस ध्रुवीय उपग्रह पृथ्वी पर माइक्रोवेव सिग्नल भेजते हैं, घने बादलों और ध्रुवीय तूफानों के बीच दिन-रात समुद्री बर्फ़ का नक्शा बनाते हैं।",
+        "es": "Hoy en día, el seguimiento de los icebergs depende de tecnología espacial avanzada. Los satélites polares equipados con radar de apertura sintética envían señales a la Tierra, mapeando el hielo día y noche a través de nubes y tormentas.",
+        "pt": "Hoje, o rastreamento de icebergs depende de tecnologia espacial avançada. Satélites polares equipados com radar de abertura sintética enviam sinais para a Terra, mapeando o gelo dia e noite através de nuvens e tempestades."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "orbiting satellite Earth polar view radar"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "space radar earth observation satellite"
+        },
+        {
+          "provider": "nasa",
+          "q": "satellite imagery polar ice sheet"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "Despite their hazards, icebergs are also viewed as valuable freshwater resources. Engineers have proposed towing Antarctic icebergs to dry regions like South Africa, costing up to two hundred million dollars to harvest trillions of litres of clean water.",
+        "hi": "अपने खतरों के बावजूद, हिमखंडों को मूल्यवान ताज़े पानी के संसाधनों के रूप में भी देखा जाता है। इंजीनियरों ने दक्षिण अफ्रीका जैसे शुष्क क्षेत्रों में अंटार्कटिक हिमखंडों को खींचकर ले जाने का प्रस्ताव दिया है, जिसमें खरबों लीटर स्वच्छ पानी प्राप्त करने के लिए दो सौ मिलियन डॉलर तक की लागत आएगी।",
+        "es": "A pesar de sus peligros, los icebergs también se consideran valiosos recursos de agua dulce. Se ha propuesto remolcar icebergs antárticos a regiones secas como Sudáfrica, con un costo de hasta doscientos millones de dólares para cosechar billones de litros.",
+        "pt": "Apesar dos seus perigos, os icebergs também são vistos como valiosos recursos de água doce. Engenheiros propuseram rebocar icebergs da Antártica para regiões secas como a África do Sul, custando até duzentos milhões de dólares para extrair trilhões de litros."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot tugboat ocean ice",
+          "id": "11031616",
+          "takes": [
+            [
+              0,
+              6.5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot tugboat ocean ice",
+          "id": "7181683",
+          "takes": [
+            [
+              0,
+              5.5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot tugboat ocean ice",
+          "id": "11330938",
+          "takes": [
+            [
+              0,
+              6.5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot tugboat ocean ice"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial view ocean towing vessel ice"
+        },
+        {
+          "provider": "pixabay",
+          "q": "detail close up ocean water splashing"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "Beyond freshwater, melting icebergs shape ocean ecosystems. As they melt, they release trapped mineral nutrients and iron sediments into the sea, triggering massive phytoplankton blooms that nourish fish, whales, and seabirds across the entire polar ocean.",
+        "hi": "ताज़े पानी के अलावा, पिघलते हिमखंड समुद्री पारिस्थितिकी तंत्र को आकार देते हैं। जैसे-जैसे वे पिघलते हैं, वे समुद्र में खनिजों और लोहे के तलछट को छोड़ते हैं, जिससे विशाल फाइटोप्लांकटन खिलते हैं जो पूरे ध्रुवीय महासागर में मछलियों और व्हेलों को पोषण देते हैं।",
+        "es": "Más allá del agua dulce, los icebergs moldean los ecosistemas marinos. Al derretirse, liberan nutrientes minerales y sedimentos de hierro, lo que desencadena florecimientos de fitoplancton que alimentan a peces y ballenas en todo el océano.",
+        "pt": "Além da água doce, o derretimento dos icebergs molda os ecossistemas marinhos. Ao derreterem, eles liberam nutrientes minerais e sedimentos de ferro na água, desencadeando florescimentos de fitoplâncton que alimentam peixes e baleias em todo o oceano."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro detail view ocean phytoplankton microscopic",
+          "id": "11818068",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro detail view ocean phytoplankton microscopic",
+          "id": "3926625",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro detail view ocean phytoplankton microscopic",
+          "id": "8739082",
+          "takes": [
+            [
+              114,
+              120
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro detail view ocean phytoplankton microscopic"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater video sun rays ocean life"
+        },
+        {
+          "provider": "nasa",
+          "q": "aerial imagery ocean bloom antarctica"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia Iceberg Oceanography",
+            "hi": "स्रोत: विकिपीडिया आइसबर्ग महासागर विज्ञान",
+            "es": "Fuente: Oceanografía de icebergs en Wikipedia",
+            "pt": "Fonte: Oceanografia de Icebergs na Wikipedia"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Have you ever seen an iceberg flip in real life?",
+      "hi": "क्या आपने कभी असल ज़िंदगी में किसी हिमखंड को पलटते देखा है?",
+      "es": "¿Alguna vez has visto un iceberg volcar en la vida real?",
+      "pt": "Você já viu um iceberg capotar na vida real?"
+    },
+    "hookText": {
+      "en": "WHEN ICEBERGS *FLIP*",
+      "hi": "जब हिमखंड *पलटते* हैं",
+      "es": "CUANDO UN ICEBERG *GIRA*",
+      "pt": "QUANDO O ICEBERG *CAPOTA*"
+    },
+    "loop": {
+      "en": "And if your ship gets caught right beside it, everything changes in seconds...",
+      "hi": "और अगर आपका जहाज़ ठीक इसके बगल में फँस जाता है, तो सेकंडों में सब कुछ बदल जाता है...",
+      "es": "Y si tu barco queda atrapado justo a su lado, todo cambia en segundos...",
+      "pt": "E se o seu navio for pego bem ao lado dele, tudo muda em segundos..."
+    },
+    "share": {
+      "en": "Share this with anyone planning a polar cruise.",
+      "hi": "इसे किसी भी ऐसे व्यक्ति के साथ साझा करें जो ध्रुवीय क्रूज़ की योजना बना रहा है।",
+      "es": "Comparte esto con cualquiera que planee un crucero polar.",
+      "pt": "Compartilhe isso com quem estiver planejando um cruzeiro polar."
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Iceberg",
+      "url": "https://en.wikipedia.org/wiki/Iceberg",
+      "claims": [
+        "Typically about one-tenth of the volume of an iceberg is above water",
+        "the density of pure ice is about 920 kg/m3 (57 lb/cu ft), and that of seawater about 1,025 kg/m3 (64 lb/cu ft)",
+        "Icebergs may reach a height of more than 100 metres (300 ft) above the sea surface and have mass ranging from about 100,000 tonnes up to more than 10 million tonnes.",
+        "The largest iceberg on record was an Antarctic tabular iceberg measuring 335 by 97 kilometres (208 by 60 mi) sighted 240 kilometres (150 mi) west of Scott Island, in the South Pacific Ocean, by the USS Glacier on November 12, 1956. This iceberg was larger than Belgium.",
+        "Large icebergs that break off from a glacier front and flip onto the glacier face can push the entire glacier backwards momentarily, producing 'glacial earthquakes' that generate as much energy as an atomic bomb.",
+        "Icebergs can contain up to 10% air bubbles by volume.",
+        "The largest iceberg in recent history, named B-15, was measured at nearly 300 by 40 kilometres (186 by 25 mi) in 2000.",
+        "In April 1912, the brand new liner RMS Titanic sank after it struck an iceberg, leading to the deaths of around 1,500 people.",
+        "Icebergs are unpredictable and can capsize anytime and without warning.",
+        "in 2019 salvage engineer Nick Sloane announced a plan to move one to South Africa at an estimated cost of $200 million."
+      ]
+    }
+  ]
+}
