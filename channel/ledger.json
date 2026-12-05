@@ -417,5 +417,33 @@
     "videoId": "lWU7Q4pCmLs",
     "url": "https://youtube.com/shorts/lWU7Q4pCmLs",
     "publishAt": "2026-12-05T07:00:00.000Z"
+  },
+  {
+    "date": "2026-12-06",
+    "episode": "E019",
+    "job": "short",
+    "title": "What If a Movie Was Recorded by the Characters? #Shorts",
+    "status": "scheduled",
+    "topic": "space",
+    "angle": "what-if",
+    "voice": "synthetic",
+    "slot": "07:30",
+    "videoId": "0cvYsjSUDFQ",
+    "url": "https://youtube.com/shorts/0cvYsjSUDFQ",
+    "publishAt": "2026-12-06T02:00:00.000Z"
+  },
+  {
+    "date": "2026-12-06",
+    "episode": "E015",
+    "job": "long",
+    "title": "Why Empires Bled for Black Pepper",
+    "status": "scheduled",
+    "topic": "food",
+    "voice": "synthetic",
+    "slot": "18:30",
+    "thumbStyle": "center",
+    "videoId": "SvHciVZVP-0",
+    "url": "https://youtu.be/SvHciVZVP-0",
+    "publishAt": "2026-12-06T13:00:00.000Z"
   }
 ]
