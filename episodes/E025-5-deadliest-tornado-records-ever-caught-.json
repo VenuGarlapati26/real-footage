@@ -1,0 +1,1429 @@
+{
+  "id": "E025",
+  "status": "approved",
+  "topic": "extreme-earth",
+  "angle": "countdown",
+  "look": "arctic",
+  "title": {
+    "en": "5 Deadliest Tornado Records Ever Caught on Camera",
+    "hi": "कैमरे में कैद 5 सबसे खतरनाक बवंडर के रिकॉर्ड",
+    "es": "Los 5 récords de tornados más mortíferos jamás captados en cámara",
+    "pt": "Os 5 recordes de tornados mais mortais já filmados"
+  },
+  "thumb": {
+    "en": "2.6 MILES WIDE",
+    "hi": "2.6 मील चौड़ा बवंडर",
+    "es": "4,2 KM DE ANCHO",
+    "pt": "4,2 KM DE LARGURA"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before your home risks total destruction, how did one storm spread two point six miles wide...?",
+        "hi": "इससे पहले कि आपका घर तबाह होने के जोखिम में पड़े, एक तूफान दो दशमलव छह मील चौड़ा कैसे हो गया...?",
+        "es": "Antes de que tu hogar corra el riesgo de una destrucción total, ¿cómo se expandió una tormenta a cuatro coma dos kilómetros de ancho...?",
+        "pt": "Antes que sua casa corra o risco de destruição total, como uma tempestade se expandiu para quatro vírgula dois quilômetros de largura...?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot giant dark tornado funnel",
+          "id": "853833",
+          "takes": [
+            [
+              0,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot giant dark tornado funnel"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "time lapse supercell thunderstorm rotation"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial view extreme tornado storm cloud"
+        }
+      ],
+      "shots": 1,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Monster Tornadoes",
+            "hi": "विनाशकारी बवंडर",
+            "es": "Tornados monstruosos",
+            "pt": "Tornados monstruosos"
+          },
+          "sub": {
+            "en": "Ranked by extreme size and force",
+            "hi": "आकार और ताकत के आधार पर रैंकिंग",
+            "es": "Clasificados por tamaño y fuerza extrema",
+            "pt": "Classificados por tamanho e força extrema"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "Ranked at number three, the massive Hallam Nebraska tornado expanded to two point five miles wide at the ground.",
+        "hi": "तीसरे नंबर पर, हॉलम नेब्रास्का का विशाल बवंडर जमीन पर दो दशमलव पांच मील चौड़ा हो गया था।",
+        "es": "En el puesto número tres, el masivo tornado de Hallam, Nebraska, se expandió hasta cuatro kilómetros de ancho en el suelo.",
+        "pt": "No número três, o massivo tornado de Hallam, Nebraska, expandiu para quatro quilômetros de largura no solo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion extreme storm cloud movement",
+          "id": "14118346",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion extreme storm cloud movement",
+          "id": "14118435",
+          "takes": [
+            [
+              4,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion extreme storm cloud movement",
+          "id": "14118437",
+          "takes": [
+            [
+              10,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide establishing massive wedge tornado field"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion extreme storm cloud movement"
+        },
+        {
+          "provider": "pixabay",
+          "q": "detail close up debris swirling wind"
+        }
+      ],
+      "slowmo": true,
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "No. 3",
+            "hi": "नंबर 3",
+            "es": "N.º 3",
+            "pt": "Nº 3"
+          },
+          "sub": {
+            "en": "Hallam, Nebraska (May 22, 2004)",
+            "hi": "हॉलम, नेब्रास्का (22 मई, 2004)",
+            "es": "Hallam, Nebraska (22 de mayo de 2004)",
+            "pt": "Hallam, Nebraska (22 de maio de 2004)"
+          },
+          "at": 0.5
+        },
+        {
+          "kind": "stat",
+          "text": {
+            "en": "2.5",
+            "hi": "2.5",
+            "es": "4,0",
+            "pt": "4,0"
+          },
+          "sub": {
+            "en": "miles wide at ground",
+            "hi": "मील चौड़ा बवंडर",
+            "es": "km de ancho en el suelo",
+            "pt": "km de largura no solo"
+          },
+          "at": 2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "Ranked at number two, the infamous Tri-State Tornado stayed grounded continuously for two hundred nineteen miles in nineteen twenty-five.",
+        "hi": "दूसरे नंबर पर, कुख्यात ट्राई-स्टेट बवंडर 1925 में लगातार दो सौ उन्नीस मील तक जमीन पर तबाही मचाता रहा।",
+        "es": "En el puesto número dos, el infame tornado triestatal permaneció en el suelo de forma continua durante trescientos cincuenta y dos kilómetros en 1925.",
+        "pt": "No número dois, o infame tornado Tri-Estadual permaneceu no solo continuamente por trezentos e cinquenta e dois quilômetros em 1925."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone dark storm horizon",
+          "id": "11706825",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone dark storm horizon",
+          "id": "35225359",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone dark storm horizon",
+          "id": "2958408",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot long destructive tornado path"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone dark storm horizon"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse fast moving dark clouds"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "No. 2",
+            "hi": "नंबर 2",
+            "es": "N.º 2",
+            "pt": "Nº 2"
+          },
+          "sub": {
+            "en": "Tri-State Tornado (March 18, 1925)",
+            "hi": "ट्राई-स्टेट बवंडर (18 मार्च, 1925)",
+            "es": "Tornado Triestatal (18 de marzo de 1925)",
+            "pt": "Tornado Tri-Estadual (18 de março de 1925)"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "At number one, the colossal El Reno monster expanded to approximately two point six miles wide, the widest ever recorded.",
+        "hi": "नंबर एक पर, एल रेनो का विशाल बवंडर लगभग दो दशमलव छह मील चौड़ा हो गया, जो अब तक का सबसे चौड़ा बवंडर है।",
+        "es": "En el puesto número uno, el colosal tornado de El Reno se expandió hasta aproximadamente cuatro coma dos kilómetros de ancho, el más ancho jamás registrado.",
+        "pt": "Em primeiro lugar, o colossal tornado de El Reno expandiu para aproximadamente quatro vírgula dois quilômetros de largura, o mais largo já registrado."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide establishing massive rotating supercell tornado",
+          "id": "853833",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing massive rotating supercell tornado",
+          "id": "35428835",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing massive rotating supercell tornado",
+          "id": "5027968",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing massive rotating supercell tornado"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "macro close up spinning dark funnel cloud"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion dust wall extreme storm"
+        }
+      ],
+      "slowmo": true,
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "No. 1 Record Holder",
+            "hi": "नंबर 1 विश्व रिकॉर्ड",
+            "es": "N.º 1 Récord mundial",
+            "pt": "Nº 1 Recorde mundial"
+          },
+          "sub": {
+            "en": "El Reno, Oklahoma (May 31, 2013)",
+            "hi": "एल रेनो, ओक्लाहोमा (31 मई, 2013)",
+            "es": "El Reno, Oklahoma (31 de mayo de 2013)",
+            "pt": "El Reno, Oklahoma (31 de maio de 2013)"
+          },
+          "at": 0.5
+        },
+        {
+          "kind": "stat",
+          "text": {
+            "en": "2.6",
+            "hi": "2.6",
+            "es": "4,2",
+            "pt": "4,2"
+          },
+          "sub": {
+            "en": "miles wide on record",
+            "hi": "मील चौड़ा रिकॉर्ड बवंडर",
+            "es": "km de ancho registrado",
+            "pt": "km de largura registrado"
+          },
+          "at": 2.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "These extreme vortexes prove that when violent weather strikes, nature's spinning giants can overwhelm everything in their path.",
+        "hi": "ये विनाशकारी बवंडर साबित करते हैं कि जब भयानक मौसम आता है, तो प्रकृति के ये घूमते हुए दानव सब कुछ तबाह कर सकते हैं।",
+        "es": "Estos vértices extremos demuestran que cuando el tiempo se vuelve violento, los gigantes giratorios de la naturaleza pueden arrollarlo todo.",
+        "pt": "Esses vértices extremos provam que quando o tempo se torna violento, os gigantes giratórios da natureza podem devastar tudo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone thunderstorm dark horizon",
+          "id": "2664297",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone thunderstorm dark horizon",
+          "id": "2895820",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone thunderstorm dark horizon",
+          "id": "38993555",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone thunderstorm dark horizon"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot lightning strike dark sky"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide shot storm clouds clearing sunset"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: National Weather Service / NOAA",
+            "hi": "स्रोत: राष्ट्रीय मौसम सेवा / एनओएए",
+            "es": "Fuente: Servicio Meteorológico Nacional / NOAA",
+            "pt": "Fonte: Serviço Meteorológico Nacional / NOAA"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "And somewhere right now, dark supercell clouds are beginning to spin again...",
+        "hi": "और अभी कहीं न कहीं, काले तूफानी बादल फिर से घूमने लगे हैं...",
+        "es": "Y en este mismo momento, en algún lugar, oscuras nubes de supercélula comienzan a girar de nuevo...",
+        "pt": "E agora mesmo, em algum lugar, nuvens escuras de supercélula começam a girar de novo..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse dark storm cloud formation",
+          "id": "4377446",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse dark storm cloud formation",
+          "id": "6508285",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse dark storm cloud formation",
+          "id": "16602048",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse dark storm cloud formation"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot rotating clouds sky"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide establishing distant tornado funnel"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "To understand these terrifying atmospheric monsters, we must look at how standard tornadoes behave. Most ordinary twisters feature wind speeds under one hundred eighty kilometers per hour and travel only a few kilometers before disappearing completely.",
+        "hi": "इन भयानक बवंडरों को समझने के लिए, हमें यह देखना होगा कि सामान्य बवंडर कैसे व्यवहार करते हैं। अधिकांश साधारण बवंडरों की हवा की गति एक सौ अस्सी किलोमीटर प्रति घंटे से कम होती है और वे गायब होने से पहले केवल कुछ किलोमीटर की यात्रा करते हैं।",
+        "es": "Para entender estos aterradores monstruos atmosféricos, debemos observar cómo se comportan los tornados comunes. La mayoría de los tornados normales registran velocidades de viento inferiores a ciento ochenta kilómetros por hora y recorren solo unos pocos kilómetros antes de desaparecer por completo.",
+        "pt": "Para entender esses aterrorizantes monstros atmosféricos, devemos observar como os tornados comuns se comportam. A maioria dos tornados normais apresenta velocidades de vento inferiores a cento e oitenta quilômetros por hora e percorre apenas alguns quilômetros antes de desaparecer completamente."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide shot countryside fields dark clouds",
+          "id": "10582494",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot countryside fields dark clouds",
+          "id": "34931981",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot countryside fields dark clouds",
+          "id": "4552954",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot countryside fields dark clouds"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "time lapse small funnel cloud rotating"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot light tornado dust swirl"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Anatomy of a Twister",
+            "hi": "बवंडर की संरचना",
+            "es": "Anatomía de un tornado",
+            "pt": "Anatomia de um tornado"
+          },
+          "sub": {
+            "en": "01",
+            "hi": "01",
+            "es": "01",
+            "pt": "01"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "Ranked at number five on our extreme list are violent storms with winds reaching more than four hundred eighty kilometers per hour. Winds at three hundred miles per hour can rip massive structures straight off their foundations instantly.",
+        "hi": "हमारी सूची में पांचवें नंबर पर खतरनाक तूफान हैं, जिनकी हवा की गति चार सौ अस्सी किलोमीटर प्रति घंटे से अधिक हो जाती है। तीन सौ मील प्रति घंटे की रफ्तार से चलने वाली हवाएं बड़ी इमारतों को पल भर में उखाड़ सकती हैं।",
+        "es": "En el puesto número cinco de nuestra lista de extremos se encuentran tormentas violentas con vientos que superan los cuatrocientos ochenta kilómetros por hora. Vientos a trescientas millas por hora pueden arrancar estructuras masivas directamente de sus cimientos al instante.",
+        "pt": "No número cinco da nossa lista de extremos estão tempestades violentas com ventos que ultrapassam quatrocentos e oitenta quilômetros por hora. Ventos a trezentas milhas por hora podem arrancar estruturas massivas diretamente de suas fundações instantaneamente."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "detail close up trees bending fierce wind",
+          "id": "19434489",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "detail close up trees bending fierce wind",
+          "id": "19132906",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "detail close up trees bending fierce wind",
+          "id": "5002596",
+          "takes": [
+            [
+              6,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide establishing extreme weather wind damage"
+        },
+        {
+          "provider": "pexels",
+          "q": "detail close up trees bending fierce wind"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial drone violent supercell thunderstorm"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "No. 5",
+            "hi": "नंबर 5",
+            "es": "N.º 5",
+            "pt": "Nº 5"
+          },
+          "sub": {
+            "en": "Extreme Wind Speeds",
+            "hi": "अत्यधिक हवा की गति",
+            "es": "Velocidades extremas del viento",
+            "pt": "Velocidades extremas do vento"
+          },
+          "at": 0.5
+        },
+        {
+          "kind": "stat",
+          "text": {
+            "en": "480",
+            "hi": "480",
+            "es": "480",
+            "pt": "480"
+          },
+          "sub": {
+            "en": "km/h wind speeds",
+            "hi": "किमी/घंटा हवा की गति",
+            "es": "km/h velocidad del viento",
+            "pt": "km/h velocidade do vento"
+          },
+          "at": 2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "In the United States, the average tornado travels on the ground for just five miles. Most twisters leave a relatively small mark on the landscape, but severe weather systems can spawn devastating multi-state tracks that seem virtually endless.",
+        "hi": "संयुक्त राज्य अमेरिका में, एक औसतन बवंडर जमीन पर केवल पांच मील की दूरी तय करता है। अधिकांश बवंडर ज़मीन पर अपेक्षाकृत छोटा असर छोड़ते हैं, लेकिन गंभीर तूफान विनाशकारी रास्ते बना सकते हैं जो अंतहीन लगते हैं।",
+        "es": "En los Estados Unidos, el tornado promedio se desplaza por el suelo durante solo ocho kilómetros. La mayoría de los tornados dejan una huella relativamente pequeña, pero los sistemas meteorológicos severos pueden generar trayectorias devastadoras que parecen casi infinitas.",
+        "pt": "Nos Estados Unidos, o tornado médio se desloca pelo solo por apenas oito quilômetros. A maioria dos tornados deixa uma marca relativamente pequena, mas sistemas meteorológicos severos podem gerar trajetórias devastadoras que parecem quase infinitas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone rural highway storm clouds",
+          "id": "31938164",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone rural highway storm clouds",
+          "id": "32685121",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone rural highway storm clouds",
+          "id": "28058471",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone rural highway storm clouds"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot long open highway sky"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse dark storm sweeping land"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "Ranked at number four is the legendary Tri-State storm from March eighteenth, nineteen twenty-five. This catastrophic vortex remained on the ground continuously for an unbelievable two hundred nineteen miles across Missouri, Illinois, and Indiana without stopping once.",
+        "hi": "चौथे नंबर पर 18 मार्च 1925 का प्रसिद्ध ट्राई-स्टेट तूफान है। यह विनाशकारी बवंडर बिना एक बार भी रुके मिसौरी, इलिनोइस और इंडियाना में लगातार दो सौ उन्नीस मील तक जमीन पर तबाही मचाता रहा।",
+        "es": "En el puesto número cuatro se encuentra el legendario tornado triestatal del dieciocho de marzo de mil novecientos veinticinco. Este vórtice catastrófico permaneció en el suelo de forma continua durante trescientos cincuenta y dos kilómetros a través de Misuri, Illinois e Indiana sin detenerse ni una sola vez.",
+        "pt": "No número quatro está o lendário tornado Tri-Estadual de dezoito de março de mil novecentos e vinte e cinco. Este vértice catastrófico permaneceu no solo continuamente por trezentos e cinquenta e dois quilômetros atravessando Missouri, Illinois e Indiana sem parar uma única vez."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot moving clouds over fields",
+          "id": "10582494",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot moving clouds over fields",
+          "id": "7377530",
+          "takes": [
+            [
+              22,
+              30
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot moving clouds over fields",
+          "id": "5754846",
+          "takes": [
+            [
+              8,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide establishing atmospheric dark storm sky"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot moving clouds over fields"
+        },
+        {
+          "provider": "pixabay",
+          "q": "detail close up swirling dust ground"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "No. 4",
+            "hi": "नंबर 4",
+            "es": "N.º 4",
+            "pt": "Nº 4"
+          },
+          "sub": {
+            "en": "Tri-State Longest Path",
+            "hi": "ट्राई-स्टेट सबसे लंबा रास्ता",
+            "es": "Trayectoria más larga del Triestatal",
+            "pt": "A maior trajetória do Tri-Estadual"
+          },
+          "at": 0.5
+        },
+        {
+          "kind": "map",
+          "text": {
+            "en": "Missouri, USA",
+            "hi": "मिसौरी, अमेरिका",
+            "es": "Misuri, EE. UU.",
+            "pt": "Missouri, EUA"
+          },
+          "geo": {
+            "lat": 38.5739,
+            "lon": -92.6037
+          },
+          "at": 2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "For decades, weather experts questioned if a single storm could remain grounded for hundreds of miles. In more recent years, modern Doppler radar confirmed the twenty twenty-one Western Kentucky tornado stayed continuously grounded for one hundred sixty-five point six miles.",
+        "hi": "दशकों तक, मौसम विशेषज्ञों ने सवाल उठाया कि क्या एक ही तूफान सैकड़ों मील तक जमीन पर रह सकता है। हाल के वर्षों में, आधुनिक डॉप्लर रडार ने पुष्टि की कि 2021 का वेस्टर्न केंटकी बवंडर लगातार 165.6 मील तक ज़मीन पर बना रहा।",
+        "es": "Durante décadas, los expertos en meteorología cuestionaron si una sola tormenta podía permanecer en el suelo durante cientos de kilómetros. En años más recientes, el radar Doppler moderno confirmó que el tornado de Kentucky occidental de 2021 permaneció en el suelo durante doscientos sesenta y seis coma cinco kilómetros.",
+        "pt": "Durante décadas, especialistas em meteorologia questionaram se uma única tempestade poderia permanecer no solo por centenas de quilômetros. Em anos mais recentes, o radar Doppler moderno confirmou que o tornado do oeste de Kentucky de 2021 permaneceu continuamente no solo por duzentos e sessenta e seis vírgula cinco quilômetros."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone dark rotating storm cell",
+          "id": "853833",
+          "takes": [
+            [
+              0,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone dark rotating storm cell",
+          "id": "35225359",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone dark rotating storm cell",
+          "id": "11706825",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone dark rotating storm cell"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "time lapse massive cloud formation night"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide shot distant lightning countryside"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "165.6",
+            "hi": "165.6",
+            "es": "266,5",
+            "pt": "266,5"
+          },
+          "sub": {
+            "en": "continuous miles grounded",
+            "hi": "मील का लगातार रास्ता",
+            "es": "km continuos en el suelo",
+            "pt": "km contínuos no solo"
+          },
+          "at": 2.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "Tornado size varies dramatically across the open plains. In the United States, tornadoes are around five hundred feet across on average. But when extreme conditions align inside massive supercells, atmospheric funnels expand into incomprehensible ground-level wedges.",
+        "hi": "खुले मैदानों में बवंडर का आकार नाटकीय रूप से भिन्न होता है। संयुक्त राज्य अमेरिका में, औसतन बवंडर लगभग पाँच सौ फीट चौड़े होते हैं। लेकिन जब अत्यधिक स्थितियां बनती हैं, तो ये कीप जैसी हवाएं विशालकाय रूप ले लेती हैं।",
+        "es": "El tamaño de los tornados varía enormemente en las grandes llanuras. En los Estados Unidos, los tornados miden alrededor de ciento cincuenta metros de ancho en promedio. Pero cuando las condiciones extremas se alinean, los embudos atmosféricos se expanden hasta convertirse en cuñas incomprensibles.",
+        "pt": "O tamanho dos tornados varia drasticamente nas grandes planícies. Nos Estados Unidos, os tornados têm cerca de cento e cinquenta metros de largura em média. Mas quando condições extremas se alinham, os funis atmosféricos se expandem em cunhas inacreditáveis no solo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide establishing prairie thunderstorm sunset",
+          "id": "15727606",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing prairie thunderstorm sunset",
+          "id": "29693156",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing prairie thunderstorm sunset",
+          "id": "3131753",
+          "takes": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing prairie thunderstorm sunset"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "macro close up storm cloud vortex"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot open highway rain storm"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Monster Widths",
+            "hi": "विशालकाय आकार",
+            "es": "Anchuras monstruosas",
+            "pt": "Larguras monstruosas"
+          },
+          "sub": {
+            "en": "02",
+            "hi": "02",
+            "es": "02",
+            "pt": "02"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "Coming in at number three on our countdown is the massive wedge that struck Hallam, Nebraska. On May twenty-second, two thousand four, this gargantuan storm widened until it measured up to two point five miles across at ground level.",
+        "hi": "हमारी गिनती में तीसरे नंबर पर नेब्रास्का के हॉलम में आया विशाल बवंडर है। 22 मई, 2004 को यह भयानक तूफान इतना फैल गया कि ज़मीन पर इसकी चौड़ाई दो दशमलव पाँच मील तक हो गई।",
+        "es": "El número tres en nuestra cuenta regresiva es la enorme cuña que azotó Hallam, Nebraska. El veintidós de mayo de dos mil cuatro, esta gigantesca tormenta se ensanchó hasta medir cuatro kilómetros de ancho a nivel del suelo.",
+        "pt": "O número três na nossa contagem regressiva é a enorme cunha que atingiu Hallam, Nebraska. Em vinte e dois de maio de dois mil e quatro, esta gigantesca tempestade se alargou até medir quatro quilômetros de largura no solo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion swirling clouds dark horizon",
+          "id": "14118437",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion swirling clouds dark horizon",
+          "id": "14117721",
+          "takes": [
+            [
+              4,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion swirling clouds dark horizon",
+          "id": "7565451",
+          "takes": [
+            [
+              4,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide establishing gargantuan wedge tornado"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion swirling clouds dark horizon"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot heavy winds rain field"
+        }
+      ],
+      "slowmo": true,
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "A wedge tornado that wide can appear as a solid block of pitch-black clouds rather than a funnel. Even experienced weather spotters fail to recognize the approaching vortex until destructive winds over sixty-four kilometers per hour strike without warning.",
+        "hi": "इतना चौड़ा बवंडर एक कीप के बजाय काले बादलों के एक बड़े ब्लॉक जैसा दिखाई दे सकता है। यहां तक कि अनुभवी मौसम पर्यवेक्षक भी 64 किलोमीटर प्रति घंटे से अधिक की विनाशकारी हवाएं चलने तक इस बवंडर को नहीं पहचान पाते हैं।",
+        "es": "Un tornado en cuña tan ancho puede parecer un bloque sólido de nubes negras en lugar de un embudo. Incluso los observadores meteorológicos experimentados no logran reconocer el vórtice que se aproxima hasta que vientos destructivos de más de sesenta y cuatro kilómetros por hora golpean sin previo aviso.",
+        "pt": "Um tornado em cunha tão largo pode parecer um bloco sólido de nuvens escuras em vez de um funil. Mesmo observadores meteorológicos experientes não conseguem reconhecer o vértice se aproximando até que ventos destrutivos de mais de sessenta e quatro quilômetros por hora atinjam sem aviso."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide shot pitch black storm clouds",
+          "id": "5019601",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot pitch black storm clouds",
+          "id": "5019600",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot pitch black storm clouds",
+          "id": "35512811",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot pitch black storm clouds"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot fast wind blowing debris"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial drone rain shaft storm field"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "64",
+            "hi": "64",
+            "es": "64",
+            "pt": "64"
+          },
+          "sub": {
+            "en": "km/h wind threshold",
+            "hi": "किमी/घंटा न्यूनतम हवा",
+            "es": "km/h umbral de viento",
+            "pt": "km/h limite de vento"
+          },
+          "at": 2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Number two on our list is defined by the terrifying auditory roar emitted by giant twisters. Witnesses often describe the sound as a nearby jet engine or a roaring freight train, generated by intense friction between violent winds and airborne debris.",
+        "hi": "हमारी सूची में दूसरे नंबर पर विशाल बवंडरों से निकलने वाली भयानक गड़गड़ाहट है। प्रत्यक्षदर्शी अक्सर इस आवाज को किसी जेट इंजन या मालगाड़ी की गड़गड़ाहट जैसा बताते हैं, जो हवा और मलबे के घर्षण से पैदा होती है।",
+        "es": "El número dos de nuestra lista se define por el aterrador rugido auditivo que emiten los tornados gigantes. Los testigos suelen describir el sonido como el de un motor de reacción cercano o un tren de carga rugiendo, generado por la intensa fricción.",
+        "pt": "O número dois da nossa lista é definido pelo aterrorizante rugido sonoro emitido por tornados gigantes. Testemunhas frequentemente descrevem o som como o de uma turbina de avião ou um trem de carga rugindo, gerado pelo atrito dos ventos e escombros."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "detail close up grass blowing violent storm",
+          "id": "40083286",
+          "takes": [
+            [
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "detail close up grass blowing violent storm",
+          "id": "31598092",
+          "takes": [
+            [
+              1,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "detail close up grass blowing violent storm",
+          "id": "8371485",
+          "takes": [
+            [
+              5,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide shot severe storm roar atmosphere"
+        },
+        {
+          "provider": "pexels",
+          "q": "detail close up grass blowing violent storm"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot intense thunderous sky clouds"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "No. 2 Auditory Terror",
+            "hi": "नंबर 2 भयानक आवाज",
+            "es": "N.º 2 Terror auditivo",
+            "pt": "Nº 2 Terror sonoro"
+          },
+          "sub": {
+            "en": "Freight train roar mechanism",
+            "hi": "मालगाड़ी जैसी भयानक गर्जना",
+            "es": "Rugido similar a un tren de carga",
+            "pt": "Rugido semelhante a um trem de carga"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "Finally, number one on our countdown is the largest funnel ever recorded in human history. On May thirty-first, two thousand thirteen, a colossal vortex touched down near El Reno, Oklahoma, expanding rapidly into an unprecedented atmospheric beast.",
+        "hi": "आखिरकार, हमारी गिनती में नंबर एक मानव इतिहास में रिकॉर्ड किया गया सबसे बड़ा बवंडर है। 31 मई, 2013 को एल रेनो, ओक्लाहोमा के पास एक विशाल बवंडर आया, जो तेजी से फैल गया।",
+        "es": "Finalmente, el número uno en nuestra cuenta regresiva es el embudo más grande jamás registrado en la historia humana. El treinta y uno de mayo de dos mil trece, un vórtice colosal se posó cerca de El Reno, Oklahoma, expandiéndose rápidamente.",
+        "pt": "Finalmente, o número um na nossa contagem regressiva é o maior funil já registrado na história humana. Em trinta e um de maio de dois mil e treze, um vértice colossal tocou o solo perto de El Reno, Oklahoma, expandindo-se rapidamente."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide establishing massive record tornado touchdown",
+          "id": "853833",
+          "takes": [
+            [
+              0,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing massive record tornado touchdown"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "macro close up extreme rotating wall cloud"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial view immense supercell monster sky"
+        }
+      ],
+      "shots": 1,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Widest Ever",
+            "hi": "अब तक का सबसे चौड़ा",
+            "es": "El más ancho de la historia",
+            "pt": "O mais largo da história"
+          },
+          "sub": {
+            "en": "03",
+            "hi": "03",
+            "es": "03",
+            "pt": "03"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "This historic monster reached approximately two point six miles wide at the ground. It remains officially recognized as the widest tornado on record, proving that extreme weather can produce destruction on a scale almost impossible to comprehend.",
+        "hi": "यह ऐतिहासिक बवंडर जमीन पर लगभग दो दशमलव छह मील चौड़ा हो गया था। इसे आधिकारिक तौर पर रिकॉर्ड पर सबसे चौड़े बवंडर के रूप में मान्यता प्राप्त है, जो साबित करता है कि मौसम कितना विनाशकारी हो सकता है।",
+        "es": "Este monstruo histórico alcanzó aproximadamente cuatro coma dos kilómetros de ancho en el suelo. Sigue siendo reconocido oficialmente como el tornado más ancho registrado, lo que demuestra que el tiempo extremo puede causar una destrucción inimaginable.",
+        "pt": "Este monstro histórico atingiu aproximadamente quatro vírgula dois quilômetros de largura no solo. Ele permanece oficialmente reconhecido como o tornado mais largo registrado, provando que o tempo extremo pode causar uma destruição inacreditável."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone massive clouds dark horizon",
+          "id": "35225359",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone massive clouds dark horizon",
+          "id": "31468768",
+          "takes": [
+            [
+              3,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone massive clouds dark horizon",
+          "id": "28303674",
+          "takes": [
+            [
+              20,
+              26
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot wide destructive tornado vortex"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone massive clouds dark horizon"
+        },
+        {
+          "provider": "pixabay",
+          "q": "detail close up violent debris spinning ground"
+        }
+      ],
+      "shots": 3,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s18",
+      "longOnly": true,
+      "vo": {
+        "en": "As Doppler radar and storm tracking technology continue to advance, scientists constantly monitor supercells across the globe. Understanding these spinning monsters is our only defense before the next record-breaking twister touches down on Earth.",
+        "hi": "जैसे-जैसे डॉप्लर रडार और तूफान ट्रैकिंग तकनीक आगे बढ़ रही है, वैज्ञानिक लगातार दुनिया भर में तूफानों पर नजर रख रहे हैं। इन बवंडरों को समझना ही हमारा इकलौता बचाव है।",
+        "es": "A medida que el radar Doppler y la tecnología de seguimiento de tormentas siguen avanzando, los científicos monitorean constantemente las supercélulas en todo el globo. Comprender estos monstruos giratorios es nuestra única defensa.",
+        "pt": "À medida que o radar Doppler e a tecnologia de rastreamento de tempestades avançam, os cientistas monitoram constantemente as supercélulas no mundo todo. Compreender esses monstros giratórios é nossa única defesa."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide shot dramatic storm clouds dusk",
+          "id": "4767569",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot dramatic storm clouds dusk",
+          "id": "3558715",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot dramatic storm clouds dusk",
+          "id": "5652559",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot dramatic storm clouds dusk"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "time lapse supercell cloud rotation evening"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot weather radar station dish"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: National Severe Storms Laboratory",
+            "hi": "स्रोत: राष्ट्रीय तीव्र तूफान प्रयोगशाला",
+            "es": "Fuente: Laboratorio Nacional de Tormentas Severas",
+            "pt": "Fonte: Laboratório Nacional de Tempestades Severas"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Which of these giant tornadoes surprised you the most?",
+      "hi": "इनमें से किस विशाल बवंडर ने आपको सबसे ज्यादा हैरान किया?",
+      "es": "¿Cuál de estos tornados gigantes te sorprendió más?",
+      "pt": "Qual desses tornados gigantes mais te surpreendeu?"
+    },
+    "hookText": {
+      "en": "WORST TORNADO *EVER*",
+      "hi": "सबसे भयानक *बवंडर*",
+      "es": "EL PEOR TORNADO DE LA *HISTORIA*",
+      "pt": "O PIOR TORNADO DA *HISTÓRIA*"
+    },
+    "loop": {
+      "en": "And somewhere right now, dark supercell clouds are beginning to spin again...",
+      "hi": "और अभी कहीं न कहीं, काले तूफानी बादल फिर से घूमने लगे हैं...",
+      "es": "Y en este mismo momento, en algún lugar, oscuras nubes de supercélula comienzan a girar de nuevo...",
+      "pt": "E agora mesmo, em algum lugar, nuvens escuras de supercélula começam a girar de novo..."
+    },
+    "share": {
+      "en": "Share this with anyone living in Tornado Alley.",
+      "hi": "टॉर्नेडो एली में रहने वाले किसी भी व्यक्ति के साथ इसे साझा करें।",
+      "es": "Comparte esto con cualquiera que viva en el Callejón de los Tornados.",
+      "pt": "Compartilhe isso com qualquer pessoa que more na Alameda dos Tornados."
+    }
+  },
+  "music": {
+    "mood": "tension",
+    "styles": [
+      "deep atmospheric drone",
+      "intense thunderous percussion",
+      "suspenseful orchestral swells"
+    ],
+    "peak": "s4"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Tornado",
+      "url": "https://en.wikipedia.org/wiki/Tornado",
+      "claims": [
+        "Most tornadoes have wind speeds less than 180 kilometers per hour (110 miles per hour), are about 80 meters (250 feet) across, and travel several kilometers (a few miles) before dissipating.",
+        "The most extreme tornadoes can attain wind speeds of more than 480 kilometers per hour (300 mph), can be more than 3 kilometers (2 mi) in diameter, and can stay on the ground for more than 100 km (62 mi).",
+        "the record-holding tornado for path length—the Tri-State Tornado, which affected parts of Missouri, Illinois, and Indiana on March 18, 1925—was on the ground continuously for 219 miles (352 km).",
+        "A tornado that affected Hallam, Nebraska on May 22, 2004, was up to 2.5 miles (4.0 km) wide at the ground",
+        "and a tornado in El Reno, Oklahoma on May 31, 2013, was approximately 2.6 miles (4.2 km) wide, the widest on record.",
+        "In the United States, the average tornado travels on the ground for 5 miles (8.0 km).",
+        "In the United States, tornadoes are around 500 feet (150 m) across on average.",
+        "the 2021 Western Kentucky tornado was on the ground continuously for 165.6 miles (266.5 km).",
+        "associated surface winds are greater than 64 km/h (40 mph)"
+      ]
+    }
+  ]
+}

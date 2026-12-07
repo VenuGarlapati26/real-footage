@@ -1,0 +1,1253 @@
+{
+  "id": "E026",
+  "status": "approved",
+  "topic": "tech",
+  "angle": "what-if",
+  "look": "neon",
+  "title": {
+    "en": "What Happens When Humanoid Robots Enter the Ring?",
+    "hi": "क्या होगा जब इंसान जैसे रोबोट रिंग में उतरेंगे?",
+    "es": "¿Qué pasa cuando los robots humanoides entran al ring?",
+    "pt": "O que acontece quando robôs humanoides entram no ringue?"
+  },
+  "thumb": {
+    "en": "COMBAT HUMANOIDS",
+    "hi": "कॉम्बैट रोबोट्स",
+    "es": "ROBOTS DE COMBATE",
+    "pt": "ROBÔS DE COMBATE"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before your favorite athletes risk their titles, a ten kilogram pure gold belt pits fighting humanoids... how?",
+        "hi": "इससे पहले कि आपके पसंदीदा एथलीट अपने खिताब जोखिम में डालें, दस किलोग्राम की शुद्ध सोने की बेल्ट रोबोटों को लड़ा रही है... कैसे?",
+        "es": "Antes de que tus atletas favoritos arriesguen sus títulos, un cinturón de diez kilogramos de oro puro enfrenta a humanoides... ¿cómo?",
+        "pt": "Antes que seus atletas favoritos arrisquem seus títulos, um cinturão de dez quilogramas de ouro puro coloca humanoides para lutar... como?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot humanoid robot walking fast",
+          "id": "8084505",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot humanoid robot walking fast",
+          "id": "8566673",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot futuristic arena neon lights",
+          "id": "6950873",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot humanoid robot walking fast"
+        },
+        {
+          "provider": "pixabay",
+          "q": "extreme close up robotic metal arm"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot futuristic arena neon lights"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Combat League",
+            "hi": "कॉम्बैट लीग",
+            "es": "Liga de combate",
+            "pt": "Liga de combate"
+          },
+          "sub": {
+            "en": "EngineAI Championship",
+            "hi": "इंजन-एआई चैंपियनशिप",
+            "es": "Campeonato EngineAI",
+            "pt": "Campeonato EngineAI"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "What happens if machines step into full contact arenas? Engineers are staging live combat matches where titanium limbs deliver spinning kicks, shattering carbon fiber skulls in real time.",
+        "hi": "क्या होगा अगर मशीनें फुल-कांटेक्ट एरिना में उतर जाएं? इंजीनियर ऐसे लाइव मैच करा रहे हैं जहाँ टाइटेनियम के पैर स्पिनिंग किक मारते हैं और कार्बन फाइबर की खोपड़ियाँ तोड़ देते हैं।",
+        "es": "¿Qué pasa si las máquinas entran en arenas de contacto total? Los ingenieros organizan combates en vivo donde extremidades de titanio dan patadas giratorias, destrozando cráneos de fibra de carbono.",
+        "pt": "O que acontece se as máquinas entrarem em arenas de contato total? Engenheiros estão organizando lutas ao vivo onde membros de titânio dão chutes giratórios, destruindo crânios de fibra de carbono."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro shot mechanical gear rotating fast",
+          "id": "4824781",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot mechanical gear rotating fast",
+          "id": "4824784",
+          "takes": [
+            [
+              1,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion metallic collision spark impact",
+          "id": "7686592",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion metallic collision spark impact"
+        },
+        {
+          "provider": "pixabay",
+          "q": "low angle shot robotic legs stepping"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot mechanical gear rotating fast"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1.4 million dollars",
+            "hi": "1.4 मिलियन डॉलर",
+            "es": "1,4 millones de dólares",
+            "pt": "1,4 milhão de dólares"
+          },
+          "sub": {
+            "en": "Prize Pool",
+            "hi": "इनाम राशि",
+            "es": "Bolsa de premios",
+            "pt": "Prêmio total"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "What if these brutal bouts are not just for show? Millions of sensor readings from every crushed joint feed directly into algorithms, teaching autonomous systems how to survive violent impacts.",
+        "hi": "क्या होगा अगर ये भयानक मुकाबले सिर्फ दिखावे के लिए न हों? टूटे हुए जोड़ों से लाखों सेंसर रीडिंग सीधे एल्गोरिदम में जाती हैं, जो रोबोट को हिंसक प्रहार सहना सिखाती हैं।",
+        "es": "¿Y si estos brutales combates no son solo espectáculo? Millones de lecturas de sensores de cada articulación destruida alimentan algoritmos, enseñando a los sistemas a sobrevivir a impactos violentos.",
+        "pt": "E se esses combates brutais não forem apenas para show? Milhões de leituras de sensores de cada junta destruída alimentam algoritmos, ensinando sistemas a sobreviver a impactos violentos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "panning shot sleek metallic torso structure",
+          "id": "38711531",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "panning shot sleek metallic torso structure",
+          "id": "4216712",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "panning shot sleek metallic torso structure",
+          "id": "13643096",
+          "takes": [
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "panning shot sleek metallic torso structure"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up robotic hand clenching fist"
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse autonomous machinery in motion"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: EngineAI URKL Combat League",
+            "hi": "स्रोत: इंजन-एआई यूआरकेएल कॉम्बैट लीग",
+            "es": "Fuente: Liga de Combate EngineAI URKL",
+            "pt": "Fonte: Liga de Combate EngineAI URKL"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "Beyond combat, what happens when hundreds of autonomous androids compete in multi-sport arenas? At global games, more than five hundred robots from two hundred eighty teams sprinted, tackled, and played high-speed soccer.",
+        "hi": "लड़ाई के अलावा, क्या होगा जब सैकड़ों रोबोट बहु-खेल आयोजनों में मुकाबला करेंगे? विश्व खेलों में, 280 टीमों के 500 से अधिक रोबोटों ने रेस लगाई, टैकल किया और फुटबॉल खेला।",
+        "es": "Más allá del combate, ¿qué pasa cuando cientos de androides compiten en deportes? En los juegos mundiales, más de 500 robots de 280 equipos corrieron, taclearon y jugaron al fútbol.",
+        "pt": "Além do combate, o que acontece quando centenas de androides competem em esportes? Nos jogos mundiais, mais de 500 robôs de 280 equipes correram, dividiram e jogaram futebol."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide angle shot robot athletic field",
+          "id": "4729194",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle shot robot athletic field",
+          "id": "32159878",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot robotic foot striking surface",
+          "id": "8084630",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle shot robot athletic field"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot bipedal robot running fast"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot robotic foot striking surface"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "500",
+            "hi": "500",
+            "es": "500",
+            "pt": "500"
+          },
+          "sub": {
+            "en": "Competing Robots",
+            "hi": "प्रतिभागी रोबोट",
+            "es": "Robots competidores",
+            "pt": "Robôs competidores"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "If synthetic gladiators can master dynamic balance while taking heavy blows, they will soon navigate chaotic real-world environments that would destroy traditional rigid machinery.",
+        "hi": "अगर ये रोबोट भारी मार खाते हुए भी अपना संतुलन बनाए रख सकते हैं, तो वे जल्द ही ऐसी कठिन जगहों पर काम कर सकेंगे जो आम मशीनों को तबाह कर देती हैं।",
+        "es": "Si los gladiadores sintéticos pueden dominar el equilibrio dinámico mientras reciben golpes pesados, pronto navegarán por entornos reales caóticos que destruirían la maquinaria tradicional.",
+        "pt": "Se gladiadores sintéticos conseguem dominar o equilíbrio dinâmico enquanto levam golpes pesados, em breve navegarão por ambientes reais caóticos que destruiriam máquinas tradicionais."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "drone shot futuristic test facility exterior",
+          "id": "29265658",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "drone shot futuristic test facility exterior",
+          "id": "29265827",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up glowing optical camera sensor",
+          "id": "3649581",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "drone shot futuristic test facility exterior"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion robot recovering balance impact"
+        },
+        {
+          "provider": "pexels",
+          "q": "close up glowing optical camera sensor"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Dynamic Balance",
+            "hi": "डायनामिक बैलेंस",
+            "es": "Equilibrio dinámico",
+            "pt": "Equilíbrio dinâmico"
+          },
+          "sub": {
+            "en": "Real World Resilience",
+            "hi": "वास्तविक दुनिया की क्षमता",
+            "es": "Resistencia en el mundo real",
+            "pt": "Resistência no mundo real"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "And right now, somewhere inside a high-tech lab, another champion is powering on...",
+        "hi": "और अभी, किसी हाई-टेक लैब के अंदर, एक और नया चैंपियन शुरू हो रहा है...",
+        "es": "Y ahora mismo, en algún laboratorio de alta tecnología, otro campeón se está encendiendo...",
+        "pt": "E agora mesmo, dentro de um laboratório de alta tecnologia, outro campeão está ligando..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro shot circuit board powering up",
+          "id": "6754824",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot circuit board powering up",
+          "id": "6208729",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up robot eye illuminating",
+          "id": "8084498",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up robot eye illuminating"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot humanoid standing in darkness"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot circuit board powering up"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens if a robot needs human-like physical strength? Older hydraulic systems delivered massive power, but modern designs rely on integrated joint modules combining high torque motors with strain wave gearing for extreme power density.",
+        "hi": "क्या होगा अगर रोबोट को इंसानों जैसी ताकत की जरूरत हो? पुराने हाइड्रोलिक सिस्टम ज्यादा पावर देते थे, लेकिन आधुनिक डिजाइन हाई टॉर्क मोटर्स और स्ट्रेन वेव गियरिंग का इस्तेमाल करते हैं।",
+        "es": "¿Qué pasa si un robot necesita fuerza física sobrehumana? Los sistemas hidráulicos antiguos daban gran potencia, pero los diseños modernos usan módulos integrados con motores de alto par y engranajes de onda de deformación.",
+        "pt": "O que acontece se um robô precisar de força física sobre-humana? Sistemas hidráulicos antigos entregavam grande potência, mas projetos modernos usam módulos integrados com motores de alto torque e engrenagens de onda de deformação."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro shot hydraulic piston compressing smoothly",
+          "id": "35649966",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot hydraulic piston compressing smoothly",
+          "id": "5846379",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot hydraulic piston compressing smoothly",
+          "id": "7019384",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot hydraulic piston compressing smoothly"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up strain wave gear turning"
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle shot robotic torso rotating"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Actuation",
+            "hi": "एक्चुएशन",
+            "es": "Actuación",
+            "pt": "Atuação"
+          },
+          "sub": {
+            "en": "01",
+            "hi": "01",
+            "es": "01",
+            "pt": "01"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "Unlike factory arms anchored to assembly lines, bipedal machines must carry their own power source. By concentrating high torque inside lightweight joints, humanoids achieve the explosive acceleration required for athletic jumps and martial arts.",
+        "hi": "फैक्ट्री की मशीनों के विपरीत, दो पैरों वाले रोबोटों को अपनी बैटरी खुद उठानी पड़ती है। हल्के जोड़ों में हाई टॉर्क रखकर ये रोबोट छलांग लगाने और मार्शल आर्ट्स जैसी फुर्ती हासिल करते हैं।",
+        "es": "A diferencia de los brazos de fábrica fijos, las máquinas bípedas deben llevar su propia energía. Al concentrar alto par en articulaciones ligeras, logran la aceleración para saltos atléticos y artes marciales.",
+        "pt": "Ao contrário de braços industriais fixos, máquinas bípedes precisam carregar a própria energia. Ao concentrar alto torque em juntas leves, alcançam a aceleração para saltos atléticos e artes marciais."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "extreme close up copper motor windings",
+          "id": "36272555",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion humanoid leaping into air",
+          "id": "12230524",
+          "takes": [
+            [
+              6,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion humanoid leaping into air",
+          "id": "6571901",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion humanoid leaping into air"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot mechanical knee joint bending"
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up copper motor windings"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens if a machine loses its sense of balance? Humanoids use internal accelerometers and tilt sensors to track orientation, echoing how the human ear uses semicircular canals to remain upright during aggressive motion.",
+        "hi": "क्या होगा अगर कोई मशीन अपना संतुलन खो दे? रोबोट अंदरूनी एक्सेलेरोमीटर और टिल्ट सेंसर से दिशा तय करते हैं, ठीक वैसे ही जैसे इंसान का कान संतुलन बनाए रखता है।",
+        "es": "¿Qué pasa si una máquina pierde el equilibrio? Los humanoides usan acelerómetros internos y sensores de inclinación para rastrear la orientación, igual que el oído humano para mantenerse erguido.",
+        "pt": "O que acontece se uma máquina perder o equilíbrio? Humanoides usam acelerômetros internos e sensores de inclinação para rastrear a orientação, assim como o ouvido humano para se manter em pé."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "panning shot gyro sensor module vibrating",
+          "id": "854256",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot android walking across gravel",
+          "id": "31974939",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot android walking across gravel",
+          "id": "4254123",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "panning shot gyro sensor module vibrating"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up robotic ankle adjusting angle"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot android walking across gravel"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "280",
+            "hi": "280",
+            "es": "280",
+            "pt": "280"
+          },
+          "sub": {
+            "en": "Teams Competed",
+            "hi": "टीमों ने भाग लिया",
+            "es": "Equipos compitieron",
+            "pt": "Equipes competiram"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "To interact delicately with human tools, advanced manipulators require artificial touch. The Shadow Hand uses an array of thirty-four tactels arranged beneath its polyurethane skin on each finger tip to measure intricate pressure forces.",
+        "hi": "इंसानी औजारों को नाजुक ढंग से पकड़ने के लिए कृत्रिम स्पर्श की जरूरत होती है। शैडो हैंड उंगलियों की पॉलीयूरेथेन त्वचा के नीचे 34 टैक्सटैल्स का उपयोग करके दबाव मापता है।",
+        "es": "Para interactuar con herramientas humanas, requieren tacto artificial. El Shadow Hand usa una matriz de 34 tacteles bajo su piel de poliuretano en cada yema para medir fuerzas de presión.",
+        "pt": "Para interagir com ferramentas humanas, eles precisam de tato artificial. A Shadow Hand usa uma matriz de 34 tactéis sob sua pele de poliuretano em cada ponta do dedo para medir forças de pressão."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up robotic fingertip pressing",
+          "id": "6654776",
+          "takes": [
+            [
+              6,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot mechanical fingers manipulating tool",
+          "id": "9373204",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot mechanical fingers manipulating tool",
+          "id": "7541836",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up robotic fingertip pressing"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion robotic hand grasping egg"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot mechanical fingers manipulating tool"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Tactile Sensing",
+            "hi": "स्पर्श संवेदन",
+            "es": "Sensación táctil",
+            "pt": "Sensoriamento tátil"
+          },
+          "sub": {
+            "en": "02",
+            "hi": "02",
+            "es": "02",
+            "pt": "02"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens when a walking robot encounters uneven ground? Control algorithms constantly calculate the Zero Moment Point, shifting the center of gravity over bearing areas to maintain continuous stability without crashing down.",
+        "hi": "क्या होगा जब एक चलने वाला रोबोट असमान जमीन पर आएगा? कंट्रोल एल्गोरिदम लगातार जीरो मोमेंट प्वाइंट की गणना करते हैं, जिससे रोबोट बिना गिरे अपना संतुलन बनाए रखता है।",
+        "es": "¿Qué pasa cuando un robot caminante encuentra terreno irregular? Los algoritmos calculan constantemente el Punto de Momento Cero, moviendo el centro de gravedad para mantener la estabilidad sin caer.",
+        "pt": "O que acontece quando um robô caminhante encontra terreno irregular? Algoritmos de controle calculam constantemente o Ponto de Momento Zero, movendo o centro de gravidade para manter estabilidade sem cair."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "panning shot bipedal machine striding forward",
+          "id": "8084622",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle shot robotic feet stepping on rocks",
+          "id": "2646245",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "panning shot bipedal machine striding forward",
+          "id": "8084505",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle shot robotic feet stepping on rocks"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro shot torque sensor inside ankle"
+        },
+        {
+          "provider": "pexels",
+          "q": "panning shot bipedal machine striding forward"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "The ultimate goal goes far beyond arena entertainment. The WABIAN-2 is a new medical humanoid robot created to help patients in the rehabilitation of their lower limbs, transferring robotics knowledge directly back into human medicine.",
+        "hi": "इसका असली मकसद सिर्फ मनोरंजन नहीं है। वाबियन-2 एक नया मेडिकल रोबोट है जो मरीजों के पैरों के पुनर्वास में मदद करने के लिए बनाया गया है, जो रोबोटिक्स का लाभ चिकित्सा क्षेत्र को दे रहा है।",
+        "es": "El objetivo final va más allá del entretenimiento. El WABIAN-2 es un nuevo robot humanoide médico creado para ayudar a pacientes en la rehabilitación de extremidades inferiores, transfiriendo conocimiento a la medicina.",
+        "pt": "O objetivo final vai além do entretenimento. O WABIAN-2 é um novo robô humanoide médico criado para ajudar pacientes na reabilitação de membros inferiores, transferindo conhecimento para a medicina."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot advanced prosthetic device active",
+          "id": "6153054",
+          "takes": [
+            [
+              16,
+              22
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot advanced prosthetic device active",
+          "id": "8343382",
+          "takes": [
+            [
+              3,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot medical testing facility lab",
+          "id": "8091894",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot medical testing facility lab"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up robotic leg joint moving gently"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot advanced prosthetic device active"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Medical Applications",
+            "hi": "चिकित्सा अनुप्रयोग",
+            "es": "Aplicaciones médicas",
+            "pt": "Aplicações médicas"
+          },
+          "sub": {
+            "en": "03",
+            "hi": "03",
+            "es": "03",
+            "pt": "03"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "What if humanoids replace stunt performers? Aerial acrobatic stuntronics use onboard sensing to execute complex flips and mid-air poses during live shows, absorbing extreme kinetic forces that would break human bones.",
+        "hi": "क्या होगा अगर रोबोट स्टंट कलाकारों की जगह ले लें? एरियल एक्रोबैटिक स्टंट्रोनिक्स लाइव शो के दौरान हवा में करतब दिखाते हैं और ऐसे झटके सहते हैं जो इंसान की हड्डियां तोड़ सकते हैं।",
+        "es": "¿Y si los humanoides reemplazan a los dobles de riesgo? La estuntrónica aérea usa sensores a bordo para hacer volteretas complejas en espectáculos en vivo, absorbiendo fuerzas que romperían huesos humanos.",
+        "pt": "E se humanoides substituírem dublês de risco? A estuntrônica aérea usa sensores a bordo para realizar piruetas complexas em shows ao vivo, absorvendo forças que quebrariam ossos humanos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion humanoid stunt double airborne flip",
+          "id": "12230525",
+          "takes": [
+            [
+              4,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion humanoid stunt double airborne flip",
+          "id": "12230526",
+          "takes": [
+            [
+              8,
+              13
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up lightweight carbon fiber skeleton",
+          "id": "5309321",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion humanoid stunt double airborne flip"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot aerial rig launching machine"
+        },
+        {
+          "provider": "pexels",
+          "q": "close up lightweight carbon fiber skeleton"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens when robots perform on stage alongside humans? At major televised festivals, sixteen Unitree H1 humanoid robots danced alongside human performers, demonstrating synchronized dynamic balance before hundreds of millions of viewers worldwide.",
+        "hi": "क्या होगा जब रोबोट इंसानों के साथ मंच पर डांस करेंगे? बड़े टीवी शो में, सोलह यूनिट्री H1 रोबोटों ने इंसानों के साथ डांस किया और शानदार संतुलन का प्रदर्शन किया।",
+        "es": "¿Qué pasa cuando los robots actúan en el escenario con humanos? En festivales televisados, dieciséis robots Unitree H1 bailaron junto a artistas humanos, demostrando equilibrio dinámico sincronizado ante millones.",
+        "pt": "O que acontece quando robôs se apresentam no palco com humanos? Em grandes festivais de TV, dezesseis robôs Unitree H1 dançaram ao lado de artistas humanos, demonstrando equilíbrio dinâmico sincronizado."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro shot synchronized actuators in motion",
+          "id": "8467253",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot synchronized actuators in motion",
+          "id": "9373204",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot stage lights flashing arena",
+          "id": "8087044",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot stage lights flashing arena"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot sleek white humanoid moving gracefully"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot synchronized actuators in motion"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Stage Performers",
+            "hi": "मंच कलाकार",
+            "es": "Artistas del escenario",
+            "pt": "Artistas de palco"
+          },
+          "sub": {
+            "en": "Synchronized Balance",
+            "hi": "सिंक्रनाइज़्ड संतुलन",
+            "es": "Equilibrio sincronizado",
+            "pt": "Equilíbrio sincronizado"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens if we send humanoids into deep space? Equipped with advanced artificial intelligence, robotic explorers can navigate extreme off-world terrains and perform dangerous orbital repairs without ever needing a return trip back to Earth.",
+        "hi": "क्या होगा अगर हम रोबोटों को गहरे अंतरिक्ष में भेजें? एडवांस एआई से लैस, रोबोट खोजकर्ता खतरनाक अंतरिक्षीय अभियानों पर जा सकते हैं, जिन्हें कभी धरती पर वापस लौटने की जरूरत नहीं होगी।",
+        "es": "¿Qué pasa si enviamos humanoides al espacio profundo? Con inteligencia artificial avanzada, los exploradores robóticos pueden navegar terrenos extremos y reparar naves sin necesidad de volver a la Tierra.",
+        "pt": "O que acontece se enviarmos humanoides para o espaço profundo? Com inteligência artificial avançada, exploradores robóticos podem navegar terrenos extremos e fazer reparos orbitais sem precisar voltar à Terra."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide shot futuristic rover silhouette terrain",
+          "id": "38645618",
+          "takes": [
+            [
+              0,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "panning shot rocky barren landscape exploration",
+          "id": "4335216",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot futuristic rover silhouette terrain",
+          "id": "6156511",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "panning shot rocky barren landscape exploration"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up robotic chassis under harsh sun"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot futuristic rover silhouette terrain"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Space Missions",
+            "hi": "अंतरिक्ष मिशन",
+            "es": "Misiones espaciales",
+            "pt": "Missões espaciais"
+          },
+          "sub": {
+            "en": "04",
+            "hi": "04",
+            "es": "04",
+            "pt": "04"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "From combat leagues to deep space missions, humanoid machines are evolving beyond simple factory automation. As dynamic control meets artificial intelligence, the boundary between human mobility and machine capability is disappearing forever.",
+        "hi": "लड़ाकू लीगों से लेकर गहरे अंतरिक्ष अभियानों तक, इंसानी रोबोट साधारण फैक्ट्रियों से आगे निकल चुके हैं। जैसे-जैसे कंट्रोल और एआई मिल रहे हैं, इंसानों और मशीनों की क्षमताओं का अंतर खत्म हो रहा है।",
+        "es": "Desde ligas de combate hasta misiones espaciales, los humanoides evolucionan más allá de la automatización industrial. Con el control dinámico y la IA, la frontera entre movilidad humana y máquina se borra.",
+        "pt": "De ligas de combate a missões espaciais, máquinas humanoides evoluem além da automação industrial. Conforme o controle dinâmico se une à IA, a fronteira entre mobilidade humana e máquina desaparece."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide shot epic horizon silhouette robot",
+          "id": "39708567",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle shot sleek humanoid looking up",
+          "id": "8084756",
+          "takes": [
+            [
+              18,
+              24
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle shot sleek humanoid looking up",
+          "id": "8467246",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle shot sleek humanoid looking up"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up intricate wiring pulsing light"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot epic horizon silhouette robot"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "The Next Era",
+            "hi": "नया युग",
+            "es": "La próxima era",
+            "pt": "A próxima era"
+          },
+          "sub": {
+            "en": "Autonomous Future",
+            "hi": "स्वायत्त भविष्य",
+            "es": "Futuro autónomo",
+            "pt": "Futuro autônomo"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "music": {
+    "mood": "investigate",
+    "styles": [
+      "futuristic bass pulse",
+      "synth arpeggio tension",
+      "cinematic percussion riser"
+    ],
+    "peak": "s3"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Humanoid robot",
+      "url": "https://en.wikipedia.org/wiki/Humanoid_robot",
+      "claims": [
+        "with a cash prize pool of 1.4 million dollars and a ten kilogram pure gold belt to be given to the champion",
+        "where more than 500 robots from 280 teams competed in events such as soccer, running and boxing",
+        "The Shadow Hand uses an array of 34 tactels arranged beneath its polyurethane skin on each finger tip.",
+        "sixteen Unitree H1 humanoid robots danced alongside human performers",
+        "WABIAN-2 is a new medical humanoid robot created to help patients in the rehabilitation of their lower limbs"
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Would you watch a live boxing match between two real robots?",
+      "hi": "क्या आप दो असली रोबोटों के बीच लाइव बॉक्सिंग मैच देखेंगे?",
+      "es": "¿Verías una pelea de boxeo en vivo entre dos robots reales?",
+      "pt": "Você assistiria a uma luta de boxe ao vivo entre dois robôs reais?"
+    },
+    "hookText": {
+      "en": "STEEL *GLADIATORS* UNLEASHED",
+      "hi": "स्टील *ग्लेडिएटर्स* का आगमन",
+      "es": "*GLADIADORES* DE ACERO SUELTOS",
+      "pt": "*GLADIADORES* DE AÇO LIBERTADOS"
+    },
+    "loop": {
+      "en": "And right now, somewhere inside a high-tech lab, another champion is powering on...",
+      "hi": "और अभी, किसी हाई-टेक लैब के अंदर, एक और नया चैंपियन शुरू हो रहा है...",
+      "es": "Y ahora mismo, en algún laboratorio de alta tecnología, otro campeón se está encendiendo...",
+      "pt": "E agora mesmo, dentro de um laboratório de alta tecnologia, outro campeão está ligando..."
+    },
+    "share": {
+      "en": "Send this to a friend who thinks robots can't fight yet.",
+      "hi": "इसे अपने उस दोस्त को भेजें जो सोचता है कि रोबोट अभी लड़ नहीं सकते।",
+      "es": "Mándaselo a un amigo que crea que los robots aún no pueden pelear.",
+      "pt": "Mande isso para um amigo que acha que robôs ainda não conseguem lutar."
+    }
+  }
+}

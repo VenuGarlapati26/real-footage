@@ -1,18 +1,18 @@
 {
   "topicWeights": {
-    "extreme-earth": 0.79,
-    "space": 0.89,
-    "tech": 0.5,
-    "cities": 0.62,
-    "engineering": 1.5,
-    "history": 0.66,
-    "wildlife": 0.61,
-    "money": 1.06,
-    "food": 1.38,
-    "body": 0.77,
-    "ocean": 0.57
+    "extreme-earth": 1.07,
+    "space": 1.18,
+    "tech": 0.52,
+    "cities": 0.7,
+    "engineering": 0.95,
+    "history": 0.77,
+    "wildlife": 0.6,
+    "money": 0.5,
+    "food": 1.5,
+    "body": 0.88,
+    "ocean": 0.63
   },
-  "updated": "2026-12-04T07:18:56.197Z",
+  "updated": "2026-12-07T20:46:08.239Z",
   "angles": {
     "mystery": {
       "short": {
@@ -49,7 +49,7 @@
     "space": {
       "short": {
         "n": 4,
-        "score": 2.086
+        "score": 3.967
       },
       "long": {
         "n": 1,
@@ -59,17 +59,17 @@
     "extreme-earth": {
       "short": {
         "n": 2,
-        "score": 6.138
+        "score": 11.672
       },
       "long": {
-        "n": 0,
+        "n": 1,
         "score": 0
       }
     },
     "body": {
       "short": {
-        "n": 1,
-        "score": 0
+        "n": 2,
+        "score": 0.443
       },
       "long": {
         "n": 1,
@@ -79,7 +79,7 @@
     "history": {
       "short": {
         "n": 1,
-        "score": 0.328
+        "score": 0.623
       },
       "long": {
         "n": 1,
@@ -89,7 +89,7 @@
     "ocean": {
       "short": {
         "n": 1,
-        "score": 0.017
+        "score": 0.033
       },
       "long": {
         "n": 0,
@@ -99,7 +99,7 @@
     "wildlife": {
       "short": {
         "n": 1,
-        "score": 1
+        "score": 1.902
       },
       "long": {
         "n": 1,
@@ -109,27 +109,47 @@
     "engineering": {
       "short": {
         "n": 1,
-        "score": 0.483
+        "score": 0.918
       },
       "long": {
         "n": 1,
-        "score": 0
+        "score": 1
       }
     },
     "cities": {
       "short": {
         "n": 1,
-        "score": 6.81
+        "score": 12.951
+      },
+      "long": {
+        "n": 1,
+        "score": 4
+      }
+    },
+    "tech": {
+      "short": {
+        "n": 1,
+        "score": 6.262
+      },
+      "long": {
+        "n": 1,
+        "score": 2
+      }
+    },
+    "money": {
+      "short": {
+        "n": 1,
+        "score": 0.295
       },
       "long": {
         "n": 0,
         "score": 0
       }
     },
-    "tech": {
+    "food": {
       "short": {
         "n": 1,
-        "score": 3.293
+        "score": 1.082
       },
       "long": {
         "n": 0,

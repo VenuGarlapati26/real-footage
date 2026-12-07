@@ -1,0 +1,1474 @@
+{
+  "id": "E027",
+  "status": "approved",
+  "topic": "ocean",
+  "look": "arctic",
+  "angle": "timeline",
+  "title": {
+    "en": "The Deadly Descent into the Mariana Trench",
+    "hi": "मारियाना ट्रेंच की जानलेवा गहराई की कहानी",
+    "es": "El descenso mortal a la Fosa de las Marianas",
+    "pt": "A descida mortal na Fossa das Marianas"
+  },
+  "thumb": {
+    "en": "10,911 METERS DOWN",
+    "hi": "10,911 मीटर नीचे",
+    "es": "10.911 METROS ABAJO",
+    "pt": "10.911 METROS ABAIXO"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before your dive into Challenger Deep, you must risk absolute crushing under thousand atmospheres. How?",
+        "hi": "चैलेंजर डीप में गोता लगाने से पहले, आपको एक हजार वायुमंडल के तहत कुचले जाने का जोखिम उठाना होगा। कैसे?",
+        "es": "Antes de tu inmersión en Challenger Deep, debes arriesgarte a ser aplastado bajo mil atmósferas. ¿Cómo?",
+        "pt": "Antes do seu mergulho no Challenger Deep, você deve arriscar o esmagamento sob mil atmosferas. Como?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide aerial dark blue ocean",
+          "id": "16764714",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide aerial dark blue ocean",
+          "id": "40200249",
+          "takes": [
+            [
+              6,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide aerial dark blue ocean",
+          "id": "6749362",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater submarine descending deep ocean"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide aerial dark blue ocean"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot deep ocean abyss"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Mariana Trench Mission",
+            "hi": "मारियाना ट्रेंच मिशन",
+            "es": "Misión Fosa de las Marianas",
+            "pt": "Missão Fossa das Marianas"
+          },
+          "sub": {
+            "en": "January 1960",
+            "hi": "जनवरी 1960",
+            "es": "Enero de 1960",
+            "pt": "Janeiro de 1960"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "In nineteen sixty, two explorers locked themselves inside the bathyscaphe Trieste to attempt the impossible.",
+        "hi": "उन्नीस सौ साठ में, दो खोजकर्ताओं ने असंभव को अंजाम देने के लिए खुद को बाथिसकैफ ट्रिएस्ट के अंदर बंद कर लिया।",
+        "es": "En mil novecientos sesenta, dos exploradores se encerraron dentro del batiscafo Trieste para intentar lo imposible.",
+        "pt": "Em mil novecentos e sessenta, dois exploradores se trancaram dentro do batiscafo Trieste para tentar o impossível."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "detail close up heavy steel hull",
+          "id": "35069288",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "detail close up heavy steel hull",
+          "id": "35069289",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "detail close up heavy steel hull",
+          "id": "39924273",
+          "takes": [
+            [
+              4,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "historical bathyscaphe ocean launch vintage"
+        },
+        {
+          "provider": "pexels",
+          "q": "detail close up heavy steel hull"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion ocean waves splashing"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1960",
+            "hi": "1960",
+            "es": "1960",
+            "pt": "1960"
+          },
+          "sub": {
+            "en": "Trieste dive year",
+            "hi": "ट्रिएस्ट गोता वर्ष",
+            "es": "Año del buceo de Trieste",
+            "pt": "Ano do mergulho do Trieste"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "They dropped into total darkness, sinking past ten thousand nine hundred eleven meters near Guam.",
+        "hi": "वे घोर अंधेरे में चले गए, गुआम के पास दस हजार नौ सौ ग्यारह मीटर की गहराई तक डूब गए।",
+        "es": "Cayeron en la oscuridad total, hundiéndose más allá de diez mil novecientos once metros cerca de Guam.",
+        "pt": "Eles caíram na escuridão total, afundando além de dez mil novecentos e onze metros perto de Guam."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up water bubbles pressure",
+          "id": "4139987",
+          "takes": [
+            [
+              30,
+              38
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up water bubbles pressure",
+          "id": "4139990",
+          "takes": [
+            [
+              12,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up water bubbles pressure",
+          "id": "4139988",
+          "takes": [
+            [
+              20,
+              28
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "deep underwater research vessel illumination"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up water bubbles pressure"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial drone dark open sea"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "10,911",
+            "hi": "10,911",
+            "es": "10.911",
+            "pt": "10.911"
+          },
+          "sub": {
+            "en": "meters depth reached",
+            "hi": "मीटर गहराई तक पहुंचे",
+            "es": "metros de profundidad alcanzados",
+            "pt": "metros de profundidade atingidos"
+          },
+          "at": 0.8
+        },
+        {
+          "kind": "map",
+          "text": {
+            "en": "Mariana Trench",
+            "hi": "मारियाना ट्रेंच",
+            "es": "Fosa de las Marianas",
+            "pt": "Fossa das Marianas"
+          },
+          "geo": {
+            "lat": 11.35,
+            "lon": 142.2
+          }
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "If you submerged Mount Everest here, its peak would still sit over two kilometers below the surface.",
+        "hi": "यदि आप माउंट एवरेस्ट को यहाँ डुबो दें, तो भी उसकी चोटी सतह से दो किलोमीटर से अधिक नीचे रहेगी।",
+        "es": "Si sumergieras el Monte Everest aquí, su cumbre aún estaría a más de dos kilómetros bajo la superficie.",
+        "pt": "Se você submergisse o Monte Everest aqui, seu pico ainda ficaria mais de dois quilômetros abaixo da superfície."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse snowy mountain peak clouds",
+          "id": "20690716",
+          "takes": [
+            [
+              14,
+              26
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse snowy mountain peak clouds",
+          "id": "6693764",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse snowy mountain peak clouds",
+          "id": "6639163",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse snowy mountain peak clouds"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide establishing underwater abyss dropoff"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "deep ocean floor topography animation"
+        }
+      ],
+      "shots": 3,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "Their historic plunge proved that life could survive inside the deepest, darkest canyon on Earth.",
+        "hi": "उनकी ऐतिहासिक डुबकी ने साबित कर दिया कि पृथ्वी की सबसे गहरी, सबसे अंधेरी खाई में भी जीवन जीवित रह सकता है।",
+        "es": "Su histórico descenso demostró que la vida podía sobrevivir en el cañón más profundo y oscuro de la Tierra.",
+        "pt": "Seu mergulho histórico provou que a vida poderia sobreviver no cânion mais profundo e escuro da Terra."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up bioluminescent deep creature",
+          "id": "12860658",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up bioluminescent deep creature",
+          "id": "5136531",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up bioluminescent deep creature"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater ocean trench floor exploration"
+        }
+      ],
+      "shots": 2,
+      "longOnly": true,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia / Deep Sea",
+            "hi": "स्रोत: विकिपीडिया / गहरा समुद्र",
+            "es": "Fuente: Wikipedia / Mar Profundo",
+            "pt": "Fonte: Wikipédia / Mar Profundo"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "And every journey into this realm begins with one terrifying question...",
+        "hi": "और इस दुनिया में हर यात्रा एक भयानक सवाल के साथ शुरू होती है...",
+        "es": "Y cada viaje a este reino comienza con una pregunta aterradora...",
+        "pt": "E cada jornada neste reino começa com uma pergunta aterrorizante..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion ocean surface darkness",
+          "id": "16478021",
+          "takes": [
+            [
+              2,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion ocean surface darkness",
+          "id": "33898467",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot underwater dark void plunge"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion ocean surface darkness"
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "The journey down into this extreme biome begins at two hundred meters below the surface. At this threshold, natural sunlight rapidly vanishes, ending all photosynthesis and locking the lower ocean in permanent, freezing gloom.",
+        "hi": "इस चरम क्षेत्र में नीचे की यात्रा सतह से दो सौ मीटर नीचे शुरू होती है। इस सीमा पर, प्राकृतिक सूरज की रोशनी तेजी से गायब हो जाती है, प्रकाश संश्लेषण समाप्त हो जाता है और गहरा समुद्र अंधेरे में बंद हो जाता है।",
+        "es": "El viaje hacia este bioma extremo comienza a doscientos metros bajo la superficie. En este límite, la luz solar se desvanece rápidamente, terminando con la fotosíntesis y encerrando al océano en la penumbra.",
+        "pt": "A jornada para este bioma extremo começa a duzentos metros abaixo da superfície. Nesse limite, a luz solar desaparece rapidamente, encerrando a fotossíntese e trancando o oceano na escuridão congelante."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "underwater shot sunlight fading depth",
+          "id": "40432354",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater shot sunlight fading depth",
+          "id": "38123220",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater shot sunlight fading depth",
+          "id": "10802614",
+          "takes": [
+            [
+              7,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater shot sunlight fading depth"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion dark blue water particulate"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "ocean mesopelagic zone light transition"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Twilight Barrier",
+            "hi": "ट्वाइलाइट सीमा",
+            "es": "La Barrera de Penumbra",
+            "pt": "A Barreira da Penumbra"
+          },
+          "sub": {
+            "en": "01",
+            "hi": "01",
+            "es": "01",
+            "pt": "01"
+          }
+        },
+        {
+          "kind": "stat",
+          "text": {
+            "en": "200",
+            "hi": "200",
+            "es": "200",
+            "pt": "200"
+          },
+          "sub": {
+            "en": "meters sunlight threshold",
+            "hi": "मीटर धूप की सीमा",
+            "es": "metros límite de luz solar",
+            "pt": "metros limite de luz solar"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "For every ten meters you descend into the ocean, hydrostatic pressure increases by roughly one atmosphere. Near the ocean floor, this crushing physical force builds up relentlessly to exceed over one thousand atmospheres.",
+        "hi": "समुद्र में आपके द्वारा उतरे जाने वाले हर दस मीटर पर, जल-स्थैतिक दबाव लगभग एक वायुमंडल बढ़ जाता है। समुद्र के तल के पास, यह दबाव लगातार बढ़कर एक हजार वायुमंडल से अधिक हो जाता है।",
+        "es": "Por cada diez metros que desciendes en el océano, la presión aumenta aproximadamente una atmósfera. Cerca del fondo marino, esta fuerza se acumula implacablemente hasta superar las mil atmósferas.",
+        "pt": "Para cada dez metros que você desce no oceano, a pressão aumenta em cerca de uma atmosfera. Perto do fundo do oceano, essa força física implacável se acumula para ultrapassar mais de mil atmosferas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up ocean abyss darkness",
+          "id": "35832901",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up ocean abyss darkness",
+          "id": "34448740",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up ocean abyss darkness",
+          "id": "6430500",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater gauge ocean pressure meter"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up ocean abyss darkness"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot deep seafloor silt"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1,000",
+            "hi": "1,000",
+            "es": "1.000",
+            "pt": "1.000"
+          },
+          "sub": {
+            "en": "atmospheres of pressure",
+            "hi": "वायुमंडलीय दबाव",
+            "es": "atmósferas de presión",
+            "pt": "atmosferas de pressão"
+          },
+          "at": 1.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "Because plants cannot survive without sun, deep sea creatures depend entirely on organic debris sinking from upper waters. Known as marine snow, this decaying matter drifts downwards at approximately one hundred meters per day.",
+        "hi": "चूंकि पौधे धूप के बिना जीवित नहीं रह सकते, गहरे समुद्र के जीव ऊपर से नीचे बहने वाले कचरे पर निर्भर रहते हैं। मरीन स्नो के नाम से जाना जाने वाला यह पदार्थ लगभग सौ मीटर प्रति दिन की दर से गिरता है।",
+        "es": "Dado que las plantas no pueden sobrevivir sin sol, las criaturas dependen de los desechos orgánicos que se hunden desde las aguas superiores. Esta materia cae a aproximadamente cien metros por día.",
+        "pt": "Como as plantas não conseguem sobreviver sem sol, as criaturas das profundezas dependem de detritos orgânicos afundando das águas superiores. Essa matéria cai a cerca de cem metros por dia."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up underwater suspended particles",
+          "id": "7565456",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up underwater suspended particles",
+          "id": "3995333",
+          "takes": [
+            [
+              28,
+              36
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up underwater suspended particles",
+          "id": "3978418",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "marine snow particles drifting deep ocean"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up underwater suspended particles"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial drone vast dark oceanic water"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "Only about one to three percent of surface biological energy ever reaches the abyssal floor. Resting on the seabed, this scarce organic material accumulates astonishingly slowly, adding just one centimeter every one thousand years.",
+        "hi": "सतह की जैविक ऊर्जा का केवल एक से तीन प्रतिशत ही समुद्र के तल तक पहुँच पाता है। समुद्र के तल पर जमा होने वाला यह जैविक कचरा बहुत धीमा बढ़ता है, हर एक हजार साल में केवल एक सेंटीमीटर।",
+        "es": "Solo entre el uno y el tres por ciento de la energía biológica llega al fondo abisal. Al depositarse en el lecho marino, esta materia orgánica se acumula lentamente, sumando solo un centímetro cada mil años.",
+        "pt": "Apenas cerca de um a três por cento da energia biológica da superfície chega ao fundo abissal. Ao repousar no leito marinho, esse material orgânico se acumula lentamente, aumentando apenas um centímetro a cada mil anos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "detail close up ocean floor sand texture",
+          "id": "9722156",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "detail close up ocean floor sand texture",
+          "id": "19923967",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "detail close up ocean floor sand texture",
+          "id": "40726219",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "deep seabed sediment biological debris"
+        },
+        {
+          "provider": "pexels",
+          "q": "detail close up ocean floor sand texture"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot deep sea robotic camera"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1",
+            "hi": "1",
+            "es": "1",
+            "pt": "1"
+          },
+          "sub": {
+            "en": "cm sediment per 1,000 years",
+            "hi": "सेमी गाद प्रति 1,000 वर्ष",
+            "es": "cm de sedimento cada 1.000 años",
+            "pt": "cm de sedimento por 1.000 anos"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "When a massive ocean mammal dies, its falling carcass creates a vital sanctuary for hungry abyssal scavengers. Researchers estimate that the average distance between these fallen whale carcasses is only about eight kilometers.",
+        "hi": "जब कोई विशाल समुद्री जीव मरता है, तो उसका शरीर गहरे समुद्र के जीवों के लिए एक सहारा बन जाता है। शोधकर्ताओं का अनुमान है कि मृत व्हेल के शवों के बीच की औसतन दूरी केवल आठ किलोमीटर होती है।",
+        "es": "Cuando muere un mamífero marino gigante, su cadáver flotante crea un santuario vital para los carroñeros abisales. Se estima que la distancia promedio entre estas carcasas de ballena es de solo ocho kilómetros.",
+        "pt": "Quando um mamífero marinho gigante morre, sua carcaça em queda cria um santuário vital para os necrófagos abissais. Pesquisadores estimam que a distância média entre essas carcaças de baleia é de apenas oito quilômetros."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot deep ocean floor life",
+          "id": "6430081",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot deep ocean floor life",
+          "id": "33924272",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot deep ocean floor life",
+          "id": "37848686",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "whale fall carcass deep sea scavengers"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot deep ocean floor life"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide establishing dark oceanic abyss floor"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Food Deserts",
+            "hi": "भोजन के रेगिस्तान",
+            "es": "Los Desiertos de Alimento",
+            "pt": "Os Desertos de Alimento"
+          },
+          "sub": {
+            "en": "02",
+            "hi": "02",
+            "es": "02",
+            "pt": "02"
+          }
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "Far from falling organic snow, volcanic hydrothermal vents blast scalding minerals directly into icy abyss waters. Erupting from towering black smoker chimneys, local water temperatures can skyrocket up to four hundred degrees Celsius.",
+        "hi": "कार्बनिक मरीन स्नो से दूर, ज्वालामुखी हाइड्रोथर्मल वेंट बर्फ जैसे ठंडे पानी में गर्म खनिज छोड़ते हैं। ब्लैक स्मोकर चिमनियों से निकलते समय, यहाँ पानी का तापमान चार सौ डिग्री सेल्सियस तक पहुँच सकता है।",
+        "es": "Lejos de la nieve orgánica, los respiraderos hidrotermales expulsan minerales hirvientes directamente en el abismo helado. Al emerger de las chimeneas, la temperatura del agua puede alcanzar hasta cuatrocientos grados Celsius.",
+        "pt": "Longe da neve orgânica caindo, fontes hidrotermais lançam minerais ferventes diretamente nas águas congelantes do abismo. Saindo de chaminés vulcânicas, a temperatura da água pode subir para quatrocentos graus Celsius."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up underwater thermal bubbles",
+          "id": "1550079",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up underwater thermal bubbles",
+          "id": "8879800",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "hydrothermal vent black smoker plume deep sea"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up underwater thermal bubbles"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot volcanic sea floor vent"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "400",
+            "hi": "400",
+            "es": "400",
+            "pt": "400"
+          },
+          "sub": {
+            "en": "°C vent water temperature",
+            "hi": "°C वेंट पानी का तापमान",
+            "es": "°C temperatura del agua del respiradero",
+            "pt": "°C temperatura da água da fonte"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "Surrounding these toxic chimneys, thrive remarkable biological ecosystems operating independent of sun rays. Specialized chemosynthetic bacteria collaborate with giant tube worms to generate life purely through chemical reactions in total darkness.",
+        "hi": "इन जहरीली चिमनियों के आसपास, सूरज की किरणों से स्वतंत्र होकर अनोखे पारिस्थितिकी तंत्र पनपते हैं। केमोसिंथेटिक बैक्टीरिया विशाल ट्यूब वर्म के साथ मिलकर अंधेरे में रासायनिक प्रतिक्रियाओं से जीवन का निर्माण करते हैं।",
+        "es": "Alrededor de estas chimeneas tóxicas prosperan ecosistemas biológicos que funcionan de forma independiente de los rayos solares. Bacterias quimiosintéticas colaboran con gusanos tubo gigantes para generar vida en total oscuridad.",
+        "pt": "Ao redor dessas chaminés tóxicas, prosperam ecossistemas biológicos notáveis que operam independentemente dos raios solares. Bactérias quimiossintéticas colaboram com vermes tubo gigantes para gerar vida em escuridão total."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up strange deep marine life",
+          "id": "34917980",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up strange deep marine life",
+          "id": "5548083",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up strange deep marine life",
+          "id": "8351675",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "giant tube worms Riftia hydrothermal vent"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up strange deep marine life"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide establishing underwater volcanic ecosystem"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "For decades after the Trieste descent, extreme mechanical hazards halted deep ocean ventures. Then in two thousand three, Japan suffered a massive setback when its remote vehicle Kaikō was lost forever during sea operations.",
+        "hi": "ट्रिएस्ट गोते के कई दशकों बाद तक, अत्यधिक यांत्रिक खतरों ने गहरे समुद्र के अभियानों को रोक दिया। फिर दो हजार तीन में, जापान को बड़ा झटका लगा जब उसका वाहन काइको समुद्र में खो गया।",
+        "es": "Durante décadas tras el Trieste, los peligros extremos detuvieron la exploración. Luego, en dos mil tres, Japón sufrió un revés cuando su vehículo robótico Kaikō se perdió para siempre en el mar.",
+        "pt": "Por décadas após o Trieste, perigos mecânicos extremos paralisaram as explorações. Então, em dois mil e três, o Japão sofreu um revés quando seu veículo Kaikō foi perdido para sempre no mar."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot ocean storm waves cresting",
+          "id": "3719411",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Japanese ROV Kaiko research vessel archive"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot ocean storm waves cresting"
+        },
+        {
+          "provider": "pixabay",
+          "q": "detail close up mechanical sub arm"
+        }
+      ],
+      "shots": 1,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Lost at Sea",
+            "hi": "समुद्र में खो गया",
+            "es": "Perdido en el Mar",
+            "pt": "Perdido no Mar"
+          },
+          "sub": {
+            "en": "03",
+            "hi": "03",
+            "es": "03",
+            "pt": "03"
+          }
+        },
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "ROV Kaikō Lost",
+            "hi": "ROV काइको खो गया",
+            "es": "ROV Kaikō Perdido",
+            "pt": "ROV Kaikō Perdido"
+          },
+          "sub": {
+            "en": "Year 2003",
+            "hi": "वर्ष 2003",
+            "es": "Año 2003",
+            "pt": "Ano 2003"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "In May and June two thousand nine, human ambition returned when robotic vessel Nereus descended into Challenger Deep. It completed three dives past ten thousand nine hundred meters, unlocking ancient oceanic secrets.",
+        "hi": "मई और जून दो हजार नौ में, रोबोटिक वाहन नेरियस ने चैलेंजर डीप में गोता लगाया। इसने दस हजार नौ सौ मीटर से अधिक की तीन साहसिक गोते पूरे किए और समुद्र के प्राचीन रहस्यों का खुलासा किया।",
+        "es": "En mayo y junio de dos mil nueve, el vehículo robótico Nereus se sumergió en Challenger Deep. Completó tres inmersiones superando los diez mil novecientos metros, revelando antiguos secretos oceánicos.",
+        "pt": "Em maio e junho de dois mil e nove, o veículo robótico Nereus mergulhou no Challenger Deep. Ele completou três mergulhos ultrapassando dez mil e novecentos metros, revelando segredos oceânicos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion underwater robotic lights abyss",
+          "id": "34095975",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion underwater robotic lights abyss",
+          "id": "34448740",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion underwater robotic lights abyss",
+          "id": "6430500",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Nereus ROV deep sea deployment ocean"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion underwater robotic lights abyss"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot deep ocean trench wall"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Nereus Mission",
+            "hi": "नेरियस मिशन",
+            "es": "Misión Nereus",
+            "pt": "Missão Nereus"
+          },
+          "sub": {
+            "en": "May 2009",
+            "hi": "मई 2009",
+            "es": "Mayo de 2009",
+            "pt": "Maio de 2009"
+          },
+          "at": 0.5
+        },
+        {
+          "kind": "stat",
+          "text": {
+            "en": "10,900",
+            "hi": "10,900",
+            "es": "10.900",
+            "pt": "10.900"
+          },
+          "sub": {
+            "en": "meters target depth",
+            "hi": "मीटर लक्ष्य गहराई",
+            "es": "metros profundidad objetivo",
+            "pt": "metros profundidade alvo"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "Biological adaptations in these extreme abyss zones are extraordinary. The Mariana hadal snailfish evolved modified bones and unclosed skulls, allowing it to easily withstand hydrostatic pressures that would shatter surface vertebrates.",
+        "hi": "इन चरम खाइयों में जैविक अनुकूलन अद्भुत हैं। मारियाना हैडेल स्नेलफिश ने ऐसी हड्डियों और खोपड़ी का विकास किया जो उस दबाव को आसानी से सहन कर सकती हैं जो अन्य जीवों को तोड़ देगा।",
+        "es": "Las adaptaciones biológicas en estas zonas extremas son extraordinarias. El pez baboso de las Marianas desarrolló huesos modificados y cráneos abiertos, soportando presiones que destrozarían a los vertebrados de superficie.",
+        "pt": "As adaptações biológicas nessas zonas extremas são extraordinárias. O peixe-caracol de Mariana desenvolveu ossos modificados e crânios abertos, suportando pressões que despedaçariam vertebrados da superfície."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up translucent deep sea fish",
+          "id": "5158728",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up translucent deep sea fish",
+          "id": "2863432",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up translucent deep sea fish",
+          "id": "5548083",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Mariana hadal snailfish swimming deep sea"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up translucent deep sea fish"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot deep sea bottom creature"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "Species living deeper than five kilometers show remarkable cellular changes. Fish like C.armatus evolved unique substitutions in their actin muscle proteins, building strong molecular salt bridges that protect cell structures under intense weight.",
+        "hi": "पांच किलोमीटर से अधिक गहराई में रहने वाली प्रजातियां उल्लेखनीय परिवर्तन दिखाती हैं। मछली के प्रोटीन में अद्वितीय बदलाव विकसित हुए हैं, जो अत्यधिक दबाव के तहत कोशिकाओं की रक्षा करते हैं।",
+        "es": "Las especies que viven a más de cinco kilómetros muestran cambios celulares notables. Peces como C.armatus desarrollaron sustituciones únicas en sus proteínas musculares para proteger sus células bajo el peso.",
+        "pt": "Espécies que vivem a mais de cinco quilômetros mostram mudanças celulares notáveis. Peixes como C.armatus desenvolveram substituições únicas em suas proteínas musculares, protegendo as células sob peso intenso."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up underwater fish swimming dark",
+          "id": "3824572",
+          "takes": [
+            [
+              3,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up underwater fish swimming dark",
+          "id": "27050818",
+          "takes": [
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up underwater fish swimming dark",
+          "id": "5548083",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up underwater fish swimming dark"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "deep ocean abyssal fish species swimming"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot deep ocean water column"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Extreme Adaptations",
+            "hi": "असाधारण अनुकूलन",
+            "es": "Adaptaciones Extremas",
+            "pt": "Adaptações Extremas"
+          },
+          "sub": {
+            "en": "04",
+            "hi": "04",
+            "es": "04",
+            "pt": "04"
+          }
+        },
+        {
+          "kind": "stat",
+          "text": {
+            "en": "5",
+            "hi": "5",
+            "es": "5",
+            "pt": "5"
+          },
+          "sub": {
+            "en": "km depth actin threshold",
+            "hi": "किमी गहराई प्रोटीन सीमा",
+            "es": "km profundidad límite proteico",
+            "pt": "km profundidade limite proteico"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s18",
+      "longOnly": true,
+      "vo": {
+        "en": "Throughout this global ocean floor, microscopic ocean phages play a crucial role recycling essential nutrients. Billions of marine bacteriophages populate sediment beds, maintaining ecosystem balance across vast deep-sea floor environments.",
+        "hi": "समुद्र के तल पर, सूक्ष्म समुद्री जीवाणु आवश्यक पोषक तत्वों के पुनर्चक्रण में एक महत्वपूर्ण भूमिका निभाते हैं। अरबों जीवाणु तलछट में रहते हैं और संतुलन बनाए रखते हैं।",
+        "es": "En el fondo marino global, los bacteriófagos marinos desempeñan un papel crucial reciclando nutrientes esenciales. Miles de millones habitan los sedimentos manteniendo el equilibrio ecológico.",
+        "pt": "Em todo o leito marinho global, bacteriófagos marinhos desempenham um papel crucial na reciclagem de nutrientes essenciais. Bilhões povoam os sedimentos, mantendo o equilíbrio do ecossistema."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up bioluminescent plankton glowing",
+          "id": "2558530",
+          "takes": [
+            [
+              6,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up bioluminescent plankton glowing",
+          "id": "8950634",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up bioluminescent plankton glowing",
+          "id": "36543993",
+          "takes": [
+            [
+              3,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "microscopic marine bacteria ocean animation"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up bioluminescent plankton glowing"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot oceanic silt particles underwater"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s19",
+      "longOnly": true,
+      "vo": {
+        "en": "Chemical chemistry measurements reveal that oceanic salinity remains remarkably stable at thirty-five parts per thousand. Yet human impacts like bottom trawling and acidification now drop coral biodiversity to its lowest levels in fifty-eight years.",
+        "hi": "रासायनिक माप से पता चलता है कि समुद्री लवणता प्रति हजार पैंतीस भागों पर स्थिर बनी हुई है। फिर भी मानवीय प्रभावों से कोरल जैव विविधता पिछले अट्ठावन वर्षों में अपने सबसे निचले स्तर पर पहुंच गई है।",
+        "es": "Las mediciones revelan que la salinidad permanece estable en treinta y cinco partes por mil. Sin embargo, el impacto humano ha reducido la biodiversidad coralina a su nivel más bajo en cincuenta y ocho años.",
+        "pt": "Medições mostram que a salinidade permanece estável em trinta e cinco partes por mil. Contudo, impactos humanos reduziram a biodiversidade dos corais ao nível mais baixo em cinquenta e oito anos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide aerial deep blue open ocean horizon",
+          "id": "31011168",
+          "takes": [
+            [
+              2,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide aerial deep blue open ocean horizon",
+          "id": "8866238",
+          "takes": [
+            [
+              10,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide aerial deep blue open ocean horizon"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "deep sea coral reef ocean floor expedition"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "35",
+            "hi": "35",
+            "es": "35",
+            "pt": "35"
+          },
+          "sub": {
+            "en": "parts per thousand salinity",
+            "hi": "भाग प्रति हजार लवणता",
+            "es": "partes por mil de salinidad",
+            "pt": "partes por mil de salinidade"
+          },
+          "at": 1.2
+        },
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia / Deep Sea Exploration",
+            "hi": "स्रोत: विकिपीडिया / गहरे समुद्र की खोज",
+            "es": "Fuente: Wikipedia / Exploración de Aguas Profundas",
+            "pt": "Fonte: Wikipédia / Exploração do Mar Profundo"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "music": {
+    "mood": "mystery",
+    "styles": [
+      "deep sub bass pulse",
+      "dark ambient pads",
+      "tense aquatic synth echoes"
+    ],
+    "peak": "s3"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Deep sea",
+      "url": "https://en.wikipedia.org/wiki/Deep_sea",
+      "claims": [
+        "In 1960, the bathyscaphe Trieste descended to the bottom of the Mariana Trench near Guam, at 10,911 m (35,797 ft; 6.780 mi), the deepest known spot in any ocean.",
+        "If Mount Everest (8,848 m or 29,029 ft or 5.498 mi) were submerged there, its peak would be more than 2 km (1.2 mi) beneath the surface.",
+        "broadly defined as the ocean depth where light begins to fade, at an approximate depth of 200 m (660 ft)",
+        "Because pressure in the ocean increases by about 1 atmosphere for every 10 meters of depth, the amount of pressure experienced by many marine organisms is extreme.",
+        "some areas of the deep sea can reach pressures of above 1,000 atmospheres",
+        "This ends up accumulating on the benthic floor, around 1 cm every 1,000 years.",
+        "only about 1 to 3% of the production from the surface reaches the seabed, mostly in the form of marine snow.",
+        "accumulating on the benthic floor, around 1 cm every 1,000 years.",
+        "distance between whale carcasses is estimated to only be 8 kilometers.",
+        "In hydrothermal vents the temperature of the water as it emerges from the \"black smoker\" chimneys may be as high as 400 °C (752 °F), being kept from boiling by the high hydrostatic pressure – thus being superheated water.",
+        "Japanese remote-operated vehicle (ROV) Kaikō was the only vessel capable of reaching this depth until it was lost at sea in 2003.",
+        "In May and June 2009, the hybrid-ROV Nereus returned to the Challenger Deep for a series of three dives to depths exceeding 10,900 m (35,800 ft; 6.8 mi).",
+        "Mariana hadal snailfish developed modification in the Osteocalcin(burlap) gene, where premature termination of the gene was found.",
+        "frameshift mutation seems to have resulted in the open skull and cartilage-based bone formation.",
+        "In some species that live in depths greater than 5 km (3.1 mi), C.armatus and C.yaquinae have specific substitutions on the active sites of α-Actin",
+        "Salinity is remarkably constant throughout the deep sea, at about 35 parts per thousand.",
+        "biodiversity estimated as being at the lowest levels in 58 years."
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Would you dare to descend ten thousand meters into total darkness?",
+      "hi": "क्या आप घोर अंधेरे में दस हजार मीटर नीचे उतरने का साहस करेंगे?",
+      "es": "¿Te atreverías a descender diez mil metros en la oscuridad total?",
+      "pt": "Você se atreveria a descer dez mil metros na escuridão total?"
+    },
+    "hookText": {
+      "en": "10,911 METERS *DOWN*",
+      "hi": "10,911 मीटर *नीचे*",
+      "es": "10.911 METROS *ABAJO*",
+      "pt": "10.911 METROS *ABAIXO*"
+    },
+    "loop": {
+      "en": "And every journey into this realm begins with one terrifying question...",
+      "hi": "और इस दुनिया में हर यात्रा एक भयानक सवाल के साथ शुरू होती है...",
+      "es": "Y cada viaje a este reino comienza con una pregunta aterradora...",
+      "pt": "E cada jornada neste reino começa com uma pergunta aterrorizante..."
+    },
+    "share": {
+      "en": "Share this with anyone fascinated by the ocean's deepest mysteries.",
+      "hi": "इसे समुद्र के गहरे रहस्यों से मोहित किसी भी व्यक्ति के साथ साझा करें।",
+      "es": "Comparte esto con cualquiera que esté fascinado por los misterios más profundos del océano.",
+      "pt": "Compartilhe isso com qualquer pessoa fascinada pelos mistérios mais profundos do oceano."
+    }
+  }
+}

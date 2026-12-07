@@ -1,0 +1,1228 @@
+{
+  "id": "E024",
+  "status": "approved",
+  "topic": "cities",
+  "angle": "what-if",
+  "title": {
+    "en": "What If a City Refused to Die for 3,800 Years?",
+    "hi": "क्या हो अगर कोई शहर 3,800 सालों तक मिटने से इनकार कर दे?",
+    "es": "¿Qué pasaría si una ciudad se negara a desaparecer durante 3.800 años?",
+    "pt": "E se uma cidade se recusasse a morrer por 3.800 anos?"
+  },
+  "thumb": {
+    "en": "CITY THAT NEVER DIED",
+    "hi": "जो शहर कभी नहीं मरा",
+    "es": "LA CIUDAD INMORTAL",
+    "pt": "A CIDADE IMORTAL"
+  },
+  "look": "neon",
+  "music": {
+    "mood": "upbeat",
+    "styles": [
+      "driving Indian percussion",
+      "cinematic sitar theme",
+      "energetic atmospheric bass"
+    ],
+    "peak": "s5"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before your city existed, Varanasi survived fires and invasions since eighteen hundred BCE. How did it never stop?",
+        "hi": "आपके शहर के अस्तित्व में आने से पहले, वाराणसी ईसा पूर्व अठारह सौ से हमलों और आग का सामना करता आ रहा है। यह कभी कैसे नहीं रुका?",
+        "es": "Antes de que existiera tu ciudad, Varanasi sobrevivió a incendios e invasiones desde el mil ochocientos antes de Cristo. ¿Cómo nunca se detuvo?",
+        "pt": "Antes da sua cidade existir, Varanasi sobreviveu a incêndios e invasões desde mil e oitocentos antes de Cristo. Como ela nunca parou?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone ganges sunrise varanasi",
+          "id": "31033220",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone ganges sunrise varanasi",
+          "id": "20143625",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone ganges sunrise varanasi",
+          "id": "16668740",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone ganges sunrise varanasi"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse ghat steps holy river"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Varanasi Ghats aerial view"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "City of Light",
+            "hi": "प्रकाश की नगरी",
+            "es": "Ciudad de la Luz",
+            "pt": "Cidade da Luz"
+          },
+          "sub": {
+            "en": "Varanasi, Uttar Pradesh",
+            "hi": "वाराणसी, उत्तर प्रदेश",
+            "es": "Varanasi, Uttar Pradesh",
+            "pt": "Varanasi, Uttar Pradesh"
+          },
+          "at": 1.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "What happens if a sacred sanctuary built on the left bank of the Ganges faces thousands of years of human conflict?",
+        "hi": "क्या होता है जब गंगा के बाएं तट पर बना एक पवित्र स्थल हजारों सालों के मानवीय संघर्षों का सामना करता है?",
+        "es": "¿Qué sucede si un santuario sagrado construido en la margen izquierda del Ganges enfrenta miles de años de conflicto humano?",
+        "pt": "O que acontece se um santuário sagrado construído na margem esquerda do Ganges enfrenta milhares de anos de conflito humano?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot riverboat ganges mist",
+          "id": "37350228",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot riverboat ganges mist",
+          "id": "36954682",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot riverboat ganges mist",
+          "id": "39345379",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot riverboat ganges mist"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide angle ancient stone architecture stairs"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Ganges river bank Varanasi"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "map",
+          "geo": {
+            "lat": 25.3176,
+            "lon": 82.9739
+          },
+          "text": {
+            "en": "Varanasi, India",
+            "hi": "वाराणसी, भारत",
+            "es": "Varanasi, India",
+            "pt": "Varanasi, Índia"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "Artefacts discovered near the city date civilization here back to eighteen hundred BCE, making it one of the oldest living cities.",
+        "hi": "शहर के पास मिले अवशेष यहां सभ्यता को ईसा पूर्व अठारह सौ तक ले जाते हैं, जो इसे सबसे पुराने जीवंत शहरों में से एक बनाता है।",
+        "es": "Los artefactos descubiertos cerca de la ciudad datan la civilización aquí en el mil ochocientos antes de Cristo, convirtiéndola en una de las más antiguas.",
+        "pt": "Artefatos descobertos perto da cidade datam a civilização aqui de mil e oitocentos antes de Cristo, tornando-a uma das mais antigas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up pottery artifact excavation",
+          "id": "7492694",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up pottery artifact excavation",
+          "id": "39157907",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up pottery artifact excavation",
+          "id": "39548333",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up pottery artifact excavation"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial shot ancient archaeological site"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Sarnath archaeological site ruins"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1800",
+            "hi": "1800",
+            "es": "1800",
+            "pt": "1800"
+          },
+          "sub": {
+            "en": "BCE human settlement",
+            "hi": "ईसा पूर्व मानव बस्ती",
+            "es": "a.C. asentamiento humano",
+            "pt": "a.C. assentamento humano"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "When Chinese traveller Xuanzang visited in the seventh century, he recorded thirty temples standing along the holy river waters.",
+        "hi": "जब सातवीं शताब्दी में चीनी यात्री ह्वेनसांग यहां आए, तो उन्होंने पवित्र नदी के किनारे तीस मंदिरों का उल्लेख किया था।",
+        "es": "Cuando el viajero chino Xuanzang la visitó en el siglo séptimo, registró treinta templos a lo largo de las aguas sagradas.",
+        "pt": "Quando o viajante chinês Xuanzang visitou no século sete, ele registrou trinta templos ao longo das águas sagradas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "low angle temple spire sky",
+          "id": "5845259",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle temple spire sky",
+          "id": "7357499",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle temple spire sky",
+          "id": "6010695",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle temple spire sky"
+        },
+        {
+          "provider": "pixabay",
+          "q": "medium shot traditional oil lamp river"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Kashi Vishwanath Temple spire"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "30",
+            "hi": "30",
+            "es": "30",
+            "pt": "30"
+          },
+          "sub": {
+            "en": "temples recorded in 7th century",
+            "hi": "सातवीं सदी में दर्ज मंदिर",
+            "es": "templos registrados en el siglo VII",
+            "pt": "templos registrados no século VII"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "Through conquests and century after century of change, the ancient rituals along the river banks never ceased.",
+        "hi": "कई जीतों और सदियों के बदलावों के बावजूद, नदी के किनारों पर प्राचीन अनुष्ठान कभी बंद नहीं हुए।",
+        "es": "A través de conquistas y siglos de cambios, los rituales ancestrales a lo largo del río nunca cesaron.",
+        "pt": "Através de conquistas e séculos de mudanças, os rituais ancestrais ao longo do rio nunca cessaram."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion fire ceremony evening ghat",
+          "id": "38253300",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion fire ceremony evening ghat",
+          "id": "30874378",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion fire ceremony evening ghat",
+          "id": "34703788",
+          "takes": [
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion fire ceremony evening ghat"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse brass lamps ganga aarti"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Dashashwamedh Ghat ceremony night"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia - Varanasi",
+            "hi": "स्रोत: विकिपीडिया - वाराणसी",
+            "es": "Fuente: Wikipedia - Varanasi",
+            "pt": "Fonte: Wikipedia - Varanasi"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "And even today, as another dawn breaks over the Ganges, the ancient rhythm quietly continues...",
+        "hi": "और आज भी, जब गंगा पर एक नई सुबह होती है, यह प्राचीन लय चुपचाप जारी रहती है...",
+        "es": "Y aún hoy, mientras amanece de nuevo sobre el Ganges, el ritmo ancestral continúa en silencio...",
+        "pt": "E ainda hoje, enquanto o sol nasce sobre o Ganges, o ritmo ancestral continua silenciosamente..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone morning fog river Ganges",
+          "id": "20143638",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone morning fog river Ganges",
+          "id": "36631860",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone morning fog river Ganges",
+          "id": "34294270",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone morning fog river Ganges"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot boat moving on water"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Sunrise over Varanasi ghats"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens if ancient armies target a sacred cultural center? In ten thirty-three CE, Turkic forces launched a sudden raid on the city, plundering gold, silver, and rich markets before fierce local resistance forced them to retreat by mid-day.",
+        "hi": "क्या होता है जब प्राचीन सेनाएं किसी पवित्र सांस्कृतिक केंद्र को निशाना बनाती हैं? सन 1033 में, तुर्क सेनाओं ने अचानक हमला कर सोना और चांदी लूटा, लेकिन दोपहर तक स्थानीय प्रतिरोध ने उन्हें पीछे हटने पर मजबूर कर दिया।",
+        "es": "¿Qué sucede si ejércitos antiguos atacan un centro cultural sagrado? En 1033 d.C., fuerzas túrquicas lanzaron una incursión repentina saqueando mercados antes de que la resistencia local las obligara a retirarse a mediodía.",
+        "pt": "O que acontece se exércitos antigos atacam um centro cultural sagrado? Em 1033 d.C., forças turcas lançaram uma incursão repentina saqueando mercados antes que a resistência local as obrigasse a recuar ao meio-dia."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide angle ancient fortress walls dusk",
+          "id": "12108666",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle ancient fortress walls dusk",
+          "id": "38326816",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle ancient fortress walls dusk",
+          "id": "34503821",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle ancient fortress walls dusk"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot old stone courtyard shadows"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Medieval Indian fort architecture"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Invasions & Resilience",
+            "hi": "आक्रमण और जुझारूपन",
+            "es": "Invasiones y Resiliencia",
+            "pt": "Invasões e Resiliência"
+          },
+          "sub": {
+            "en": "01",
+            "hi": "01",
+            "es": "01",
+            "pt": "01"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens when conquerors return decades later? In eleven ninety-four CE, another invading army defeated local forces near the river Jamuna and ravaged the historic city, destroying many temples, yet the spiritual identity of the region never broke.",
+        "hi": "क्या होता है जब हमलावर दशकों बाद वापस लौटते हैं? सन 1194 में, एक अन्य हमलावर सेना ने यमुना के पास स्थानीय सेना को हराया और कई मंदिरों को नष्ट कर दिया, लेकिन इस क्षेत्र की आध्यात्मिक पहचान कभी नहीं टूटी।",
+        "es": "¿Qué sucede cuando los conquistadores regresan décadas después? En 1194 d.C., otro ejército invasor destruyó muchos templos, pero la identidad espiritual de la región nunca se rompió.",
+        "pt": "O que acontece quando os conquistadores retornam décadas depois? Em 1194 d.C., outro exército invasor destruiu muitos templos, mas a identidade espiritual da região nunca se quebrou."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "detail close up carved ancient stone temple"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse storm clouds ancient ruins"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Ancient stone temple carving India"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1033",
+            "hi": "1033",
+            "es": "1033",
+            "pt": "1033"
+          },
+          "sub": {
+            "en": "first recorded raid in CE",
+            "hi": "ईस्वी का पहला दर्ज आक्रमण",
+            "es": "primer ataque registrado en d.C.",
+            "pt": "primeiro ataque registrado em d.C."
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens if a city becomes the ultimate sanctuary for spiritual thinkers? During the middle ages, influential reformers like Kabir and Ravidas lived and wrote here, forging spiritual movements that profoundly reshaped culture, poetry, and philosophy throughout northern India.",
+        "hi": "क्या होता है जब कोई शहर विचारकों की शरणस्थली बन जाता है? मध्यकाल में, कबीर और रविदास जैसे महान सुधारक यहाँ रहे, जिन्होंने पूरे उत्तर भारत के दर्शन और साहित्य को नया रूप दिया।",
+        "es": "¿Qué sucede si una ciudad se convierte en el santuario supremo de pensadores espirituales? Durante la Edad Media, reformadores como Kabir y Ravidas vivieron aquí, transformando la cultura y la filosofía.",
+        "pt": "O que acontece se uma cidade se torna o santuário supremo de pensadores espirituais? Durante a Idade Média, reformadores como Kabir e Ravidas viveram aqui, transformando a cultura e a filosofia."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up palm leaf manuscript writing",
+          "id": "7566507",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up palm leaf manuscript writing"
+        },
+        {
+          "provider": "pixabay",
+          "q": "medium shot candle glow ancient book"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Ancient Sanskrit text manuscript"
+        }
+      ],
+      "shots": 1,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens when powerful rulers decide to rebuild a devastated city? In the sixteenth century, Rajput nobles sponsored major temple construction, while royal builders constructed the two hundred metre Akbari Bridge to fortify regional trade and travel routes.",
+        "hi": "क्या होता है जब शक्तिशाली राजा एक तबाह शहर को फिर से बनाने का फैसला करते हैं? 16वीं शताब्दी में, राजपूत रईसों ने नए मंदिरों का निर्माण कराया और व्यापारिक मार्गों को मजबूत करने के लिए 200 मीटर लंबे अकबरी पुल का निर्माण किया।",
+        "es": "¿Qué sucede cuando gobernantes poderosos deciden reconstruir una ciudad devastada? En el siglo XVI, nobles rajput financiaron la construcción de templos y el puente Akbari de doscientos metros.",
+        "pt": "O que acontece quando governantes poderosos decidem reconstruir uma cidade devastada? No século XVI, nobres rajput financiaram a construção de templos e a ponte Akbari de duzentos metros."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone stone bridge river crossing",
+          "id": "31032183",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone stone bridge river crossing",
+          "id": "30934450",
+          "takes": [
+            [
+              4,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone stone bridge river crossing",
+          "id": "29355199",
+          "takes": [
+            [
+              12,
+              22
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone stone bridge river crossing"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide establishing shot royal sandstone palace"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Man Mandir Ghat Varanasi"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens if a strategic river city lies six hundred ninety-two kilometres from New Delhi? The East India Company acquired control under a seventeen seventy-five treaty, turning Benares into a vital administrative center of British India.",
+        "hi": "क्या होता है जब कोई रणनीतिक शहर नई दिल्ली से 692 किलोमीटर दूर स्थित हो? ईस्ट इंडिया कंपनी ने 1775 की संधि के तहत नियंत्रण प्राप्त किया और इसे ब्रिटिश भारत का एक प्रमुख प्रशासनिक केंद्र बना दिया।",
+        "es": "¿Qué sucede si una ciudad fluvial estratégica se encuentra a seiscientos noventa y dos kilómetros de Nueva Delhi? La Compañía de las Indias Orientales adquirió el control en mil setecientos setenta y cinco.",
+        "pt": "O que acontece se uma cidade fluvial estratégica fica a seiscentos e noventa e dois quilômetros de Nova Delhi? A Companhia das Índias Orientais adquiriu o controle em mil setecentos e setenta e cinco."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse old colonial architecture street",
+          "id": "18774614",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse old colonial architecture street",
+          "id": "18428850",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse old colonial architecture street",
+          "id": "18428852",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse old colonial architecture street"
+        },
+        {
+          "provider": "pixabay",
+          "q": "detail close up vintage map parchment"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Ramnagar Fort Varanasi Ganges"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Colonial Era & Scholarship",
+            "hi": "औपनिवेशिक युग और शिक्षा",
+            "es": "Era Colonial y Educación",
+            "pt": "Era Colonial e Educação"
+          },
+          "sub": {
+            "en": "02",
+            "hi": "02",
+            "es": "02",
+            "pt": "02"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens when modern education is introduced to an ancient pilgrimage site? In seventeen ninety-one, colonial resident Jonathan Duncan founded India's oldest Sanskrit college here, establishing the city as a world-renowned center of intellectual scholarship.",
+        "hi": "क्या होता है जब एक प्राचीन तीर्थस्थल में आधुनिक शिक्षा का प्रवेश होता है? 1791 में, यहाँ भारत के सबसे पुराने संस्कृत कॉलेज की स्थापना की गई, जिसने इसे विद्वत्ता का विश्व प्रसिद्ध केंद्र बना दिया।",
+        "es": "¿Qué sucede cuando la educación moderna se introduce en un antiguo lugar de peregrinación? En mil setecientos noventa y uno, se fundó aquí el colegio de sánscrito más antiguo de la India.",
+        "pt": "O que acontece quando a educação moderna é introduzida em um antigo local de peregrinação? Em mil setecentos e noventa e um, foi fundado aqui o colégio de sânscrito mais antigo da Índia."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot ancient library bookshelf corridor",
+          "id": "8115415",
+          "takes": [
+            [
+              6,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot ancient library bookshelf corridor",
+          "id": "8115598",
+          "takes": [
+            [
+              8,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot ancient library bookshelf corridor",
+          "id": "11968081",
+          "takes": [
+            [
+              35,
+              43
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot ancient library bookshelf corridor"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up brass astronomical globe"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Banaras Hindu University old library building"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens when nineteenth-century scholars attempt to document the city's religious architecture? An eighteen thirty census conducted by researchers revealed that around one thousand Hindu temples were active along the bustling riverbanks and narrow stone corridors.",
+        "hi": "क्या होता है जब 19वीं सदी के विद्वान शहर की धार्मिक वास्तुकला को दर्ज करते हैं? 1830 के एक सर्वेक्षण में पाया गया कि संकरी गलियों और घाटों के किनारे लगभग एक हजार मंदिर सक्रिय थे।",
+        "es": "¿Qué sucede cuando los eruditos del siglo XIX intentan documentar la arquitectura religiosa de la ciudad? Un censo de mil ochocientos treinta reveló alrededor de mil templos activos.",
+        "pt": "O que acontece quando os estudiosos do século XIX tentam documentar a arquitetura religiosa da cidade? Um censo de mil oitocentos e trinta revelou cerca de mil templos ativos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone narrow alleyways ancient city",
+          "id": "27987388",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone narrow alleyways ancient city",
+          "id": "36546621",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone narrow alleyways ancient city",
+          "id": "6434503",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone narrow alleyways ancient city"
+        },
+        {
+          "provider": "pixabay",
+          "q": "medium shot stone carved temple entrance"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Varanasi narrow street temples"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1000",
+            "hi": "1000",
+            "es": "1000",
+            "pt": "1000"
+          },
+          "sub": {
+            "en": "temples recorded in 1830s census",
+            "hi": "1830 के दशक की जनगणना में दर्ज मंदिर",
+            "es": "templos registrados en el censo de 1830",
+            "pt": "templos registrados no censo de 1830"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens when legendary foreign authors witness this ancient river metropolis? Visiting in eighteen ninety-seven, American author Mark Twain famously observed that Benares looks older than history, older than tradition, and older even than legend itself.",
+        "hi": "क्या होता है जब विदेशी लेखक इस प्राचीन शहर को देखते हैं? 1897 में आए अमेरिकी लेखक मार्क ट्वेन ने लिखा था कि बनारस इतिहास से भी पुराना है, परंपराओं से भी पुराना है और किंवदंतियों से भी दोगुना पुराना दिखता है।",
+        "es": "¿Qué sucede cuando autores extranjeros presencian esta metrópoli fluvial? En mil ochocientos noventa y siete, Mark Twain escribió que Benares parece más antigua que la historia y la leyenda.",
+        "pt": "O que acontece quando autores estrangeiros testemunham esta metrópole? Em mil oitocentos e noventa e sete, Mark Twain escreveu que Benares parece mais antiga que a história e a lenda."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot river reflection golden hour",
+          "id": "6877527",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot river reflection golden hour",
+          "id": "4729553",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot river reflection golden hour",
+          "id": "24821742",
+          "takes": [
+            [
+              20,
+              26
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot river reflection golden hour"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up antique fountain pen paper"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Ganges river sunrise silhouettes Varanasi"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens when national movements transform historic towns? Annie Besant established the Central Hindu College in eighteen ninety-eight, laying the groundwork for Banaras Hindu University, which was founded in nineteen sixteen as a pioneer of modern higher education.",
+        "hi": "क्या होता है जब राष्ट्रीय आंदोलन ऐतिहासिक शहरों को बदलते हैं? एनी बेसेंट ने 1898 में सेंट्रल हिंदू कॉलेज की स्थापना की, जिसने 1916 में बने बनारस हिंदू विश्वविद्यालय की नींव रखी।",
+        "es": "¿Qué sucede cuando los movimientos nacionales transforman ciudades históricas? Annie Besant fundó el Central Hindu College en mil ochocientos noventa y ocho, origen de la Universidad de Banaras en mil novecientos dieciséis.",
+        "pt": "O que acontece quando movimentos nacionais transformam cidades históricas? Annie Besant fundou o Central Hindu College em mil oitocentos e noventa e oito, origem da Universidade de Banaras em mil novecentos e dezesseis."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide shot classic university gate dome",
+          "id": "39729574",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot classic university gate dome",
+          "id": "7253212",
+          "takes": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot classic university gate dome",
+          "id": "30615093",
+          "takes": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot classic university gate dome"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse campus courtyard architecture"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Banaras Hindu University main gate"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Living Heritage & Future",
+            "hi": "जीवंत विरासत और भविष्य",
+            "es": "Patrimonio Vivo y Futuro",
+            "pt": "Patrimônio Vivo e Futuro"
+          },
+          "sub": {
+            "en": "03",
+            "hi": "03",
+            "es": "03",
+            "pt": "03"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens if traditional craftsmanship powers a modern regional economy? Silk weaving, carpet making, and artisan crafts continued to flourish for centuries alongside major industrial plants like the Banaras Locomotive Works, creating a unique economic heritage.",
+        "hi": "क्या होता है जब पारंपरिक कारीगरी आधुनिक अर्थव्यवस्था को ताकत देती है? रेशम की बुनाई और हस्तशिल्प सदियों तक फले-फूले, जिससे उद्योग और परंपरा का एक अनूठा संगम बना।",
+        "es": "¿Qué sucede si la artesanía tradicional impulsa una economía moderna? El tejido de seda y la artesanía continuaron floreciendo durante siglos junto con industrias modernas.",
+        "pt": "O que acontece se o artesanato tradicional impulsiona uma economia moderna? A tecelagem de seda e o artesanato continuaram a florescer por séculos ao lado de indústrias modernas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up silk weaving loom threads",
+          "id": "30183333",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up silk weaving loom threads",
+          "id": "2121158",
+          "takes": [
+            [
+              0,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up silk weaving loom threads",
+          "id": "6653251",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up silk weaving loom threads"
+        },
+        {
+          "provider": "pixabay",
+          "q": "medium shot gold silk fabric folding"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Banarasi silk sari weaving loom"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens if a sacred city survives across four thousand years of human history? From eighteen hundred BCE into the modern era, Varanasi remains an unbroken bridge connecting human civilization's deepest origin to its vibrant living present.",
+        "hi": "क्या होता है जब कोई पवित्र शहर चार हजार सालों के मानव इतिहास में जीवित रहता है? ईसा पूर्व 1800 से आज तक, वाराणसी मानव सभ्यता के अतीत को उसके जीवंत वर्तमान से जोड़ता है।",
+        "es": "¿Qué sucede si una ciudad sagrada sobrevive a cuatro mil años de historia humana? Desde el mil ochocientos antes de Cristo, Varanasi sigue siendo un puente ininterrumpido.",
+        "pt": "O que acontece se uma cidade sagrada sobrevive a quatro mil anos de história humana? Desde mil e oitocentos antes de Cristo, Varanasi continua sendo uma ponte ininterrupta."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone golden sunset river city",
+          "id": "8100123",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone golden sunset river city",
+          "id": "11808402",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone golden sunset river city",
+          "id": "5861182",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone golden sunset river city"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse crowded ghat river steps night"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Varanasi ghats panorama Ganges evening"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Would you spend a night exploring the narrow alleys of a 3,800-year-old city?",
+      "hi": "क्या आप 3,800 साल पुराने शहर की संकरी गलियों में एक रात बिताना चाहेंगे?",
+      "es": "¿Pasarías una noche explorando los estrechos callejones de una ciudad de 3.800 años?",
+      "pt": "Você passaria uma noite explorando os becos estreitos de uma cidade de 3.800 anos?"
+    },
+    "hookText": {
+      "en": "CITY THAT *NEVER* DIED",
+      "hi": "शहर जो *कभी* नहीं मरा",
+      "es": "LA CIUDAD QUE *NUNCA* MURIÓ",
+      "pt": "A CIDADE QUE *NUNCA* MORREU"
+    },
+    "loop": {
+      "en": "And even today, as another dawn breaks over the Ganges, the ancient rhythm quietly continues...",
+      "hi": "और आज भी, जब गंगा पर एक नई सुबह होती है, यह प्राचीन लय चुपचाप जारी रहती है...",
+      "es": "Y aún hoy, mientras amanece de nuevo sobre el Ganges, el ritmo ancestral continúa en silencio...",
+      "pt": "E ainda hoje, enquanto o sol nasce sobre o Ganges, o ritmo ancestral continua silenciosamente..."
+    },
+    "share": {
+      "en": "Pass this on to anyone fascinated by India's deep heritage.",
+      "hi": "इसे भारत की समृद्ध विरासत से प्रभावित हर व्यक्ति को भेजें।",
+      "es": "Transmite esto a cualquiera al que le fascine la herencia profunda de la India.",
+      "pt": "Passe isso para qualquer pessoa fascinada pela profunda herança da Índia."
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Varanasi",
+      "url": "https://en.wikipedia.org/wiki/Varanasi",
+      "claims": [
+        "Varanasi (Hindi pronunciation: [ʋaːˈɾaːɳəsi], also Benares, Banaras Hindustani pronunciation: [bəˈnaːɾəs]), or Kashi, is a city on the Ganges river in northern India that has a central place in the traditions of pilgrimage, death, and mourning in the Hindu world.",
+        "Located in the middle-Ganges valley in the southeastern part of the state of Uttar Pradesh, Varanasi lies on the left bank of the river.",
+        "It is 692 kilometres (430 mi) to the southeast of India's capital New Delhi and 320 kilometres (200 mi) to the southeast of the state capital, Lucknow.",
+        "Varanasi is one of the world's oldest continually inhabited cities.",
+        "Further excavations at Aktha and Ramnagar, two sites in the vicinity of the city, unearthed artefacts dating back to 1800 BCE, supporting the view that the area was inhabited by this time.",
+        "When Xuanzang visited Varanasi in the 7th century, he named it \"Polonise\" (Chinese: 婆羅痆斯; pinyin: Póluó niè sī; lit. 'Brahma') and wrote that the city had some 30 temples with about 30 monks.",
+        "In 1033 CE, Varanasi faced its first Turkic incursion when Ahmad Nialtagin, a subordinate of Mahmud Ghazni, launched a sudden raid on the city.",
+        "The Raja of Jaipur established the Annapurna Mandir, and the 200-metre (660 ft) Akbari Bridge was also completed during this period.",
+        "In 1791, India's oldest Sanskrit college, the Benares Sanskrit College, was founded by Jonathan Duncan, the resident of the East India Company.",
+        "Rev. M. A. Sherring in his book The Sacred City of Hindus: An account of Benaras in ancient and modern times published in 1868 refers to a census conducted by James Prinsep and put the total number of temples in the city to be around 1000 during 1830s.",
+        "Author Mark Twain wrote in 1897 of Varanasi,",
+        "Annie Besant founded the Central Hindu College in 1898. In 1916, she and Madan Mohan Malviya founded the Banaras Hindu University, India's first modern residential university."
+      ]
+    }
+  ]
+}
