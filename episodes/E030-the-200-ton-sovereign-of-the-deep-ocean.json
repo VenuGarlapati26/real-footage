@@ -1,0 +1,1303 @@
+{
+  "id": "E030",
+  "status": "approved",
+  "topic": "ocean",
+  "angle": "record",
+  "look": "arctic",
+  "title": {
+    "en": "The 200-Ton Sovereign of the Deep Ocean",
+    "hi": "गहरे समुद्र का 200 टन का सम्राट",
+    "es": "El soberano de 200 toneladas del océano profundo",
+    "pt": "O soberano de 200 toneladas do oceano profundo"
+  },
+  "thumb": {
+    "en": "BIGGEST ANIMAL *EVER*",
+    "hi": "इतिहास का *सबसे बड़ा* जीव",
+    "es": "EL ANIMAL MÁS *GRANDE*",
+    "pt": "O MAIOR ANIMAL DA *HISTÓRIA*"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before you die, you will never see a beast larger than two hundred tons, but how...",
+        "hi": "अपनी ज़िंदगी में आप दो सौ टन से बड़े किसी जीव को कभी नहीं देख पाएंगे, लेकिन कैसे...",
+        "es": "Antes de morir, nunca verás una bestia mayor a doscientas toneladas, pero cómo...",
+        "pt": "Antes de morrer, você nunca verá um animal maior que duzentas toneladas, mas como..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "underwater shot blue whale swimming",
+          "id": "28097890",
+          "takes": [
+            [
+              35,
+              42
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater shot blue whale swimming",
+          "id": "10377082",
+          "takes": [
+            [
+              16,
+              22
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater shot blue whale swimming",
+          "id": "15546563",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial drone blue whale surfacing"
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater shot blue whale swimming"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide tracking shot ocean whale"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "The Ocean's Ultimate Giant",
+            "hi": "समुद्र का सबसे विशाल दैत्य",
+            "es": "El gigante supremo del océano",
+            "pt": "O maior gigante do oceano"
+          },
+          "sub": {
+            "en": "Earth's All-Time Record",
+            "hi": "धरती का सर्वकालिक रिकॉर्ड",
+            "es": "Récord histórico de la Tierra",
+            "pt": "Recorde histórico da Terra"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "slowmo": true
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "Weighing up to two hundred tons, this leviathan is the largest animal known to have ever existed.",
+        "hi": "दो सौ टन तक वज़न वाला यह विशालकाय जीव धरती पर अब तक मौजूद सबसे बड़ा प्राणी है।",
+        "es": "Con un peso de hasta doscientas toneladas, este leviatán es el animal más grande conocido de la historia.",
+        "pt": "Pesando até duzentas toneladas, este leviatã é o maior animal que já existiu no planeta."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "underwater medium shot swimming whale",
+          "id": "10377082",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater medium shot swimming whale",
+          "id": "15546563",
+          "takes": [
+            [
+              12,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater medium shot swimming whale",
+          "id": "6299732",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater medium shot swimming whale"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "blue whale underwater view tail"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial view ocean whale gliding"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "200",
+            "hi": "200",
+            "es": "200",
+            "pt": "200"
+          },
+          "sub": {
+            "en": "maximum tons weight",
+            "hi": "टन अधिकतम वज़न",
+            "es": "toneladas de peso máximo",
+            "pt": "toneladas de peso máximo"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "The longest scientifically measured individual stretched twenty-nine point nine metres from snout to tail.",
+        "hi": "वैज्ञानिक रूप से मापी गई सबसे लंबी व्हेल थूथन से पूंछ तक पूरे उनतीस दशमलव नौ मीटर लंबी थी।",
+        "es": "El ejemplar más largo medido científicamente alcanzó veintinueve coma nueve metros de hocico a cola.",
+        "pt": "O exemplar mais longo medido cientificamente media vinte e nove vírgula nove metros do focinho à cauda."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "surface drone shot whale ocean",
+          "id": "4332085",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "surface drone shot whale ocean",
+          "id": "27941815",
+          "takes": [
+            [
+              30,
+              36
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "surface drone shot whale ocean",
+          "id": "8906187",
+          "takes": [
+            [
+              6,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial shot blue whale cruising"
+        },
+        {
+          "provider": "pexels",
+          "q": "surface drone shot whale ocean"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide angle underwater whale swimming"
+        }
+      ],
+      "shots": 3,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "When it surfaces to breathe, twin blowholes shoot ocean spray twelve metres straight into the sky.",
+        "hi": "जब यह सांस लेने के लिए सतह पर आती है, तो इसके दोनों ब्लोहोल पानी को बारह मीटर ऊपर आसमान में उछालते हैं।",
+        "es": "Al salir a respirar, sus dos espiráculos disparan chorros a doce metros directamente hacia el cielo.",
+        "pt": "Ao subir para respirar, seus dois espiráculos lançam jatos a doze metros de altura no ar."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "telephoto shot whale spout surface",
+          "id": "11279748",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "telephoto shot whale spout surface",
+          "id": "8906187",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "telephoto shot whale spout surface",
+          "id": "5542375",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "slow motion whale blowhole water spout"
+        },
+        {
+          "provider": "pexels",
+          "q": "telephoto shot whale spout surface"
+        },
+        {
+          "provider": "pixabay",
+          "q": "water spout spraying ocean sunny"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "12",
+            "hi": "12",
+            "es": "12",
+            "pt": "12"
+          },
+          "sub": {
+            "en": "metres blowhole spray height",
+            "hi": "मीटर फुहार की ऊंचाई",
+            "es": "metros de altura del chorro",
+            "pt": "metros de altura do jato"
+          },
+          "at": 0.9
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "slowmo": true
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "Even apex predators never dare challenge it, yet industrial whalers almost wiped this dynasty out forever.",
+        "hi": "शिकारी जीव भी कभी इसे चुनौती देने की हिम्मत नहीं करते, फिर भी व्हेल शिकारियों ने इन्हें लगभग मिटा ही दिया था।",
+        "es": "Ningún depredador se atreve a desafiarlo, pero la caza ballenera casi extermina esta dinastía para siempre.",
+        "pt": "Nenhum predador ousa desafiá-lo, mas a caça predatória quase varreu esta dinastia para sempre."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "blue whale swimming open deep ocean"
+        },
+        {
+          "provider": "pexels",
+          "q": "dark deep ocean underwater sunbeams"
+        },
+        {
+          "provider": "pixabay",
+          "q": "cinematic tracking shot whale tail fluke"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: International Whaling Commission / IUCN",
+            "hi": "स्रोत: International Whaling Commission / IUCN",
+            "es": "Fuente: International Whaling Commission / IUCN",
+            "pt": "Fonte: International Whaling Commission / IUCN"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "And down in the blue abyss, another titan begins its climb toward the light...",
+        "hi": "और गहरे नीले समंदर में, एक और विशालकाय जीव रोशनी की ओर बढ़ने लगा है...",
+        "es": "Y en el abismo azul, otro titán comienza a subir hacia la luz...",
+        "pt": "E no abismo azul, outro titã começa a subir em direção à luz..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "calm open deep blue sea horizon",
+          "id": "10782300",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "calm open deep blue sea horizon",
+          "id": "33332050",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "calm open deep blue sea horizon",
+          "id": "12517486",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "blue whale emerging to surface water"
+        },
+        {
+          "provider": "pexels",
+          "q": "calm open deep blue sea horizon"
+        },
+        {
+          "provider": "pixabay",
+          "q": "cinematic whale rising underwater rays"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "To understand the sheer magnitude of this titan, you have to look closely at its physical architecture. Biologists confirmed the record length of an individual captured in the Panama Canal at twenty-nine point nine metres long.",
+        "hi": "इस महाकाय जीव के आकार को समझने के लिए इसकी शारीरिक बनावट को देखना होगा। पनामा नहर में पकड़ी गई एक व्हेल की लंबाई वैज्ञानिकों द्वारा उनतीस दशमलव नौ मीटर दर्ज की गई थी।",
+        "es": "Para comprender la verdadera magnitud de este titán, hay que examinar su anatomía. Los biólogos confirmaron la longitud récord de un individuo capturado en el canal de Panamá en veintinueve coma nueve metros.",
+        "pt": "Para entender a verdadeira magnitude deste titã, é preciso examinar sua anatomia. Biólogos confirmaram o comprimento recorde de um indivíduo capturado no Canal do Panamá em vinte e nove vírgula nove metros."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "underwater clear blue ocean sunlight",
+          "id": "32790667",
+          "takes": [
+            [
+              0,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater clear blue ocean sunlight",
+          "id": "4300092",
+          "takes": [
+            [
+              10,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater clear blue ocean sunlight",
+          "id": "12866253",
+          "takes": [
+            [
+              6,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial wide angle blue whale body"
+        },
+        {
+          "provider": "pexels",
+          "q": "underwater clear blue ocean sunlight"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow cinematic surface whale swimming"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Anatomy of a Giant",
+            "hi": "महाकाय की शारीरिक बनावट",
+            "es": "Anatomía de un gigante",
+            "pt": "Anatomia de um gigante"
+          },
+          "at": 0.5
+        },
+        {
+          "kind": "map",
+          "text": {
+            "en": "Panama Canal",
+            "hi": "पनामा नहर",
+            "es": "Canal de Panamá",
+            "pt": "Canal do Panamá"
+          },
+          "geo": {
+            "lat": 9.1,
+            "lon": -79.7
+          },
+          "at": 2.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "While historical whalers claimed sightings of monsters stretching thirty-three point six metres, modern biomechanics proves there is an inescapable ceiling. Hydrodynamic models indicate a blue whale could not exceed thirty-three metres because of metabolic constraints.",
+        "hi": "व्हेल शिकारियों ने भले ही तैंतीस दशमलव छह मीटर तक के जीवों को देखने का दावा किया हो, लेकिन बायोमैकेनिक्स साबित करता है कि इसकी सीमा है। मेटाबोलिक सीमाओं के कारण ये तैंतीस मीटर से अधिक नहीं बढ़ सकते।",
+        "es": "Aunque antiguos balleneros aseguraron ver monstruos de treinta y tres coma seis metros, la biomecánica moderna demuestra un límite insuperable. Los modelos hidrodinámicos indican que no podrían superar los treinta y tres metros por restricciones metabólicas.",
+        "pt": "Embora baleeiros antigos alegassem avistar monstros de trinta e três vírgula seis metros, a biomecânica moderna comprova um limite intransponível. Modelos hidrodinâmicos indicam que ela não superaria trinta e três metros por restrições metabólicas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "deep underwater sun rays moving",
+          "id": "38350415",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "deep underwater sun rays moving",
+          "id": "32048613",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "deep underwater sun rays moving",
+          "id": "4300092",
+          "takes": [
+            [
+              12,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "overhead drone tracking whale swimming"
+        },
+        {
+          "provider": "pexels",
+          "q": "deep underwater sun rays moving"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow cinematic ocean water rolling"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "33",
+            "hi": "33",
+            "es": "33",
+            "pt": "33"
+          },
+          "sub": {
+            "en": "metres physical metabolic limit",
+            "hi": "मीटर अधिकतम शारीरिक सीमा",
+            "es": "metros de límite metabólico físico",
+            "pt": "metros de limite metabólico físico"
+          },
+          "at": 1.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "Fueling this immense biological engine requires unprecedented feeding machinery. Beneath its lower jaw, the throat region possesses between sixty and eighty-eight grooves, expanding like an accordion to engulf entire schools of prey in one gulp.",
+        "hi": "इस विशालकाय शरीर को ऊर्जा देने के लिए एक अद्भुत भोजन प्रणाली की ज़रूरत होती है। इसके निचले जबड़े के नीचे साठ से अठासी खांचे होते हैं, जो एक ही बार में भारी मात्रा में पानी और शिकार को निगलने के लिए फैलते हैं।",
+        "es": "Alimentar este inmenso motor biológico exige una maquinaria sin precedentes. Bajo la mandíbula inferior, la garganta cuenta con entre sesenta y ochenta y ocho surcos que se expanden como un acordeón para engullir presas enteras.",
+        "pt": "Abastecer este imenso motor biológico exige uma máquina sem precedentes. Sob a mandíbula inferior, a garganta possui entre sessenta e oitenta e oito sulcos que se expandem como um acordeão para engolir cardumes inteiros."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "swarming krill school underwater macro",
+          "id": "34049172",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater macro shot whale throat grooves"
+        },
+        {
+          "provider": "pexels",
+          "q": "swarming krill school underwater macro"
+        },
+        {
+          "provider": "pixabay",
+          "q": "blue whale mouth open feeding"
+        }
+      ],
+      "shots": 1,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "Instead of teeth, the upper jaw is lined with seventy to four hundred black baleen plates. These fibrous combs, each measuring less than one metre, filter millions of tiny krill while expelling metric tons of trapped water.",
+        "hi": "दांतों के बजाय, इसके ऊपरी जबड़े में सत्तर से चार सौ काले बेलीन प्लेट्स की कतार होती है। एक मीटर से कम लंबी ये रेशेदार कंघियां पानी को बाहर निकालकर लाखों छोटे क्रिल को अंदर रोक लेती हैं।",
+        "es": "En lugar de dientes, la mandíbula superior está cubierta por setenta a cuatrocientas barbas negras. Estos peines fibrosos, de menos de un metro cada uno, filtran millones de diminutos kril mientras expulsan toneladas de agua.",
+        "pt": "Em vez de dentes, a mandíbula superior é revestida por setenta a quatrocentas cerdas negras. Esses pentes fibrosos de menos de um metro filtram milhões de pequenos krills expelindo toneladas de água."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "detail shot whale baleen plates underwater"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot ocean krill swimming"
+        },
+        {
+          "provider": "pixabay",
+          "q": "underwater close up whale head"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "400",
+            "hi": "400",
+            "es": "400",
+            "pt": "400"
+          },
+          "sub": {
+            "en": "black baleen plates",
+            "hi": "काली बेलीन प्लेट्स",
+            "es": "barbas de ballena negras",
+            "pt": "cerdas de barbatana negras"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "Their voices dominate the deep ocean channels across entire planetary basins. Blue whales communicate using fundamental frequencies ranging from eight to twenty-five hertz, producing deep acoustic rumbles that travel thousands of kilometres beneath dark crashing waves.",
+        "hi": "इनकी आवाज़ें पूरे महासागरीय बेसिन में गूंजती हैं। ब्लू व्हेल आठ से पच्चीस हर्ट्ज़ की बुनियादी आवृत्तियों का उपयोग करके संवाद करती हैं, जिनकी धीमी गड़गड़ाहट समुद्र की लहरों के नीचे हज़ारों किलोमीटर तक जा सकती है।",
+        "es": "Sus cantos dominan los canales oceánicos a través de cuencas planetarias enteras. Se comunican mediante frecuencias fundamentales de ocho a veinticinco hercios, generando retumbos acústicos que viajan miles de kilómetros bajo las olas.",
+        "pt": "Suas vozes dominam os canais oceânicos através de bacias planetárias inteiras. Elas se comunicam usando frequências de oito a vinte e cinco hertz, produzindo estrondos acústicos que viajam milhares de quilômetros sob as ondas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "ocean surface wave cinematic slow motion",
+          "id": "28805527",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "ocean surface wave cinematic slow motion",
+          "id": "9722412",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "ocean surface wave cinematic slow motion",
+          "id": "37259189",
+          "takes": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "deep blue sea underwater light rays"
+        },
+        {
+          "provider": "pexels",
+          "q": "ocean surface wave cinematic slow motion"
+        },
+        {
+          "provider": "pixabay",
+          "q": "underwater dark deep water perspective"
+        }
+      ],
+      "shots": 3,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "Centuries of evolution split these creatures into four recognized subspecies around the globe. In the North Indian Ocean, a resident subspecies navigates tropical waters, while massive Antarctic populations undertake daring voyages to freezing circumpolar currents.",
+        "hi": "विकास के लंबे दौर ने इन्हें दुनिया भर में चार मान्यता प्राप्त उप-प्रजातियों में बांट दिया। उत्तरी हिंद महासागर में एक उप-प्रजाति उष्णकटिबंधीय पानी में रहती है, जबकि अंटार्कटिक आबादी बर्फीली जलधाराओं की ओर यात्रा करती है।",
+        "es": "Siglos de evolución dividieron a estas criaturas en cuatro subespecies reconocidas en todo el planeta. En el océano Índico septentrional habita una subespecie en aguas tropicales, mientras poblaciones antárticas viajan a corrientes heladas.",
+        "pt": "Séculos de evolução dividiram essas criaturas em quatro subespécies reconhecidas pelo globo. No norte do Oceano Índico habita uma subespécie em águas tropicais, enquanto populações antárticas viajam até correntes gélidas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tropical blue ocean calm aerial view",
+          "id": "7618009",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tropical blue ocean calm aerial view",
+          "id": "13348513",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tropical blue ocean calm aerial view",
+          "id": "38223113",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial shot whale swimming polar ice"
+        },
+        {
+          "provider": "pexels",
+          "q": "tropical blue ocean calm aerial view"
+        },
+        {
+          "provider": "pixabay",
+          "q": "glacier icebergs deep cold water"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Global Sovereigns",
+            "hi": "वैश्विक सम्राट",
+            "es": "Soberanos globales",
+            "pt": "Soberanos globais"
+          },
+          "at": 0.5
+        },
+        {
+          "kind": "stat",
+          "text": {
+            "en": "4",
+            "hi": "4",
+            "es": "4",
+            "pt": "4"
+          },
+          "sub": {
+            "en": "recognized subspecies worldwide",
+            "hi": "मान्यता प्राप्त उप-प्रजातियां",
+            "es": "subespecies reconocidas en el mundo",
+            "pt": "subespécies reconhecidas no mundo"
+          },
+          "at": 1.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "Fossil records trace their formidable lineage deep into our planet's past. The earliest discovered anatomically modern skull fossil dates back roughly one point five million years ago to the Early Pleistocene of southern Italy.",
+        "hi": "जीवाश्म रिकॉर्ड इनके विशाल इतिहास को पृथ्वी के पुराने दौर में ले जाते हैं। आधुनिक शारीरिक संरचना वाली खोपड़ी का सबसे पहला जीवाश्म दक्षिणी इटली में लगभग एक दशमलव पांच मिलियन वर्ष पुराना मिला था।",
+        "es": "Los fósiles remontan este formidable linaje al pasado del planeta. El cráneo anatómicamente moderno más antiguo descubierto data de hace aproximadamente uno coma cinco millones de años en el Pleistoceno temprano de Italia.",
+        "pt": "Os fósseis revelam uma linhagem formidável no passado do planeta. O crânio anatomicamente moderno mais antigo descoberto data de cerca de um vírgula cinco milhão de anos atrás, no início do Pleistoceno da Itália."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "mediterranean sea rocky coastline aerial",
+          "id": "19151792",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "mediterranean sea rocky coastline aerial",
+          "id": "18467942",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "mediterranean sea rocky coastline aerial",
+          "id": "27196073",
+          "takes": [
+            [
+              40,
+              46
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "ancient sea floor underwater rocks"
+        },
+        {
+          "provider": "pexels",
+          "q": "mediterranean sea rocky coastline aerial"
+        },
+        {
+          "provider": "pixabay",
+          "q": "deep underwater sunbeam abyss"
+        }
+      ],
+      "shots": 3,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "Yet their genetic story holds unexpected secrets of open-sea encounters. A twenty twenty-four genome analysis of North Atlantic blue whales discovered that approximately three point five percent of their genetic material came from hybridizing with fin whales.",
+        "hi": "फिर भी इनकी आनुवंशिक कहानी में गहरे समुद्र के कई अनपेक्षित रहस्य हैं। उत्तरी अटलांटिक की ब्लू व्हेल्स के एक विश्लेषण में पाया गया कि उनके जीनोम का लगभग तीन दशमलव पांच प्रतिशत हिस्सा फिन व्हेल से आया था।",
+        "es": "Pero su historia genética esconde secretos inesperados de encuentros en altamar. Un análisis genómico de ballenas azules del Atlántico Norte descubrió que aproximadamente tres coma cinco por ciento de su genoma proviene de híbridos con rorcuales comunes.",
+        "pt": "Mas sua história genética guarda segredos inesperados em alto-mar. Uma análise genômica de baleias-azuis do Atlântico Norte descobriu que cerca de três vírgula cinco por cento de seu genoma veio do cruzamento com baleias-comuns."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "dark open ocean surface waves cinematic",
+          "id": "37259189",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dark open ocean surface waves cinematic",
+          "id": "34964458",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dark open ocean surface waves cinematic",
+          "id": "5668613",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "two whales swimming together underwater"
+        },
+        {
+          "provider": "pexels",
+          "q": "dark open ocean surface waves cinematic"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial shot two whales ocean"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "3.5",
+            "hi": "3.5",
+            "es": "3,5",
+            "pt": "3,5"
+          },
+          "sub": {
+            "en": "percent genome from fin whales",
+            "hi": "प्रतिशत जीनोम फिन व्हेल से",
+            "es": "por ciento de genoma de rorcual común",
+            "pt": "por cento do genoma de baleia-comum"
+          },
+          "at": 1.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "During the twentieth century, steam-powered vessels and exploding harpoons turned the oceans into a ruthless slaughterhouse. Whalers hunted the species nearly to complete extinction before the International Whaling Commission finally banned hunting in nineteen sixty-six.",
+        "hi": "बीसवीं सदी में भाप से चलने वाले जहाजों और विस्फोट करने वाले भालों ने समुद्र को कत्लगाह बना दिया था। व्हेल शिकारियों ने इनका इतना शिकार किया कि 1966 में प्रतिबंध लगने से पहले ये लगभग विलुप्त हो चुकी थीं।",
+        "es": "En el siglo veinte, los barcos a vapor y arpones explosivos convirtieron los mares en un matadero implacable. Se cazó a la especie al borde del exterminio antes de que la Comisión Ballenera Internacional prohibiera su caza en mil novecientos sesenta y seis.",
+        "pt": "No século vinte, navios a vapor e arpões explosivos transformaram os mares num matadouro implacável. Os baleeiros caçaram a espécie à beira da extinção antes de a Comissão Baleeira Internacional proibir a caça em mil novecentos e sessenta e seis."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "stormy rough dark ocean water",
+          "id": "32844046",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "stormy rough dark ocean water",
+          "id": "37259189",
+          "takes": [
+            [
+              10,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "stormy rough dark ocean water",
+          "id": "34270428",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "black and white archival whaling ship sea"
+        },
+        {
+          "provider": "pexels",
+          "q": "stormy rough dark ocean water"
+        },
+        {
+          "provider": "pixabay",
+          "q": "dramatic stormy sea waves crashing"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Edge of Extinction",
+            "hi": "विलुप्ति की कगार पर",
+            "es": "Al borde del exterminio",
+            "pt": "À beira da extinção"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "Historical records show that whalers logged eighty-eight individuals longer than thirty metres, including an extraordinary animal measuring thirty-three metres. Thousands vanished from the waters before science could document their natural behaviors.",
+        "hi": "पुराने दस्तावेज़ बताते हैं कि शिकारियों ने तीस मीटर से लंबी अट्ठासी व्हेलों को मारा था, जिनमें एक तैंतीस मीटर की व्हेल भी शामिल थी। विज्ञान उनके व्यवहार को समझ पाता, उससे पहले हज़ारों व्हेल खत्म हो चुकी थीं।",
+        "es": "Los registros históricos indican que los balleneros cazaron ochenta y ocho ejemplares de más de treinta metros, incluyendo uno de treinta y tres metros. Miles desaparecieron antes de que la ciencia pudiera documentar su comportamiento.",
+        "pt": "Registros históricos mostram que baleeiros capturaram oitenta e oito espécimes com mais de trinta metros, incluindo uma de trinta e três metros. Milhares desapareceram antes que a ciência documentasse seu comportamento."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "dark gloomy grey ocean mist",
+          "id": "34679317",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dark gloomy grey ocean mist",
+          "id": "35960538",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dark gloomy grey ocean mist",
+          "id": "28303677",
+          "takes": [
+            [
+              58,
+              64
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "historical vintage whaling vessel navigation"
+        },
+        {
+          "provider": "pexels",
+          "q": "dark gloomy grey ocean mist"
+        },
+        {
+          "provider": "pixabay",
+          "q": "cinematic solitary whale fluke dive"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "88",
+            "hi": "88",
+            "es": "88",
+            "pt": "88"
+          },
+          "sub": {
+            "en": "whales recorded over 30 metres",
+            "hi": "व्हेल दर्ज 30 मीटर से अधिक लंबी",
+            "es": "ballenas registradas de más de 30 metros",
+            "pt": "baleias registradas com mais de 30 metros"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "Although commercial harpoons have ceased, their battle for survival is far from over. The International Union for Conservation of Nature continues to list blue whales as endangered, as massive cargo ships and ocean noise disturb their sanctuary.",
+        "hi": "भले ही अब शिकार बंद हो चुका है, लेकिन उनके अस्तित्व की जंग अभी खत्म नहीं हुई है। इंटरनेशनल यूनियन फॉर कंजर्वेशन ऑफ नेचर ने इन्हें अभी भी लुप्तप्राय श्रेणी में रखा है, क्योंकि मालवाहक जहाज और ध्वनि प्रदूषण इनके लिए खतरा बने हुए हैं।",
+        "es": "Aunque los arpones comerciales cesaron, su lucha por sobrevivir continúa. La Unión Internacional para la Conservación de la Naturaleza mantiene a la ballena azul como especie en peligro, amenazada por cargueros gigantescos y ruido oceánico.",
+        "pt": "Embora os arpões comerciais tenham cessado, sua luta pela sobrevivência não acabou. A União Internacional para a Conservação da Natureza mantém a baleia-azul como espécie ameaçada, acuada por cargueiros gigantescos e ruído marinho."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot giant cargo ship wake",
+          "id": "40145888",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "large cargo container ship ocean cruising"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot giant cargo ship wake"
+        },
+        {
+          "provider": "pixabay",
+          "q": "blue whale swimming peaceful blue water"
+        }
+      ],
+      "shots": 1,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Endangered Leviathan",
+            "hi": "लुप्तप्राय महाकाय जीव",
+            "es": "Leviatán amenazado",
+            "pt": "Leviatã ameaçado"
+          },
+          "sub": {
+            "en": "IUCN Red List Status",
+            "hi": "आईयूसीएन रेड लिस्ट स्थिति",
+            "es": "Estado en la Lista Roja de la UICN",
+            "pt": "Status na Lista Vermelha da UICN"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s18",
+      "longOnly": true,
+      "vo": {
+        "en": "These ocean giants survived ice ages and commercial whaling to remain the undisputed heavyweight champions in the history of life on Earth. With worldwide protection in place, their low-frequency calls can still echo across every open ocean basin.",
+        "hi": "ये समुद्री जीव हिमयुग और इंसानी शिकार से बचते हुए धरती के इतिहास में जीवन के सबसे विशाल सम्राट बने हुए हैं। वैश्विक संरक्षण के दम पर इनकी गूंजती आवाजें आज भी हर महासागर में सुनाई देती हैं।",
+        "es": "Estos gigantes oceánicos sobrevivieron a glaciaciones y a la caza comercial para seguir siendo los campeones indiscutibles de la vida en la Tierra. Con protección global, sus llamadas graves aún resuenan en cada cuenca oceánica.",
+        "pt": "Esses gigantes oceânicos sobreviveram a eras glaciais e à caça comercial para continuarem como os maiores animais da história da Terra. Com a proteção mundial, seus chamados graves ainda ecoam por todas as bacias oceânicas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "golden sunset over deep ocean water",
+          "id": "33546123",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "golden sunset over deep ocean water",
+          "id": "30112955",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "golden sunset over deep ocean water",
+          "id": "7825321",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "epic aerial drone blue whale swimming"
+        },
+        {
+          "provider": "pexels",
+          "q": "golden sunset over deep ocean water"
+        },
+        {
+          "provider": "pixabay",
+          "q": "whale tail splashing underwater rays"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia / Scientific Studies",
+            "hi": "स्रोत: Wikipedia / Scientific Studies",
+            "es": "Fuente: Wikipedia / Estudios científicos",
+            "pt": "Fonte: Wikipedia / Estudos científicos"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "music": {
+    "mood": "mystery",
+    "styles": [
+      "submerged hydrophone drone",
+      "low cello pulse",
+      "resonant sub-bass swell"
+    ],
+    "peak": "s3"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Blue whale",
+      "url": "https://en.wikipedia.org/wiki/Blue_whale",
+      "claims": [
+        "Reaching a maximum confirmed length of 29.9–30.5 m (98–100 ft) and weighing up to 190–200 t (190–200 long tons; 210–220 short tons), it is the largest animal known to have ever existed.",
+        "it is the largest animal known to have ever existed.",
+        "Four subspecies are recognized: B. m. musculus in the North Atlantic and North Pacific, B. m. intermedia in the Southern Ocean, B. m. brevicauda (the pygmy blue whale) in the Indian Ocean and South Pacific Ocean, and B. m. indica in the Northern Indian Ocean.",
+        "Blue whales vocalize, with a fundamental frequency ranging from 8 to 25 Hz",
+        "It was hunted almost to the point of extinction by whalers until the International Whaling Commission banned all blue whale hunting in 1966.",
+        "The International Whaling Commission (IWC) whaling database reports 88 individuals longer than 30 m (98 ft), including one of 33 m (108 ft). The record length was measured at 33.6 m (110 ft).",
+        "The longest blue whale ever scientifically measured was an individual captured in the Panama Canal; an examination of its cervical vertebrae confirmed that its length had not been exaggerated, and it measured 29.9 m (98 ft) from the tip of its snout to the tip of its tail.",
+        "Hydrodynamic models suggest a blue whale could not exceed 33 m (108 ft) because of metabolic and energy constraints.",
+        "The throat region has 60–88 grooves which allows the skin to expand during feeding.",
+        "The upper jaw is lined with 70–400 black baleen plates less than 1 m (3.3 ft) in length.",
+        "It has two blowholes that can squirt 9.1–12 m (30–39 ft) up in the air.",
+        "with Perucetus actually being heavier with a mean weight of 180 t (180 long tons; 200 short tons)",
+        "dating to the Early Pleistocene, roughly 1.5–1.25 million years ago.",
+        "In 2024, a genome analysis of North Atlantic blue whales found evidence that approximately 3.5% of the blue whales' genome was derived from hybridization with fin whales.",
+        "The International Union for Conservation of Nature has listed blue whales as endangered as of 2018."
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Would you ever swim next to a 200-ton whale if you had the chance?",
+      "hi": "क्या मौका मिले तो आप 200 टन की व्हेल के पास तैरना चाहेंगे?",
+      "es": "¿Te meterías al agua con una ballena de 200 toneladas si pudieras?",
+      "pt": "Você nadaria do lado de uma baleia de 200 toneladas se pudesse?"
+    },
+    "hookText": {
+      "en": "LARGER THAN *ANY* DINOSAUR",
+      "hi": "किसी भी डायनासोर से *बड़ा*",
+      "es": "MÁS GRANDE QUE *CUALQUIER* DINOSAURIO",
+      "pt": "MAIOR QUE *QUALQUER* DINOSSAURO"
+    },
+    "loop": {
+      "en": "And down in the blue abyss, another titan begins its climb toward the light...",
+      "hi": "और गहरे नीले समंदर में, एक और विशालकाय जीव रोशनी की ओर बढ़ने लगा है...",
+      "es": "Y en el abismo azul, otro titán comienza a subir hacia la luz...",
+      "pt": "E no abismo azul, outro titã começa a subir em direção à luz..."
+    },
+    "share": {
+      "en": "Share this with someone you'd take whale watching.",
+      "hi": "उसे शेयर करो जिसे आप व्हेल देखने साथ ले जाना चाहते हो।",
+      "es": "Compártelo con quien irías a ver ballenas.",
+      "pt": "Compartilha isso com quem você levaria pra ver baleias."
+    }
+  }
+}

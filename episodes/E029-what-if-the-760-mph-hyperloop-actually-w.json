@@ -1,0 +1,1605 @@
+{
+  "id": "E029",
+  "status": "approved",
+  "topic": "tech",
+  "angle": "what-if",
+  "look": "neon",
+  "title": {
+    "en": "What If the 760 MPH Hyperloop Actually Worked?",
+    "hi": "क्या होता अगर 760 मील प्रति घंटे का हाइपरलूप सच में काम कर जाता?",
+    "es": "¿Qué pasaría si el Hyperloop de 760 mph realmente funcionara?",
+    "pt": "E se o Hyperloop de 760 mph realmente funcionasse?"
+  },
+  "thumb": {
+    "en": "760 MPH *VACUUM* TRAIN",
+    "hi": "760 MPH *वैक्यूम* ट्रेन",
+    "es": "TREN AL *VACÍO* 760 MPH",
+    "pt": "TREM A *VÁCUO* 760 MPH"
+  },
+  "music": {
+    "mood": "investigate",
+    "styles": [
+      "pulsing synth bass",
+      "ticking tension percussion",
+      "futuristic electronic drone"
+    ],
+    "peak": "s15"
+  },
+  "engage": {
+    "ask": {
+      "en": "Would you actually get into a pod going 760 mph with no windows?",
+      "hi": "क्या आप बिना खिड़की वाले पॉड में 760 mph की रफ़्तार से बैठेंगे?",
+      "es": "¿Te subirías a una cápsula sin ventanas a 760 mph?",
+      "pt": "Você entraria numa cápsula a 760 mph sem janelas?"
+    },
+    "hookText": {
+      "en": "THE *HYPERLOOP* ILLUSION",
+      "hi": "हाइपरलूप का *असली* सच",
+      "es": "LA ILUSIÓN DEL *HYPERLOOP*",
+      "pt": "A ILUSÃO DO *HYPERLOOP*"
+    },
+    "loop": {
+      "en": "And that leaves engineers asking if anyone will ever travel through a vacuum tube...",
+      "hi": "और इसी वजह से इंजीनियर सोच रहे हैं कि क्या कोई कभी वैक्यूम ट्यूब में सफ़र करेगा...",
+      "es": "Y eso deja a los ingenieros preguntándose si alguien viajará alguna vez en un tubo al vacío...",
+      "pt": "E isso deixa os engenheiros se perguntando se alguém viajará algum dia em um tubo de vácuo..."
+    },
+    "share": {
+      "en": "Share this with someone who hates long train rides.",
+      "hi": "उसे भेजो जिसे लंबी ट्रेन यात्रा बिल्कुल पसंद नहीं।",
+      "es": "Compártelo con quien odie los viajes largos en tren.",
+      "pt": "Compartilhe com quem odeia viagens longas de trem."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "What would stop your trip to San Francisco at 760 mph before it ever started?",
+        "hi": "सैन फ्रांसिस्को के लिए 760 मील प्रति घंटे का आपका सफ़र शुरू होने से पहले ही क्या रोक देगा?",
+        "es": "¿Qué detendría tu viaje a San Francisco a 760 mph antes de empezar?",
+        "pt": "O que impediria sua viagem para San Francisco a 760 mph antes mesmo de começar?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot futuristic illuminated tunnel",
+          "id": "12781171",
+          "takes": [
+            [
+              16,
+              26
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot futuristic illuminated tunnel",
+          "id": "34771057",
+          "takes": [
+            [
+              1,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot futuristic illuminated tunnel"
+        },
+        {
+          "provider": "pixabay",
+          "q": "low angle high speed train motion"
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse glowing light trails speed"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "The Hyperloop Dream",
+            "hi": "हाइपरलूप का सपना",
+            "es": "El sueño de Hyperloop",
+            "pt": "O sonho do Hyperloop"
+          },
+          "sub": {
+            "en": "760 mph vacuum transit",
+            "hi": "760 मील प्रति घंटे का सफ़र",
+            "es": "Tránsito al vacío a 760 mph",
+            "pt": "Trânsito a vácuo a 760 mph"
+          },
+          "at": 1.2
+        }
+      ],
+      "slowmo": true,
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "Engineers proposed pumping steel tubes down to just one millibar of pressure, leaving almost no air resistance to slow capsules down.",
+        "hi": "इंजीनियरों ने स्टील ट्यूब का दबाव सिर्फ़ एक मिलीबार तक घटाने का प्रस्ताव दिया, ताकि हवा की रुकावट लगभग ख़त्म हो जाए।",
+        "es": "Los ingenieros propusieron bombear tubos de acero hasta solo un milibar de presión, eliminando casi toda resistencia del aire.",
+        "pt": "Os engenheiros propuseram bombear tubos de aço para apenas um milibar de pressão, deixando quase nenhuma resistência do ar."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "extreme close up industrial vacuum chamber valve",
+          "id": "5499030",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow pan steel structural engineering pipeline",
+          "id": "5499006",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow pan steel structural engineering pipeline",
+          "id": "4142947",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up industrial vacuum chamber valve"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro shot metal pipeline interior perspective"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow pan steel structural engineering pipeline"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Near-Vacuum Tube",
+            "hi": "वैक्यूम ट्यूब",
+            "es": "Tubo al vacío",
+            "pt": "Tubo de vácuo"
+          },
+          "sub": {
+            "en": "100 Pa atmospheric pressure",
+            "hi": "100 पास्कल का दबाव",
+            "es": "100 Pa de presión atmosférica",
+            "pt": "100 Pa de pressão atmosférica"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "Floating on a thin cushion of air, capsules were designed to reach seven hundred sixty miles per hour, cutting three hour trips to twenty minutes.",
+        "hi": "हवा के पतले कुशन पर तैरते हुए कैप्सूल 760 मील प्रति घंटे तक पहुँचने के लिए डिज़ाइन किए गए थे, जिससे तीन घंटे का सफ़र 20 मिनट का रह जाता।",
+        "es": "Flotando sobre un colchón de aire, las cápsulas alcanzarían setecientas sesenta millas por hora, reduciendo viajes de tres horas a veinte minutos.",
+        "pt": "Flutuando em um colchão de ar, as cápsulas alcançariam setecentas e sessenta milhas por hora, reduzindo viagens de três horas para vinte minutos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot sleek aerodynamic vehicle model",
+          "id": "29498822",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot sleek aerodynamic vehicle model",
+          "id": "3066431",
+          "takes": [
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "high speed motion blur tunnel lights",
+          "id": "31196472",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot sleek aerodynamic vehicle model"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro air levitation mechanical bearing"
+        },
+        {
+          "provider": "pexels",
+          "q": "high speed motion blur tunnel lights"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "760",
+            "hi": "760",
+            "es": "760",
+            "pt": "760"
+          },
+          "sub": {
+            "en": "mph top speed",
+            "hi": "मील प्रति घंटा अधिकतम रफ़्तार",
+            "es": "mph de velocidad máxima",
+            "pt": "mph de velocidade máxima"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "What happens when hundreds of miles of steel tube bake under the summer sun? The metal expands, threatening to shatter the vacuum seals.",
+        "hi": "क्या होता है जब सैकड़ों मील लंबी स्टील ट्यूब चिलचिलाती धूप में तपती है? धातु फैलने लगती है और वैक्यूम सील टूटने का ख़तरा पैदा हो जाता है।",
+        "es": "¿Qué pasa cuando cientos de millas de tubo de acero se calientan bajo el sol? El metal se expande, amenazando con romper los sellos de vacío.",
+        "pt": "O que acontece quando centenas de milhas de tubos de aço aquecem sob o sol? O metal se expande, ameaçando quebrar as vedações de vácuo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone vast sunny desert pipeline",
+          "id": "7142972",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle massive steel industrial pipes",
+          "id": "4778156",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone vast sunny desert pipeline",
+          "id": "12043107",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone vast sunny desert pipeline"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up metal expanding heat distortion"
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle massive steel industrial pipes"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Thermal Expansion",
+            "hi": "गर्मी से फैलाव",
+            "es": "Expansión térmica",
+            "pt": "Expansão térmica"
+          },
+          "sub": {
+            "en": "The vacuum sealing challenge",
+            "hi": "वैक्यूम सील की बड़ी चुनौती",
+            "es": "El reto del sellado al vacío",
+            "pt": "O desafio da vedação a vácuo"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "By late twenty twenty-six, major commercial efforts collapsed into insolvency. The fastest passenger test reached only one hundred seventy-two kilometres per hour.",
+        "hi": "साल 2026 के अंत तक बड़ी कंपनियाँ दिवालिया हो गईं। यात्रियों के साथ हुआ सबसे तेज़ टेस्ट सिर्फ़ 172 किलोमीटर प्रति घंटे तक ही पहुँच पाया।",
+        "es": "A finales de 2026, los principales proyectos comerciales cayeron en la insolvencia. La prueba de pasajeros más rápida alcanzó solo 172 kilómetros por hora.",
+        "pt": "No final de 2026, os principais esforços comerciais faliram. O teste mais rápido com passageiros atingiu apenas 172 quilômetros por hora."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial view empty straight experimental track",
+          "id": "9318006",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking abandoned concrete transportation tunnel",
+          "id": "12612761",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking abandoned concrete transportation tunnel",
+          "id": "856134",
+          "takes": [
+            [
+              8,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking abandoned concrete transportation tunnel"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro rust metal abandoned test track"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view empty straight experimental track"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "172",
+            "hi": "172",
+            "es": "172",
+            "pt": "172"
+          },
+          "sub": {
+            "en": "km/h passenger record",
+            "hi": "किमी/घंटा यात्री रिकॉर्ड",
+            "es": "km/h récord con pasajeros",
+            "pt": "km/h recorde com passageiros"
+          },
+          "at": 0.9
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "And that leaves engineers asking if anyone will ever travel through a vacuum tube...",
+        "hi": "और इसी वजह से इंजीनियर सोच रहे हैं कि क्या कोई कभी वैक्यूम ट्यूब में सफ़र करेगा...",
+        "es": "Y eso deja a los ingenieros preguntándose si alguien viajará alguna vez en un tubo al vacío...",
+        "pt": "E isso deixa os engenheiros se perguntando se alguém viajará algum dia em um tubo de vácuo..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow zoom out endless dark tube",
+          "id": "32934216",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow zoom out endless dark tube",
+          "id": "34127918",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow zoom out endless dark tube"
+        },
+        {
+          "provider": "pixabay",
+          "q": "silhouette engineer looking into futuristic tunnel"
+        },
+        {
+          "provider": "pexels",
+          "q": "abstract neon light speed motion blur"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "The Unfinished Journey",
+            "hi": "अधूरा सफ़र",
+            "es": "El viaje inacabado",
+            "pt": "A jornada inacabada"
+          },
+          "sub": {
+            "en": "No hyperloop in commercial service",
+            "hi": "कोई कमर्शियल हाइपरलूप नहीं",
+            "es": "Sin servicio comercial activo",
+            "pt": "Nenhum em serviço comercial"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "In July twenty twelve, Elon Musk announced the Hyperloop as a fifth mode of transport. He envisioned an autonomous system immune to weather and twice the speed of a plane, operating around the clock with remarkably low power consumption.",
+        "hi": "जुलाई 2012 में एलन मस्क ने परिवहन के पाँचवें साधन के रूप में हाइपरलूप की घोषणा की। उन्होंने मौसम से बेअसर और हवाई जहाज़ से दोगुनी रफ़्तार वाले एक ऐसे सिस्टम की कल्पना की, जो दिन-रात बहुत कम बिजली से चल सके।",
+        "es": "En julio de 2012, Elon Musk presentó el Hyperloop como un quinto modo de transporte. Imaginó un sistema autónomo inmune al clima y el doble de rápido que un avión, operando día y noche con un consumo energético sorprendentemente bajo.",
+        "pt": "Em julho de 2012, Elon Musk anunciou o Hyperloop como o quinto meio de transporte. Ele imaginou um sistema autônomo imune ao clima e duas vezes mais rápido que um avião, operando dia e noite com consumo de energia incrivelmente baixo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cinematic wide angle modern futuristic transport architecture",
+          "id": "7307219",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic wide angle modern futuristic transport architecture",
+          "id": "3136028",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot high tech infrastructure columns",
+          "id": "38800061",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot high tech infrastructure columns",
+          "id": "19851530",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic wide angle modern futuristic transport architecture",
+          "id": "41457939",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic wide angle modern futuristic transport architecture"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse dramatic sunset modern city skyline"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot high tech infrastructure columns"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Fifth Mode",
+            "hi": "पाँचवाँ साधन",
+            "es": "El quinto modo",
+            "pt": "O quinto modo"
+          },
+          "at": 0.3
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "Musk famously likened the concept to a cross between a Concorde, a railgun, and an air hockey table. Pods would glide above tracks on air bearings, pressurized by compressors to shoot across vast landscapes without wheels touching the ground.",
+        "hi": "मस्क ने इसकी तुलना कॉनकॉर्ड विमान, रेलगन और एयर हॉकी टेबल के संगम से की थी। बिना पहियों के पटरियों पर हवा के दबाव से तैरते हुए पॉड ज़मीन को छुए बिना तूफ़ानी रफ़्तार से भागने वाले थे।",
+        "es": "Musk comparó el concepto con una mezcla entre un Concorde, un cañón de riel y una mesa de hockey de aire. Las cápsulas levitarían sobre cojinetes de aire gracias a compresores, recorriendo enormes paisajes sin que las ruedas toquen el suelo.",
+        "pt": "Musk comparou o conceito a um cruzamento entre um Concorde, um canhão eletromagnético e uma mesa de aero-hóquei. As cápsulas deslizariam sobre mancais de ar pressurizados por compressores, cruzando paisagens sem rodas tocando o solo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up air hockey puck floating",
+          "id": "5780948",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up air hockey puck floating",
+          "id": "6557761",
+          "takes": [
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot experimental levitating transport sled",
+          "id": "19948477",
+          "takes": [
+            [
+              1,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot experimental levitating transport sled",
+          "id": "19948473",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up air hockey puck floating"
+        },
+        {
+          "provider": "pixabay",
+          "q": "detailed view turbine compressor spinning blades"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot experimental levitating transport sled"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "A Radical Hybrid",
+            "hi": "एक अनोखा मॉडल",
+            "es": "Un híbrido radical",
+            "pt": "Um híbrido radical"
+          },
+          "sub": {
+            "en": "Concorde meets air hockey",
+            "hi": "कॉनकॉर्ड और एयर हॉकी की तकनीक",
+            "es": "Concorde y mesa de hockey de aire",
+            "pt": "Concorde encontra aero-hóquei"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "The twenty thirteen alpha paper detailed capsules floating on a layer of air just zero point five to one point three millimetres thick. With rolling resistance eliminated, passenger pods seven feet four inches in diameter could glide effortlessly between cities.",
+        "hi": "साल 2013 के अल्फ़ा पेपर में सिर्फ़ 0.5 से 1.3 मिलीमीटर मोटी हवा की परत पर तैरने वाले कैप्सूल दिखाए गए थे। बिना किसी रगड़ के, सात फ़ीट चार इंच व्यास वाले ये यात्री पॉड शहरों के बीच आसानी से दौड़ सकते थे।",
+        "es": "El documento de 2013 detallaba cápsulas que flotaban sobre una capa de aire de apenas 0,5 a 1,3 milímetros. Al eliminar la resistencia a la rodadura, cápsulas de siete pies y cuatro pulgadas de diámetro se deslizarían sin esfuerzo entre ciudades.",
+        "pt": "O documento de 2013 detalhava cápsulas flutuando em uma camada de ar de apenas 0,5 a 1,3 milímetros. Sem resistência de rolamento, cápsulas de passageiros de sete pés e quatro polegadas de diâmetro deslizariam facilmente entre as cidades."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up precision metal gap calibration",
+          "id": "34741554",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up precision metal gap calibration",
+          "id": "7033925",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up precision metal gap calibration",
+          "id": "8971880",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle smooth pod moving along rail",
+          "id": "29244932",
+          "takes": [
+            [
+              8,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle smooth pod moving along rail",
+          "id": "6616692",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up precision metal gap calibration"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow pan technical engineering blueprint animation"
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle smooth pod moving along rail"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "0.5–1.3",
+            "hi": "0.5–1.3",
+            "es": "0,5–1,3",
+            "pt": "0,5–1,3"
+          },
+          "sub": {
+            "en": "mm air cushion layer",
+            "hi": "मिमी एयर कुशन की परत",
+            "es": "mm de colchón de aire",
+            "pt": "mm de camada de ar"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "To turn the vision into reality, SpaceX built a one-mile-long test track beside its Hawthorne facility. University teams from across the world competed, with a Munich team pushing an experimental pod to a blistering four hundred sixty-three kilometres per hour.",
+        "hi": "सपने को सच करने के लिए स्पेसएक्स ने अपनी हॉथॉर्न फैसिलिटी के पास एक मील लंबा टेस्ट ट्रैक बनाया। दुनिया भर की छात्र टीमों ने हिस्सा लिया, जहाँ म्यूनिख की एक टीम ने 463 किलोमीटर प्रति घंटे का नया रिकॉर्ड बनाया।",
+        "es": "Para hacer realidad la visión, SpaceX construyó una pista de pruebas de una milla cerca de su sede en Hawthorne. Equipos universitarios de todo el mundo compitieron, y un equipo de Múnich alcanzó un récord de 463 kilómetros por hora.",
+        "pt": "Para tornar a visão realidade, a SpaceX construiu uma pista de testes de uma milha ao lado de Hawthorne. Equipes universitárias competiram, e uma equipe de Munique bateu o recorde de 463 quilômetros por hora."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone straight vacuum tube test track",
+          "id": "9318006",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone straight vacuum tube test track",
+          "id": "30787360",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone straight vacuum tube test track",
+          "id": "9318007",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone straight vacuum tube test track",
+          "id": "26241112",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone straight vacuum tube test track",
+          "id": "9318006",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone straight vacuum tube test track"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot fast carbon fiber pod accelerating"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion pod crossing finish line barrier"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Student Race",
+            "hi": "छात्रों की दौड़",
+            "es": "La carrera estudiantil",
+            "pt": "A corrida estudantil"
+          },
+          "at": 0.3
+        }
+      ],
+      "slowmo": true,
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "Inside the tube, passengers were expected to feel an acceleration of zero point five g, roughly two to three times that of an airliner takeoff. Yet behind the dazzling speed lay severe engineering challenges that simulations began to uncover.",
+        "hi": "ट्यूब के अंदर यात्रियों को 0.5 जी का खिंचाव महसूस होना था, जो किसी यात्री विमान के टेकऑफ़ से दो से तीन गुना ज़्यादा है। लेकिन इस ज़बरदस्त रफ़्तार के पीछे कई गंभीर चुनौतियाँ थीं जो सिमुलेशन में सामने आने लगीं।",
+        "es": "Dentro del tubo, los pasajeros sentirían una aceleración de 0,5 g, unas dos o tres veces la de un despegue en avión comercial. Sin embargo, detrás de esa velocidad deslumbrante surgieron graves desafíos de ingeniería.",
+        "pt": "Dentro do tubo, os passageiros sentiriam uma aceleração de 0,5 g, cerca de duas a três vezes a de uma decolagem de avião. No entanto, por trás da velocidade impressionante, surgiram sérios desafios de engenharia."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "interior passenger capsule cinematic ambient lighting",
+          "id": "10385806",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "interior passenger capsule cinematic ambient lighting",
+          "id": "10385807",
+          "takes": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "interior passenger capsule cinematic ambient lighting",
+          "id": "10385871",
+          "takes": [
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow pan futuristic ergonomic transit seating",
+          "id": "31231425",
+          "takes": [
+            [
+              4,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow pan futuristic ergonomic transit seating",
+          "id": "31692240",
+          "takes": [
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "interior passenger capsule cinematic ambient lighting"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up g force pressure gauge needle"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow pan futuristic ergonomic transit seating"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "0.5",
+            "hi": "0.5",
+            "es": "0,5",
+            "pt": "0,5"
+          },
+          "sub": {
+            "en": "g inertial acceleration",
+            "hi": "जी का इनर्शियल दबाव",
+            "es": "g de aceleración inercial",
+            "pt": "g de aceleração inercial"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "Computer simulations quickly revealed that air pushing against the pod face would choke the tube near supersonic speeds. To fix the problem, software models suggested the steel tubes would actually need to be thirteen feet wide, massively inflating construction budgets.",
+        "hi": "कंप्यूटर सिमुलेशन ने दिखाया कि तेज़ रफ़्तार में पॉड के आगे हवा जमने से ट्यूब ब्लॉक होने लगेगी। इसे हल करने के लिए मॉडल्स ने सुझाव दिया कि ट्यूब को 13 फ़ीट चौड़ा करना पड़ेगा, जिससे निर्माण लागत बेतहाशा बढ़ गई।",
+        "es": "Las simulaciones por computadora revelaron que el aire frente a la cápsula bloquearía el tubo a velocidades cercanas a la del sonido. Para solucionarlo, los modelos sugirieron tubos de trece pies de ancho, disparando los presupuestos de construcción.",
+        "pt": "Simulações de computador revelaram que o ar contra a cápsula bloquearia o tubo em velocidades quase supersônicas. Para resolver o problema, os modelos sugeriram tubos de treze pés de largura, inflando drasticamente os custos de construção."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro computational fluid dynamics wind tunnel",
+          "id": "9667989",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro computational fluid dynamics wind tunnel",
+          "id": "29168321",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro computational fluid dynamics wind tunnel",
+          "id": "35760097",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing giant steel tube manufacturing",
+          "id": "29941034",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing giant steel tube manufacturing",
+          "id": "7220976",
+          "takes": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro computational fluid dynamics wind tunnel"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse construction site massive concrete pillars"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing giant steel tube manufacturing"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "The Kantrowitz Limit",
+            "hi": "कैंट्रोविट्ज़ की सीमा",
+            "es": "El límite de Kantrowitz",
+            "pt": "O limite de Kantrowitz"
+          },
+          "sub": {
+            "en": "13-foot tube requirement",
+            "hi": "13 फ़ीट चौड़ी ट्यूब की ज़रूरत",
+            "es": "Tubo requerido de 13 pies",
+            "pt": "Necessidade de tubo de 13 pés"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "Governments around the globe raced to sign feasibility studies. In India, planners evaluated a route from Mumbai to Pune to replace a three-hour drive, while South Korea explored a Hypertube line connecting Seoul to Busan in about sixteen minutes.",
+        "hi": "दुनिया भर की सरकारों में इसके अध्ययन शुरू करने की होड़ लग गई। भारत में मुंबई से पुणे का तीन घंटे का सफ़र घटाने पर विचार हुआ, जबकि दक्षिण कोरिया ने सियोल और बुसान को महज़ 16 मिनट में जोड़ने की योजना बनाई।",
+        "es": "Gobiernos de todo el mundo firmaron estudios de viabilidad. En India, planearon una ruta de Bombay a Pune para acortar un viaje de tres horas, mientras Corea del Sur exploraba una línea Hypertube para conectar Seúl y Busán en dieciséis minutos.",
+        "pt": "Governos de todo o mundo assinaram estudos de viabilidade. Na Índia, planejou-se uma rota de Mumbai a Pune para encurtar três horas, enquanto a Coreia do Sul estudava um Hypertube ligando Seul a Busan em cerca de dezesseis minutos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone mumbai expressway traffic flow",
+          "id": "38920621",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone mumbai expressway traffic flow",
+          "id": "30368372",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone mumbai expressway traffic flow",
+          "id": "30381474",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone mumbai expressway traffic flow",
+          "id": "31048580",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot high speed passenger railway",
+          "id": "39550257",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone mumbai expressway traffic flow"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse seoul modern highway night lights"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot high speed passenger railway"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Global Ambitions",
+            "hi": "वैश्विक महत्वाकांक्षा",
+            "es": "Ambición global",
+            "pt": "Ambições globais"
+          },
+          "at": 0.3
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens when governments scrutinize the balance sheet? In twenty twenty-four, South Korea withdrew funding after evaluators cited high uncertainty and concluded the plan was economically unviable, echoing growing doubts from economists and infrastructure planners worldwide.",
+        "hi": "क्या होता है जब सरकारें ख़र्चों का बारीकी से हिसाब लगाती हैं? साल 2024 में दक्षिण कोरिया ने अनिश्चितता और भारी ख़र्च के चलते प्रोजेक्ट से हाथ खींच लिए, जो दुनिया भर के अर्थशास्त्रियों के संदेह को सही साबित कर रहा था।",
+        "es": "¿Qué pasa cuando los gobiernos revisan los costos? En 2024, Corea del Sur retiró su financiamiento tras señalar una alta incertidumbre y concluir que no era viable económicamente, confirmando las dudas de economistas en todo el mundo.",
+        "pt": "O que acontece quando os governos examinam os custos? Em 2024, a Coreia do Sul retirou o financiamento devido à alta incerteza e inviabilidade econômica, ecoando dúvidas crescentes de especialistas no mundo todo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial view halted infrastructure construction site",
+          "id": "31007076",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow zoom out empty modern railway bridge",
+          "id": "26770796",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view halted infrastructure construction site",
+          "id": "30811367",
+          "takes": [
+            [
+              12,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow zoom out empty modern railway bridge",
+          "id": "30458395",
+          "takes": [
+            [
+              3,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow zoom out empty modern railway bridge",
+          "id": "36108331",
+          "takes": [
+            [
+              1,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow zoom out empty modern railway bridge"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up financial contract stamps"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view halted infrastructure construction site"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Funding Withdrawn",
+            "hi": "फ़ंडिंग वापस ली",
+            "es": "Financiamiento cancelado",
+            "pt": "Financiamento cancelado"
+          },
+          "sub": {
+            "en": "High uncertainty and risk",
+            "hi": "भारी अनिश्चितता और जोखिम",
+            "es": "Alta incertidumbre y riesgo",
+            "pt": "Alta incerteza e risco"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Virgin Hyperloop did manage a human test in November twenty twenty, carrying two passengers inside a test tube. But instead of flying near the speed of sound, their pod crawled to a top speed of just one hundred seventy-two kilometres per hour.",
+        "hi": "वर्जिन हाइपरलूप ने नवंबर 2020 में अपनी टेस्ट ट्यूब में दो इंसानों को बैठाकर परीक्षण किया। लेकिन आवाज़ की रफ़्तार से उड़ने के बजाय उनका यह पॉड सिर्फ़ 172 किलोमीटर प्रति घंटे की धीमी गति तक ही पहुँच पाया।",
+        "es": "Virgin Hyperloop logró una prueba humana en noviembre de 2020, transportando a dos pasajeros. Pero en lugar de volar cerca de la velocidad del sonido, la cápsula apenas alcanzó una velocidad máxima de 172 kilómetros por hora.",
+        "pt": "A Virgin Hyperloop realizou um teste tripulado em novembro de 2020 com dois passageiros. Mas, em vez de voar perto da velocidade do som, a cápsula atingiu uma velocidade máxima de apenas 172 quilômetros por hora."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide angle low light experimental transit tunnel",
+          "id": "9809308",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle low light experimental transit tunnel",
+          "id": "5422223",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot pod gliding slowly along track",
+          "id": "7079885",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot pod gliding slowly along track",
+          "id": "7108925",
+          "takes": [
+            [
+              42,
+              48
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot pod gliding slowly along track",
+          "id": "41157329",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot pod gliding slowly along track"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up digital speedometer rising slowly"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle low light experimental transit tunnel"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "172",
+            "hi": "172",
+            "es": "172",
+            "pt": "172"
+          },
+          "sub": {
+            "en": "km/h human test speed",
+            "hi": "किमी/घंटा मानव टेस्ट गति",
+            "es": "km/h prueba con humanos",
+            "pt": "km/h velocidade do teste"
+          },
+          "at": 0.9
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "Then came the financial reckoning. Hyperloop One shut down permanently at the end of twenty twenty-three. By March twenty twenty-six, Dutch pioneer Hardt Hyperloop was declared insolvent, followed immediately by Spanish startup Zeleros, extinguishing major commercial projects.",
+        "hi": "फिर आई आर्थिक मंदी की मार। हाइपरलूप वन साल 2023 के अंत में पूरी तरह बंद हो गई। मार्च 2026 तक डच कंपनी हार्ड्ट हाइपरलूप और स्पेनिश स्टार्टअप ज़ेलेरोस दोनों दिवालिया हो गए, जिससे ये बड़े सपने बिखर गए।",
+        "es": "Luego llegó el colapso financiero. Hyperloop One cerró definitivamente a finales de 2023. Para marzo de 2026, la pionera neerlandesa Hardt Hyperloop se declaró insolvente, seguida de la española Zeleros, extinguiendo los principales proyectos.",
+        "pt": "Então veio o colapso financeiro. A Hyperloop One encerrou as operações no final de 2023. Em março de 2026, a holandesa Hardt Hyperloop faliu, seguida pela espanhola Zeleros, extinguindo os grandes projetos comerciais."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot deserted industrial tech facility",
+          "id": "12043107",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot deserted industrial tech facility",
+          "id": "31025202",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot deserted industrial tech facility",
+          "id": "30666509",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot deserted industrial tech facility",
+          "id": "6487636",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dramatic low angle empty tube structure",
+          "id": "7598737",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot deserted industrial tech facility"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow pan closed metal gate padlock"
+        },
+        {
+          "provider": "pexels",
+          "q": "dramatic low angle empty tube structure"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Collapse",
+            "hi": "सपनों का अंत",
+            "es": "El colapso",
+            "pt": "O colapso"
+          },
+          "at": 0.3
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "Musk once noted that a hyperloop would work far better on Mars, where the atmosphere is only one percent as dense as Earth's. On our planet, maintaining thousands of miles of near-vacuum steel tubes proved too fragile and expensive to survive.",
+        "hi": "मस्क ने एक बार कहा था कि हाइपरलूप मंगल ग्रह पर बेहतर काम करेगा, जहाँ का वायुमंडल धरती से सिर्फ़ एक प्रतिशत घना है। हमारी धरती पर हज़ारों मील लंबी वैक्यूम ट्यूब बनाना और संभालना बहुत महँगा और कमज़ोर साबित हुआ।",
+        "es": "Musk señaló una vez que un hyperloop funcionaría mucho mejor en Marte, donde la atmósfera es solo un uno por ciento tan densa como la de la Tierra. En nuestro planeta, mantener miles de millas al vacío resultó demasiado frágil y costoso.",
+        "pt": "Musk disse certa vez que o hyperloop funcionaria muito melhor em Marte, onde a atmosfera tem apenas um por cento da densidade da Terra. No nosso planeta, manter milhares de milhas de tubos de vácuo provou ser frágil e caro demais."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone barren red desert landscape",
+          "id": "11657766",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone barren red desert landscape",
+          "id": "8239217",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone barren red desert landscape",
+          "id": "9317158",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow zoom out gleaming train tracks sunset",
+          "id": "19959741",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow zoom out gleaming train tracks sunset",
+          "id": "5156876",
+          "takes": [
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone barren red desert landscape"
+        },
+        {
+          "provider": "pixabay",
+          "q": "cinematic horizon distant modern high speed train"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow zoom out gleaming train tracks sunset"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia - Hyperloop",
+            "hi": "स्रोत: विकिपीडिया - हाइपरलूप",
+            "es": "Fuente: Wikipedia - Hyperloop",
+            "pt": "Fonte: Wikipédia - Hyperloop"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Hyperloop",
+      "url": "https://en.wikipedia.org/wiki/Hyperloop",
+      "claims": [
+        "Hyperloop is a proposed high-speed transportation system for passengers and freight, in which pods travel through a sealed low-pressure tube.",
+        "Elon Musk outlined the idea in a 2013 white paper, with an example route between Los Angeles and the San Francisco Bay Area.",
+        "Technical University of Munich team set a record of 463 km/h (288 mph) in 2019.",
+        "No hyperloop is in commercial service.",
+        "Musk first mentioned that he was thinking about a concept for a \"fifth mode of transport\", calling it the Hyperloop, in July 2012",
+        "twice the speed of a plane",
+        "cross between a Concorde and a railgun and an air hockey table",
+        "1-mile-long (1.6 km) Hyperloop test track located next to SpaceX's Hawthorne facility.",
+        "where the unit reached a maximum speed of 172 km/h (107 mph).",
+        "As of 31 December 2023, Hyperloop One, the former, rebranded Virgin Hyperloop, has terminated operations.",
+        "In March 2026, Hardt Hyperloop was declared insolvent by a court in The Hague after failing to secure further EU funding; its fastest crewed test had reached 85 km/h.",
+        "Later the same month, Zeleros filed for insolvency in Spain.",
+        "operate at approximately one millibar (100 Pa) of pressure",
+        "0.02–0.05 in (0.5–1.3 mm) layer of air",
+        "passenger-only pods were to be 7 ft 4 in (2.23 m) in diameter and were projected to reach a top speed of 760 mph (1,220 km/h) to maintain aerodynamic efficiency.",
+        "passengers experience a maximum inertial acceleration of 0.5 g",
+        "cut the travel time between Seoul and Busan to about 16 minutes.",
+        "cut the journey from three hours to 20 minutes.",
+        "tube would need to be about 13 feet (4 m) wide",
+        "Martian atmosphere is about 1% as dense as Earth's",
+        "high uncertainty and risk"
+      ]
+    }
+  ]
+}

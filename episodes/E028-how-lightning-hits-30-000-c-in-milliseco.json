@@ -1,0 +1,1390 @@
+{
+  "id": "E028",
+  "status": "approved",
+  "topic": "extreme-earth",
+  "angle": "timeline",
+  "look": "arctic",
+  "title": {
+    "en": "How Lightning Hits 30,000°C in Milliseconds",
+    "hi": "बिजली कुछ ही पलों में 30,000°C तक कैसे पहुँचती है",
+    "es": "Cómo un rayo alcanza los 30.000 °C en milisegundos",
+    "pt": "Como um raio atinge 30.000 °C em milissegundos"
+  },
+  "thumb": {
+    "en": "FROZEN TO INFERNO",
+    "hi": "बर्फ़ से महाविस्फोट",
+    "es": "DE HIELO A INFIERNO",
+    "pt": "DO GELO AO INFERNO"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "If you risk walking outside, thirty thousand amperes can strike before you hear thunder, but why?",
+        "hi": "अगर आप बाहर निकलने का जोखिम उठाते हैं, तो गरज सुनने से पहले तीस हज़ार एम्पीयर वार कर सकते हैं, लेकिन क्यों?",
+        "es": "Si te arriesgas a salir, treinta mil amperios pueden caer antes de oír el trueno, pero ¿por qué?",
+        "pt": "Se você se arriscar lá fora, trinta mil ampères podem cair antes do trovão, mas por quê?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion lightning night sky",
+          "id": "13205825",
+          "takes": [
+            [
+              20,
+              24
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion lightning night sky"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "ultra high speed lightning discharge"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial view dark storm clouds"
+        }
+      ],
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Detonation in the Dark",
+            "hi": "अंधेरे में महाविस्फोट",
+            "es": "Detonación en la oscuridad",
+            "pt": "Detonação na escuridão"
+          },
+          "sub": {
+            "en": "Stage 01: Initial Discharge",
+            "hi": "चरण 01: प्रारंभिक निर्वहन",
+            "es": "Fase 01: Descarga inicial",
+            "pt": "Fase 01: Descarga inicial"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 1
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "The air around the lightning flash rapidly heats to about thirty thousand degrees Celsius, creating thunder from a sudden pressure wave.",
+        "hi": "चमक के चारों ओर की हवा तेज़ी से लगभग तीस हज़ार डिग्री सेल्सियस तक खौल उठती है, जिससे भीषण गर्जना की तरंग पैदा होती है।",
+        "es": "El aire alrededor del relámpago se calienta rápidamente a unos treinta mil grados Celsius, creando el trueno por la onda de choque.",
+        "pt": "O ar ao redor do raio se aquece rapidamente a cerca de trinta mil graus Celsius, criando o trovão com uma repentina onda de pressão."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro shot electrical plasma spark",
+          "id": "31997065",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot electrical plasma spark",
+          "id": "10186935",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot electrical plasma spark",
+          "id": "10186779",
+          "takes": [
+            [
+              20,
+              26
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "high speed video lightning strike"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot electrical plasma spark"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse massive cumulonimbus cloud"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "30,000",
+            "hi": "30,000",
+            "es": "30.000",
+            "pt": "30.000"
+          },
+          "sub": {
+            "en": "°C channel temperature",
+            "hi": "°C चैनल का तापमान",
+            "es": "°C temperatura del canal",
+            "pt": "°C temperatura do canal"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "A standard negative bolt discharges thirty thousand amperes of electric current downward, transferring fifteen coulombs directly into the ground.",
+        "hi": "एक सामान्य ऋणात्मक बिजली जमीन पर तीस हज़ार एम्पीयर का विद्युत प्रवाह नीचे उतारती है, जिससे पंद्रह कूलम्ब आवेश स्थानांतरित होता है।",
+        "es": "Un rayo negativo estándar descarga treinta mil amperios de corriente hacia abajo, transfiriendo quince culombios al suelo.",
+        "pt": "Um raio negativo padrão descarrega trinta mil ampères de corrente elétrica para baixo, transferindo quinze coulombs diretamente ao solo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot lightning strike tree",
+          "id": "8573157",
+          "takes": [
+            [
+              5,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot lightning strike tree",
+          "id": "31981850",
+          "takes": [
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot lightning strike tree",
+          "id": "6877513",
+          "takes": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot lightning strike tree"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "cloud to ground lightning strike"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide angle night thunderstorm city"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Negative Downward Strike",
+            "hi": "ऋणात्मक भू-प्रहार",
+            "es": "Descarga negativa a tierra",
+            "pt": "Descarga negativa para o solo"
+          },
+          "sub": {
+            "en": "Stage 02: Negative Flow",
+            "hi": "चरण 02: ऋणात्मक प्रवाह",
+            "es": "Fase 02: Flujo negativo",
+            "pt": "Fase 02: Fluxo negativo"
+          },
+          "at": 0.6
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "Yet less than five percent of strikes are monstrous positive bolts, packing enough power to hit clear ground miles away.",
+        "hi": "फिर भी पांच प्रतिशत से कम प्रहार ऐसे धनात्मक दैत्य होते हैं, जिनमें मीलों दूर साफ आसमान के नीचे गिरने की ताक़त होती है।",
+        "es": "Pero menos del cinco por ciento son monstruos positivos, con suficiente fuerza para golpear en cielo despejado a kilómetros.",
+        "pt": "Mas menos de cinco por cento dos raios são monstros positivos, com poder para atingir o solo a quilômetros de distância."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot turbulent storm shelf",
+          "id": "10397586",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "bolt from the blue lightning"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot turbulent storm shelf"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion lightning branching across sky"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "5",
+            "hi": "5",
+            "es": "5",
+            "pt": "5"
+          },
+          "sub": {
+            "en": "% positive strikes",
+            "hi": "% धनात्मक प्रहार",
+            "es": "% rayos positivos",
+            "pt": "% raios positivos"
+          },
+          "at": 0.7
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 1
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "To understand where this insane power begins, we have to look thousands of metres inside the freezing storm clouds.",
+        "hi": "इस बेपनाह ताक़त की शुरुआत समझने के लिए, हमें तूफ़ानी बादलों के भीतर हज़ारों मीटर ऊपर शून्य से नीचे झांकना होगा।",
+        "es": "Para entender de dónde nace este poder insano, debemos mirar miles de metros dentro de las nubes heladas.",
+        "pt": "Para entender de onde nasce esse poder insano, precisamos olhar milhares de metros dentro das nuvens congelantes."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial flight through storm clouds",
+          "id": "29909660",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial flight through storm clouds",
+          "id": "6216473",
+          "takes": [
+            [
+              3,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial flight through storm clouds",
+          "id": "6216471",
+          "takes": [
+            [
+              8,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial flight through storm clouds"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "cumulonimbus updraft time lapse"
+        },
+        {
+          "provider": "pixabay",
+          "q": "low angle dark anvil cloud"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Inside the Ice Chamber",
+            "hi": "बर्फ़ का चैंबर",
+            "es": "Dentro de la cámara helada",
+            "pt": "Dentro da câmara de gelo"
+          },
+          "sub": {
+            "en": "Stage 03: Cloud Electrification",
+            "hi": "चरण 03: बादल विद्युतीकरण",
+            "es": "Fase 03: Electrificación de la nube",
+            "pt": "Fase 03: Eletrificação da nuvem"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "And right now, somewhere above you, another strike is preparing to detonate the sky...",
+        "hi": "और अभी, कहीं आपके ऊपर, एक और बिजली आसमान को दहकाने की तैयारी कर रही है...",
+        "es": "Y ahora mismo, en algún lugar sobre ti, otro rayo se prepara para encender el cielo...",
+        "pt": "E agora mesmo, em algum lugar acima de você, outro raio se prepara para detonar o céu..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion lightning night sky",
+          "id": "13205825",
+          "takes": [
+            [
+              20,
+              25
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion lightning night sky",
+          "id": "28010346",
+          "takes": [
+            [
+              10,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion lightning night sky"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "ultra high speed lightning discharge"
+        },
+        {
+          "provider": "pixabay",
+          "q": "dramatic thunderstorm horizon time lapse"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia Fulminology",
+            "hi": "स्रोत: विकिपीडिया तड़ित विज्ञान",
+            "es": "Fuente: Wikipedia Fulminología",
+            "pt": "Fonte: Wikipedia Fulminologia"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "High up inside the central thunderstorm updraft, temperatures drop to between minus fifteen and minus twenty-five degrees Celsius. In this freezing zone, rising air sweeps supercooled cloud droplets directly past tiny ice crystals and heavy soft hail called graupel.",
+        "hi": "तूफ़ानी बादलों के मुख्य हिस्से में तापमान शून्य से पंद्रह से पच्चीस डिग्री नीचे गिर जाता है। यहाँ, अत्यधिक ठंडी पानी की बूंदें तैरते बर्फ के कणों और भारी ओलों से टकराती हैं, जिससे एक अदृश्य वायुमंडलीय बैटरी तैयार होती है।",
+        "es": "En la corriente ascendente central de la tormenta, las temperaturas caen entre quince y veinticinco grados bajo cero. Allí, diminutas gotas subenfriadas chocan con cristales de hielo y granizo blando, forjando una colosal batería atmosférica.",
+        "pt": "Na corrente ascendente da tempestade, as temperaturas despencam entre quinze e vinte e cinco graus abaixo de zero. Gotículas super-resfriadas colidem com cristais de gelo e granizo leve, forjando uma colossal bateria atmosférica."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up freezing ice crystals",
+          "id": "11336047",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up freezing ice crystals",
+          "id": "36426743",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up freezing ice crystals",
+          "id": "855765",
+          "takes": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up freezing ice crystals",
+          "id": "6186466",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up freezing ice crystals",
+          "id": "855765",
+          "takes": [
+            [
+              12,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up freezing ice crystals"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "hail storm clouds time lapse"
+        },
+        {
+          "provider": "pixabay",
+          "q": "intense turbulence dark storm sky"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Frozen Reactor",
+            "hi": "बर्फ़ीला रिएक्टर",
+            "es": "El reactor congelado",
+            "pt": "O reator congelado"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "These suspended ice particles smash into each other thousands of times every second. During these violent collisions, rising ice crystals strip away electrons and become positively charged, while the heavier falling graupel grabs negative electrons and drops toward the lower cloud.",
+        "hi": "हर सूक्ष्म टक्कर इलेक्ट्रॉनों को अलग कर देती है। ऊपर उठते बर्फ के कण इलेक्ट्रॉन खोकर धनात्मक हो जाते हैं और शीर्ष पर पहुँच जाते हैं, जबकि भारी ओले ऋणात्मक आवेश लेकर बीच की परतों में डूब जाते हैं।",
+        "es": "Cada violento impacto microscópico arranca electrones. Los cristales ascendentes pierden electrones y se elevan con carga positiva a la cima, mientras que el granizo denso atrapa los electrones y desciende a las capas medias.",
+        "pt": "Cada colisão microscópica violenta arranca elétrons. Cristais em ascensão perdem elétrons e sobem com carga positiva até o topo, enquanto o granizo denso captura cargas negativas e afunda nas camadas médias da tempestade."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro water droplets freezing midair",
+          "id": "7465805",
+          "takes": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro water droplets freezing midair",
+          "id": "7122684",
+          "takes": [
+            [
+              38,
+              43
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro water droplets freezing midair",
+          "id": "11336047",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro water droplets freezing midair",
+          "id": "36408448",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro water droplets freezing midair",
+          "id": "7465805",
+          "takes": [
+            [
+              22,
+              27
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro water droplets freezing midair"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "rapid rising cumulonimbus cloud top"
+        },
+        {
+          "provider": "pixabay",
+          "q": "abstract static electricity glowing sparks"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Charge Separation",
+            "hi": "आवेश का विभाजन",
+            "es": "Separación de cargas",
+            "pt": "Separação de cargas"
+          },
+          "sub": {
+            "en": "Stage 04: Collision Physics",
+            "hi": "चरण 04: टकराव भौतिकी",
+            "es": "Fase 04: Física de colisiones",
+            "pt": "Fase 04: Física de colisões"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "This relentless non-inductive charging splits the entire thundercloud into distinct electrical layers. Positively charged ice crystals collect in the spreading anvil above, while negative charges pool in the middle storm, building an electric field that strains against the insulating air.",
+        "hi": "यह प्रक्रिया पूरे तूफ़ान को तीन परतों में बांट देती है। धनात्मक आवेश ऊपर निहाई वाले हिस्से पर फैल जाता है, जबकि बीच में ऋणात्मक आवेश का विशाल भंडार जमा होकर कई किलोमीटर तक हवा के विद्युत क्षेत्र को मोड़ देता है।",
+        "es": "Esta electrificación divide la tormenta en capas eléctricas definidas. La carga positiva corona el yunque superior, mientras un inmenso manto negativo se acumula en el centro, tensando el campo eléctrico contra el aire circundante.",
+        "pt": "Essa eletrificação contínua divide a tempestade em camadas elétricas nítidas. A carga positiva cobre a bigorna no topo, enquanto uma manta de carga negativa se acumula no centro, distorcendo o ar ao redor."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide aerial storm anvil sunset",
+          "id": "38825760",
+          "takes": [
+            [
+              0,
+              13
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide aerial storm anvil sunset",
+          "id": "29839774",
+          "takes": [
+            [
+              0,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide aerial storm anvil sunset",
+          "id": "29180311",
+          "takes": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide aerial storm anvil sunset",
+          "id": "34594734",
+          "takes": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide aerial storm anvil sunset",
+          "id": "29180311",
+          "takes": [
+            [
+              10,
+              19
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "massive storm anvil spreading horizontal"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide aerial storm anvil sunset"
+        },
+        {
+          "provider": "pixabay",
+          "q": "ominous storm cloud rolling forward"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Tripolar Architecture",
+            "hi": "त्रिकोणीय ध्रुवीय संरचना",
+            "es": "Estructura tripolar",
+            "pt": "Estrutura tripolar"
+          },
+          "sub": {
+            "en": "Stage 05: Charge Stacking",
+            "hi": "चरण 05: आवेश संचय",
+            "es": "Fase 05: Acumulación de carga",
+            "pt": "Fase 05: Acúmulo de carga"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "When the air can no longer resist the tension, a jagged stepped leader zigs downward from the cloud base. From tall trees, masts, and rooftops below, faint upward streamers reach into the darkness, racing to make contact with the descending charge.",
+        "hi": "जब हवा इस तनाव को और बर्दाश्त नहीं कर पाती, तो एक स्टेप्ड लीडर झटकेदार सीढ़ियों में नीचे उतरता है। उसी समय, ऊंचे पेड़ों और इमारतों से हलकी धाराएं अंधेरे में उससे मिलने ऊपर लपकती हैं।",
+        "es": "Cuando el aire cede ante la tensión, un líder escalonado desciende en saltos abruptos. Al mismo tiempo, desde árboles altos y techos, débiles filamentos positivos ascienden en la oscuridad para encontrar la descarga.",
+        "pt": "Quando o ar não resiste mais à tensão, um líder escalonado desce em saltos bruscos. Ao mesmo tempo, de árvores altas e prédios, filamentos positivos sobem no escuro, correndo para tocar a carga descendente."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "high speed upward electrical streamer",
+          "id": "17688226",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "ultra high speed stepped leader"
+        },
+        {
+          "provider": "pexels",
+          "q": "high speed upward electrical streamer"
+        },
+        {
+          "provider": "pixabay",
+          "q": "dark forest lightning strike night"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "The Connection",
+            "hi": "घातक मिलन",
+            "es": "La conexión",
+            "pt": "A conexão"
+          },
+          "sub": {
+            "en": "Stage 06: Leader Meets Streamer",
+            "hi": "चरण 06: लीडर और स्ट्रीमर का संपर्क",
+            "es": "Fase 06: El líder toca el filamento",
+            "pt": "Fase 06: Líder encontra o filamento"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 1
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "The moment leader and streamer touch, a blinding return stroke detonates upward along the conductive channel. In microseconds, it unleashes an energy scale averaging between two hundred megajoules and seven gigajoules, heating the surrounding air and shaking the Earth with thunder.",
+        "hi": "जिस पल दोनों मिलते हैं, रिटर्न स्ट्रोक आयनित रास्ते से ऊपर की ओर फट पड़ता है। माइक्रोसेकंड में, यह औसतन दो सौ मेगाजूल और सात गीगाजूल के बीच ऊर्जा झोंक देता है, जिससे हवा धधक उठती है और ज़मीन कांप जाती है।",
+        "es": "En el instante en que hacen contacto, una descarga de retorno estalla hacia arriba por el canal conductor. En microsegundos libera entre doscientos megajulios y siete gigajulios, calentando el aire y sacudiendo la Tierra con truenos.",
+        "pt": "No momento em que se tocam, a descarga de retorno explode para cima pelo canal condutor. Em microssegundos, ela libera entre duzentos megajoules e sete gigajoules, esquentando o ar e sacudindo a Terra com o trovão."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "intense blinding lightning explosion city",
+          "id": "27938230",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "intense blinding lightning explosion city",
+          "id": "13205825",
+          "takes": [
+            [
+              16,
+              21
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "intense blinding lightning explosion city",
+          "id": "12942141",
+          "takes": [
+            [
+              56,
+              61
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "intense blinding lightning explosion city",
+          "id": "39766684",
+          "takes": [
+            [
+              1,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "intense blinding lightning explosion city",
+          "id": "12942141",
+          "takes": [
+            [
+              40,
+              45
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "slow motion return stroke discharge"
+        },
+        {
+          "provider": "pexels",
+          "q": "intense blinding lightning explosion city"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion electricity spark arcing"
+        }
+      ],
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Return Stroke",
+            "hi": "रिटर्न स्ट्रोक विस्फोट",
+            "es": "La descarga de retorno",
+            "pt": "A descarga de retorno"
+          },
+          "at": 0.4
+        },
+        {
+          "kind": "stat",
+          "text": {
+            "en": "7",
+            "hi": "7",
+            "es": "7",
+            "pt": "7"
+          },
+          "sub": {
+            "en": "gigajoules peak energy",
+            "hi": "गीगाजूल अधिकतम ऊर्जा",
+            "es": "gigajulios de energía máxima",
+            "pt": "gigajoules de energia máxima"
+          },
+          "at": 2.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "Most negative strikes transfer fifteen coulombs and one gigajoule of energy. But rare positive lightning bolts can produce peak currents up to four hundred kiloamperes, delivering several hundred coulombs with continuing currents that ignite massive wildfires across dry forests.",
+        "hi": "अधिकांश ऋणात्मक बिजली पंद्रह कूलम्ब और एक गीगाजूल ऊर्जा स्थानांतरित करती है। लेकिन दुर्लभ धनात्मक प्रहार चार सौ किलोएम्पीयर तक की धारा देकर जंगलों में भयंकर आग भड़का सकते हैं।",
+        "es": "La mayoría de rayos negativos transfieren quince culombios y un gigajulio. Pero los raros rayos positivos alcanzan hasta cuatrocientos kiloamperios, generando corrientes continuas que provocan incendios forestales masivos.",
+        "pt": "A maioria dos raios negativos transfere quinze coulombs e um gigajoule. Mas os raros raios positivos chegam a até quatrocentos quiloampères, sustentando correntes contínuas que causam queimadas florestais devastadoras."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot wildfire raging forest",
+          "id": "33643178",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot wildfire raging forest",
+          "id": "33643178",
+          "takes": [
+            [
+              6,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot wildfire raging forest",
+          "id": "29702249",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot wildfire raging forest",
+          "id": "33660407",
+          "takes": [
+            [
+              4,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot wildfire raging forest",
+          "id": "15184524",
+          "takes": [
+            [
+              3,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot wildfire raging forest"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "massive positive lightning bolt strike"
+        },
+        {
+          "provider": "pixabay",
+          "q": "burning woodland flames rising night"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "The Positive Monster",
+            "hi": "धनात्मक महादैत्य",
+            "es": "El monstruo positivo",
+            "pt": "O monstro positivo"
+          },
+          "sub": {
+            "en": "Stage 07: Positive Anomaly",
+            "hi": "चरण 07: धनात्मक विचलन",
+            "es": "Fase 07: Anomalía positiva",
+            "pt": "Fase 07: Anomalia positiva"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "Most lightning never touches the ground at all. Intra-cloud discharges light up the sky as sheet lightning, while massive anvil crawlers branch horizontally across dozens of miles of cloud canopy, redistributing charge across the upper atmosphere before fading away.",
+        "hi": "जमीन पर गिरने वाली बिजली तो उस हलचल का सिर्फ एक हिस्सा है। बादलों के अंदरूनी निर्वहन पूरी छतरी को जगमगा देते हैं, जबकि विशाल क्रॉलर्स मीलों तक बादलों की छत पर रेंगते हुए आवेश को शांत करते हैं।",
+        "es": "La mayoría de relámpagos jamás tocan el suelo. Descargas intra-nube iluminan el cielo completo, mientras inmensos rastreadores de yunque serpentean por kilómetros de nubes, redistribuyendo carga en la alta atmósfera.",
+        "pt": "A maioria dos relâmpagos nem chega a tocar o solo. Descargas dentro das nuvens clareiam o céu, enquanto rastreadores de bigorna se ramificam por quilômetros no dossel de nuvens antes de desaparecer."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse sheet lightning night",
+          "id": "36592043",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "anvil crawler lightning slow motion"
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse sheet lightning night"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide shot rolling storm clouds"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Anvil Crawlers",
+            "hi": "एंविल क्रॉलर्स",
+            "es": "Rastreadores de yunque",
+            "pt": "Rastreadores de bigorna"
+          },
+          "sub": {
+            "en": "Stage 08: Upper Sky Discharges",
+            "hi": "चरण 08: ऊपरी वायुमंडलीय निर्वहन",
+            "es": "Fase 08: Descargas en altura",
+            "pt": "Fase 08: Descargas na alta atmosfera"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 1
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "authentic": true,
+      "vo": {
+        "en": "Severe weather systems amplify this electrical violence. Even in rotating ocean hurricanes, intense lightning strikes ignite rainbands as far as one hundred sixty kilometres from the storm centre, driven by deep turbulent updrafts that churn moisture into ice.",
+        "hi": "भीषण मौसमी तंत्र इस विद्युत तांडव को और भड़का देते हैं। घूमते चक्रवातों में भी, शांत केंद्र से एक सौ साठ किलोमीटर दूर तक की बारिश की पट्टियों में कड़क पैदा होती है, जहाँ हवा नमी को बर्फ में बदल देती है।",
+        "es": "Los sistemas extremos amplifican esta violencia. Incluso en huracanes giratorios, violentos rayos estallan en bandas de lluvia a ciento sesenta kilómetros del centro, impulsados por corrientes que baten humedad en hielo.",
+        "pt": "Tempestades severas amplificam essa violência elétrica. Mesmo em furacões rotativos, raios intensos explodem em faixas de chuva a até cento e sessenta quilômetros do centro, impulsionados por correntes turbulentas."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "satellite hurricane rotation space"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "hurricane rainbands outer lightning"
+        },
+        {
+          "provider": "nasa",
+          "q": "orbital view tropical cyclone"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "160",
+            "hi": "160",
+            "es": "160",
+            "pt": "160"
+          },
+          "sub": {
+            "en": "km outer band lightning",
+            "hi": "किमी बाहरी बैंड बिजली",
+            "es": "km bandas de lluvia",
+            "pt": "km faixas externas"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Massive bushfires can even create their own extreme lightning. Intense heat from forest blazes forms towering pyrocumulonimbus smoke clouds, producing turbulent dry lightning storms that spark new spot fires far ahead of the main advancing fire front.",
+        "hi": "जंगलों की भयानक आग अपनी खुद की बिजली भी पैदा कर सकती है। भीषण गर्मी से उठने वाला धुआँ पाइरोक्युमुलोनिम्बस बादल बनाता है, जिससे सूखे तूफ़ान बनते हैं और आगे नई आग भड़क उठती है।",
+        "es": "Incendios forestales masivos pueden crear sus propios rayos. El calor extremo genera nubes pirocumulonimbos de humo, produciendo tormentas de rayos secos que inician nuevos fuegos por delante del frente principal.",
+        "pt": "Incêndios massivos podem criar seus próprios relâmpagos. O calor intenso das chamas gera nuvens pirocumulonimbus de fumaça, gerando tempestades de raios secos que acendem focos à frente do fogo principal."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot towering smoke fire",
+          "id": "31130057",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot towering smoke fire",
+          "id": "8365988",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot towering smoke fire",
+          "id": "31130057",
+          "takes": [
+            [
+              8,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot towering smoke fire",
+          "id": "8365988",
+          "takes": [
+            [
+              8,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot towering smoke fire",
+          "id": "31130057",
+          "takes": [
+            [
+              18,
+              24
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "pyrocumulonimbus cloud smoke plume"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot towering smoke fire"
+        },
+        {
+          "provider": "pixabay",
+          "q": "flames glowing dark forest night"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Pyrocumulonimbus Plumes",
+            "hi": "अग्नि-तड़ित बादल",
+            "es": "Plumas pirocumulonimbos",
+            "pt": "Plumas pirocumulonimbus"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "Human space missions have accidentally triggered the same electrical fury. When the Apollo twelve rocket launched through storm clouds, its ionised exhaust plume created a conductive pathway to the ground, triggering two lightning strikes shortly after liftoff.",
+        "hi": "इंसानी अंतरिक्ष उड़ानों ने भी अनजाने में इसी प्रकोप को जगाया है। जब अपोलो बारह रॉकेट ने तूफ़ानी बादलों से उड़ान भरी, तो उसके आयनित धुएं ने ज़मीन तक चालक रास्ता बना दिया और उड़ान के तुरंत बाद दो बार बिजली गिर पड़ी।",
+        "es": "Misiones espaciales humanas han provocado accidentalmente esta misma furia. Cuando el cohete Apolo doce despegó entre nubes de tormenta, su estela ionizada abrió un camino conductor al suelo, atrayendo dos rayos poco después del despegue.",
+        "pt": "Missões espaciais humanas provocaram acidentalmente essa mesma fúria. Quando o foguete Apollo doze decolou entre nuvens de tempestade, sua pluma ionizada criou um caminho condutor para o solo, atraindo dois raios logo após a decolagem."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "rocket launch ascending into sky",
+          "id": "854268",
+          "takes": [
+            [
+              42,
+              48
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "rocket launch ascending into sky",
+          "id": "854262",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "rocket launch ascending into sky",
+          "id": "28953923",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "rocket launch ascending into sky",
+          "id": "854259",
+          "takes": [
+            [
+              40,
+              46
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "rocket launch ascending into sky",
+          "id": "854268",
+          "takes": [
+            [
+              50,
+              55
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Apollo 12 launch slow motion"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "rocket launch exhaust plume smoke"
+        },
+        {
+          "provider": "pexels",
+          "q": "rocket launch ascending into sky"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "The Apollo 12 Strike",
+            "hi": "अपोलो 12 पर वज्रपात",
+            "es": "El impacto del Apolo 12",
+            "pt": "O raio na Apollo 12"
+          },
+          "sub": {
+            "en": "Stage 09: Rocket Plume Trigger",
+            "hi": "चरण 09: रॉकेट धुएं से प्रेरित",
+            "es": "Fase 09: Activado por la estela",
+            "pt": "Fase 09: Ativação por pluma"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "authentic": true,
+      "vo": {
+        "en": "From high-altitude sprites down to colliding ice pellets, fulminology shows that lightning is a vital atmospheric engine. Every single flash helps balance Earth's global electrical circuit, neutralizing enormous charge differentials between the turbulent atmosphere and the ground.",
+        "hi": "ऊंचाई पर चमकने वाले स्प्राइट्स से लेकर टकराते बर्फ के कणों तक, तड़ित विज्ञान साबित करता है कि बिजली एक अनिवार्य इंजन है। हर चमक धरती के वैश्विक सर्किट को संतुलित करती है और बादलों व ज़मीन के बीच के आवेश को शांत करती है।",
+        "es": "Desde espectros a gran altitud hasta granizo que choca, la fulminología demuestra que el relámpago es un motor vital. Cada destello ayuda a equilibrar el circuito eléctrico global, neutralizando enormes cargas entre la atmósfera y el suelo.",
+        "pt": "De sprites na alta atmosfera a pelotas de gelo colidindo, a fulminologia mostra que os raios são um motor essencial. Cada descarga ajuda a equilibrar o circuito elétrico global, neutralizando cargas colossais entre a atmosfera e o solo."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "lightning flashes seen from space"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "ISS time lapse thunderstorms earth"
+        },
+        {
+          "provider": "nasa",
+          "q": "thunderstorms at night orbital view"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia Fulminology",
+            "hi": "स्रोत: विकिपीडिया तड़ित विज्ञान",
+            "es": "Fuente: Wikipedia Fulminología",
+            "pt": "Fonte: Wikipedia Fulminologia"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "music": {
+    "mood": "tension",
+    "styles": [
+      "sub bass throb",
+      "crackling analog arpeggio",
+      "cinematic brass swell"
+    ],
+    "peak": "s11"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Lightning",
+      "url": "https://en.wikipedia.org/wiki/Lightning",
+      "claims": [
+        "averaging between 200 megajoules and 7 gigajoules",
+        "about 30,000 °C (54,000 °F)",
+        "less than 5% of all lightning strikes",
+        "30,000 amperes (30 kA)",
+        "15 C (coulombs)",
+        "1 gigajoule",
+        "can produce peak currents up to 400 kA",
+        "as much as 160 km (99 mi) from the center",
+        "−15 to −25 °C (5 to −13 °F)",
+        "Apollo 12"
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Have you ever been close enough to a strike to smell the air?",
+      "hi": "क्या आप कभी बिजली के इतने पास रहे हैं कि हवा की गंध महसूस हुई हो?",
+      "es": "¿Alguna vez estuviste tan cerca de un rayo como para oler el aire?",
+      "pt": "Você já esteve perto o bastante de um raio pra sentir o cheiro no ar?"
+    },
+    "hookText": {
+      "en": "HOW LIGHTNING *DETONATES*",
+      "hi": "बिजली कैसे *विस्फोट* करती है",
+      "es": "CÓMO *DETONA* UN RAYO",
+      "pt": "COMO O RAIO *DETONA*"
+    },
+    "loop": {
+      "en": "And right now, somewhere above you, another strike is preparing to detonate the sky...",
+      "hi": "और अभी, कहीं आपके ऊपर, एक और बिजली आसमान को दहकाने की तैयारी कर रही है...",
+      "es": "Y ahora mismo, en algún lugar sobre ti, otro rayo se prepara para encender el cielo...",
+      "pt": "E agora mesmo, em algum lugar acima de você, outro raio se prepara para detonar o céu..."
+    },
+    "share": {
+      "en": "Send this to someone who didn't know ice makes electricity.",
+      "hi": "यह उसे भेजिए जिसे नहीं पता कि बर्फ़ भी बिजली पैदा कर सकती है।",
+      "es": "Envíale esto a alguien que no sabía que el hielo genera electricidad.",
+      "pt": "Mande pra quem não sabia que gelo gera eletricidade."
+    }
+  }
+}
