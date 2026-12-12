@@ -523,5 +523,19 @@
     "videoId": "VOaIlvgU6xc",
     "url": "https://youtube.com/shorts/VOaIlvgU6xc",
     "publishAt": "2026-12-12T07:00:00.000Z"
+  },
+  {
+    "date": "2026-12-12",
+    "episode": "E023",
+    "job": "short",
+    "title": "How a 5,300-Year-Old Seed Conquered Earth #Shorts",
+    "status": "scheduled",
+    "topic": "food",
+    "angle": "timeline",
+    "voice": "synthetic",
+    "slot": "12:30",
+    "videoId": "v56kqBVgAjY",
+    "url": "https://youtube.com/shorts/v56kqBVgAjY",
+    "publishAt": "2026-12-13T07:00:00.000Z"
   }
 ]
