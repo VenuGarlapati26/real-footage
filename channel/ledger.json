@@ -537,5 +537,19 @@
     "videoId": "v56kqBVgAjY",
     "url": "https://youtube.com/shorts/v56kqBVgAjY",
     "publishAt": "2026-12-13T07:00:00.000Z"
+  },
+  {
+    "date": "2026-12-13",
+    "episode": "E029",
+    "job": "short",
+    "title": "What If the 760 MPH Hyperloop Actually Worked? #Shorts",
+    "status": "scheduled",
+    "topic": "tech",
+    "angle": "what-if",
+    "voice": "synthetic",
+    "slot": "12:30",
+    "videoId": "XCC33HOarAI",
+    "url": "https://youtube.com/shorts/XCC33HOarAI",
+    "publishAt": "2026-12-13T07:00:00.000Z"
   }
 ]
