@@ -1,0 +1,1389 @@
+{
+  "id": "E034",
+  "status": "approved",
+  "topic": "ocean",
+  "look": "arctic",
+  "angle": "scale",
+  "title": {
+    "en": "How Deep Is the Mariana Trench Really?",
+    "hi": "मारियाना गर्त असल में कितना गहरा है?",
+    "es": "¿Qué tan profunda es realmente la Fosa de las Marianas?",
+    "pt": "Quão profunda é realmente a Fossa das Marianas?"
+  },
+  "thumb": {
+    "en": "THE DEEPEST VOID",
+    "hi": "धरती का सबसे गहरा गड्ढा",
+    "es": "EL ABISMO MÁS PROFUNDO",
+    "pt": "O ABISMO MAIS PROFUNDO"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "You would die before reaching the bottom of Challenger Deep, but what lives ten kilometres down?",
+        "hi": "चैलेंजर डीप के तल तक पहुँचने से पहले ही मौत तय है, लेकिन दस किलोमीटर नीचे क्या रहता है?",
+        "es": "Morirías antes de llegar al fondo del Abismo de Challenger, pero ¿qué vive a diez kilómetros de profundidad?",
+        "pt": "Você morreria antes de tocar o fundo da Depressão Challenger, mas o que vive dez quilômetros abaixo?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial wide shot open ocean abyss",
+          "id": "31011168",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial wide shot open ocean abyss",
+          "id": "12306699",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial wide shot open ocean abyss"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater tracking submersible descending dark"
+        },
+        {
+          "provider": "pixabay",
+          "q": "dramatic dark ocean storm swell"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "The Deepest Place on Earth",
+            "hi": "धरती की सबसे गहरी जगह",
+            "es": "El lugar más profundo de la Tierra",
+            "pt": "O ponto mais profundo da Terra"
+          },
+          "sub": {
+            "en": "Western Pacific Ocean",
+            "hi": "पश्चिमी प्रशांत महासागर",
+            "es": "Océano Pacífico occidental",
+            "pt": "Oceano Pacífico ocidental"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "Its lowest point, Challenger Deep, plunges ten thousand nine hundred thirty-five meters straight down into freezing eternal darkness.",
+        "hi": "इसका सबसे निचला हिस्सा, चैलेंजर डीप, कड़ाके की ठंड और घने अंधेरे में दस हज़ार नौ सौ पैंतीस मीटर नीचे तक जाता है।",
+        "es": "Su punto más bajo, el Abismo de Challenger, cae diez mil novecientos treinta y cinco metros en oscuridad helada.",
+        "pt": "Seu ponto mais baixo, a Depressão Challenger, mergulha dez mil novecentos e trinta e cinco metros na escuridão congelante."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro underwater bubbles rising black",
+          "id": "7565456",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro underwater bubbles rising black",
+          "id": "7773515",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "deep ocean canyon bathymetry visual"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro underwater bubbles rising black"
+        },
+        {
+          "provider": "pixabay",
+          "q": "underwater beam submersible lighting darkness"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "10,935",
+            "hi": "10,935",
+            "es": "10.935",
+            "pt": "10.935"
+          },
+          "sub": {
+            "en": "meters maximum depth",
+            "hi": "मीटर अधिकतम गहराई",
+            "es": "metros de profundidad máxima",
+            "pt": "metros de profundidade máxima"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "To put that in perspective, invert Mount Everest here, and its snow-capped peak is still over two kilometres under the waves.",
+        "hi": "इसे ऐसे समझिए, अगर माउंट एवरेस्ट को इसमें डुबो दें, तो भी उसकी चोटी लहरों से दो किलोमीटर नीचे रहेगी।",
+        "es": "Para ponerlo en perspectiva, hunde el Monte Everest aquí y su cima quedará aún a más de dos kilómetros bajo el agua.",
+        "pt": "Para entender essa dimensão, coloque o Monte Everest aqui e seu pico ainda ficará mais de dois quilômetros sob a água."
+      },
+      "slowmo": true,
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "snow covered mountain peak clouds",
+          "id": "6693764",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "snow covered mountain peak clouds",
+          "id": "20733509",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "snow covered mountain peak clouds",
+          "id": "30859401",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "snow covered mountain peak clouds"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "bathymetric trench depth comparison animation"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial drone massive ocean waves"
+        }
+      ],
+      "overlays": [],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "Down on the seabed, the overhead water column presses with eight tons per square inch, eleven hundred times standard atmosphere.",
+        "hi": "तलहटी में, ऊपर के पानी का दबाव प्रति वर्ग इंच आठ टन तक पहुँच जाता है, जो सामान्य वायुमंडल से ग्यारह सौ गुना अधिक है।",
+        "es": "En el fondo marino, la columna de agua ejerce ocho toneladas por pulgada cuadrada, mil cien veces la atmósfera normal.",
+        "pt": "No leito marinho, a coluna de água pressiona com oito toneladas por polegada quadrada, mil e cem vezes a atmosfera padrão."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "submersible viewport deep sea abyss",
+          "file": "OceanGate-Cyclops-Submersible-Development-Program.ogg",
+          "credit": "W:OceanGate / Wikimedia Commons",
+          "license": "CC BY 3.0",
+          "takes": [
+            [
+              88,
+              92
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro metal crushing pressure test",
+          "id": "16943480",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "submersible viewport deep sea abyss"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro metal crushing pressure test"
+        },
+        {
+          "provider": "pixabay",
+          "q": "deep underwater dark abyssal plains"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "8",
+            "hi": "8",
+            "es": "8",
+            "pt": "8"
+          },
+          "sub": {
+            "en": "tons per square inch",
+            "hi": "टन प्रति वर्ग इंच दबाव",
+            "es": "toneladas por pulgada cuadrada",
+            "pt": "toneladas por polegada quadrada"
+          },
+          "at": 0.6
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "Yet even at ten point six kilometres down, single-celled life thrives completely unbothered by that impossible weight.",
+        "hi": "फिर भी दस दशमलव छह किलोमीटर नीचे, एककोशिकीय जीव उस जानलेवा दबाव की परवाह किए बिना फल-फूल रहे हैं।",
+        "es": "Aun así, a diez coma seis kilómetros de profundidad, seres unicelulares prosperan bajo ese peso colosal.",
+        "pt": "Mesmo assim, a dez vírgula seis quilômetros de profundidade, seres unicelulares vivem sem sofrer com esse peso brutal."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "microscopic organism moving dark field",
+          "id": "34913408",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "microscopic organism moving dark field",
+          "id": "29851224",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "macro xenophyophore deep sea seabed"
+        },
+        {
+          "provider": "pexels",
+          "q": "microscopic organism moving dark field"
+        },
+        {
+          "provider": "pixabay",
+          "q": "bioluminescent organism glowing ocean water"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Scripps Institution of Oceanography",
+            "hi": "स्क्रिप्स इंस्टीट्यूशन ऑफ ओशनोग्राफी",
+            "es": "Scripps Institution of Oceanography",
+            "pt": "Scripps Institution of Oceanography"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "Drop a rock into this chasm, and as it vanishes into total blackness, you wonder...",
+        "hi": "इस खाई में एक पत्थर गिराएँ, और जैसे ही यह घने अंधेरे में खो जाता है, आप सोच में पड़ जाते हैं...",
+        "es": "Lanza una roca a este abismo, y al desvanecerse en la oscuridad total, te preguntas...",
+        "pt": "Jogue uma pedra nesta fenda, e ao vê-la sumir no breu total, você se pergunta..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "rock sinking into dark water",
+          "id": "41426499",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "rock sinking into dark water",
+          "id": "32717507",
+          "takes": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "rock sinking into dark water"
+        },
+        {
+          "provider": "pixabay",
+          "q": "underwater darkness abyss light beam"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "deep ocean trench seabed sediment"
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "Carved deep into the floor of the western Pacific Ocean, this gigantic crescent-shaped canyon measures about two thousand five hundred fifty kilometres in length and sixty-nine kilometres in width, cutting a colossal trench along the edge of the Mariana Islands.",
+        "hi": "पश्चिमी प्रशांत महासागर के तल पर गहराई से बना यह विशाल अर्धचंद्राकार गड्ढा लगभग दो हज़ार पाँच सौ पचास किलोमीटर लंबा और उनहत्तर किलोमीटर चौड़ा है, जो मारियाना द्वीपों के किनारे एक भारी खाई बनाता है।",
+        "es": "Ubicado en el lecho del Pacífico occidental, este colosal cañón en forma de media luna mide unos dos mil quinientos cincuenta kilómetros de longitud y sesenta y nueve kilómetros de ancho, bordeando las Islas Marianas.",
+        "pt": "Cravado no fundo do Pacífico ocidental, este desfiladeiro em forma de meia-lua mede cerca de dois mil quinhentos e cinquenta quilômetros de comprimento por sessenta e nove quilômetros de largura, contornando as Ilhas Marianas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "satellite earth view ocean trench",
+          "id": "10409075",
+          "takes": [
+            [
+              24,
+              30
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "satellite earth view ocean trench",
+          "id": "10409075",
+          "takes": [
+            [
+              44,
+              50
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "satellite earth view ocean trench",
+          "id": "10409075",
+          "takes": [
+            [
+              80,
+              86
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "satellite earth view ocean trench",
+          "id": "10409075",
+          "takes": [
+            [
+              114,
+              120
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "satellite earth view ocean trench",
+          "id": "854518",
+          "takes": [
+            [
+              6,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "satellite earth view ocean trench"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "top down bathymetry pacific plate"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial view deep blue open ocean"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Pacific Scar",
+            "hi": "प्रशांत महासागर की खाई",
+            "es": "La cicatriz del Pacífico",
+            "pt": "A cicatriz do Pacífico"
+          },
+          "at": 0.2
+        },
+        {
+          "kind": "map",
+          "geo": {
+            "lat": 11.35,
+            "lon": 142.2
+          },
+          "text": {
+            "en": "Mariana Trench",
+            "hi": "मारियाना गर्त",
+            "es": "Fosa de las Marianas",
+            "pt": "Fossa das Marianas"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "Crustal material plunging downward at the edge of the Pacific plate is some of the oldest oceanic crust on Earth, up to one hundred seventy million years old. Being cooler and denser, it sinks relentlessly into the deep planetary mantle.",
+        "hi": "प्रशांत प्लेट के किनारे नीचे धंसने वाली भूपर्पटी धरती की सबसे पुरानी समुद्री पपड़ी में से है, जो सत्रह करोड़ साल तक पुरानी है। ठंडी और अधिक घनी होने के कारण, यह धीरे-धीरे पृथ्वी के मेंटल में समाती जाती है।",
+        "es": "La corteza que se hunde en el borde de la placa del Pacífico es de las más antiguas de la Tierra, con hasta ciento setenta millones de años. Al ser más fría y densa, desciende sin freno hacia el manto.",
+        "pt": "A crosta que afunda na borda da placa do Pacífico está entre as mais antigas da Terra, com até cento e setenta milhões de anos. Mais fria e densa, ela mergulha inexoravelmente em direção ao manto do planeta."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro volcanic rock texture basalt",
+          "id": "39919147",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro volcanic rock texture basalt",
+          "id": "28831774",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro volcanic rock texture basalt",
+          "id": "28831778",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro volcanic rock texture basalt",
+          "id": "28831770",
+          "takes": [
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro volcanic rock texture basalt",
+          "id": "28831774",
+          "takes": [
+            [
+              18,
+              23
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "subduction zone tectonic plate diagram"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro volcanic rock texture basalt"
+        },
+        {
+          "provider": "pixabay",
+          "q": "underwater volcanic vents bubbling heat"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "170",
+            "hi": "170",
+            "es": "170",
+            "pt": "170"
+          },
+          "sub": {
+            "en": "million years crust age",
+            "hi": "मिलियन वर्ष पुरानी पपड़ी",
+            "es": "millones de años de antigüedad",
+            "pt": "milhões de anos de crosta"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "The trench was first discovered in eighteen seventy-five, when scientists aboard the Challenger expedition lowered a weighted rope, recording eight thousand one hundred eighty-four meters. Decades later in nineteen fifty-one, sonar echo sounding measured Challenger Deep at ten thousand nine hundred meters.",
+        "hi": "इस खाई की खोज अठारह सौ पचहत्तर में हुई, जब चैलेंजर अभियान के वैज्ञानिकों ने रस्सी डालकर आठ हज़ार एक सौ चौरासी मीटर गहराई मापी। दशकों बाद उन्नीस सौ इक्यावन में, सोनार तकनीक ने चैलेंजर डीप को दस हज़ार नौ सौ मीटर दर्ज किया।",
+        "es": "La fosa fue descubierta en mil ochocientos setenta y cinco, cuando la expedición Challenger lanzó una cuerda con lastre y midió ocho mil ciento ochenta y cuatro metros. En mil novecientos cincuenta y uno, el sonar registró diez mil novecientos metros.",
+        "pt": "A fenda foi descoberta em mil oitocentos e setenta e cinco, quando a expedição Challenger usou uma corda com peso e mediu oito mil cento e oitenta e quatro metros. Em mil novecentos e cinquenta e um, o sonar registrou dez mil e novecentos metros."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro vintage nautical depth instrument",
+          "id": "4581488",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "historic oceanographic research ship sailing"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro vintage nautical depth instrument"
+        },
+        {
+          "provider": "pixabay",
+          "q": "sonar pulse animation ocean depth"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Sounding the Abyss",
+            "hi": "अथाह गहराई की नाप",
+            "es": "Sondando el abismo",
+            "pt": "Sondando o abismo"
+          },
+          "sub": {
+            "en": "Challenger Expeditions",
+            "hi": "चैलेंजर अभियान",
+            "es": "Expediciones Challenger",
+            "pt": "Expedições Challenger"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 1
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "Human daring peaked in January nineteen sixty, when the bathyscaphe Trieste carried Don Walsh and Jacques Piccard to the seabed. Their instruments recorded a revised depth of thirty-five thousand eight hundred fourteen feet, proving humans could survive this immense descent.",
+        "hi": "इंसानी साहस की मिसाल जनवरी उन्नीस सौ साठ में दिखी, जब बाथिसकैफ ट्राएस्टे डॉन वॉल्श और जैक्स पिकार्ड को तलहटी तक ले गया। उनके उपकरणों ने पैंतीस हज़ार आठ सौ चौदह फीट गहराई मापी, जिससे साबित हुआ कि इंसान इतनी गहराई में जीवित रह सकता है।",
+        "es": "La audacia humana culminó en enero de mil novecientos sesenta, cuando el batiscafo Trieste llevó a Don Walsh y Jacques Piccard al fondo. Sus instrumentos registraron treinta y cinco mil ochocientos catorce pies, probando la supervivencia humana.",
+        "pt": "A coragem humana atingiu o auge em janeiro de mil novecentos e sessenta, quando o batiscafo Trieste levou Don Walsh e Jacques Piccard ao fundo. Seus instrumentos registraram trinta e cinco mil oitocentos e quatorze pés, provando a resistência humana."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro heavy steel hull pressure",
+          "id": "11662354",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro heavy steel hull pressure",
+          "id": "16943480",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro heavy steel hull pressure",
+          "id": "38415765",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro heavy steel hull pressure",
+          "id": "38415766",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "bathyscaphe trieste historic underwater descent"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro heavy steel hull pressure"
+        },
+        {
+          "provider": "pixabay",
+          "q": "submersible underwater spotlights revealing seafloor"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "35,814",
+            "hi": "35,814",
+            "es": "35.814",
+            "pt": "35.814"
+          },
+          "sub": {
+            "en": "feet crewed dive depth",
+            "hi": "फीट मानव गोता गहराई",
+            "es": "pies de inmersión tripulada",
+            "pt": "pés de mergulho tripulado"
+          },
+          "at": 0.7
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "Diving into this abyss is exceptionally challenging. As of twenty twenty-two, only twenty-two crewed descents and seven uncrewed descents have ever been achieved. Fewer human beings have explored this extreme floor than have journeyed into outer space.",
+        "hi": "इस खाई में उतरना बेहद कठिन है। साल दो हज़ार बाईस तक केवल बाईस मानवयुक्त और सात मानवरहित अभियान ही पूरे हो सके हैं। अंतरिक्ष में यात्रा करने वालों की तुलना में बहुत कम लोग समुद्र के इस अंतिम तल तक पहुँचे हैं।",
+        "es": "Descender a este abismo es sumamente difícil. Para dos mil veintidós, solo se habían logrado veintidós descensos tripulados y siete no tripulados. Menos seres humanos han pisado este suelo que los que han ido al espacio.",
+        "pt": "Mergulhar neste abismo é um desafio extremo. Até dois mil e vinte e dois, apenas vinte e duas descidas tripuladas e sete não tripuladas foram concluídas. Menos pessoas estiveram neste fundo do que no espaço sideral."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "deep sea submersible crane launch",
+          "file": "OceanGate-Cyclops-Submersible-Development-Program.ogg",
+          "credit": "W:OceanGate / Wikimedia Commons",
+          "license": "CC BY 3.0",
+          "takes": [
+            [
+              24,
+              28
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "deep sea submersible crane launch"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot submarine ocean surface"
+        },
+        {
+          "provider": "pixabay",
+          "q": "underwater robotic arm collecting sample"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Deep-Sea Research Archive",
+            "hi": "गहरे समुद्र अनुसंधान संग्रह",
+            "es": "Archivo de Investigación Submarina",
+            "pt": "Arquivo de Pesquisa Oceânica"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 1
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "In twenty fifteen, ocean researchers lowered a titanium-shelled hydrophone seven miles down into Challenger Deep to record sound. Instead of silence, the hydrophone picked up underwater earthquakes, passing typhoons, calls of baleen whales, and machine sounds from ships overhead.",
+        "hi": "साल दो हज़ार पंद्रह में, वैज्ञानिकों ने चैलेंजर डीप में आवाज़ें रिकॉर्ड करने के लिए सात मील नीचे टाइटेनियम हाइड्रोफोन उतारा। वहाँ सन्नाटे के बजाय भूकंपों की गड़गड़ाहट, तूफ़ानों की आवाज़, व्हेल मछलियों की पुकार और जहाजों के इंजन सुनाई दिए।",
+        "es": "En dos mil quince, los científicos bajaron un hidrófono de titanio a siete millas para escuchar el abismo. En vez de silencio, captó terremotos submarinos, tifones distantes, cantos de ballenas y ruidos de barcos.",
+        "pt": "Em dois mil e quinze, cientistas desceram um hidrofone de titânio a sete milhas para registrar sons. Em vez de silêncio, captaram terremotos submarinos, tufões furiosos, cantos de baleias e motores de navios distantes."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion ocean surface typhoon",
+          "id": "4571536",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion ocean surface typhoon",
+          "id": "9721932",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion ocean surface typhoon",
+          "id": "37259189",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion ocean surface typhoon",
+          "id": "37259189",
+          "takes": [
+            [
+              26,
+              32
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion ocean surface typhoon",
+          "id": "33273906",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "scientific hydrophone equipment ocean deployment"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion ocean surface typhoon"
+        },
+        {
+          "provider": "pixabay",
+          "q": "underwater audio visualizer sound waves"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "7",
+            "hi": "7",
+            "es": "7",
+            "pt": "7"
+          },
+          "sub": {
+            "en": "miles hydrophone depth",
+            "hi": "मील हाइड्रोफोन गहराई",
+            "es": "millas de profundidad del hidrófono",
+            "pt": "milhas de profundidade do hidrofone"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "Life here adapts to extraordinary darkness and pressure. In May twenty seventeen, scientists filmed the Mariana snailfish swimming gracefully at eight thousand one hundred seventy-eight meters deep, setting a historic visual record for fish in the extreme hadal zone.",
+        "hi": "यहाँ का जीवन भारी दबाव और घने अंधेरे में जीने का हुनर जानता है। मई दो हज़ार सत्रह में, वैज्ञानिकों ने आठ हज़ार एक सौ अठहत्तर मीटर गहराई पर तैरती मारियाना स्नेलफिश को फिल्माकर एक ऐतिहासिक रिकॉर्ड बनाया।",
+        "es": "La vida aquí se adapta a tinieblas y presiones extremas. En mayo de dos mil diecisiete, filmaron al pez caracol de las Marianas nadando a ocho mil ciento setenta y ocho metros, marcando un hito asombroso.",
+        "pt": "A vida aqui se adapta à escuridão e pressão extremas. Em maio de dois mil e dezessete, filmaram o peixe-caracol-das-marianas nadando a oito mil cento e setenta e oito metros, estabelecendo um recorde extraordinário."
+      },
+      "slowmo": true,
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro translucent jellyfish glowing ocean",
+          "id": "36543993",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro translucent jellyfish glowing ocean",
+          "id": "14996960",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro translucent jellyfish glowing ocean",
+          "id": "32607425",
+          "takes": [
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro translucent jellyfish glowing ocean",
+          "id": "27050820",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro translucent jellyfish glowing ocean",
+          "id": "14996960",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "mariana snailfish swimming deep water"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro translucent jellyfish glowing ocean"
+        },
+        {
+          "provider": "pixabay",
+          "q": "underwater deep sea creature black"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Ghost of the Deep",
+            "hi": "गहराइयों का भूत",
+            "es": "El fantasma del abismo",
+            "pt": "O fantasma do abismo"
+          },
+          "sub": {
+            "en": "Mariana Snailfish",
+            "hi": "मारियाना स्नेलफिश",
+            "es": "Pez caracol de las Marianas",
+            "pt": "Peixe-caracol-das-marianas"
+          },
+          "at": 0.6
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "Across the trench sediment, scientists observed gigantic single-celled organisms called xenophyophores measuring more than ten centimetres wide. These colossal amoeba-like creatures thrive at temperatures between one to four degrees Celsius under brutal ocean weight.",
+        "hi": "तलछट के मैदानों पर, वैज्ञानिकों ने दस सेंटीमीटर से बड़े विशाल एककोशिकीय ज़ेनोफायोफ़ोर्स देखे। ये अनोखे जीव भारी दबाव के बावजूद एक से चार डिग्री सेल्सियस के बर्फीले पानी में जीवित रहते हैं।",
+        "es": "En los sedimentos, los científicos observaron gigantescos organismos unicelulares llamados xenofióforos de más de diez centímetros. Estas criaturas prosperan a temperaturas de uno a cuatro grados Celsius.",
+        "pt": "Nos sedimentos, cientistas observaram organismos unicelulares gigantes chamados xenofióforos com mais de dez centímetros. Essas criaturas prosperam em temperaturas de um a quatro graus Celsius sob peso implacável."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro deep ocean bottom silt",
+          "id": "4037175",
+          "takes": [
+            [
+              34,
+              42
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "deep sea lander drop camera benthic"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro deep ocean bottom silt"
+        },
+        {
+          "provider": "pixabay",
+          "q": "underwater marine life abyssal zone"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "10",
+            "hi": "10",
+            "es": "10",
+            "pt": "10"
+          },
+          "sub": {
+            "en": "cm single-celled size",
+            "hi": "सेमी एककोशिकीय आकार",
+            "es": "cm tamaño celular gigante",
+            "pt": "cm tamanho de célula única"
+          },
+          "at": 0.7
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 1
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Biodiversity in this trench continues to astonish marine scientists. Landmark research published in twenty twenty-five identified more than seven thousand new microbial species living in the Mariana Trench, with eighty-nine percent of them completely new to science.",
+        "hi": "इस खाई की जैव विविधता वैज्ञानिकों को लगातार चकित करती है। साल दो हज़ार पच्चीस में प्रकाशित शोध में सात हज़ार से अधिक नई सूक्ष्मजीव प्रजातियाँ खोजी गईं, जिनमें से नवासी प्रतिशत विज्ञान के लिए पूरी तरह नई थीं।",
+        "es": "La biodiversidad en esta fosa sigue desconcertando a la ciencia. Una investigación publicada en dos mil veinticinco identificó más de siete mil nuevas especies microbianas, y el ochenta y nueve por ciento eran totalmente desconocidas.",
+        "pt": "A biodiversidade nesta fossa continua surpreendendo a ciência. Pesquisas publicadas em dois mil e vinte e cinco identificaram mais de sete mil novas espécies microbianas, sendo oitenta e nove por cento totalmente desconhecidas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "microscopic bioluminescent cell movement",
+          "id": "29851224",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "microscopic bioluminescent cell movement",
+          "id": "34910580",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "microscopic bioluminescent cell movement",
+          "id": "36043708",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "microscopic bioluminescent cell movement",
+          "id": "34734065",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "hadal zone microbial deep sea research"
+        },
+        {
+          "provider": "pexels",
+          "q": "microscopic bioluminescent cell movement"
+        },
+        {
+          "provider": "pixabay",
+          "q": "glowing deep sea organisms darkness"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Hadal Life",
+            "hi": "अथाह जीवन",
+            "es": "Vida hadal",
+            "pt": "Vida hadal"
+          },
+          "at": 0.3
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "Yet human contamination reached this sacred frontier before exploration did. When researchers analyzed scavenging amphipods captured miles underwater, one hundred percent of amphipods had at least one piece of synthetic plastic inside their stomachs.",
+        "hi": "लेकिन खोजकर्ताओं के पहुँचने से पहले ही इंसानी कचरा वहाँ पहुँच चुका था। जब शोधकर्ताओं ने मीलों नीचे से पकड़े गए जीवों की जाँच की, तो सौ प्रतिशत जीवों के पेट में प्लास्टिक का कम से कम एक टुकड़ा पाया गया।",
+        "es": "Sin embargo, los residuos humanos llegaron antes que la ciencia. Al analizar pequeños anfípodos capturados a millas de profundidad, el cien por cien tenía al menos un fragmento sintético en el estómago.",
+        "pt": "No entanto, o lixo humano chegou antes dos exploradores. Ao examinar pequenos anfípodes recolhidos a milhas de profundidade, cem por cento deles tinham ao menos um fragmento sintético no estômago."
+      },
+      "slowmo": true,
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion microplastic drifting water",
+          "id": "33337526",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion microplastic drifting water",
+          "id": "4211320",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion microplastic drifting water",
+          "id": "20702700",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion microplastic drifting water",
+          "id": "8336026",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion microplastic drifting water"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "deep sea amphipod scavenging seabed"
+        },
+        {
+          "provider": "pixabay",
+          "q": "plastic trash underwater ocean pollution"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "100",
+            "hi": "100",
+            "es": "100",
+            "pt": "100"
+          },
+          "sub": {
+            "en": "% amphipods with microplastic",
+            "hi": "% जीवों में माइक्रोप्लास्टिक",
+            "es": "% anfípodos con microplásticos",
+            "pt": "% anfípodes com microplásticos"
+          },
+          "at": 0.6
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "Plunging down to eleven thousand meters beneath the Pacific surface, the Mariana Trench remains our planet's ultimate abyss, exposing violent crustal subduction and the relentless persistence of life under thousands of tons of crushing water.",
+        "hi": "प्रशांत महासागर की सतह से ग्यारह हज़ार मीटर नीचे फैला मारियाना गर्त हमारी धरती का सबसे गहरा छोर है, जो भयानक भूगर्भीय हलचलों और जीवन की अटूट शक्ति को दिखाता है।",
+        "es": "Hundiéndose a once mil metros bajo el Pacífico, la Fosa de las Marianas sigue siendo el abismo definitivo, revelando la violenta geología terrestre y la tenaz persistencia de la vida.",
+        "pt": "Mergulhando a onze mil metros sob as ondas do Pacífico, a Fossa das Marianas permanece o abismo supremo da Terra, revelando a violenta geologia planetária e a tenacidade da vida."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone vast pacific ocean horizon",
+          "id": "31011168",
+          "takes": [
+            [
+              0,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone vast pacific ocean horizon",
+          "id": "9700416",
+          "takes": [
+            [
+              0,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone vast pacific ocean horizon",
+          "id": "8408607",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone vast pacific ocean horizon",
+          "id": "33161845",
+          "takes": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "underwater wide shot deep abyss lights"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone vast pacific ocean horizon"
+        },
+        {
+          "provider": "pixabay",
+          "q": "submersible rising towards ocean surface light"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: NOAA & Marine Geological Data",
+            "hi": "स्रोत: NOAA और समुद्री भूवैज्ञानिक डेटा",
+            "es": "Fuente: NOAA y datos geológicos marinos",
+            "pt": "Fonte: NOAA e dados geológicos marinhos"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    }
+  ],
+  "music": {
+    "mood": "mystery",
+    "styles": [
+      "submerged bass drone",
+      "haunting bowed strings",
+      "cold sonar pulses"
+    ],
+    "peak": "s4"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Mariana Trench",
+      "url": "https://en.wikipedia.org/wiki/Mariana_Trench",
+      "claims": [
+        "located in the western Pacific Ocean, about 200 kilometers (124 mi) east of the Mariana Islands",
+        "measures about 2,550 km (1,580 mi) in length and 69 km (43 mi) in width",
+        "maximum known depth is 10,935 ± 6 meters (35,876 ± 20 ft; 5,979.3 ± 3.3 fathoms; 6.7947 ± 0.0037 mi) at the southern end of a small slot-shaped valley in its floor known as the Challenger Deep",
+        "more than 2 km (1.2 mi) farther from sea level than the peak of Mount Everest",
+        "At the bottom of the trench the water column above exerts a pressure of 111 MPa (16,100 psi), approximately 1,100 times the standard atmospheric pressure at sea level or eight tons per square inch.",
+        "The temperature at the bottom is 1 to 4 °C (34 to 39 °F).",
+        "Single-celled organisms called monothalamea have been found in the trench at a record depth of 10.6 km (35,000 ft; 6.6 mi) below the sea surface by researchers from the Scripps Institution of Oceanography.",
+        "Crustal material at the western edge of the Pacific plate is some of the oldest oceanic crust on Earth (up to 170 million years old), and is cooler and denser; hence its great height difference relative to the higher-riding (and younger) Mariana plate.",
+        "The trench was first discovered during routine depth sounding of the region during the Challenger expedition in 1875 using a weighted rope, which recorded a depth of 4,475 fathoms (8,184 meters; 26,850 feet).",
+        "In 1951, under Chief Scientist Thomas Gaskell, Challenger II surveyed the trench using echo sounding, a much more precise and vastly easier way to measure depth than the sounding equipment and drag lines used in the original expedition.",
+        "During this survey, the deepest part of the trench was recorded when the Challenger II measured a depth of 5,960 fathoms (10,900 meters; 35,760 feet) at 11°19′N 142°15′E, known as the Challenger Deep.",
+        "The first was the crewed descent by Swiss-designed, Italian-built, United States Navy-owned bathyscaphe Trieste, which reached the bottom at 1:06 pm on 23 January 1960, with Don Walsh and Jacques Piccard on board.",
+        "systems indicated a depth of 37,800 feet (11,521 m; 6,300 fathoms), but this was later revised to 35,814 feet (10,916 m; 5,969 fathoms)",
+        "As of 2022, 22 crewed descents and seven uncrewed descents have been achieved.",
+        "The titanium-shelled hydrophone was designed to withstand the immense pressure 7 miles (37,000 ft; 6,200 fathoms; 11,000 m) under.",
+        "In May 2017, the newly named Mariana snailfish from 2014 was filmed at a depth of 8,178 meters (26,800 ft).",
+        "some gigantic single-celled foraminiferans called xenophyophores with a size of more than 10 cm (4 in)",
+        "Three papers published in Cell in 2025 extensively describe life in the hadal zone, between 6,000 and 11, 000 meters. One of these studies identified more than 7000 new microbial species in the Mariana Trench, 89% of them new to science.",
+        "amphipods also ingest microplastics, with 100% of amphipods having at least one piece of synthetic material in their stomachs."
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Would you dare descend eleven kilometres to the bottom of Challenger Deep in a submersible?",
+      "hi": "क्या आप पनडुब्बी में बैठकर चैलेंजर डीप के तल तक ग्यारह किलोमीटर नीचे जाने की हिम्मत करेंगे?",
+      "es": "¿Te atreverías a descender once kilómetros al fondo del Abismo de Challenger en un submarino?",
+      "pt": "Você teria coragem de descer onze quilômetros até o fundo da Depressão Challenger em um submarino?"
+    },
+    "hookText": {
+      "en": "THE *ABSOLUTE* BOTTOM",
+      "hi": "धरती का *अंतिम* छोर",
+      "es": "EL FONDO *ABSOLUTO*",
+      "pt": "O FUNDO *ABSOLUTO*"
+    },
+    "loop": {
+      "en": "Drop a rock into this chasm, and as it vanishes into total blackness, you wonder...",
+      "hi": "इस खाई में एक पत्थर गिराएँ, और जैसे ही यह घने अंधेरे में खो जाता है, आप सोच में पड़ जाते हैं...",
+      "es": "Lanza una roca a este abismo, y al desvanecerse en la oscuridad total, te preguntas...",
+      "pt": "Jogue uma pedra nesta fenda, e ao vê-la sumir no breu total, você se pergunta..."
+    },
+    "share": {
+      "en": "Share this with a friend who loves the darkest mysteries of our planet.",
+      "hi": "इसे उस दोस्त के साथ साझा करें जिसे हमारी धरती के गहरे रहस्य पसंद हैं।",
+      "es": "Comparte esto con un amigo que ame los misterios más oscuros de nuestro planeta.",
+      "pt": "Compartilhe com um amigo que adora os mistérios mais profundos do nosso planeta."
+    }
+  }
+}

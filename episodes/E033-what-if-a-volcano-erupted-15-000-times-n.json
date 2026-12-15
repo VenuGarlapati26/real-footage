@@ -1,0 +1,1385 @@
+{
+  "id": "E033",
+  "status": "approved",
+  "topic": "extreme-earth",
+  "angle": "what-if",
+  "look": "arctic",
+  "title": {
+    "en": "What If a Volcano Erupted 15,000 Times Next to a City?",
+    "hi": "क्या होगा अगर एक शहर के बगल में ज्वालामुखी 15,000 बार फट पड़े?",
+    "es": "¿Qué pasa si un volcán entra en erupción 15.000 veces junto a una ciudad?",
+    "pt": "E se um vulcão entrasse em erupção 15.000 vezes ao lado de uma cidade?"
+  },
+  "thumb": {
+    "en": "LIVING ON A VOLCANO",
+    "hi": "ज्वालामुखी पर बसा शहर",
+    "es": "VIVIR SOBRE UN VOLCÁN",
+    "pt": "VIVENDO SOBRE UM VULCÃO"
+  },
+  "music": {
+    "mood": "tension",
+    "styles": [
+      "deep cinematic pulse",
+      "dark brass swells",
+      "ticking orchestral risers"
+    ],
+    "peak": "s16"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "You risk your life four kilometres from Sakurajima, but how do families sleep through every blast?",
+        "hi": "आप साकुराजिमा से चार किलोमीटर दूर अपनी जान जोखिम में डालते हैं, लेकिन परिवार हर धमाके में सोते कैसे हैं?",
+        "es": "Arriesgas tu vida a cuatro kilómetros de Sakurajima, pero ¿cómo duermen las familias con cada explosión?",
+        "pt": "Você arrisca a vida a quatro quilômetros de Sakurajima, mas como as famílias dormem a cada estrondo?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide angle smoking volcano crater",
+          "id": "4237838",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle smoking volcano crater",
+          "id": "4581197",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle smoking volcano crater",
+          "id": "38138208",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial shot erupting volcano ash"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle smoking volcano crater"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse dark volcanic plume"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "map",
+          "geo": {
+            "lat": 31.5855,
+            "lon": 130.657
+          },
+          "text": {
+            "en": "Sakurajima, Japan",
+            "hi": "साकुराजिमा, जापान",
+            "es": "Sakurajima, Japón",
+            "pt": "Sakurajima, Japão"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "slowmo": true
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "Just four kilometres across the bay, six hundred eighty thousand people live in the city of Kagoshima.",
+        "hi": "खाड़ी के पार केवल चार किलोमीटर की दूरी पर, कागोशिमा शहर में छह लाख अस्सी हज़ार लोग रहते हैं।",
+        "es": "A solo cuatro kilómetros al otro lado de la bahía, seiscientas ochenta mil personas viven en Kagoshima.",
+        "pt": "A apenas quatro quilômetros do outro lado da baía, seiscentas e oitenta mil pessoas vivem em Kagoshima."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone modern coastal city",
+          "id": "13223311",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone modern coastal city",
+          "id": "32297165",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone modern coastal city",
+          "id": "37821794",
+          "takes": [
+            [
+              3,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone modern coastal city"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "telephoto view volcano across bay"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide panorama skyline waterfront ferry"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "680,000",
+            "hi": "680,000",
+            "es": "680.000",
+            "pt": "680.000"
+          },
+          "sub": {
+            "en": "residents across the bay",
+            "hi": "खाड़ी पार रहने वाले नागरिक",
+            "es": "residentes cruzando la bahía",
+            "pt": "residentes do outro lado da baía"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "Between nineteen fifty-five and twenty twenty-four, scientists recorded fifteen thousand fifty-seven eruptions blowing ash over their heads.",
+        "hi": "उन्नीस सौ पचपन से दो हज़ार चौबीस के बीच, वैज्ञानिकों ने पंद्रह हज़ार सत्तावन विस्फोट दर्ज किए।",
+        "es": "Entre mil novecientos cincuenta y cinco y dos mil veinticuatro, los científicos registraron quince mil cincuenta y siete erupciones.",
+        "pt": "Entre mil novecentos e cinquenta e cinco e dois mil e vinte e quatro, cientistas registraram quinze mil e cinquenta e sete erupções."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion volcanic lightning ash",
+          "id": "39798194",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion volcanic lightning ash",
+          "id": "13456698",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion volcanic lightning ash",
+          "id": "5307917",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "low angle explosive volcanic eruption"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion volcanic lightning ash"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot black smoke rising"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "15,057 ERUPTIONS",
+            "hi": "15,057 ज्वालामुखी विस्फोट",
+            "es": "15.057 ERUPCIONES",
+            "pt": "15.057 ERUPÇÕES"
+          },
+          "sub": {
+            "en": "Observed 1955-2024",
+            "hi": "1955-2024 के बीच दर्ज",
+            "es": "Observadas 1955-2024",
+            "pt": "Observadas 1955-2024"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "slowmo": true
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "During nineteen fourteen, relentless lava flows filled the sea strait entirely, welding this former island to the mainland.",
+        "hi": "उन्नीस सौ चौदह में, लगातार बहते लावे ने समुद्री जलडमरूमध्य को पाटकर इस द्वीप को मुख्य भूमि से जोड़ दिया।",
+        "es": "Durante mil novecientos catorce, los ríos de lava llenaron el estrecho marino, uniendo la isla al continente.",
+        "pt": "Em mil novecentos e catorze, fluxos de lava preencheram o estreito marítimo, unindo a ilha ao continente."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up cooling lava",
+          "id": "2000817",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up cooling lava",
+          "id": "36810627",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up cooling lava",
+          "id": "36426743",
+          "takes": [
+            [
+              4,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up cooling lava"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial view black lava field"
+        },
+        {
+          "provider": "pixabay",
+          "q": "drone shot rugged volcanic coastline"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "ISLAND BECAME PENINSULA",
+            "hi": "द्वीप बना प्रायद्वीप",
+            "es": "LA ISLA SE HIZO PENÍNSULA",
+            "pt": "A ILHA VIROU PENÍNSULA"
+          },
+          "sub": {
+            "en": "1914 Taisho Eruption",
+            "hi": "1914 ताइशो विस्फोट",
+            "es": "Erupción Taisho de 1914",
+            "pt": "Erupção Taisho de 1914"
+          },
+          "at": 0.6
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "Now, the giant magma chamber is refilling, and experts warn another historic mega-eruption could soon burst again.",
+        "hi": "अब, विशाल मैग्मा कक्ष दोबारा भर रहा है, और विशेषज्ञों का कहना है कि एक और महा-विस्फोट लौट सकता है।",
+        "es": "Ahora, la gigantesca cámara de magma se está recargando, y los expertos advierten que otra megarupción podría repetirse.",
+        "pt": "Agora, a câmara magmática colossal está se recarregando, e especialistas alertam que outra megaerupção pode acontecer."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone active smoking caldera",
+          "id": "4237838",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone active smoking caldera",
+          "id": "41003478",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone active smoking caldera",
+          "id": "9808289",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide angle glowing summit crater"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone active smoking caldera"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot steaming geothermal fissures"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Sakurajima Volcano Observatory",
+            "hi": "स्रोत: साकुराजिमा ज्वालामुखी वेधशाला",
+            "es": "Fuente: Observatorio Volcánico de Sakurajima",
+            "pt": "Fonte: Observatório Vulcânico de Sakurajima"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "So what happens if you build your life beneath a mountain that never sleeps?",
+        "hi": "तो क्या होता है जब आप अपना जीवन एक ऐसे पहाड़ के नीचे बसाते हैं जो कभी नहीं सोता?",
+        "es": "¿Qué pasa si construyes tu vida bajo una montaña que nunca duerme?",
+        "pt": "Então o que acontece quando você constrói a sua vida sob uma montanha que nunca dorme?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse volcanic steam night",
+          "id": "13761902",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse volcanic steam night",
+          "id": "9808289",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse volcanic steam night",
+          "id": "13438865",
+          "takes": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse volcanic steam night"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial shot smoking mountain peak"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide shot volcano glowing dusk"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "Imagine waking up every single morning under a towering stratovolcano whose summit reaches one thousand one hundred seventeen metres into the sky. Sakurajima sits across a narrow bay spanning about seventy-seven square kilometres, continually dusting streets, schools, and homes with fresh volcanic ash.",
+        "hi": "ज़रा सोचिए कि हर सुबह आप एक ऐसे स्ट्रैटोवोलकेनो के नीचे जागें जिसका शिखर आसमान में एक हज़ार एक सौ सत्रह मीटर ऊंचा है। सतह पर सतहत्तर वर्ग किलोमीटर में फैला साकुराजिमा लगातार सड़कों, स्कूलों और घरों पर ताज़ा राख बरसाता रहता है।",
+        "es": "Imagina despertar cada mañana bajo un estratovolcán cuya cima alcanza mil ciento diecisiete metros sobre el mar. Con unos setenta y siete kilómetros cuadrados, Sakurajima cubre constantemente calles, escuelas y hogares con una fina lluvia de ceniza volcánica reciente.",
+        "pt": "Imagine acordar todas as manhãs sob um estratovulcão cujo cume alcança mil cento e dezessete metros no céu. Espalhando-se por cerca de setenta e sete quilômetros quadrados, Sakurajima cobre constantemente ruas, escolas e residências com cinzas vulcânicas frescas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot misty volcanic slopes",
+          "id": "32651074",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot misty volcanic slopes",
+          "id": "19526512",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot misty volcanic slopes",
+          "id": "28831858",
+          "takes": [
+            [
+              12,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial shot rugged mountain peak"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot misty volcanic slopes"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide angle volcano morning sunlight"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Living Volcano",
+            "hi": "सुलगता हुआ पहाड़",
+            "es": "El volcán vivo",
+            "pt": "O vulcão vivo"
+          },
+          "at": 0.5
+        },
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1,117",
+            "hi": "1,117",
+            "es": "1.117",
+            "pt": "1.117"
+          },
+          "sub": {
+            "en": "metres summit peak",
+            "hi": "मीटर शिखर ऊंचाई",
+            "es": "metros de altitud",
+            "pt": "metros de altitude"
+          },
+          "at": 2.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens when the earth underneath suddenly collapses? Around twenty-eight thousand years ago, the catastrophic Aira caldera formed in a massive blow-out and cave-in explosion. That ancient blast ejected several hundred cubic kilometres of ash and pumice, creating the giant magma reservoir feeding Sakurajima today.",
+        "hi": "क्या होता है जब ज़मीन के नीचे का हिस्सा अचानक धंस जाए? लगभग अट्ठाईस हज़ार साल पहले, एक भीषण विस्फोट और धंसाव से विशाल आयरा काल्डेरा बना था। उस प्राचीन धमाके ने सैकड़ों घन किलोमीटर राख और झांवा पत्थर बाहर फेंककर वही मैग्मा भंडार बनाया जो आज साकुराजिमा को शक्ति देता है।",
+        "es": "¿Qué sucede cuando el suelo debajo colapsa de golpe? Hace unos veintiocho mil años, la caldera de Aira se formó tras una colosal erupción y derrumbe. Aquel evento arrojó cientos de kilómetros cúbicos de ceniza, creando el gigantesco reservorio subterráneo que alimenta a Sakurajima.",
+        "pt": "O que acontece quando o solo subterrâneo desaba repentinamente? Há cerca de vinte e oito mil anos, a gigantesca caldeira de Aira se formou em uma erupção explosiva e colapso. O evento expeliu centenas de quilômetros cúbicos de cinzas, criando o reservatório magmático que alimenta Sakurajima hoje."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "drone shot massive circular caldera",
+          "id": "18856393",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "drone shot massive circular caldera",
+          "id": "35282891",
+          "takes": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "drone shot massive circular caldera",
+          "id": "28847643",
+          "takes": [
+            [
+              14,
+              22
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "drone shot massive circular caldera"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial view ancient volcanic crater"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide angle volcanic geology rocks"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "28,000 YEARS AGO",
+            "hi": "28,000 साल पहले",
+            "es": "HACE 28.000 AÑOS",
+            "pt": "HÁ 28.000 ANOS"
+          },
+          "sub": {
+            "en": "Aira Caldera Collapse",
+            "hi": "आयरा काल्डेरा का धंसाव",
+            "es": "Colapso de la Caldera Aira",
+            "pt": "Colapso da Caldeira Aira"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "For centuries, the volcano stood isolated as an island inside Kagoshima Bay. But on eleventh January nineteen fourteen, Japan experienced its most powerful eruption of the twentieth century. Earthquakes rattled the coastline, warning residents to flee before incandescent fountains of rock shot miles into the freezing winter sky.",
+        "hi": "सदियों तक यह ज्वालामुखी कागोशिमा खाड़ी के बीच एक अलग-थलग द्वीप बना रहा। लेकिन ग्यारह जनवरी उन्नीस सौ चौदह को जापान ने बीसवीं सदी का सबसे शक्तिशाली विस्फोट देखा। शक्तिशाली भूकंपों ने तटरेखा को हिला दिया, जिससे लोगों को समय रहते भागने की चेतावनी मिल गई।",
+        "es": "Durante siglos, el volcán permaneció aislado como una isla dentro de la bahía. Pero el once de enero de mil novecientos catorce, Japón presenció su erupción más potente del siglo veinte. Fuertes sismos sacudieron la costa, advirtiendo a la población antes de que columnas ardientes alcanzaran el cielo.",
+        "pt": "Por séculos, o vulcão permaneceu isolado como uma ilha na baía. Mas em onze de janeiro de mil novecentos e catorze, o Japão testemunhou sua erupção mais poderosa do século vinte. Terremotos sacudiram a costa, alertando moradores a fugir antes que fontes incandescentes disparassem no ar."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion crashing ocean waves",
+          "id": "18680290",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion crashing ocean waves",
+          "id": "33091589",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion crashing ocean waves",
+          "id": "33322233",
+          "takes": [
+            [
+              16,
+              24
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "historic archival volcanic eruption column"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion crashing ocean waves"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot dark stormy seas"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The 1914 Cataclysm",
+            "hi": "1914 का महाप्रलय",
+            "es": "El cataclismo de 1914",
+            "pt": "O cataclismo de 1914"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens when molten rock pours directly into open ocean waters? The nineteen fourteen eruption was so immense that lava flows continued for months, filling the strait between the island and mainland. It swallowed neighboring islets, permanently welding Sakurajima to the coast as a brand-new peninsula.",
+        "hi": "क्या होता है जब खौलता हुआ लावा सीधे समुद्र में बहने लगे? उन्नीस सौ चौदह का विस्फोट इतना भारी था कि महीनों तक लावा बहता रहा और उसने द्वीप और मुख्य भूमि के बीच के समुद्री रास्ते को पूरी तरह भर दिया। इसने आसपास के छोटे द्वीपों को निगलकर एक नया प्रायद्वीप बना दिया।",
+        "es": "¿Qué ocurre cuando la roca fundida desemboca directamente en el mar? La erupción de mil novecientos catorce fue tan inmensa que los flujos de lava continuaron durante meses, rellenando el estrecho entre la isla y la costa continental hasta crear una península permanente.",
+        "pt": "O que acontece quando a rocha derretida escorre direto para o oceano aberto? A erupção de mil novecentos e catorze foi tão massiva que a lava fluiu durante meses, preenchendo o canal marítimo e soldando para sempre Sakurajima ao continente como uma nova península."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot glowing lava flowing",
+          "id": "17675069",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot glowing lava flowing",
+          "id": "9320060",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot glowing lava flowing",
+          "id": "20217377",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot glowing lava flowing"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "macro close up bubbling magma"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot steam over sea"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "77 SQ KM PENINSULA",
+            "hi": "77 वर्ग किमी प्रायद्वीप",
+            "es": "PENÍNSULA DE 77 KM²",
+            "pt": "PENÍNSULA DE 77 KM²"
+          },
+          "sub": {
+            "en": "Created by Lava Flows",
+            "hi": "लावे के बहाव से निर्मित",
+            "es": "Creada por ríos de lava",
+            "pt": "Criada por fluxos de lava"
+          },
+          "at": 2.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "As millions of tons of lava poured outward, something terrifying happened beneath the crust. Emptying the enormous underground magma chamber caused the centre of the caldera to sink by about sixty centimetres. That dramatic collapse proved the volcano was directly tapped into a colossal deep reservoir.",
+        "hi": "जैसे ही लाखों टन लावा बाहर निकला, ज़मीन के नीचे कुछ डरावना घटा। भूमिगत मैग्मा कक्ष के खाली होने से काल्डेरा का केंद्र लगभग साठ सेंटीमीटर नीचे धंस गया। इस भारी धंसाव ने साबित कर दिया कि साकुराजिमा एक विशालकाय गहरे भंडार से सीधे जुड़ा हुआ है।",
+        "es": "A medida que millones de toneladas de lava brotaban, algo aterrador ocurrió bajo la corteza. El vaciado de la enorme cámara subterránea hizo que el centro de la caldera se hundiera unos sesenta centímetros, demostrando que el volcán extraía magma de un depósito colosal.",
+        "pt": "Conforme milhões de toneladas de lava escorriam, algo assustador aconteceu sob a crosta. O esvaziamento da gigantesca câmara fez o centro da caldeira afundar cerca de sessenta centímetros, provando que o vulcão se alimentava diretamente de um reservatório profundo colossal."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot cracked volcanic earth",
+          "id": "35466235",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot cracked volcanic earth",
+          "id": "37556509",
+          "takes": [
+            [
+              8,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot cracked volcanic earth",
+          "id": "6498490",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide angle geological fault line"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot cracked volcanic earth"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial view sinking crater rim"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "60",
+            "hi": "60",
+            "es": "60",
+            "pt": "60"
+          },
+          "sub": {
+            "en": "cm caldera floor drop",
+            "hi": "सेमी काल्डेरा ज़मीन धंसाव",
+            "es": "cm hundimiento de caldera",
+            "pt": "cm rebaixamento da caldeira"
+          },
+          "at": 1.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "Even though catastrophic earthquakes killed thirty-five people and fifty-eight died in total, most islanders escaped across the water in time. The disaster transformed the entire geography of Kyushu, raising bay tides and blanketing northern Japan in layers of pale, powdery ash.",
+        "hi": "हालाँकि विनाशकारी भूकंप में पैंतीस लोग मारे गए और कुल अठावन लोगों की मौत हुई, पर अधिकांश द्वीपवासी समय रहते नावों से निकल गए। इस आपदा ने खाड़ी के ज्वार को बदलकर और पूरे उत्तरी जापान पर राख बिछाकर क्यूशू का भूगोल हमेशा के लिए बदल दिया।",
+        "es": "Aunque los terremotos mataron a treinta y cinco personas y cincuenta y ocho murieron en total, la mayoría escapó a tiempo por mar. El desastre transformó la geografía de Kyushu, elevando las mareas y cubriendo el norte de Japón de ceniza.",
+        "pt": "Embora os terremotos tenham matado trinta e cinco pessoas e cinquenta e oito tenham morrido no total, a maioria escapou a tempo pelo mar. O desastre transformou a geografia de Kyushu, elevando as marés e cobrindo o norte do Japão com camadas cinzentas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide angle ash covered landscape",
+          "id": "25229208",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle ash covered landscape",
+          "id": "28689413",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle ash covered landscape",
+          "id": "32932071",
+          "takes": [
+            [
+              12,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle ash covered landscape"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot abandoned stone village"
+        },
+        {
+          "provider": "pixabay",
+          "q": "drone shot grey volcanic hills"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "58",
+            "hi": "58",
+            "es": "58",
+            "pt": "58"
+          },
+          "sub": {
+            "en": "total lives lost in 1914",
+            "hi": "1914 में कुल मौतें",
+            "es": "vidas perdidas en 1914",
+            "pt": "vidas perdidas em 1914"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens when a volcano simply refuses to go quiet? In nineteen fifty-five, Sakurajima woke up again. Between nineteen fifty-five and twenty twenty-four, scientists recorded fifteen thousand fifty-seven distinct eruptions, turning routine volcanic explosions into an everyday reality for nearby communities.",
+        "hi": "क्या होता है जब कोई ज्वालामुखी शांत होने से ही इनकार कर दे? उन्नीस सौ पचपन में साकुराजिमा फिर सक्रिय हो गया। उन्नीस सौ पचपन से दो हज़ार चौबीस के बीच पंद्रह हज़ार सत्तावन विस्फोट दर्ज किए गए, जिससे ये धमाके आसपास के लोगों की रोज़मर्रा की ज़िंदगी बन गए।",
+        "es": "¿Qué pasa cuando un volcán simplemente se niega a calmarse? En mil novecientos cincuenta y cinco volvió a despertar. Entre mil novecientos cincuenta y cinco y dos mil veinticuatro, se registraron quince mil cincuenta y siete erupciones, convirtiendo las explosiones en rutina diaria.",
+        "pt": "O que acontece quando um vulcão simplesmente se recusa a adormecer? Em mil novecentos e cinquenta e cinco, ele despertou de novo. Entre mil novecentos e cinquenta e cinco e dois mil e vinte e quatro, registraram-se quinze mil e cinquenta e sete erupções contínuas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial view steaming volcano crater",
+          "id": "4237838",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view steaming volcano crater",
+          "id": "9808292",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view steaming volcano crater",
+          "id": "9808290",
+          "takes": [
+            [
+              12,
+              19
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "time lapse volcanic ash cloud"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view steaming volcano crater"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up volcanic basalt"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Routine Explosions",
+            "hi": "रोज़मर्रा के धमाके",
+            "es": "Explosiones cotidianas",
+            "pt": "Explosões rotineiras"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "Life here adapted in ways seen nowhere else on Earth. Since nineteen seventy, schoolchildren and families have practiced regular evacuation drills, carrying helmets and running to concrete shelters built across neighborhoods to shield them whenever explosive summit bursts fling heavy cinders over two kilometres away.",
+        "hi": "यहाँ का जीवन ऐसे ढल गया जैसा दुनिया में कहीं और नहीं दिखता। उन्नीस सौ सत्तर से स्कूली बच्चे और परिवार नियमित निकासी अभ्यास करते हैं, हेलमेट पहनते हैं और कंक्रीट के बंकरों में छिपते हैं, क्योंकि चोटी से भारी अंगारे दो किलोमीटर से भी दूर तक बिखर जाते हैं।",
+        "es": "La vida aquí se adaptó como en ningún otro lugar. Desde mil novecientos setenta, las familias realizan simulacros de evacuación y usan refugios de concreto diseñados para protegerse cada vez que el cráter expulsa proyectiles volcánicos a más de dos kilómetros de distancia.",
+        "pt": "A vida aqui se adaptou de uma forma única no planeta. Desde mil novecentos e setenta, famílias e estudantes realizam simulações de evacuação, abrigando-se em refúgios de concreto espalhados pela cidade sempre que explosões lançam fragmentos incandescentes a mais de dois quilômetros."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot concrete storm shelter",
+          "id": "6487636",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot concrete storm shelter",
+          "id": "12499098",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot concrete storm shelter",
+          "id": "3723646",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot concrete storm shelter"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide angle volcanic cinder field"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial shot empty coastal roads"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "2.5",
+            "hi": "2.5",
+            "es": "2,5",
+            "pt": "2,5"
+          },
+          "sub": {
+            "en": "km cinder blast zone",
+            "hi": "किमी अंगारों का मारक दायरा",
+            "es": "km dispersión de piroclastos",
+            "pt": "km raio de fragmentos ejetados"
+          },
+          "at": 2.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "In August twenty thirteen, the Showa crater erupted in a violent blast, sending an ash column five thousand metres high. Midday turned completely black across Kagoshima city as falling ash blanketed traffic and railways, forcing street cleaners and residents to sweep away tons of pulverized rock.",
+        "hi": "अगस्त दो हज़ार तेरह में शोवा क्रेटर में भीषण धमाका हुआ, जिसने आसमान में पाँच हज़ार मीटर ऊंचा राख का बवंडर भेजा। कागोशिमा शहर में दोपहर के समय अंधेरा छा गया, जिससे सड़कें और रेल पटरियां ढक गईं और लोगों को टनों राख हटानी पड़ी।",
+        "es": "En agosto de dos mil trece, el cráter Showa estalló con violencia, alzando una columna de cinco mil metros de altura. El mediodía se volvió noche sobre Kagoshima cuando la ceniza cubrió el tráfico y las vías férreas, obligando a retirar toneladas de roca molida.",
+        "pt": "Em agosto de dois mil e treze, a cratera Showa explodiu com violência, elevando uma coluna de cinco mil metros de altura. O meio-dia virou noite em Kagoshima com as cinzas cobrindo estradas e ferrovias, forçando a limpeza de toneladas de detritos vulcânicos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot ash dusting streets",
+          "id": "27858665",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot ash dusting streets",
+          "id": "6160408",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot ash dusting streets",
+          "id": "13173543",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide angle gigantic dark plume"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot ash dusting streets"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse dark storm clouds"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "5,000",
+            "hi": "5,000",
+            "es": "5.000",
+            "pt": "5.000"
+          },
+          "sub": {
+            "en": "metre ash plume height",
+            "hi": "मीटर ऊंची राख की मीनार",
+            "es": "metros columna de ceniza",
+            "pt": "metros coluna de cinzas"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "What happens when the magma chamber refills completely? Scientists calculate that Sakurajima accumulates enough magma every one hundred thirty years to fuel a blast matching nineteen fourteen. That countdown is ticking, with researchers warning that another mega-eruption could strike within the coming decades.",
+        "hi": "क्या होता है जब मैग्मा कक्ष पूरी तरह भर जाता है? वैज्ञानिक गणना करते हैं कि साकुराजिमा में हर एक सौ तीस साल में उन्नीस सौ चौदह जैसे धमाके के लिए पर्याप्त मैग्मा जमा हो जाता है। यह उल्टी गिनती जारी है और शोधकर्ताओं की चेतावनी है कि दशकों में महा-विस्फोट हो सकता है।",
+        "es": "¿Qué pasará cuando la cámara se llene por completo? Los científicos calculan que acumula suficiente magma cada ciento treinta años para repetir la escala de mil novecientos catorce. La cuenta regresiva avanza y los expertos advierten de una nueva gran erupción en las próximas décadas.",
+        "pt": "O que acontecerá quando a câmara magmática se encher por completo? Cientistas calculam que o vulcão acumula magma a cada cento e trinta anos para repetir a erupção de mil novecentos e catorze. A contagem regressiva avança, trazendo o risco de outra grande explosão em poucas décadas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone boiling volcanic magma",
+          "id": "9320060",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone boiling volcanic magma",
+          "id": "35466235",
+          "takes": [
+            [
+              3,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone boiling volcanic magma",
+          "id": "32163562",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone boiling volcanic magma"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "macro heat shimmer volcanic rock"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide shot glowing mountain twilight"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The 130-Year Countdown",
+            "hi": "130 साल की उल्टी गिनती",
+            "es": "La cuenta de 130 años",
+            "pt": "A contagem de 130 anos"
+          },
+          "at": 0.5
+        },
+        {
+          "kind": "stat",
+          "text": {
+            "en": "130",
+            "hi": "130",
+            "es": "130",
+            "pt": "130"
+          },
+          "sub": {
+            "en": "years to accumulate magma",
+            "hi": "साल में भरता है मैग्मा",
+            "es": "años para recargar magma",
+            "pt": "anos para recarregar magma"
+          },
+          "at": 1.6
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "A repeat eruption would trigger widespread catastrophe across modern Japan. Experts estimate an eighty percent probability of shutting down Kyushu airports, with heavy ash threatening national transit, power grids, and six major Japanese airports if heavy rainfall turns falling ash into conductive electrical arcs.",
+        "hi": "इस पैमाने का विस्फोट आधुनिक जापान में भारी तबाही लाएगा। विशेषज्ञों का अनुमान है कि क्यूशू के हवाई अड्डों के बंद होने की अस्सी प्रतिशत संभावना होगी, और भारी राख देश के परिवहन तंत्र, बिजली ग्रिड तथा छह बड़े जापानी हवाई अड्डों को ठप कर सकती है।",
+        "es": "Una repetición desataría un desastre masivo en el Japón moderno. Los modelos estiman un ochenta por ciento de probabilidad de cerrar los aeropuertos de Kyushu, paralizando redes eléctricas, transporte y afectando a seis grandes aeropuertos nacionales si las lluvias provocan arcos eléctricos.",
+        "pt": "Uma repetição provocaria impacto sem precedentes no Japão moderno. Modelos estimam oitenta por cento de chance de fechar aeroportos em Kyushu, paralisando transporte, redes de energia e afetando seis dos maiores aeroportos do país caso chuvas intensas causem curtos-circuitos nas cinzas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot electrical power lines",
+          "id": "27893900",
+          "takes": [
+            [
+              0,
+              6.5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot electrical power lines",
+          "id": "5194141",
+          "takes": [
+            [
+              2,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot electrical power lines",
+          "id": "4207971",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial shot empty grounded airplanes"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot electrical power lines"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide panorama dark volcanic storm"
+        }
+      ],
+      "shots": 3,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Would you live near a volcano that blows up this often?",
+      "hi": "क्या आप ऐसे ज्वालामुखी के पास रहेंगे जो इतनी बार फटता है?",
+      "es": "¿Vivirías cerca de un volcán que explota tan seguido?",
+      "pt": "Você moraria perto de um vulcão que entra em erupção direto?"
+    },
+    "hookText": {
+      "en": "LIVING BESIDE A *VOLCANO*",
+      "hi": "*ज्वालामुखी* के साए में ज़िंदगी",
+      "es": "VIVIR JUNTO A UN *VOLCÁN*",
+      "pt": "VIVENDO JUNTO A UM *VULCÃO*"
+    },
+    "loop": {
+      "en": "So what happens if you build your life beneath a mountain that never sleeps?",
+      "hi": "तो क्या होता है जब आप अपना जीवन एक ऐसे पहाड़ के नीचे बसाते हैं जो कभी नहीं सोता?",
+      "es": "¿Qué pasa si construyes tu vida bajo una montaña que nunca duerme?",
+      "pt": "Então o que acontece quando você constrói a sua vida sob uma montanha que nunca dorme?"
+    },
+    "share": {
+      "en": "Send this to someone who wouldn't last a day here.",
+      "hi": "उसे भेजो जो यहाँ एक दिन भी नहीं टिक पाएगा।",
+      "es": "Mándaselo a alguien que no aguantaría ni un día aquí.",
+      "pt": "Manda pra alguém que não aguentaria um dia vivendo aí."
+    }
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Sakurajima",
+      "url": "https://en.wikipedia.org/wiki/Sakurajima",
+      "claims": [
+        "Between 1955 and 2024, 15,057 eruptions from the Minamidake and the Showa craters were observed.",
+        "with the city of Kagoshima's 680,000 residents just a few kilometers from the volcano.",
+        "Kita-dake is Sakurajima's highest peak, rising to 1,117 m (3,665 ft) above sea level.",
+        "The former island is part of the city of Kagoshima which is only 4 km (2.5 mi) across the bay.",
+        "The surface of this volcanic peninsula is about 77 km2 (30 sq mi).",
+        "Sakurajima is in the 25 km (16 mi)-wide Aira caldera, which formed in an enormous \"blow-out-and-cave-in\" eruption around 28,000 years ago.",
+        "The 1914 eruption (also known as Sakura-Jima eruption or Taisho eruption) began on 11 January and was the most powerful in twentieth-century Japan.",
+        "The 12 January earthquake killed 35, and in total, 58 people died.",
+        "Lava flows filled the narrow strait between the island and the mainland, turning it into a peninsula.",
+        "emptying of the underlying magma chamber sank the centre of the Aira Caldera by about 60 cm (24 in).",
+        "evacuation drills have been held in the Sakurajima immediate area since 1970.",
+        "cinders scattered up to 2.5 km (1.6 mi) from the crater.",
+        "On 18 August 2013, the volcano erupted from Showa crater and produced its highest recorded plume of ash since 2006, rising 5,000 metres high and causing darkness and significant ash falls on the central part of Kagoshima city.",
+        "The volcano is predicted to accumulate sufficient magma in 130 years to allow a repeat of this scale eruption.",
+        "ash fall thickness of such an eruption would have about a 5% probability of temporarily closing the six largest airports in Japan and above a 80% probability of closing the major Kyushu airports of Miyazaki and Kagoshima."
+      ]
+    }
+  ]
+}

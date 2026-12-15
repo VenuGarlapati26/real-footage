@@ -1,0 +1,1362 @@
+{
+  "id": "E032",
+  "status": "approved",
+  "topic": "tech",
+  "angle": "record",
+  "look": "neon",
+  "title": {
+    "en": "How Horizon Scanning Tracks What Tech Comes Next",
+    "hi": "होराइज़न स्कैनिंग से भविष्य की तकनीक कैसे ट्रैक होती है",
+    "es": "Cómo rastrea la exploración del horizonte el futuro",
+    "pt": "Como a varredura de horizontes mapeia o futuro"
+  },
+  "thumb": {
+    "en": "SPOTTING THE UNSEEN",
+    "hi": "अनदेखे की पहचान",
+    "es": "DETECTAR LO INVISIBLE",
+    "pt": "DETECTANDO O INVISÍVEL"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before your economy can fail, Technology Futures Analysis tracks every hidden disruption, but how?",
+        "hi": "आपकी अर्थव्यवस्था विफल होने से पहले, टेक्नोलॉजी फ्यूचर्स एनालिसिस हर छिपे बदलाव को ट्रैक करता है, लेकिन कैसे?",
+        "es": "Antes de que tu economía falle, el análisis de futuros tecnológicos rastrea cada disrupción, ¿pero cómo?",
+        "pt": "Antes que sua economia falhe, a análise de futuros tecnológicos rastreia cada disrupção, mas como?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro extreme close up glowing microchip",
+          "id": "6754824",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro extreme close up glowing microchip",
+          "id": "6208729",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "drone flight over server farm warehouse",
+          "id": "19395434",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro extreme close up glowing microchip"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse neon city traffic night"
+        },
+        {
+          "provider": "pexels",
+          "q": "drone flight over server farm warehouse"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Predicting Tomorrow",
+            "hi": "कल की भविष्यवाणी",
+            "es": "Prediciendo el mañana",
+            "pt": "Prevendo o amanhã"
+          },
+          "sub": {
+            "en": "Horizon Scanning",
+            "hi": "होराइज़न स्कैनिंग",
+            "es": "Exploración del horizonte",
+            "pt": "Varredura de horizontes"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "Future-oriented technology analysis gathers global intelligence to map out emerging breakthroughs and understand their true consequences.",
+        "hi": "फ्यूचर-ओरिएंटेड टेक्नोलॉजी एनालिसिस उभरती सफलताओं को समझने और उनके परिणामों का आकलन करने के लिए वैश्विक खुफिया जानकारी जुटाता है।",
+        "es": "El análisis de tecnología orientada al futuro recopila inteligencia global para mapear avances emergentes y comprender sus consecuencias.",
+        "pt": "A análise de tecnologia orientada ao futuro reúne inteligência global para mapear avanços emergentes e entender suas consequências."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot humanoid robot laboratory",
+          "id": "8566673",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro pan over quantum computer wiring",
+          "id": "6755170",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot humanoid robot laboratory",
+          "id": "8084489",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot humanoid robot laboratory"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial night view illuminated modern megacity"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro pan over quantum computer wiring"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Futures Studies",
+            "hi": "फ्यूचर्स स्टडीज",
+            "es": "Estudios de futuros",
+            "pt": "Estudos do futuro"
+          },
+          "sub": {
+            "en": "Technology Intelligence",
+            "hi": "टेक्नोलॉजी इंटेलिजेंस",
+            "es": "Inteligencia tecnológica",
+            "pt": "Inteligência tecnológica"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "Analysts deploy technology roadmapping alongside technology assessment to track every disruptive shift long before society notices.",
+        "hi": "विशेषज्ञ तकनीकी रोडमैपिंग और तकनीकी मूल्यांकन का उपयोग करके किसी भी बदलाव को समाज की नज़र में आने से पहले पकड़ लेते हैं।",
+        "es": "Los analistas despliegan hojas de ruta tecnológicas junto a evaluaciones técnicas para rastrear cambios disruptivos mucho antes de que se noten.",
+        "pt": "Analistas aplicam mapeamento tecnológico e avaliação técnica para rastrear mudanças disruptivas muito antes que a sociedade perceba."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion glowing laser beam laboratory",
+          "id": "13306929",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion glowing laser beam laboratory",
+          "id": "13306930",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "orbiting aerial shot futuristic skyscraper skyline",
+          "id": "35058401",
+          "takes": [
+            [
+              4,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion glowing laser beam laboratory"
+        },
+        {
+          "provider": "pixabay",
+          "q": "timelapse automated semiconductor factory robots"
+        },
+        {
+          "provider": "pexels",
+          "q": "orbiting aerial shot futuristic skyscraper skyline"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Strategic Roadmapping",
+            "hi": "रणनीतिक रोडमैपिंग",
+            "es": "Hojas de ruta estratégicas",
+            "pt": "Mapeamento estratégico"
+          },
+          "sub": {
+            "en": "Technology Assessment",
+            "hi": "तकनीकी मूल्यांकन",
+            "es": "Evaluación tecnológica",
+            "pt": "Avaliação tecnológica"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "Also known as Technology Futures Analysis, this framework holds the ultimate crown for decoding humanity's technological destiny.",
+        "hi": "टेक्नोलॉजी फ्यूचर्स एनालिसिस के नाम से भी जाना जाने वाला यह ढांचा मानवता के तकनीकी भविष्य को समझने में सबसे आगे है।",
+        "es": "Conocido también como Análisis de Futuros Tecnológicos, este marco lidera el camino para descifrar el destino tecnológico humano.",
+        "pt": "Também conhecida como Análise de Futuros Tecnológicos, esta estrutura lidera o caminho para decifrar o destino tecnológico da humanidade."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial hyperlapse illuminated suspension bridge night",
+          "id": "34474542",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot satellite dish array twilight",
+          "id": "2954003",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot satellite dish array twilight",
+          "id": "18308547",
+          "takes": [
+            [
+              32,
+              38
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot satellite dish array twilight"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro cinematic tracking silicon wafer lithography"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial hyperlapse illuminated suspension bridge night"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "The Foresight Crown",
+            "hi": "दूरदर्शिता का शिखर",
+            "es": "La cumbre de la previsión",
+            "pt": "O ápice da previsão"
+          },
+          "sub": {
+            "en": "Technology Futures Analysis",
+            "hi": "टेक्नोलॉजी फ्यूचर्स एनालिसिस",
+            "es": "Análisis de futuros tecnológicos",
+            "pt": "Análise de futuros tecnológicos"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "By fusing technology foresight with rigorous data, researchers illuminate tomorrow so modern civilization never wanders forward blind.",
+        "hi": "तकनीकी दूरदर्शिता को डेटा के साथ जोड़कर, शोधकर्ता कल को उजागर करते हैं ताकि आधुनिक सभ्यता कभी अंधेरे में न भटके।",
+        "es": "Al fusionar la previsión tecnológica con datos rigurosos, los investigadores iluminan el mañana para que no avancemos a ciegas.",
+        "pt": "Ao fundir previsão tecnológica com dados rigorosos, pesquisadores iluminam o amanhã para que a civilização não avance às cegas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion fiber optic cables glowing blue",
+          "id": "33717724",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion fiber optic cables glowing blue",
+          "id": "28425784",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse star trails over radio observatory",
+          "id": "37260508",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion fiber optic cables glowing blue"
+        },
+        {
+          "provider": "pixabay",
+          "q": "cinematic crane shot optical research laboratory"
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse star trails over radio observatory"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia",
+            "hi": "स्रोत: विकिपीडिया",
+            "es": "Fuente: Wikipedia",
+            "pt": "Fonte: Wikipédia"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "To prepare for everything that lies ahead, experts watch the frontier closely, wondering...",
+        "hi": "आगे आने वाली हर चीज़ की तैयारी के लिए विशेषज्ञ सीमांत पर नज़र रखते हैं, यह सोचते हुए...",
+        "es": "Para prepararse ante todo lo que se avecina, los expertos vigilan la frontera preguntándose...",
+        "pt": "Para se preparar para tudo o que vem pela frente, especialistas observam a fronteira, imaginando..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cinematic push in glowing quantum processor core",
+          "id": "36382300",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic push in glowing quantum processor core",
+          "id": "36380551",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro rack focus circuit board pathways",
+          "id": "6754822",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic push in glowing quantum processor core"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial low angle shot skyscraper reaching night sky"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro rack focus circuit board pathways"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "Long before breakthrough inventions reshape society, researchers must anticipate the shocks ahead. Future-oriented technology analysis emerged from futures studies as a disciplined framework built to investigate emerging discoveries and evaluate their far-reaching consequences across human civilization.",
+        "hi": "क्रांतिकारी आविष्कारों द्वारा समाज को नया रूप देने से बहुत पहले, शोधकर्ताओं को आने वाले झटकों का पूर्वानुमान लगाना होता है। फ्यूचर्स स्टडीज से उभरा यह ढांचा नई खोजों और मानव सभ्यता पर उनके परिणामों का अध्ययन करने के लिए बनाया गया था।",
+        "es": "Mucho antes de que los inventos revolucionarios transformen la sociedad, los investigadores deben anticipar los impactos venideros. El análisis de tecnología orientada al futuro surgió de los estudios de futuros para evaluar descubrimientos emergentes y sus consecuencias.",
+        "pt": "Muito antes de invenções revolucionárias transformarem a sociedade, pesquisadores precisam antecipar os impactos futuros. A análise de tecnologia orientada ao futuro surgiu dos estudos do futuro como uma estrutura para avaliar descobertas emergentes e suas consequências."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone shot futuristic modern city bridge",
+          "id": "31208078",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone shot futuristic modern city bridge",
+          "id": "7304312",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic slow pan across automated robotics factory",
+          "id": "32386633",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone shot futuristic modern city bridge"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro tracking shot illuminated server motherboard"
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic slow pan across automated robotics factory"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Horizon Framework",
+            "hi": "द होराइज़न फ्रेमवर्क",
+            "es": "El marco del horizonte",
+            "pt": "A estrutura do horizonte"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "Scholars also refer to this overarching field as Technology Futures Analysis or Technology Future Analysis. Rather than relying on simple guesswork, analysts weave together multiple strategic pillars to examine how raw lab experiments transform into world-changing industrial systems.",
+        "hi": "विद्वान इस व्यापक क्षेत्र को टेक्नोलॉजी फ्यूचर्स एनालिसिस भी कहते हैं। केवल अटकलों पर निर्भर रहने के बजाय, विश्लेषक कई रणनीतिक स्तंभों को एक साथ जोड़ते हैं ताकि प्रयोगशाला के प्रयोगों से औद्योगिक प्रणालियों के विकास की जांच की जा सके।",
+        "es": "Los académicos también denominan este campo como Análisis de Futuros Tecnológicos. En lugar de depender de simples conjeturas, los analistas combinan múltiples pilares estratégicos para examinar cómo los experimentos de laboratorio se transforman en sistemas industriales globales.",
+        "pt": "Especialistas também chamam este campo abrangente de Análise de Futuros Tecnológicos. Em vez de depender de palpites, analistas unem múltiplos pilares estratégicos para examinar como experimentos de laboratório se transformam em sistemas industriais globais."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up silicon crystal growth",
+          "id": "36810630",
+          "takes": [
+            [
+              2,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic tracking shot clean room laboratory scientists",
+          "id": "9373592",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic tracking shot clean room laboratory scientists",
+          "id": "9573740",
+          "takes": [
+            [
+              16,
+              28
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic tracking shot clean room laboratory scientists"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse traffic lights long exposure highway"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up silicon crystal growth"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Core Terminology",
+            "hi": "मूल शब्दावली",
+            "es": "Terminología clave",
+            "pt": "Terminologia essencial"
+          },
+          "sub": {
+            "en": "Technology Futures Analysis",
+            "hi": "टेक्नोलॉजी फ्यूचर्स एनालिसिस",
+            "es": "Análisis de futuros tecnológicos",
+            "pt": "Análise de futuros tecnológicos"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "The discipline shares core analytical methods with horizon scanning, systematically sweeping the periphery of science and commerce. By scanning early signals, researchers detect weak murmurs of disruptive technologies long before they erupt into mainstream commercial markets.",
+        "hi": "यह विषय होराइज़न स्कैनिंग के साथ प्रमुख विश्लेषणात्मक तरीके साझा करता है, जो विज्ञान और उद्योग के किनारों की व्यवस्थित जांच करता है। शुरुआती संकेतों को पढ़कर शोधकर्ता मुख्य बाज़ार में आने से बहुत पहले विघटनकारी तकनीकों को पहचान लेते हैं।",
+        "es": "La disciplina comparte métodos analíticos con la exploración del horizonte, examinando la periferia de la ciencia y el comercio. Al rastrear señales tempranas, los investigadores detectan indicios de tecnologías disruptivas antes de que irrumpan en el mercado comercial.",
+        "pt": "A disciplina compartilha métodos analíticos com a varredura de horizontes, examinando a periferia da ciência e do comércio. Ao mapear sinais precoces, pesquisadores detectam indícios de tecnologias disruptivas muito antes de chegarem aos mercados comerciais."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion radar dish turning night sky",
+          "id": "28801833",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot container port automated cranes night",
+          "id": "35907910",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion radar dish turning night sky",
+          "id": "7006552",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion radar dish turning night sky"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro focus pulling optical lenses lasers"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot container port automated cranes night"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Early Signals",
+            "hi": "शुरुआती संकेत",
+            "es": "Señales tempranas",
+            "pt": "Sinais precoces"
+          },
+          "sub": {
+            "en": "Horizon Scanning Methods",
+            "hi": "होराइज़न स्कैनिंग पद्धतियाँ",
+            "es": "Métodos de exploración del horizonte",
+            "pt": "Métodos de varredura de horizontes"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "Technology intelligence forms the frontline radar of this operation. Specialists track scientific publications, patent filings, and venture capital flows worldwide, transforming scattered global data streams into actionable insights about where technological momentum is secretly gathering strength.",
+        "hi": "टेक्नोलॉजी इंटेलिजेंस इस पूरी प्रक्रिया का अग्रिम रडार बनती है। विशेषज्ञ दुनिया भर में वैज्ञानिक शोधपत्रों, पेटेंट आवेदनों और निवेश प्रवाह पर नज़र रखते हैं, और बिखरे हुए डेटा को ठोस अंतर्दृष्टि में बदलते हैं।",
+        "es": "La inteligencia tecnológica constituye el radar de avanzada de esta operación. Los especialistas rastrean publicaciones científicas, patentes y flujos de inversión, convirtiendo datos dispersos en información estratégica sobre dónde surge el impulso tecnológico.",
+        "pt": "A inteligência tecnológica forma o radar de linha de frente desta operação. Especialistas rastreiam publicações científicas, patentes e investimentos, transformando dados dispersos em informações estratégicas sobre onde a inovação ganha força."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot optical network fiber flashing lights",
+          "id": "35541074",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro extreme close up printed circuit traces",
+          "id": "6754819",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro extreme close up printed circuit traces",
+          "id": "6754824",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot optical network fiber flashing lights"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial high angle shot busy downtown intersection"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro extreme close up printed circuit traces"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Intelligence and Forecasting",
+            "hi": "इंटेलिजेंस और पूर्वानुमान",
+            "es": "Inteligencia y previsión",
+            "pt": "Inteligência e previsão"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "Next comes technology forecasting, which projects the developmental speed and performance trajectories of emerging systems. Forecasting models project when experimental synthetic biology, neural interfaces, or advanced energy solutions will cross the threshold into everyday practical utility.",
+        "hi": "इसके बाद टेक्नोलॉजी फोरकास्टिंग आती है, जो उभरती प्रणालियों के विकास की गति का अनुमान लगाती है। ये मॉडल यह तय करते हैं कि सिंथेटिक बायोलॉजी या न्यूरल इंटरफेस जैसी तकनीकें कब व्यावहारिक उपयोग में आएंगी।",
+        "es": "Luego viene la previsión tecnológica, que proyecta la velocidad y el rendimiento de los sistemas emergentes. Estos modelos prevén cuándo la biología sintética o las interfaces neuronales alcanzarán una utilidad práctica en la vida cotidiana.",
+        "pt": "Em seguida vem a previsão tecnológica, que projeta o ritmo de desenvolvimento e desempenho de sistemas emergentes. Esses modelos preveem quando biologia sintética ou interfaces neurais se tornarão soluções práticas no dia a dia."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide drone view massive solar energy array",
+          "id": "6910667",
+          "takes": [
+            [
+              0,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic camera move across glowing cleanroom equipment",
+          "id": "32386617",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide drone view massive solar energy array",
+          "id": "8851160",
+          "takes": [
+            [
+              1,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic camera move across glowing cleanroom equipment"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro time lapse crystal formation chemical solution"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide drone view massive solar energy array"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Projecting Trajectories",
+            "hi": "विकास का अनुमान",
+            "es": "Proyección de trayectorias",
+            "pt": "Projeção de trajetórias"
+          },
+          "sub": {
+            "en": "Technology Forecasting",
+            "hi": "तकनीकी पूर्वानुमान",
+            "es": "Previsión tecnológica",
+            "pt": "Previsão tecnológica"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "To translate forecasts into concrete reality, planners rely on technology roadmapping. Roadmaps coordinate complex research milestones, aligning software architects, government agencies, and hardware manufacturers so vast technological ecosystems can synchronize their development without costly gridlock.",
+        "hi": "पूर्वानुमानों को वास्तविकता में बदलने के लिए योजनाकार टेक्नोलॉजी रोडमैपिंग पर भरोसा करते हैं। रोडमैप शोध के महत्वपूर्ण पड़ावों को आपस में जोड़ते हैं, जिससे सॉफ्टवेयर इंजीनियर और सरकारें बिना किसी रुकावट के मिलकर काम कर सकें।",
+        "es": "Para traducir previsiones en realidades, los planificadores recurren a las hojas de ruta tecnológicas. Estas coordinan hitos de investigación complejos, alineando desarrolladores, entidades públicas y fabricantes para sincronizar el desarrollo sin bloqueos costosos.",
+        "pt": "Para transformar previsões em realidade, planejadores utilizam o mapeamento tecnológico. Esses roteiros coordenam metas complexas de pesquisa, alinhando desenvolvedores, governos e indústrias para sincronizar o avanço sem atrasos prejudiciais."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "drone tracking shot high speed passenger bullet train",
+          "id": "6799267",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "drone tracking shot high speed passenger bullet train",
+          "id": "37351246",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse construction modern architecture glass steel",
+          "id": "3689303",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "drone tracking shot high speed passenger bullet train"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro pan over micro electronic motherboard traces"
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse construction modern architecture glass steel"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Aligning Milestones",
+            "hi": "लक्ष्यों का तालमेल",
+            "es": "Alineación de metas",
+            "pt": "Alinhamento de metas"
+          },
+          "sub": {
+            "en": "Technology Roadmapping",
+            "hi": "टेक्नोलॉजी रोडमैपिंग",
+            "es": "Hojas de ruta tecnológicas",
+            "pt": "Mapeamento tecnológico"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "Speed alone means nothing without technology assessment, the critical filter analyzing ethical, environmental, and economic hazards. Assessment ensures society confronts ecological damage, privacy erosion, and labor dislocation before dangerous technologies become too entrenched to regulate.",
+        "hi": "तकनीकी मूल्यांकन के बिना सिर्फ गति का कोई अर्थ नहीं है, जो नैतिक, पर्यावरणीय और आर्थिक खतरों की जांच करता है। यह मूल्यांकन यह सुनिश्चित करता है कि समाज नुकसान और गोपनीयता के खतरों से समय रहते निपट सके।",
+        "es": "La velocidad no significa nada sin la evaluación tecnológica, el filtro crítico que analiza riesgos éticos, ecológicos y económicos. Esta evaluación garantiza enfrentar daños potenciales antes de que las tecnologías resulten imposibles de regular.",
+        "pt": "Velocidade não significa nada sem a avaliação tecnológica, o filtro crítico que analisa riscos éticos, ambientais e econômicos. Essa avaliação garante enfrentar perigos antes que tecnologias complexas se tornem impossíveis de regulamentar."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot environmental monitoring sensors river",
+          "id": "38541834",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot environmental monitoring sensors river",
+          "id": "27114633",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view wind turbines spinning offshore dusk",
+          "id": "13040830",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot environmental monitoring sensors river"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up robotic arm precision welding"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view wind turbines spinning offshore dusk"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Assessment and Foresight",
+            "hi": "मूल्यांकन और दूरदर्शिता",
+            "es": "Evaluación y previsión",
+            "pt": "Avaliação e previsão"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "Guiding all of these tools is technology foresight, a holistic discipline that imagines alternative futures. Instead of assuming a single predetermined destiny, foresight explores diverse scenarios, helping decision-makers choose which technological pathways humanity ought to actively pursue.",
+        "hi": "इन सभी उपकरणों का मार्गदर्शन टेक्नोलॉजी फोरसाइट करती है, जो विभिन्न वैकल्पिक भविष्य की कल्पना करती है। केवल एक तय भविष्य मानने के बजाय, यह दूरदर्शिता कई संभावनाओं की जांच करती है ताकि सही दिशा चुनी जा सके।",
+        "es": "Guiando estas herramientas está la previsión tecnológica, una disciplina holística que imagina futuros alternativos. En lugar de asumir un destino único predeterminado, explora diversos escenarios para ayudar a elegir los caminos tecnológicos a seguir.",
+        "pt": "Guiando todas essas ferramentas está a previsão tecnológica, uma disciplina holística que visualiza futuros alternativos. Em vez de assumir um destino único predeterminado, a previsão explora cenários diversos para orientar as escolhas da humanidade."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot futuristic sustainable eco city concept",
+          "id": "38802908",
+          "takes": [
+            [
+              6,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic crane down astronomical telescope dome opening",
+          "id": "854256",
+          "takes": [
+            [
+              16,
+              24
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic crane down astronomical telescope dome opening",
+          "id": "13075420",
+          "takes": [
+            [
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot futuristic sustainable eco city concept"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro pan illuminated fiber optic strands pulsing"
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic crane down astronomical telescope dome opening"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Alternative Paths",
+            "hi": "वैकल्पिक रास्ते",
+            "es": "Caminos alternativos",
+            "pt": "Caminhos alternativos"
+          },
+          "sub": {
+            "en": "Technology Foresight",
+            "hi": "तकनीकी दूरदर्शिता",
+            "es": "Previsión tecnológica",
+            "pt": "Previsão tecnológica"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Because innovation now accelerates faster than human policy can adapt, these overlapping methodologies operate continuously. Global institutions synthesize horizon scanning with computational intelligence, building living dynamic models of the technological frontier that update with every breakthrough.",
+        "hi": "चूंकि नवाचार अब नीतियों से कहीं अधिक तेजी से आगे बढ़ रहा है, इसलिए ये प्रणालियां लगातार काम करती हैं। वैश्विक संस्थान होराइज़न स्कैनिंग को कंप्यूटिंग बुद्धिमत्ता के साथ जोड़कर तकनीक के बदलते स्वरूप के गतिशील मॉडल तैयार करते हैं।",
+        "es": "Dado que la innovación avanza más rápido que las políticas humanas, estas metodologías operan de forma continua. Las instituciones globales combinan la exploración del horizonte con inteligencia computacional para crear modelos dinámicos de la frontera técnica.",
+        "pt": "Como a inovação avança mais rápido que as políticas públicas, essas metodologias operam continuamente. Instituições globais combinam a varredura de horizontes com inteligência computacional para construir modelos dinâmicos da fronteira tecnológica."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse glowing data streams digital server",
+          "id": "29578843",
+          "takes": [
+            [
+              1,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse glowing data streams digital server",
+          "id": "1085656",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up spinning hard drive head",
+          "id": "3289569",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse glowing data streams digital server"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial drone shot massive automated logistics facility"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up spinning hard drive head"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Dynamic Frontier",
+            "hi": "गतिशील सीमांत",
+            "es": "Frontera dinámica",
+            "pt": "Fronteira dinâmica"
+          },
+          "sub": {
+            "en": "Computational Foresight",
+            "hi": "कंप्यूटेशनल फोरसाइट",
+            "es": "Previsión computacional",
+            "pt": "Previsão computacional"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "Without this rigorous analytical shield, civilization risks staggering blindly into catastrophic technological blind spots. Future-oriented technology analysis provides the cognitive radar that turns overwhelming technological velocity into manageable, purposeful progress for the benefit of humanity.",
+        "hi": "इस कठोर विश्लेषणात्मक सुरक्षा के बिना, समाज विनाशकारी तकनीकी अंधेरों में भटकने का जोखिम उठाता है। यह विश्लेषण ऐसी दृष्टि प्रदान करता है जो तीव्र तकनीकी गति को मानवता की भलाई के लिए उपयोगी और नियंत्रित प्रगति में बदलती है।",
+        "es": "Sin este riguroso escudo analítico, la civilización corre el riesgo de caer en puntos ciegos catastróficos. El análisis de tecnología orientada al futuro ofrece el radar que transforma la velocidad tecnológica en un progreso gestionable y constructivo.",
+        "pt": "Sem este rigoroso escudo analítico, a civilização arrisca tropeçar em pontos cegos catastróficos. A análise de tecnologia orientada ao futuro fornece o radar que converte a aceleração tecnológica em progresso equilibrado e construtivo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot futuristic offshore deep water platform",
+          "id": "12208290",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot automated research greenhouse drones",
+          "id": "6165917",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot automated research greenhouse drones",
+          "id": "7004322",
+          "takes": [
+            [
+              20,
+              26
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot automated research greenhouse drones"
+        },
+        {
+          "provider": "pixabay",
+          "q": "cinematic camera orbit glowing particle accelerator tunnel"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot futuristic offshore deep water platform"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Guiding the Future",
+            "hi": "भविष्य का मार्गदर्शन",
+            "es": "Guiando el futuro",
+            "pt": "Guiando o futuro"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "As computing power and biotechnology expand into uncharted frontiers, our capacity to foresee consequences will define our survival. The future is never an inevitable accident, but a landscape we can navigate through foresight and careful collective wisdom.",
+        "hi": "जैसे-जैसे कंप्यूटिंग और बायोटेक्नोलॉजी नए क्षेत्रों में विस्तार कर रही हैं, परिणामों को पहले से देखने की हमारी क्षमता ही हमारे अस्तित्व को तय करेगी। भविष्य कोई पूर्व-निर्धारित दुर्घटना नहीं, बल्कि एक रास्ता है जिसे दूरदर्शिता से तय किया जा सकता है।",
+        "es": "A medida que la computación y la biotecnología se expanden hacia fronteras inexploradas, nuestra capacidad de prever consecuencias definirá nuestra supervivencia. El futuro no es un accidente inevitable, sino un camino que podemos recorrer con previsión.",
+        "pt": "Conforme o poder computacional e a biotecnologia se expandem rumo a horizontes desconhecidos, nossa capacidade de prever consequências definirá nossa sobrevivência. O futuro não é um acidente inevitável, mas um caminho a ser trilhado com visão."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide cinematic shot modern astronomical observatory mountains",
+          "id": "8398043",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide cinematic shot modern astronomical observatory mountains",
+          "id": "11558778",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial hyperlapse modern metropolis night traffic grid",
+          "id": "19875857",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide cinematic shot modern astronomical observatory mountains"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro focus shift glowing optical quantum laser"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial hyperlapse modern metropolis night traffic grid"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Navigating Tomorrow",
+            "hi": "भविष्य की राह",
+            "es": "Navegando el mañana",
+            "pt": "Navegando o amanhã"
+          },
+          "sub": {
+            "en": "Foresight For Humanity",
+            "hi": "मानवता के लिए दूरदर्शिता",
+            "es": "Previsión para la humanidad",
+            "pt": "Previsão para a humanidade"
+          },
+          "at": 0.9
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "music": {
+    "mood": "investigate",
+    "styles": [
+      "driving synthwave pulse",
+      "dark analog bass",
+      "tense cybernetic ticking"
+    ],
+    "peak": "s4"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Future-oriented technology analysis",
+      "url": "https://en.wikipedia.org/wiki/Future-oriented_technology_analysis",
+      "claims": [
+        "Future-oriented technology analysis (FTA) is a collective term from futures studies for analyzing future technology and its consequences.",
+        "It includes technology intelligence, technology forecasting, technology roadmapping, technology assessment, and technology foresight.",
+        "Technology Futures Analysis or Technology Future Analysis (TFA) is a synonym.",
+        "Future-oriented technology analysis shares common methods with horizon scanning."
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Which tech coming in the next ten years scares you the most?",
+      "hi": "अगले दस सालों में आने वाली कौन सी तकनीक आपको सबसे ज्यादा डराती है?",
+      "es": "¿Qué tecnología de los próximos diez años te asusta más?",
+      "pt": "Qual tecnologia dos próximos dez anos mais assusta você?"
+    },
+    "hookText": {
+      "en": "RADAR *FOR* TOMORROW",
+      "hi": "कल *का* रडार",
+      "es": "RADAR *DEL* MAÑANA",
+      "pt": "RADAR *DO* AMANHÃ"
+    },
+    "loop": {
+      "en": "To prepare for everything that lies ahead, experts watch the frontier closely, wondering...",
+      "hi": "आगे आने वाली हर चीज़ की तैयारी के लिए विशेषज्ञ सीमांत पर नज़र रखते हैं, यह सोचते हुए...",
+      "es": "Para prepararse ante todo lo que se avecina, los expertos vigilan la frontera preguntándose...",
+      "pt": "Para se preparar para tudo o que vem pela frente, especialistas observam a fronteira, imaginando..."
+    },
+    "share": {
+      "en": "Text this to someone who loves tech news.",
+      "hi": "इसे किसी ऐसे दोस्त को भेजो जो टेक की खबरें पढ़ता है।",
+      "es": "Mándaselo a alguien que le encante la tecnología.",
+      "pt": "Manda isso pra quem adora novidades de tecnologia."
+    }
+  }
+}

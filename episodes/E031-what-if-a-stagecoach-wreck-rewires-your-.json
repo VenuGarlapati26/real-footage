@@ -1,0 +1,1357 @@
+{
+  "id": "E031",
+  "status": "approved",
+  "topic": "cities",
+  "angle": "what-if",
+  "look": "golden",
+  "title": {
+    "en": "What If a Stagecoach Wreck Rewires Your Brain?",
+    "hi": "क्या एक बग्गी हादसा किसी को जीनियस बना सकता है?",
+    "es": "¿Y si un choque de carruaje transforma tu cerebro?",
+    "pt": "E se um acidente de carruagem mudasse seu cérebro?"
+  },
+  "thumb": {
+    "en": "BIRTH OF CINEMA",
+    "hi": "सिनेमा का जन्म",
+    "es": "EL NACIMIENTO DEL CINE",
+    "pt": "O NASCIMENTO DO CINEMA"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before you lose nine days in Texas, what if a fatal wreck rewires you?",
+        "hi": "टेक्सास में नौ दिन खोने से पहले, क्या एक घातक हादसा आपकी सोच बदल सकता है?",
+        "es": "¿Antes de perder nueve días en Texas, qué tal si un choque fatal te transforma?",
+        "pt": "Antes de perder nove dias no Texas, e se um acidente fatal mudasse você?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot speeding vintage stagecoach",
+          "id": "37330572",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot speeding vintage stagecoach",
+          "id": "35827335",
+          "takes": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot speeding vintage stagecoach"
+        },
+        {
+          "provider": "pixabay",
+          "q": "cinematic dust cloud horse galloping"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "stagecoach crossing desert trail motion"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "The Texas Crash",
+            "hi": "टेक्सास का हादसा",
+            "es": "El choque de Texas",
+            "pt": "O acidente no Texas"
+          },
+          "sub": {
+            "en": "July 1860",
+            "hi": "जुलाई 1860",
+            "es": "Julio de 1860",
+            "pt": "Julho de 1860"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s2",
+      "slowmo": true,
+      "vo": {
+        "en": "In July 1860, a runaway stagecoach crashed on the Texas border, killing the driver and one passenger.",
+        "hi": "जुलाई 1860 में, टेक्सास सीमा पर एक बेकाबू बग्गी पलट गई, जिसमें चालक और एक यात्री मारे गए।",
+        "es": "En julio de 1860, una diligencia desbocada volcó en la frontera de Texas, matando al conductor.",
+        "pt": "Em julho de 1860, uma carruagem desgovernada capotou na fronteira do Texas, matando o cocheiro."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion wooden wheel breaking"
+        },
+        {
+          "provider": "pixabay",
+          "q": "dramatic horse carriage crash dust"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "overturned carriage rocky frontier trail"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "map",
+          "geo": {
+            "lat": 31.9686,
+            "lon": -99.9018
+          },
+          "text": {
+            "en": "Texas Border",
+            "hi": "टेक्सास सीमा",
+            "es": "Frontera de Texas",
+            "pt": "Fronteira do Texas"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "Passenger Edward Muybridge was hurled into a rock, waking up one hundred and fifty miles away in Arkansas.",
+        "hi": "यात्री एडवर्ड माईब्रिज एक चट्टान से टकराए और एक सौ पचास मील दूर अरकंसास के अस्पताल में जागे।",
+        "es": "El pasajero Edward Muybridge salió despedido contra una roca y despertó a ciento cincuenta millas.",
+        "pt": "O passageiro Edward Muybridge foi arremessado contra uma rocha, acordando a cento e cinquenta milhas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide aerial rugged desert canyon",
+          "id": "10937543",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide aerial rugged desert canyon",
+          "id": "3779487",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide aerial rugged desert canyon"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up rocky terrain ground"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "vintage frontier hospital building exterior"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "150",
+            "hi": "150",
+            "es": "150",
+            "pt": "150"
+          },
+          "sub": {
+            "en": "miles away in Arkansas",
+            "hi": "मील दूर अरकंसास में",
+            "es": "millas de distancia",
+            "pt": "milhas de distância"
+          },
+          "at": 0.7
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "He suffered deafness and lost his taste and smell, while his hair turned grey in three days.",
+        "hi": "वे बहरे हो गए, सूंघने और स्वाद की क्षमता खो दी, और तीन दिनों में उनके बाल सफेद हो गए।",
+        "es": "Quedó sordo, perdió el gusto y el olfato, y su cabello encaneció en solo tres días.",
+        "pt": "Ele ficou surdo, perdeu o paladar e olfato, e seu cabelo ficou grisalho em três dias."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up human eye",
+          "id": "5419496",
+          "takes": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up human eye",
+          "id": "36275647",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up human eye"
+        },
+        {
+          "provider": "pixabay",
+          "q": "shadow falling across vintage wall"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "antique pocket watch ticking slowly"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Physical Trauma",
+            "hi": "शारीरिक आघात",
+            "es": "Trauma físico",
+            "pt": "Trauma físico"
+          },
+          "sub": {
+            "en": "Loss of taste and smell",
+            "hi": "स्वाद और गंध की हानि",
+            "es": "Pérdida de gusto y olfato",
+            "pt": "Perda de paladar e olfato"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "He returned to San Francisco a changed eccentric, eventually shooting over one hundred thousand images that birthed motion pictures.",
+        "hi": "वे सैन फ्रांसिस्को एक बदले हुए सनकी कलाकार बनकर लौटे, और एक लाख से अधिक तस्वीरें खींचकर सिनेमा को जन्म दिया।",
+        "es": "Regresó a San Francisco convertido en un excéntrico genial, capturando más de cien mil imágenes que crearon el cine.",
+        "pt": "Ele voltou a São Francisco como um excêntrico genial, capturando mais de cem mil imagens que criaram o cinema."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse vintage camera lens",
+          "id": "5422929",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse vintage camera lens",
+          "id": "7205347",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse vintage camera lens",
+          "id": "10252624",
+          "takes": [
+            [
+              6,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse vintage camera lens"
+        },
+        {
+          "provider": "pixabay",
+          "q": "historic san francisco bay aerial"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "galloping horse sequential motion frames"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "100,000",
+            "hi": "1,00,000",
+            "es": "100.000",
+            "pt": "100.000"
+          },
+          "sub": {
+            "en": "motion images captured",
+            "hi": "मोशन तस्वीरें खींची गईं",
+            "es": "imágenes en movimiento",
+            "pt": "imagens em movimiento"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "And that strange new mind was born the moment one wagon wheel shattered...",
+        "hi": "और वह अजीब नया दिमाग उसी पल पैदा हुआ जब उस बग्गी का पहिया टूटा...",
+        "es": "Y esa extraña mente nueva nació en el instante en que se rompió aquella rueda...",
+        "pt": "E essa mente estranha e nova nasceu no instante em que aquela roda se partiu..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "close up wooden carriage wheel",
+          "id": "38891783",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up wooden carriage wheel",
+          "id": "29350556",
+          "takes": [
+            [
+              8,
+              13
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up wooden carriage wheel"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot barren desert road"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "stagecoach speeding through desert trail"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia",
+            "hi": "स्रोत: विकिपीडिया",
+            "es": "Fuente: Wikipedia",
+            "pt": "Fonte: Wikipedia"
+          },
+          "at": 0.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "As a young bookseller, Edward Muggeridge turned down an offer of money from his family and sailed to America to seek his fortune. He started in New York importing books, but the frontier of California was calling.",
+        "hi": "एक युवा पुस्तक विक्रेता के रूप में, एडवर्ड मुगरिज ने परिवार के पैसे ठुकरा दिए और अपनी किस्मत आजमाने अमेरिका चले गए। वे किताबें बेचने न्यूयॉर्क पहुंचे, लेकिन पश्चिमी सरहद का बुलावा अलग था।",
+        "es": "Como joven librero, Edward Muggeridge rechazó el dinero familiar y navegó a América para buscar fortuna. Comenzó en Nueva York importando libros, pero la frontera salvaje de California lo llamaba con fuerza.",
+        "pt": "Como jovem livreiro, Edward Muggeridge recusou o dinheiro da família e viajou para a América em busca de fortuna. Começou em Nova York importando livros, mas a fronteira da Califórnia o chamava."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial view vintage sailing vessel",
+          "id": "5702263",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view vintage sailing vessel",
+          "id": "4130872",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view vintage sailing vessel",
+          "id": "30003158",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view vintage sailing vessel",
+          "id": "39364480",
+          "takes": [
+            [
+              20,
+              26
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view vintage sailing vessel",
+          "id": "5702263",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view vintage sailing vessel"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up antique leather books"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "pan shot nineteenth century harbour"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Bookseller",
+            "hi": "किताबों का व्यापारी",
+            "es": "El librero",
+            "pt": "O livreiro"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "He settled in booming Gold Rush San Francisco, setting up shop on Montgomery Street. The energetic city already had forty bookstores and a dozen photography studios, where he sold British literature, fine engravings, and original Western landscape prints.",
+        "hi": "वे गोल्ड रश के दौरान सैन फ्रांसिस्को पहुंचे और मोंटगोमरी स्ट्रीट पर अपनी दुकान शुरू की। उस जीवंत शहर में पहले से ही चालीस किताबों की दुकानें और बारह फोटोग्राफी स्टूडियो थे, जहां उन्होंने दुर्लभ कला प्रिंट बेचे।",
+        "es": "Se instaló en San Francisco durante la fiebre del oro, abriendo una tienda en Montgomery Street. La enérgica ciudad ya contaba con cuarenta librerías y doce estudios fotográficos, donde vendía grabados y paisajes.",
+        "pt": "Ele se estabeleceu em São Francisco durante a corrida do ouro, abrindo uma loja em Montgomery Street. A cidade agitada já tinha quarenta livrarias e doze estúdios fotográficos, onde vendia gravuras e fotos de paisagens."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide shot historic western town",
+          "id": "31039748",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot historic western town",
+          "id": "12786464",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot historic western town",
+          "id": "5580609",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot historic western town",
+          "id": "31039748",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot historic western town",
+          "id": "39377054",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot historic western town"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro vintage printed lithograph engraving"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "historic san francisco montgomery street"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "40",
+            "hi": "40",
+            "es": "40",
+            "pt": "40"
+          },
+          "sub": {
+            "en": "bookstores in Gold Rush San Francisco",
+            "hi": "सैन फ्रांसिस्को में किताबों की दुकानें",
+            "es": "librerías en San Francisco",
+            "pt": "livrarias em São Francisco"
+          },
+          "at": 0.6
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "Soon, he decided to sell his entire book inventory to his brother Thomas. Muybridge prepared for a grand European tour, booking passage on an overland stagecoach to catch an eastbound steamship waiting in New York.",
+        "hi": "जल्द ही उन्होंने अपनी पूरी किताबों की दुकान अपने भाई थॉमस को बेचने का फैसला किया। माईब्रिज ने यूरोप यात्रा की तैयारी की और न्यूयॉर्क में खड़े जहाज को पकड़ने के लिए जमीनी बग्गी में टिकट लिया।",
+        "es": "Pronto decidió vender todo su inventario de libros a su hermano Thomas. Muybridge preparó un gran viaje europeo, reservando asiento en una diligencia terrestre para abordar un barco de vapor en Nueva York.",
+        "pt": "Logo ele decidiu vender todo o estoque de livros ao irmão Thomas. Muybridge planejou uma viagem pela Europa, pegando uma carruagem terrestre para alcançar um navio a vapor em Nova York."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "close up fountain pen writing",
+          "id": "9388054",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up fountain pen writing"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot horse carriage moving"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "historic newspaper clipping san francisco"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Leaving the West",
+            "hi": "पश्चिम को अलविदा",
+            "es": "Rumbo al este",
+            "pt": "Rumo ao leste"
+          },
+          "sub": {
+            "en": "Stagecoach Journey",
+            "hi": "बग्गी की यात्रा",
+            "es": "Viaje en diligencia",
+            "pt": "Viagem de carruagem"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 1
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "In July 1860, the horses bolted along the rugged Texas border. The stagecoach crashed violently, killing the driver and one passenger. Muybridge was catapulted through the air, smashing his head directly against a rock.",
+        "hi": "जुलाई 1860 में, टेक्सास सीमा पर घोड़े बिदक गए। बग्गी भयानक रूप से दुर्घटनाग्रस्त हुई, जिसमें चालक और एक यात्री की मौत हो गई। माईब्रिज हवा में उछलकर एक भारी चट्टान पर जा गिरे।",
+        "es": "En julio de 1860, los caballos se desbocaron en la frontera de Texas. La diligencia chocó violentamente, matando al conductor. Muybridge salió despedido por el aire, golpeando su cabeza contra una roca.",
+        "pt": "Em julho de 1860, os cavalos dispararam na fronteira do Texas. A carruagem bateu com violência, matando o cocheiro. Muybridge foi lançado pelo ar, batendo a cabeça contra uma pedra."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone dry desert wilderness",
+          "id": "7142972",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone dry desert wilderness",
+          "id": "6335192",
+          "takes": [
+            [
+              32,
+              38
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone dry desert wilderness",
+          "id": "6573930",
+          "takes": [
+            [
+              0,
+              4.5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone dry desert wilderness",
+          "id": "8397874",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone dry desert wilderness"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot galloping horses hooves"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "close up jagged desert boulders"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Wreck",
+            "hi": "वह भयानक हादसा",
+            "es": "El desastre",
+            "pt": "O desastre"
+          },
+          "at": 0.6
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "He woke up in an Arkansas hospital with no memory of the past nine days. His severe trauma caused double vision, total deafness, and the complete loss of taste and smell, persisting intensely for three months.",
+        "hi": "वे अरकंसास के अस्पताल में जागे, लेकिन पिछले नौ दिनों की कोई याद नहीं थी। इस गंभीर चोट ने उन्हें धुंधलापन, बहरापन और स्वाद तथा गंध का पूर्ण नुकसान दिया, जो तीन महीने तक रहा।",
+        "es": "Despertó en un hospital de Arkansas sin recordar los últimos nueve días. El trauma le causó visión doble, sordera y la pérdida total del gusto y el olfato durante tres meses.",
+        "pt": "Acordou em um hospital no Arkansas sem lembrar dos últimos nove dias. O trauma causou visão dupla, surdez e a perda total de paladar e olfato durante três meses."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "blurred out of focus light",
+          "id": "3046658",
+          "takes": [
+            [
+              16,
+              21
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "blurred out of focus light",
+          "id": "33685813",
+          "takes": [
+            [
+              12,
+              17
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "blurred out of focus light",
+          "id": "19284408",
+          "takes": [
+            [
+              16,
+              21
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "blurred out of focus light",
+          "id": "33685874",
+          "takes": [
+            [
+              14,
+              19
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "blurred out of focus light",
+          "id": "33685813",
+          "takes": [
+            [
+              50,
+              55
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "blurred out of focus light"
+        },
+        {
+          "provider": "pixabay",
+          "q": "antique hospital room window sunlight"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "nineteenth century medical journal diagram"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "3",
+            "hi": "3",
+            "es": "3",
+            "pt": "3"
+          },
+          "sub": {
+            "en": "months of severe impairment",
+            "hi": "महीनों तक गंभीर समस्याएं",
+            "es": "meses de secuelas graves",
+            "pt": "meses de sequelas graves"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "After six weeks in New York, he sued the stagecoach company and won twenty-five hundred dollars in compensation. But the physical damage ran far deeper than any court settlement could fix, forcing him across the Atlantic.",
+        "hi": "न्यूयॉर्क में छह सप्ताह बिताने के बाद, उन्होंने कंपनी पर मुकदमा दायर किया और पच्चीस सौ डॉलर का मुआवजा जीता। लेकिन यह शारीरिक नुकसान किसी भी अदालती रकम से कहीं ज्यादा गहरा था।",
+        "es": "Tras seis semanas en Nueva York, demandó a la compañía y obtuvo dos mil quinientos dólares de compensación. Pero el daño neurológico era mucho más profundo de lo que el dinero podía sanar.",
+        "pt": "Após seis semanas em Nova York, ele processou a empresa e ganhou dois mil e quinhentos dólares de indenização. Mas o dano neurológico era muito mais profundo do que o dinheiro podia pagar."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "close up antique gavel wood",
+          "id": "6699964",
+          "takes": [
+            [
+              4,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up antique gavel wood"
+        },
+        {
+          "provider": "pixabay",
+          "q": "vintage gold coins nineteenth century"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "steamship crossing rough ocean waves"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Court Settlement",
+            "hi": "अदालती समझौता",
+            "es": "Compensación legal",
+            "pt": "Indenização judicial"
+          },
+          "sub": {
+            "en": "$2,500 compensation",
+            "hi": "$2,500 मुआवजा",
+            "es": "$2.500 de compensación",
+            "pt": "$2.500 de indenização"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 1
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "In London, Queen Victoria's personal physician, Sir William Gull, treated him. Gull prescribed complete abstinence from meat, alcohol, and coffee, advising the injured young merchant to abandon bookselling and take up restful outdoor activities instead.",
+        "hi": "लंदन में, महारानी विक्टोरिया के निजी चिकित्सक सर विलियम गुल ने उनका इलाज किया। गुल ने शराब, मांस और कॉफी से परहेज की सलाह दी और किताबों का काम छोड़कर खुली हवा में सक्रिय रहने को कहा।",
+        "es": "En Londres, el médico de la reina Victoria, Sir William Gull, lo trató. Gull le prohibió la carne, el alcohol y el café, recomendándole dejar los libros y buscar actividades al aire libre.",
+        "pt": "Em Londres, o médico da rainha Vitória, Sir William Gull, o atendeu. Gull proibiu carne, álcool e café, aconselhando-o a abandonar as livrarias por atividades relaxantes ao ar livre."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial view victorian london architecture",
+          "id": "7695542",
+          "takes": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view victorian london architecture"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro glass apothecary medicine bottles"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "vintage portrait victorian medical doctor"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Doctor's Orders",
+            "hi": "डॉक्टर की सलाह",
+            "es": "Prescripción médica",
+            "pt": "Prescrição médica"
+          },
+          "sub": {
+            "en": "Sir William Gull",
+            "hi": "सर विलियम गुल",
+            "es": "Sir William Gull",
+            "pt": "Sir William Gull"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 1
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "Instead of resting, his hyperactive mind began filing mechanical inventions in London. He patented improved machinery for plate printing, and secured British patent number 1914 for a brand new clothes washing apparatus.",
+        "hi": "आराम करने के बजाय, उनके दिमाग ने लंदन में नए आविष्कार दर्ज करना शुरू कर दिया। उन्होंने प्लेट प्रिंटिंग की तकनीक पेटेंट कराई और कपड़े धोने की मशीन के लिए ब्रिटिश पेटेंट 1914 हासिल किया।",
+        "es": "En lugar de descansar, su mente comenzó a registrar inventos en Londres. Patentó mejoras para la impresión de placas y obtuvo la patente británica 1914 para lavar ropa.",
+        "pt": "Em vez de descansar, sua mente começou a patentear invenções em Londres. Ele patenteou melhorias em impressão e garantiu a patente britânica 1914 para uma máquina de lavar roupas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "close up mechanical brass gears",
+          "id": "4824781",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up mechanical brass gears",
+          "id": "31592458",
+          "takes": [
+            [
+              3,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up mechanical brass gears",
+          "id": "4824784",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up mechanical brass gears",
+          "id": "7482752",
+          "takes": [
+            [
+              6,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up mechanical brass gears"
+        },
+        {
+          "provider": "pixabay",
+          "q": "vintage patent document blueprint drawing"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "nineteenth century industrial machinery gears"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Inventor",
+            "hi": "नया आविष्कारक",
+            "es": "El inventor",
+            "pt": "O inventor"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "On 13 February 1867, he sailed back into San Francisco, but friends could barely recognize him. The polite, measured bookseller had vanished, replaced by an eccentric, sharp-tempered artist obsessed with visual perfection.",
+        "hi": "13 फरवरी 1867 को वे सैन फ्रांसिस्को लौटे, लेकिन पुराने दोस्त उन्हें पहचान नहीं पाए। शांत स्वभाव का वह व्यापारी अब गायब था, और उसकी जगह एक सनकी, कला-प्रेमी इंसान ने ले ली थी।",
+        "es": "El 13 de febrero de 1867 regresó a San Francisco, pero sus amigos apenas lo reconocían. El educado librero había desaparecido, reemplazado por un artista excéntrico obsesionado con la perfección.",
+        "pt": "Em 13 de fevereiro de 1867, ele voltou a São Francisco irreconhecível. O livreiro educado havia sumido, substituído por um artista excêntrico e temperamental obcecado pela perfeição visual."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial view san francisco coastline",
+          "id": "33041743",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view san francisco coastline"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up vintage collodion camera"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "historic san francisco docks 1860s"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "A Changed Man",
+            "hi": "एक बदला हुआ इंसान",
+            "es": "Un hombre cambiado",
+            "pt": "Um homem mudado"
+          },
+          "sub": {
+            "en": "13 February 1867",
+            "hi": "13 फरवरी 1867",
+            "es": "13 de febrero de 1867",
+            "pt": "13 de febrero de 1867"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 1
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "He built a mobile darkroom called Helios' Flying Studio and produced over four hundred stereograph cards of the American West. He manipulated exposures, inserted dramatic skies, and invented specialized camera shutters to capture raw light.",
+        "hi": "उन्होंने 'हीलियोस फ्लाइंग स्टूडियो' नाम से एक चलती-फिरती डार्करूम बनाई और अमेरिकी पश्चिम के चार सौ से अधिक स्टीरियोग्राफ कार्ड बनाए। उन्होंने आसमान और बादलों को जोड़कर अद्भुत तस्वीरें गढ़ीं।",
+        "es": "Construyó un cuarto oscuro móvil llamado 'Helios Flying Studio' y produjo más de cuatrocientas tarjetas estereográficas del Oeste americano, alterando exposiciones y añadiendo cielos dramáticos.",
+        "pt": "Ele criou um estúdio móvel chamado 'Helios Flying Studio' e produziu mais de quatrocentas imagens estereográficas do Oeste americano, manipulando céus e luzes de forma inovadora."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot one horse wagon",
+          "id": "19667212",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot one horse wagon",
+          "id": "19667210",
+          "takes": [
+            [
+              12,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot one horse wagon",
+          "id": "19667213",
+          "takes": [
+            [
+              6,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot one horse wagon",
+          "id": "19667211",
+          "takes": [
+            [
+              4,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot one horse wagon"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro glass plate photographic negative"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "stereograph viewer vintage photo card"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "400",
+            "hi": "400",
+            "es": "400",
+            "pt": "400"
+          },
+          "sub": {
+            "en": "stereograph cards created",
+            "hi": "स्टीरियोग्राफ कार्ड बनाए",
+            "es": "tarjetas estereográficas",
+            "pt": "cartões estereográficos"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "Modern neuroscientists suggest the violent impact damaged his orbitofrontal cortex and anterior temporal lobes. That severe frontal lobe injury stripped away his emotional inhibitions, accidentally unlocking an obsessive, uncompromising creative drive.",
+        "hi": "आधुनिक न्यूरोसाइंस का मानना है कि हादसे ने उनके मस्तिष्क के ऑर्बिटोफ्रंटल कॉर्टेक्स को नुकसान पहुंचाया। इस गहरी चोट ने उनके सामाजिक संकोच को मिटाकर एक जुनूनी और क्रांतिकारी रचनात्मकता को जन्म दिया।",
+        "es": "Neurólogos modernos sugieren que el impacto dañó su corteza orbitofrontal. Esta lesión en el lóbulo frontal eliminó sus inhibiciones sociales, desatando una pulsión creativa obsesiva y genial.",
+        "pt": "Neurocientistas modernos sugerem que o impacto danificou seu córtex orbitofrontal. A lesão no lobo frontal removeu suas inibições, liberando uma obsessão criativa radical e inovadora."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro human brain anatomy model",
+          "id": "10642944",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro human brain anatomy model",
+          "id": "10642945",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro human brain anatomy model"
+        },
+        {
+          "provider": "pixabay",
+          "q": "abstract neural network glowing pulses"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "human skull medical illustration antique"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Brain Rewired",
+            "hi": "बदलता मस्तिष्क",
+            "es": "Cerebro reconectado",
+            "pt": "Cérebro reconectado"
+          },
+          "at": 0.6
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s18",
+      "longOnly": true,
+      "slowmo": true,
+      "vo": {
+        "en": "That unleashed obsession pushed him to build multi-camera rigs, capturing over one hundred thousand frames of motion. By freezing split-second moments invisible to human eyes, a runaway stagecoach crash accidentally gave birth to cinema.",
+        "hi": "इस बेकाबू जुनून ने उन्हें कई कैमरों की मदद से गति के एक लाख से अधिक फ्रेम खींचने के लिए प्रेरित किया। मानवीय आंखों से अदृश्य पलों को कैद करके, उस हादसे ने अनजाने में सिनेमा को जन्म दिया।",
+        "es": "Esa obsesión lo llevó a montar baterías de cámaras, capturando más de cien mil fotogramas en movimiento. Al congelar instantes invisibles al ojo humano, un choque de diligencia engendró el cine.",
+        "pt": "Essa obsessão o levou a criar sistemas de múltiplas câmeras, capturando mais de cem mil quadros em movimento. Ao congelar frações invisíveis aos olhos, um acidente de carruagem deu origem ao cinema."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion thoroughbred horse running",
+          "id": "7030396",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion thoroughbred horse running"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up vintage zoopraxiscope disc"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "eadweard muybridge galloping horse sequence"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia / Eadweard Muybridge",
+            "hi": "स्रोत: विकिपीडिया / एडवर्ड माईब्रिज",
+            "es": "Fuente: Wikipedia / Eadweard Muybridge",
+            "pt": "Fonte: Wikipedia / Eadweard Muybridge"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 1
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "If you woke up tomorrow with a totally different personality, what would you do first?",
+      "hi": "अगर आप कल सुबह एक बिल्कुल अलग इंसान बनकर उठें, तो सबसे पहले क्या करेंगे?",
+      "es": "Si mañana te despiertas con una personalidad completamente diferente, ¿qué harías primero?",
+      "pt": "Se você acordasse amanhã com uma personalidade totalmente diferente, o que faria primeiro?"
+    },
+    "hookText": {
+      "en": "THE *ACCIDENTAL* GENIUS",
+      "hi": "हादसे का *जीनियस*",
+      "es": "EL *GENIO* ACCIDENTAL",
+      "pt": "O *GÊNIO* ACIDENTAL"
+    },
+    "loop": {
+      "en": "And that strange new mind was born the moment one wagon wheel shattered...",
+      "hi": "और वह अजीब नया दिमाग उसी पल पैदा हुआ जब उस बग्गी का पहिया टूटा...",
+      "es": "Y esa extraña mente nueva nació en el instante en que se rompió aquella rueda...",
+      "pt": "E essa mente estranha e nova nasceu no instante em que aquela roda se partiu..."
+    },
+    "share": {
+      "en": "Show this to your friend who watches movies every weekend. They'll love it.",
+      "hi": "अपने उस दोस्त को दिखाओ जो हर वीकेंड फिल्में देखता है। उसे बहुत पसंद आएगा।",
+      "es": "Enséñaselo a tu amigo que ve pelis cada finde. Le va a encantar.",
+      "pt": "Mostra pro seu amigo que passa o fim de semana vendo filme. Ele vai curtir."
+    }
+  },
+  "music": {
+    "mood": "investigate",
+    "styles": [
+      "historic cinematic strings",
+      "ticking percussion",
+      "dramatic piano swell"
+    ],
+    "peak": "s5"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Eadweard Muybridge",
+      "url": "https://en.wikipedia.org/wiki/Eadweard_Muybridge",
+      "claims": [
+        "In July 1860, Muybridge suffered a head injury in a violent runaway stagecoach crash at the Texas border, which killed the driver and one passenger, and badly injured all other passengers.",
+        "He woke up in a hospital bed at Fort Smith, Arkansas, with no recollection of the nine days after he had taken supper at a wayside cabin 150 miles (240 km) away, not long before the accident.",
+        "He suffered from a bad headache, double vision, deafness, loss of taste and smell, and confusion.",
+        "It was later claimed that his hair turned from black to grey in three days.",
+        "The problems persisted fully for three months and to a lesser extent for a year.",
+        "He then went back to New York for six weeks and sued the stage company, which earned him a $2,500 compensation.",
+        "There were already 40 bookstores and a dozen photography studios in town",
+        "On 1 August 1861, Muybridge received British patent no. 1914 for \"Improvements in machinery or apparatus for washing clothes and other textile articles\".",
+        "Muybridge returned to San Francisco on 13 February 1867 a changed man.",
+        "Helios produced over 400 different stereograph cards, initially sold through Seleck's Cosmopolitan Gallery at 415 Montgomery Street, and later through other distributors, such as Bradley & Rulofson.",
+        "producing over 100,000 images of animals and humans in motion, occasionally capturing what the human eye could not distinguish as separate moments in time."
+      ]
+    }
+  ]
+}
