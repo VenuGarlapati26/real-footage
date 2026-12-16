@@ -582,5 +582,19 @@
     "videoId": "a--HSZrg-YM",
     "url": "https://youtube.com/shorts/a--HSZrg-YM",
     "publishAt": "2026-12-16T07:00:00.000Z"
+  },
+  {
+    "date": "2026-12-16",
+    "episode": "E028",
+    "job": "short",
+    "title": "How Lightning Hits 30,000°C in Milliseconds #Shorts",
+    "status": "scheduled",
+    "topic": "extreme-earth",
+    "angle": "timeline",
+    "voice": "synthetic",
+    "slot": "12:30",
+    "videoId": "qond6c7zNVE",
+    "url": "https://youtube.com/shorts/qond6c7zNVE",
+    "publishAt": "2026-12-16T07:00:00.000Z"
   }
 ]
