@@ -596,5 +596,19 @@
     "videoId": "qond6c7zNVE",
     "url": "https://youtube.com/shorts/qond6c7zNVE",
     "publishAt": "2026-12-16T07:00:00.000Z"
+  },
+  {
+    "date": "2026-12-17",
+    "episode": "E032",
+    "job": "short",
+    "title": "How Horizon Scanning Tracks What Tech Comes Next #Shorts",
+    "status": "scheduled",
+    "topic": "tech",
+    "angle": "record",
+    "voice": "synthetic",
+    "slot": "12:30",
+    "videoId": "jeqDXrRM3_g",
+    "url": "https://youtube.com/shorts/jeqDXrRM3_g",
+    "publishAt": "2026-12-17T07:00:00.000Z"
   }
 ]
