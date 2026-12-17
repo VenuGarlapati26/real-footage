@@ -610,5 +610,19 @@
     "videoId": "jeqDXrRM3_g",
     "url": "https://youtube.com/shorts/jeqDXrRM3_g",
     "publishAt": "2026-12-17T07:00:00.000Z"
+  },
+  {
+    "date": "2026-12-18",
+    "episode": "E034",
+    "job": "short",
+    "title": "How Deep Is the Mariana Trench Really? #Shorts",
+    "status": "scheduled",
+    "topic": "ocean",
+    "angle": "scale",
+    "voice": "synthetic",
+    "slot": "12:30",
+    "videoId": "QbyI9r_GVjo",
+    "url": "https://youtube.com/shorts/QbyI9r_GVjo",
+    "publishAt": "2026-12-18T07:00:00.000Z"
   }
 ]
