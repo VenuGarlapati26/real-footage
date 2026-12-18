@@ -104,6 +104,15 @@ export async function ensurePlaylist(title: string, description: string): Promis
 }
 export async function addToPlaylist(playlistId: string, videoId: string) { await api("POST", `${API}/playlistItems?part=snippet`, { snippet: { playlistId, resourceId: { kind: "youtube#video", videoId } } }); }
 
+/** Change a published video's description (keeps title, tags and category: videos.update replaces the whole snippet). */
+export async function setDescription(videoId: string, edit: (old: string) => string): Promise<boolean> {
+  const v = (await api<any>("GET", `${API}/videos?part=snippet&id=${videoId}`)).items?.[0]; if (!v) return false;
+  const next = edit(String(v.snippet.description ?? "")); if (next === v.snippet.description) return false;
+  const { title, tags, categoryId, defaultLanguage, defaultAudioLanguage } = v.snippet;
+  await api("PUT", `${API}/videos?part=snippet`, { id: videoId, snippet: { title, tags, categoryId, defaultLanguage, defaultAudioLanguage, description: next.slice(0, 4900) } });
+  return true;
+}
+
 export async function myChannel() {
   const r = await api<any>("GET", `${API}/channels?part=snippet,statistics&mine=true`); const c = r.items?.[0];
   if (!c) throw new Error("No YouTube channel on this Google account");

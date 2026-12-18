@@ -5,8 +5,8 @@
 //   4. Trend radar: outliers, Wikipedia attention, search demand -> channel/ideas.json (what to make next)
 //   5. A one-page report to channel/reports/ and your phone
 
-import { readFile, writeFile, mkdir } from "node:fs/promises";
-import { existsSync } from "node:fs";
+import { readFile, writeFile, mkdir, readdir } from "node:fs/promises";
+import { existsSync, readFileSync } from "node:fs";
 import * as yt from "./youtube";
 import { notify } from "./notify";
 import { analyseCurve, loadLearning, record, saveLearning, tunePacing } from "../growth/learn";
@@ -16,8 +16,10 @@ import { allocate, loadFormats, loadPillars, scorePillars, type Perf } from "../
 import { writeEpisode } from "../growth/writer";
 import { curate } from "../engine/curate";
 import { geminiReady, GeminiQuotaError } from "../growth/gemini";
+import { commission, type Pick } from "../growth/editor";
 import { notionReady, syncNotion } from "../growth/notion";
 import type { Row } from "./daily";
+import { growChores } from "./grow";
 
 const readJson = async <T>(f: string): Promise<T> => JSON.parse(await readFile(f, "utf8"));
 const day = (d: Date) => d.toISOString().slice(0, 10);
@@ -83,6 +85,11 @@ async function main() {
     if (arow.length) { strategy.angles = scorePillars(arow); notes.push(`story formats: ${Object.entries(strategy.angles as Perf).map(([k, v]) => `${k} short ${v.short.score}x/${v.short.n}`).join("; ")}`); }
     if (prow.length) { strategy.pillars = scorePillars(prow); notes.push(`pillars (7-day views vs channel median): ${Object.entries(strategy.pillars as Perf).map(([k, v]) => `${k} short ${v.short.score}x/${v.short.n}, long ${v.long.score}x/${v.long.n}`).join("; ")}`); }
   }
+  // 3c. growth chores: playlists, Short <-> long links, scoreboard
+  if (yt.hasCredentials()) {
+    const pf0 = await loadPillars();
+    notes.push(...await growChores(ledger, Object.fromEntries(pf0.pillars.map(p => [p.id, p.name])), day(new Date())).catch(e => [`growth chores: ${e.message}`]));
+  }
   // 4. what to make next
   const ideas = await radar().catch(e => { notes.push(`trend radar failed: ${e.message}`); return []; });
   // 5. Notion board (optional): ideas + videos out, your "Make next" picks back in
@@ -101,14 +108,25 @@ async function main() {
     const writtenFile = "channel/written-ideas.json", written: string[] = existsSync(writtenFile) ? await readJson<string[]>(writtenFile) : [];
     // which pillars this week's episodes come from: mostly the proven ones, ~30% testing the rest
     const pf = await loadPillars(), ids = pf.pillars.map(p => p.id), n = settingsW.writer.perWeek ?? 3;
-    const plan = allocate(ids, strategy.pillars ?? {}, Math.max(0, n - requested.length), pf.explore ?? 0.3, Math.floor(Date.now() / (7 * 86_400_000)));
+    const plan = allocate(ids, strategy.pillars ?? {}, n, pf.explore ?? 0.3, Math.floor(Date.now() / (7 * 86_400_000)));
     // and how each one tells its story: the story formats get the same treatment (winners + ~30% testing)
     const ff = await loadFormats(), angles = allocate(ff.formats.map(f => f.id), strategy.angles ?? {}, n, ff.explore ?? 0.3, Math.floor(Date.now() / (7 * 86_400_000)) + 11);
     notes.push(`writing this week: ${[...requested.map(() => "your Notion pick"), ...plan].map((p, k) => `${p} as "${angles[k]}"`).join(", ")}`);
     const fresh = (x: string) => !written.includes(x.toLowerCase());
-    const queue = [...requested.filter(fresh).map(r => ({ idea: r, topic: ideas.find(i => i.idea === r)?.topic ?? plan[0] ?? "space", wiki: undefined as string | undefined })),
-      ...plan.map(pid => { const best = ideas.find(i => i.topic === pid && fresh(i.idea)); const p = pf.pillars.find(x => x.id === pid)!;
-        const wiki = p.wiki.find(w => fresh(w)); return best ? { idea: best.idea, topic: pid, wiki: undefined } : { idea: wiki ?? p.seeds[0], topic: pid, wiki }; })];
+    // the commissioning editor judges every candidate once (radar, your Notion picks, the pillar lists) and adds its own
+    // best ideas; only 7/10+ ideas, each tied to its exact Wikipedia article, are written
+    const made = (await readdir("episodes")).filter(f => f.endsWith(".json")).map(f => { try { const e = JSON.parse(readFileSync(`episodes/${f}`, "utf8")); return [e.title?.en, ...(e.sources ?? []).map((s: any) => String(s.title).replace(/^Wikipedia, /, ""))]; } catch { return []; } }).flat().filter(Boolean) as string[];
+    const cands = [...requested.map(r => ({ idea: r, topic: ideas.find(i => i.idea === r)?.topic ?? "general" })), ...ideas.slice(0, 25).map(i => ({ idea: i.idea, topic: i.topic })),
+      ...pf.pillars.flatMap(p => p.wiki.filter(fresh).slice(0, 2).map(w => ({ idea: w, topic: p.id })))];
+    const picks = await commission(cands, pf.pillars.map(p => ({ id: p.id, name: p.name })), [...written, ...made], n).catch(e => { notes.push(`editor skipped: ${String(e.message).split("\n")[0]}`); return [] as Pick[]; });
+    notes.push(`editor: ${picks.length} ideas scored 7+/10: ${picks.slice(0, 8).map(p => `"${p.idea}" [${p.topic} ${p.score}]`).join(", ")}`);
+    const taken = new Set<Pick>(), take = (p?: Pick) => { if (p) taken.add(p); return p; };
+    const queue = plan.map(pid => {
+      const p = take(picks.find(x => x.topic === pid && !taken.has(x)) ?? picks.find(x => !taken.has(x)));
+      if (p) return { idea: p.idea, topic: p.topic, wiki: p.wiki as string | undefined };
+      const pl = pf.pillars.find(x => x.id === pid)!, wiki = pl.wiki.find(w => fresh(w));
+      return { idea: wiki ?? pl.seeds[0], topic: pid, wiki };
+    });
     const newFiles: string[] = [];   // scripts first (they need the strongest model), footage picking after
     for (const [k, i] of queue.slice(0, n).entries()) {
       try {
@@ -116,7 +134,7 @@ async function main() {
         if (settingsW.autoApprove) { const ep = await readJson<any>(file); ep.status = "approved"; await writeFile(file, JSON.stringify(ep, null, 2) + "\n"); }
         newFiles.push(file);
         notes.push(`wrote ${file} from "${i.idea}" (${settingsW.autoApprove ? "approved" : "draft: set status to approved"})`);
-        written.push(i.idea.toLowerCase());   // only ideas that really became episodes; a failed one is tried again next time
+        written.push(i.idea.toLowerCase()); if (i.wiki) written.push(i.wiki.toLowerCase());   // only ideas that really became episodes; a failed one is tried again next time
       } catch (e: any) {
         notes.push(`writer: "${i.idea}" skipped (will retry next review): ${String(e.message).split("\n")[0]}`);
         if (e instanceof GeminiQuotaError) { notes.push("writer stopped for today: no Gemini quota left, so the remaining ideas wait for the next review"); break; }

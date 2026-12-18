@@ -19,6 +19,8 @@ import * as yt from "../autopilot/youtube";
 import { UA, getJson } from "../engine/http";
 const median = (xs: number[]) => { const s = [...xs].sort((a, b) => a - b); return s.length ? s[Math.floor(s.length / 2)] : 0; };
 
+import { cleanIdea, NOT_A_STORY } from "./editor";
+
 export interface Idea { idea: string; topic: string; score: number; why: string[] }
 
 /** 1. outliers: videos that beat their own channel's median by 2x or more */
@@ -70,7 +72,7 @@ export const allowedIdea = (title: string) => !OFF_LIMITS.test(title);
 /** Combine the signals into ranked ideas. Pure function so it can be tested offline. */
 export function rank(input: { outliers: Awaited<ReturnType<typeof outliers>>; wiki: Awaited<ReturnType<typeof wikiRising>>; suggest: Record<string, string[]>; seeds: { q: string; topic: string }[]; weights: Record<string, number> }): Idea[] {
   const ideas = new Map<string, Idea>();
-  const bump = (idea: string, topic: string, s: number, why: string) => { if (!allowedIdea(idea)) return; const k = idea.toLowerCase(); const i = ideas.get(k) ?? { idea, topic, score: 0, why: [] }; i.score += s * (input.weights[topic] ?? 1); i.why.push(why); ideas.set(k, i); };
+  const bump = (raw: string, topic: string, s: number, why: string) => { const idea = cleanIdea(raw); if (idea.length < 6 || !allowedIdea(raw) || NOT_A_STORY.test(idea)) return; const k = idea.toLowerCase(); const i = ideas.get(k) ?? { idea, topic, score: 0, why: [] }; i.score += s * (input.weights[topic] ?? 1); i.why.push(why); ideas.set(k, i); };
   for (const o of input.outliers) bump(o.title, input.seeds.find(s => o.title.toLowerCase().includes(s.q.split(" ")[0].toLowerCase()))?.topic ?? "general", Math.min(10, o.multiple) * 2, `outlier ${o.multiple}x its channel (${o.formula || "formula unclear"}): ${o.url}`);
   for (const w of input.wiki) if (w.lift >= 1.5) bump(w.title, w.topic, Math.min(8, w.lift) * 1.5, `Wikipedia (${w.lang}) views ${w.lift}x usual this week`);
   for (const [seed, list] of Object.entries(input.suggest)) list.forEach((q, i) => bump(q, input.seeds.find(s => s.q === seed)?.topic ?? "general", Math.max(0.5, 3 - i * 0.3), `people search "${q}"`));
