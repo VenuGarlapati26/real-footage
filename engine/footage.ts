@@ -208,6 +208,14 @@ export async function cutsIn(file: string, maxSeconds = 180): Promise<number[]> 
   return cuts;
 }
 
+/** Seconds of black picture in [at, at+dur) of a clip (NASA reels often fade from or to black between shots). */
+export async function blackSeconds(file: string, at: number, dur: number): Promise<number> {
+  try {
+    const { stderr } = await run("ffmpeg", ["-hide_banner", "-nostats", "-ss", String(at), "-t", String(dur), "-i", file, "-vf", "scale=160:-2,blackdetect=d=0.1:pix_th=0.08", "-an", "-f", "null", "-"], { maxBuffer: 1 << 24 });
+    return [...stderr.matchAll(/black_duration:\s*([\d.]+)/g)].reduce((t, m) => t + Number(m[1]), 0);
+  } catch { return 0; }
+}
+
 /** Best start time for a `dur`-second shot: inside one continuous take, away from slates at the start and end. */
 export function pickIn(duration: number, cuts: number[], dur: number, avoid: [number, number][] = [], takes?: [number, number][], win?: [number, number]): number | null {
   if (takes?.length) { // hand-picked windows, in order: the first one that still fits wins

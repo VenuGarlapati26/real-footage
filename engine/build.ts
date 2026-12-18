@@ -12,7 +12,7 @@ import path from "node:path";
 import type { Clip, Episode, Format, Lang, Scene, Shot, Transition } from "./types";
 import { has, isLang, tx } from "./langs";
 import { makeSpec, renderOverlay } from "./mograph/render";
-import { cutsIn, download, isUsable, pickIn, quality, search } from "./footage";
+import { blackSeconds, cutsIn, download, isUsable, pickIn, quality, search } from "./footage";
 import { loadLearning } from "../growth/learn";
 import { bestFrame, renderThumbs } from "../growth/thumbs";
 import { lookFor, writeCube } from "./grade";
@@ -82,6 +82,7 @@ async function findShots(ep: Episode, timed: ReturnType<typeof timeline>, until:
           const speed = tsc.scene.slowmo && (clip.fps ?? 0) >= 47 ? 0.5 : 1, src = each * speed;
           const inPoint = pickIn(clip.duration, await cutsIn(clip.file, (q as any).takes ? Math.ceil(Math.max(...(q as any).takes.map((t: number[]) => t[1]))) : 180), src, used.get(key) ?? [], (q as any).takes);
           if (inPoint === null) continue;
+          if (await blackSeconds(clip.file, inPoint, src) > 0.25) { used.set(key, [...(used.get(key) ?? []), [inPoint, inPoint + src]]); continue; }   // a fade to black: next clip
           used.set(key, [...(used.get(key) ?? []), [inPoint, inPoint + src]]);
           shots.push({ scene: tsc.scene.id, clip, inPoint, dur: each, start, ...(speed < 1 ? { speed } : {}) }); placed = true; break;
         }
@@ -95,7 +96,7 @@ async function findShots(ep: Episode, timed: ReturnType<typeof timeline>, until:
           if (!STOCK.has(q.provider)) continue;
           for (const clip of await candidates(q, false)) {
             const inPoint = pickIn(clip.duration, await cutsIn(clip.file, 180), each, used.get(`${clip.provider}:${clip.id}`) ?? []);
-            if (inPoint === null) continue;
+            if (inPoint === null || await blackSeconds(clip.file, inPoint, each) > 0.25) continue;
             used.set(`${clip.provider}:${clip.id}`, [...(used.get(`${clip.provider}:${clip.id}`) ?? []), [inPoint, inPoint + each]]);
             shots.push({ scene: tsc.scene.id, clip, inPoint, dur: each, start }); placed = true;
             log(`  ${tsc.scene.id}: no ${tsc.scene.authentic ? "space-agency" : ""} footage found, used ${clip.provider} "${(q as any).q}"`); break;

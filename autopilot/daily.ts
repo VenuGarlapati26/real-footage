@@ -102,6 +102,8 @@ async function main() {
   const files = (await readdir("episodes")).filter(f => f.endsWith(".json")).sort();
   const eps = (await Promise.all(files.map(async f => ({ file: path.join("episodes", f), ep: await readJson<Episode>(path.join("episodes", f)) })))).filter(x => x.ep.status === "approved");
   const done = (id: string, job: string) => ledger.some(r => r.episode === id && r.job === job && r.status !== "failed");
+  // an episode whose video failed twice is set aside for that format, so one broken episode can never block every day after
+  const stuck = (id: string, job: string) => ledger.filter(r => r.episode === id && r.job === job && r.status === "failed").length >= 2;
   // self-healing: if the weekly writer could not keep up and no unused episode is left, write one now (free Gemini key)
   if (!eps.some(x => !done(x.ep.id, "short")) && s.writer?.enabled && geminiReady() && !args.has("--no-write")) {
     const e = await emergencyEpisode().catch(err => { log(`Emergency writer failed: ${String(err.message).split("\n")[0]}`); return null; });
@@ -113,14 +115,14 @@ async function main() {
   const shortsLeft = Math.max(0, (s.shortsPerDay ?? 1) - today("short"));
   // a long video only from an episode that really has a long cut (3+ min of story): the hand-made samples are Shorts only
   const minLong = s.minLongSeconds ?? 150;
-  if (s.longDays.includes(weekday(date)) && !today("long")) { const n = eps.find(x => !done(x.ep.id, "long") && longSeconds(x.ep) >= minLong);
+  if (s.longDays.includes(weekday(date)) && !today("long")) { const n = eps.find(x => !done(x.ep.id, "long") && !stuck(x.ep.id, "long") && longSeconds(x.ep) >= minLong);
     if (!n) log(`Long day, but no approved episode has a long cut of ${minLong}+ s yet; only Shorts today.`);
     if (n) jobs.push({ ...n, job: "long", slot: pick([s.longTime, ...(s.longAltTimes ?? [])], learning.slots, dayIndex, s.explore) }); }
   const shortSlots = s.shortTimes as string[], best = pick(shortSlots, learning.slots, dayIndex, s.explore);
   // variety first: today's Short is from a different topic than the last ones posted; then prefer episodes whose long
   // video is already out (the Short sends viewers to it)
   const recentTopics = ledger.filter(r => r.status !== "failed").slice(-7).map(r => r.topic ?? "");
-  varietyOrder(eps.filter(x => !done(x.ep.id, "short")).map(x => ({ ...x, topic: x.ep.topic }))
+  varietyOrder(eps.filter(x => !done(x.ep.id, "short") && !stuck(x.ep.id, "short")).map(x => ({ ...x, topic: x.ep.topic }))
     .sort((a, b) => Number(done(b.ep.id, "long")) - Number(done(a.ep.id, "long"))), recentTopics)
     .slice(0, shortsLeft).forEach((x, i) => jobs.push({ ...x, job: "short", slot: i === 0 ? best : shortSlots.filter(t => t !== best)[(i - 1) % Math.max(1, shortSlots.length - 1)] ?? best }));
   if (!jobs.length && (today("short") || today("long"))) { log("Today's videos are already made."); return; }
@@ -131,6 +133,12 @@ async function main() {
   }
 
   const errors: string[] = [], made: Row[] = [], pins: string[] = [];
+  // first comments for videos that went public since the last run (the question to viewers; pin it in the app)
+  if (!DRY && yt.hasCredentials()) for (const r of ledger.filter(r => r.videoId && r.status === "scheduled" && !(r as any).commented && r.publishAt && Date.parse(r.publishAt) < Date.now()).slice(-6)) {
+    const e = eps.find(x => x.ep.id === r.episode)?.ep ?? await readJson<Episode>((await readdir("episodes")).map(f => `episodes/${f}`).find(f => f.includes(`/${r.episode}-`)) ?? "").catch(() => null);
+    if (!e) { (r as any).commented = true; continue; }
+    await yt.postComment(r.videoId!, firstComment(e, lang)).then(() => { (r as any).commented = true; pins.push(r.url ?? r.videoId!); }).catch(err => log(`  note: comment on ${r.videoId}: ${String(err.message).slice(0, 120)}`));
+  }
   let usage = await loadUsage();
   // Shorts first: they take minutes, so the evening slot is still reachable today; the long video takes hours
   jobs.sort((a, b) => (a.job === "short" ? 0 : 1) - (b.job === "short" ? 0 : 1));
@@ -143,8 +151,8 @@ async function main() {
       let res: string | undefined;
       if (j.job === "long") {
         const days = daysInMonth(date), today = Number(date.slice(8, 10)), left = days - today + 1;
-        const c = chooseLongRes({ wanted: (s.output?.long ?? "2160p") as Res, usage, budgetMinutes: s.budget?.minutesPerMonth ?? 1800, longSeconds: s.budget?.longSeconds ?? 240,
-          shortSeconds: s.budget?.shortSeconds ?? 35, daysLeft: left, longDaysLeft: Math.ceil(left * s.longDays.length / 7), shortsPerDay: s.shortsPerDay ?? 1 });
+        const c = chooseLongRes({ wanted: (s.output?.long ?? "2160p") as Res, usage, budgetMinutes: s.budget?.minutesPerMonth ?? 1800, longSeconds: Math.max(60, Math.round(longSeconds(j.ep) + 15)),
+          shortSeconds: s.budget?.shortSeconds ?? 35, daysLeft: left, longDaysLeft: Math.ceil(left * s.longDays.length / 7), shortsPerDay: s.shortsPerDay ?? 1, maxRenderMinutes: s.budget?.maxRenderMinutes ?? 150 });
         res = c.res; log(`  long video at ${res} (month so far ${usage.minutes} min, projected ${c.projected} of ${s.budget?.minutesPerMonth ?? 1800})`);
       }
       const t0 = Date.now();
@@ -166,7 +174,7 @@ async function main() {
         row.videoId = id; row.url = j.job === "long" ? `https://youtu.be/${id}` : `https://youtube.com/shorts/${id}`; row.status = s.mode === "live" ? "scheduled" : "private"; row.publishAt = s.mode === "live" ? at : undefined;
         for (const l of (r.subtitles ?? [lang]) as Lang[]) await yt.uploadCaption(id, l, LANGS[l].native, r.file.replace(/\.mp4$/, `.${l}.srt`)).catch(e => log(`  note: subtitles ${l}: ${e.message}`));
         if (thumbStyle) await yt.setThumbnail(id, r.thumbs.find((t: string) => t.includes(thumbStyle))).catch(e => log(`  note: thumbnail: ${e.message}`));
-        await yt.postComment(id, firstComment(j.ep, lang)).then(() => pins.push(`${row.url}`)).catch(e => log(`  note: comment: ${e.message}`));
+        // the first comment is posted once the video is public (YouTube refuses comments on scheduled/private videos)
         if (j.job === "short" && s.mode === "live") {
           // Instagram/Facebook Reels top out at 1080x1920: give them a clean 1080p copy of the 4K master
           const reel = r.file.replace(/\.mp4$/, ".reels1080.mp4");
@@ -193,7 +201,12 @@ async function main() {
       // a dry run never touches the ledger: otherwise its episodes would count as published and be skipped for real
       made.push(row); if (!DRY) { ledger.push(row); await writeFile("channel/ledger.json", JSON.stringify(ledger, null, 2)); }
       if (row.igContainer) await checkpoint(`autopilot: ${j.ep.id} short ready for ${at}`);
-    } catch (e: any) { errors.push(`${j.ep.id} ${j.job}: ${e.message ?? e}`); }
+    } catch (e: any) {
+      errors.push(`${j.ep.id} ${j.job}: ${e.message ?? e}`);
+      // recorded, so the next run knows (after two failures this episode is skipped for this format)
+      if (!DRY) { ledger.push({ date, episode: j.ep.id, job: j.job, title: tx(j.ep.title, lang), status: "failed", topic: j.ep.topic, voice: "", slot: j.slot, error: String(e.message ?? e).slice(0, 300) } as any);
+        await writeFile("channel/ledger.json", JSON.stringify(ledger, null, 2)); }
+    }
   }
   const lines = made.map(r => `- ${r.job} "${r.title}" ${r.status} at ${r.slot}${r.thumbStyle ? `, thumbnail "${r.thumbStyle}"` : ""}${r.url ? ` ${r.url}` : ""}${r.igId || r.igContainer ? " + Instagram" : ""}${r.fbId ? " + Facebook" : ""}${r.ttId ? " + TikTok" : ""}${r.snapId ? " + Snapchat" : ""}${r.publishAt ? ` (all go live ${new Date(r.publishAt).toLocaleString("en-IN", { timeZone: s.timezone, dateStyle: "medium", timeStyle: "short" })})` : ""}`);
   const pinNote = pins.length ? ["", "Pin the first comment (1 tap in the YouTube app) on:", ...pins.map(p => `- ${p}`)] : [];
