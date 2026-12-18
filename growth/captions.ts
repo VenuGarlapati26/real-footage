@@ -22,4 +22,4 @@ export function facebookCaption(ep: Episode, lang: Lang): string {
 }
 
 /** The channel's own first comment: the question, so the thread starts with something to answer. */
-export const firstComment = (ep: Episode, lang: Lang) => `${tx(ep.engage.ask, lang)}\n\n${ui(lang, "creditsNote")}`;
+export const firstComment = (ep: Episode, lang: Lang) => tx(ep.engage.ask, lang);

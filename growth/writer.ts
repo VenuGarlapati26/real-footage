@@ -15,6 +15,7 @@ import { LANGS, type Lang } from "../engine/langs";
 import { runGates, hookScores, captionHuman, THRESHOLDS, hardFailures } from "../engine/gates";
 import { instagramCaption } from "./captions";
 import { longSeconds, MIN_LONG_SECONDS } from "./length";
+import { onTopic } from "./editor";
 import { getJson } from "../engine/http";
 import { isLook } from "../engine/grade";
 import { askJson, geminiReady } from "./gemini";
@@ -121,6 +122,18 @@ export function softOnly(problems: string[]): boolean {
   });
 }
 
+/** The YouTube description fields: kept only when well-formed, and a fact whose number is not in the claims is dropped
+ *  (the description must be as true as the narration). Pure. */
+export function cleanYoutube(ep: any): void {
+  const y = ep?.youtube; if (!y || typeof y !== "object") { delete ep.youtube; return; }
+  const claims = norm((ep.sources ?? []).flatMap((s: any) => s.claims ?? []).join(" ")).replace(/,/g, "");
+  const honest = (t: string) => (t.match(/\d[\d,.]*/g) ?? []).every(n => claims.includes(n.replace(/,/g, "").replace(/\.$/, "")));
+  if (!hasEn(y.summary) || !honest(y.summary.en) || y.summary.en.length > 400) delete y.summary;
+  y.points = (Array.isArray(y.points) ? y.points : []).filter((p: any) => hasEn(p) && p.en.length <= 120 && honest(p.en)).slice(0, 5);
+  y.keywords = (Array.isArray(y.keywords) ? y.keywords : []).map((k: any) => String(k).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "")).filter((k: string) => k.length > 1).slice(0, 5);
+  if (!y.summary && !y.points.length) delete ep.youtube;
+}
+
 /** Choose the strongest hook and share line from Gemini's alternatives, using the same scorers as the gates. */
 export function pickBest(ep: any): string {
   const hooks = [ep.scenes[0].vo, ...(Array.isArray(ep.hookOptions) ? ep.hookOptions : [])].filter(hasEn)
@@ -158,6 +171,14 @@ Write ONE episode as JSON with exactly this shape (the example shows the format 
 - "look": the film look for the whole episode, one of documentary (neutral premium), golden (warm, nostalgic: food, history, people), arctic (cool, crisp: ice, ocean, space, engineering), noir (deep contrast, low colour: mysteries, disasters, money), neon (teal + magenta: tech, cities at night), earth (rich greens and ochres: wildlife, nature, the body).
 - "overlays" may also use: "map" (a globe turns to the place: "geo": {"lat":..,"lon":..}, text = place name) once per episode when a real place matters; "compare" ("bars": [{"label":{...},"value":n,"display":"..."}], only with numbers from claims); "chapter" (long-only scenes that start a new part: text = chapter title, sub = "01", "02"...).
 - "hookOptions": 5 MORE alternative scene-1 hooks (same rules, each a full language object, each a different angle on the most surprising fact). "shareOptions": 3 more alternative share lines. The best ones are chosen automatically.
+- "title": names the real subject of the source article (the place, animal, machine, event) plus the one surprising fact or number,
+  under 60 characters, like a top documentary channel would write it ("The 359m Bridge Built to Survive Bombs"). Never about films,
+  games, fiction, the story format itself, or a vague "What happens when..." without the subject named.
+- "youtube": what goes in the video's YouTube description, written for THIS video only:
+  "summary": 2 sentences, 25-45 words, that say exactly what the viewer sees and learns here, naming the real subject (place, animal, machine, person). Plain, confident, no hype words, no question.
+  "points": 4 or 5 precise facts from the claims, each a complete short sentence under 80 characters with its number or name (e.g. "The station circles Earth every 92 minutes.").
+  "keywords": 3-5 lower-case search words for hashtags, English only, no spaces (e.g. ["iss", "space", "astronauts"]).
+  summary and every point are language objects like vo.
 - "engage": ask (a real question ending with "?"), hookText (on-screen, 2-5 words, CAPS, one word wrapped in *asterisks*), loop, share.
 - "music": {"mood": one of awe|mystery|tension|triumph|upbeat|investigate|melancholy, "styles": [3 English style words], "peak": scene id of the reveal}.
 - Texts are objects with languages: ${langs.join(", ")} (${langs.map(l => LANGS[l].name).join(", ")}); English is the master, the others natural, idiomatic translations (not word for word). Numbers in narration are written as words in English ("twenty-eight thousand"), digits in overlays.
@@ -193,14 +214,15 @@ Return the full episode JSON with "id": "${id}", "status": "draft", "topic": "${
     if (!problems.length) {
       draft.id = id; draft.status = "draft"; if (angle) draft.angle = angle.id;
       if (draft.look && !isLook(draft.look)) delete draft.look;
-      pickBest(draft); repairClaims(draft, src.text);
+      pickBest(draft); repairClaims(draft, src.text); cleanYoutube(draft);
       try {
         const gates = runGates(draft), failed = gates.filter(g => !g.pass);
         const facts = factProblems(draft, { S1: src.text });
-        hard = facts.length + hardFailures(gates).length;
+        const offTopic = onTopic(String(draft.title?.en ?? ""), src) ? [] : [`the title "${draft.title?.en}" is not about the source subject "${src.title}": name that subject in the title`];
+        hard = facts.length + offTopic.length + hardFailures(gates).length;
         const secs = longSeconds(draft), lacking = secs < MIN_LONG_SECONDS + 30
           ? [`the long cut is only about ${Math.round(secs)} s of narration (needs 180 s or more): add ${Math.max(3, Math.ceil((180 - secs) / 15))} more "longOnly": true scenes of 30-50 words each, from facts in the source`] : [];
-        problems = [...facts, ...lacking, ...failed.map(g => `gate "${g.name}" failed${g.score != null ? ` (score ${g.score})` : ""}: ${g.detail}${HOW[g.name] ? ` -> ${HOW[g.name]}` : ""}`)];
+        problems = [...facts, ...offTopic, ...lacking, ...failed.map(g => `gate "${g.name}" failed${g.score != null ? ` (score ${g.score})` : ""}: ${g.detail}${HOW[g.name] ? ` -> ${HOW[g.name]}` : ""}`)];
       } catch (e: any) { problems = [`the episode could not be checked (${String(e.message).split("\n")[0]}); return the complete JSON shape`]; hard = 99; }
     } else hard = 99;
     if (!best || hard < best.hard || (hard === best.hard && problems.length < best.problems.length)) best = { ep: draft, problems, hard };

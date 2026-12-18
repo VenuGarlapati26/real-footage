@@ -72,8 +72,11 @@ export function makeSpec(o: { W: number; H: number; format: Format; lang: Lang; 
     if (!o.transitions && o.flashes !== false && sc.start > 0.5 && sc.start < D - 0.3) sp.flashes.push(sc.start);
   }
   // footage credit for each shot (merged while the same source continues)
+  // only for clips whose licence requires a visible credit (Creative Commons BY / BY-SA); NASA, Pexels, Pixabay and our
+  // own footage need none, so the picture stays clean
   for (const sh of o.shots) {
-    const text = sh.clip.credit === "OWN" ? ui(lang, "own") : `${ui(lang, "footage")}: ${sh.clip.credit}`;
+    if (!/\bCC[ -]?BY|Attribution/i.test(String(sh.clip.license ?? ""))) continue;
+    const text = `${ui(lang, "footage")}: ${String(sh.clip.credit).replace(/\s*\(Wikimedia Commons\)\s*/i, "").trim()}`;
     const last = sp.credits.at(-1);
     if (last && last.text === text && Math.abs(last.until - sh.start) < 0.3) last.until = Math.min(D, sh.start + sh.dur);
     else sp.credits.push({ at: sh.start + 0.15, until: Math.min(D, sh.start + sh.dur), text });

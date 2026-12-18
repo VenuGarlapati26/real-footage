@@ -32,7 +32,10 @@ const sp = makeSpec({ W: 1080, H: 1920, format: "short", lang: "en", duration: 1
 assert.ok(sp.hook && sp.hook.until <= 2.25); assert.ok(sp.kickers[0].at >= sp.hook!.until, "headline waits for the hook");
 assert.ok(sp.captions.every(c => c.at >= 2.1 && c.at < 15 && c.words.length <= 3), "captions: 3 words, never under the hook or the question");
 assert.equal(sp.stats[0].value, "28,000"); assert.equal(sp.orbits[0].count, 16); assert.ok(sp.orbits[0].until <= 14.95);
-assert.equal(sp.credits.length, 2, "same source merged"); assert.equal(sp.credits[1].text, "Our own footage");
+assert.equal(sp.credits.length, 0, "public-domain and own footage: no on-screen credit");
+const ccShots: Shot[] = shots.map(x => ({ ...x, clip: { ...x.clip, credit: "Jane Doe (Wikimedia Commons)", license: "CC BY-SA 4.0" } }));
+const spc = makeSpec({ W: 1080, H: 1920, format: "short", lang: "en", duration: 17, scenes, shots: ccShots, tag: "REAL FOOTAGE", hook: "X" });
+assert.equal(spc.credits.length, 1, "a licence that requires credit: one merged line"); assert.equal(spc.credits[0].text, "Footage: Jane Doe");
 assert.deepEqual(sp.flashes, [6, 12]); assert.equal(sp.ask?.label, "Tell us in the comments");
 const lg = makeSpec({ W: 1920, H: 1080, format: "long", lang: "hi", duration: 17, scenes, shots, tag: "असली फुटेज", hook: "X" });
 assert.ok(!lg.hook && !lg.captions.length && lg.script === "deva", "long: no hook card, no burned captions");

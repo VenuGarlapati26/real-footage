@@ -34,14 +34,22 @@ export function chapterLines(chapters: Chapter[], lang: Lang, intro = "Intro"): 
 }
 
 export function hashtags(ep: Episode, format: "short" | "long"): string {
-  const words = [ep.topic, ...((ep as any).tags ?? [])].filter(Boolean).map(t => "#" + String(t).replace(/[^\p{L}\p{N}]+/gu, "")).filter(t => t.length > 2);
-  return [...new Set([...words, "#realfootage", ...(format === "short" ? ["#Shorts"] : [])])].slice(0, 4).join(" ");
+  const words = [...((ep as any).youtube?.keywords ?? []), ep.topic, ...((ep as any).tags ?? [])].filter(Boolean).map(t => "#" + String(t).replace(/[^\p{L}\p{N}]+/gu, "")).filter(t => t.length > 2);
+  return [...[...new Set([...words, "#realfootage"])].slice(0, 3), ...(format === "short" ? ["#Shorts"] : [])].join(" ");
+}
+
+/** Credits that a licence requires (CC BY, CC BY-SA ...), as "Author (CC BY-SA 4.0)". Pure. */
+export function attributions(rights: { credit: string; license: string }[]): string[] {
+  return [...new Set(rights.filter(r => /\bCC[ -]?BY|Attribution/i.test(r.license)).map(r => `${r.credit.replace(/\s*\(Wikimedia Commons\)\s*/i, "").trim()} (${r.license.match(/CC[ -]?BY[\w .-]*\d(\.\d)?/i)?.[0] ?? r.license})`))];
 }
 
 export function description(ep: Episode, lang: Lang, o: { format: "short" | "long"; rights: { credit: string; license: string; page?: string }[]; synthetic: boolean;
   longUrl?: string; chapters?: Chapter[]; subtitles?: Lang[] }): string {
-  const hook = tx(ep.scenes[0].vo, lang).trim();
-  const learn = discoveries(ep, lang);
+  // written by the writer for this exact video (summary + precise facts); older episodes fall back to the script
+  const yt = (ep as any).youtube as { summary?: any; points?: any[]; keywords?: string[] } | undefined;
+  const hook = yt?.summary ? tx(yt.summary, lang).trim() : tx(ep.scenes[0].vo, lang).trim();
+  const short = o.format === "short";
+  const learn = yt?.points?.length ? yt.points.map(p => tx(p, lang)).slice(0, short ? 3 : 5) : discoveries(ep, lang, short ? 3 : 5);   // Shorts: 3, long: 5
   const chapters = o.format === "long" ? chapterLines(o.chapters ?? [], lang) : [];
   const subs = (o.subtitles ?? []).filter(l => l !== lang && LANGS[l]).map(l => LANGS[l].native);
   return [
@@ -51,13 +59,11 @@ export function description(ep: Episode, lang: Lang, o: { format: "short" | "lon
     `${tx(ep.engage.ask, lang)} ${ui(lang, "comments")} 👇`, "",
     ...(o.longUrl ? [`▶ ${ui(lang, "full")}: ${o.longUrl}`, ""] : []),
     ...(chapters.length ? [`${ui(lang, "chapters")}:`, ...chapters, ""] : []),
-    ui(lang, "channel"), ui(lang, "promise"), ui(lang, "subscribe"),
-    ...(subs.length ? [`${ui(lang, "subs")}: ${subs.join(", ")}`] : []), "",
-    `— ${ui(lang, "credits")} —`,
-    ...o.rights.map(r => `• ${r.credit} (${r.license})${r.page ? ` ${r.page}` : ""}`),
-    ...ep.sources.map(s => `• ${s.title}: ${s.url}`),
-    ...(o.synthetic ? [ui(lang, "synthetic")] : []),
-    ui(lang, "nasa"), "",
+    ...(short ? [ui(lang, "subscribe")] : [ui(lang, "channel"), ui(lang, "subscribe"), ...(subs.length ? [`${ui(lang, "subs")}: ${subs.join(", ")}`] : [])]), "",
+    // kept short on purpose: no footage list, no source links, no tool notes. Only clips whose licence REQUIRES a credit
+    // (Creative Commons BY / BY-SA) get one compact line; NASA (public domain), Pexels and Pixabay need none. The AI-voice
+    // disclosure is made with YouTube's own "altered or synthetic content" setting on upload, not in the text.
+    ...(attributions(o.rights).length ? [`${ui(lang, "footage")}: ${attributions(o.rights).join("; ")}`, ""] : []),
     hashtags(ep, o.format),
   ].join("\n").replace(/\n{3,}/g, "\n\n").slice(0, 4900);
 }

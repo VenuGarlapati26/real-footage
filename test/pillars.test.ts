@@ -45,3 +45,12 @@ const ff = await loadFormats(), fids = ff.formats.map(f => f.id);
 assert.ok(fids.length >= 8 && ff.formats.every(f => f.recipe.length > 40), "8+ story formats with recipes");
 const week = allocate(fids, {}, 8, ff.explore, 3); assert.equal(new Set(week).size, 8, "first weeks: every format tried, none repeated");
 console.log("story format tests passed");
+
+// long videos never pick a resolution that would outrun the job's time limit (the 4K render measured 46 s per second)
+{
+  const { chooseLongRes } = await import("../autopilot/budget");
+  const usage = { month: "2026-12", minutes: 0, rate: { "long-2160p": 46, "long-1440p": 29, "long-1080p": 9, "short-1080p": 14 } };
+  const c = chooseLongRes({ wanted: "2160p", usage, budgetMinutes: 1e9, longSeconds: 230, shortSeconds: 35, daysLeft: 10, longDaysLeft: 6, shortsPerDay: 1 });
+  assert.equal(c.res, "1440p", "4K would take ~176 min: 1440p instead");
+  console.log("render time guard: passed");
+}

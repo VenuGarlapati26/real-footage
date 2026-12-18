@@ -30,12 +30,15 @@ export function record(u: Usage, key: string, videoSeconds: number, wallSeconds:
 
 /** The best long-video resolution that keeps the rest of the month inside the allowance. Pure. */
 export function chooseLongRes(o: { wanted: Res; usage: Usage; budgetMinutes: number; longSeconds: number; shortSeconds: number;
-  daysLeft: number; longDaysLeft: number; shortsPerDay: number }): { res: Res; projected: number } {
+  daysLeft: number; longDaysLeft: number; shortsPerDay: number; maxRenderMinutes?: number }): { res: Res; projected: number } {
   const order: Res[] = ["2160p", "1440p", "1080p"];
   const options = order.slice(order.indexOf(o.wanted));
   const shortCost = (o.shortSeconds * rate(o.usage, "short-1080p")) / 60 + OVERHEAD_MIN;
   for (const res of options) {
-    const longCost = (o.longSeconds * rate(o.usage, `long-${res}`)) / 60 + OVERHEAD_MIN;
+    const render = (o.longSeconds * rate(o.usage, `long-${res}`)) / 60, longCost = render + OVERHEAD_MIN;
+    // wall-clock guard: a render that would run past the job's time limit is cancelled and the long video is lost, so a
+    // resolution that takes longer than maxRenderMinutes (default 150) is never chosen, whatever the minutes budget says
+    if (render > (o.maxRenderMinutes ?? 150) && res !== "1080p") continue;
     const projected = o.usage.minutes + o.daysLeft * o.shortsPerDay * shortCost + o.longDaysLeft * longCost;
     if (projected <= o.budgetMinutes || res === "1080p") return { res, projected: Math.round(projected) };
   }
