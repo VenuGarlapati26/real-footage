@@ -113,6 +113,15 @@ export async function setDescription(videoId: string, edit: (old: string) => str
   return true;
 }
 
+/** Make a video private (keeps every other status setting: videos.update replaces the whole status part). */
+export async function setPrivate(videoId: string): Promise<boolean> {
+  const v = (await api<any>("GET", `${API}/videos?part=status&id=${videoId}`)).items?.[0]; if (!v) return false;
+  if (v.status.privacyStatus === "private" && !v.status.publishAt) return false;
+  const { embeddable, license, publicStatsViewable, selfDeclaredMadeForKids, containsSyntheticMedia } = v.status;
+  await api("PUT", `${API}/videos?part=status`, { id: videoId, status: { privacyStatus: "private", embeddable, license, publicStatsViewable, selfDeclaredMadeForKids, containsSyntheticMedia } });
+  return true;
+}
+
 export async function myChannel() {
   const r = await api<any>("GET", `${API}/channels?part=snippet,statistics&mine=true`); const c = r.items?.[0];
   if (!c) throw new Error("No YouTube channel on this Google account");

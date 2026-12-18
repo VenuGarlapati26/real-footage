@@ -75,3 +75,16 @@ export async function growChores(ledger: Row[], pillarNames: Record<string, stri
   } catch (e: any) { notes.push(`scoreboard: ${e.message.slice(0, 160)}`); }
   return notes;
 }
+
+/** Videos you want gone from the channel: list their ids in channel/retire.json -> "videos". The next daily run makes
+ *  each one private (not deleted: you can bring it back in Studio) and records it under "done". */
+export async function retireVideos(): Promise<string[]> {
+  const f = "channel/retire.json", r = await readJson<{ note?: string; videos: string[]; done: string[] }>(f, { videos: [], done: [] });
+  const notes: string[] = [];
+  for (const id of r.videos.filter(v => !r.done.includes(v))) {
+    try { await yt.setPrivate(id); r.done.push(id); notes.push(`made private: ${id}`); }
+    catch (e: any) { notes.push(`could not make ${id} private: ${String(e.message).slice(0, 160)}`); }
+  }
+  if (notes.length) await writeFile(f, JSON.stringify(r, null, 2) + "\n");
+  return notes;
+}

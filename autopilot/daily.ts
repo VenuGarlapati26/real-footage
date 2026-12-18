@@ -25,6 +25,7 @@ import { THUMB_STYLES } from "../growth/thumbs";
 import { instagramCaption, facebookCaption, firstComment } from "../growth/captions";
 import { notify } from "./notify";
 import { description } from "../growth/description";
+import { retireVideos } from "./grow";
 
 export { longSeconds } from "../growth/length";
 import { longSeconds } from "../growth/length";
@@ -125,6 +126,8 @@ async function main() {
   varietyOrder(eps.filter(x => !done(x.ep.id, "short") && !stuck(x.ep.id, "short")).map(x => ({ ...x, topic: x.ep.topic }))
     .sort((a, b) => Number(done(b.ep.id, "long")) - Number(done(a.ep.id, "long"))), recentTopics)
     .slice(0, shortsLeft).forEach((x, i) => jobs.push({ ...x, job: "short", slot: i === 0 ? best : shortSlots.filter(t => t !== best)[(i - 1) % Math.max(1, shortSlots.length - 1)] ?? best }));
+  // housekeeping that must not wait for a video day: videos you asked to retire (channel/retire.json)
+  if (!DRY && yt.hasCredentials()) for (const n of await retireVideos().catch(e => [`retire: ${e.message}`])) log(`  ${n}`);
   if (!jobs.length && (today("short") || today("long"))) { log("Today's videos are already made."); return; }
   if (!jobs.length) {
     log("Nothing to make today: no approved episode left.");
