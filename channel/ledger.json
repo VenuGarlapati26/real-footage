@@ -511,7 +511,8 @@
     "videoId": "k7CYPC3wnOs",
     "url": "https://youtube.com/shorts/k7CYPC3wnOs",
     "publishAt": "2026-12-11T02:00:00.000Z",
-    "scored": true
+    "scored": true,
+    "commented": true
   },
   {
     "date": "2026-12-11",
@@ -525,7 +526,8 @@
     "slot": "12:30",
     "videoId": "VOaIlvgU6xc",
     "url": "https://youtube.com/shorts/VOaIlvgU6xc",
-    "publishAt": "2026-12-12T07:00:00.000Z"
+    "publishAt": "2026-12-12T07:00:00.000Z",
+    "commented": true
   },
   {
     "date": "2026-12-12",
@@ -539,7 +541,8 @@
     "slot": "12:30",
     "videoId": "v56kqBVgAjY",
     "url": "https://youtube.com/shorts/v56kqBVgAjY",
-    "publishAt": "2026-12-13T07:00:00.000Z"
+    "publishAt": "2026-12-13T07:00:00.000Z",
+    "commented": true
   },
   {
     "date": "2026-12-13",
@@ -641,6 +644,34 @@
     "slot": "12:30",
     "videoId": "TaXUC_0slPQ",
     "url": "https://youtube.com/shorts/TaXUC_0slPQ",
-    "publishAt": "2026-12-19T07:00:00.000Z"
+    "publishAt": "2026-12-19T07:00:00.000Z",
+    "commented": true
+  },
+  {
+    "date": "2026-12-20",
+    "episode": "E035",
+    "job": "short",
+    "title": "The 828m Burj Khalifa Was Built to Sway 1.5m #Shorts",
+    "status": "scheduled",
+    "topic": "engineering",
+    "voice": "synthetic",
+    "slot": "12:30",
+    "videoId": "WXDDSo91AGo",
+    "url": "https://youtube.com/shorts/WXDDSo91AGo",
+    "publishAt": "2026-12-20T07:00:00.000Z"
+  },
+  {
+    "date": "2026-12-20",
+    "episode": "E016",
+    "job": "long",
+    "title": "Inside Your 86 Billion Neuron Engine (Real Anatomy)",
+    "status": "scheduled",
+    "topic": "body",
+    "voice": "synthetic",
+    "slot": "19:30",
+    "thumbStyle": "stat",
+    "videoId": "J-t8HASw4Vo",
+    "url": "https://youtu.be/J-t8HASw4Vo",
+    "publishAt": "2026-12-20T14:00:00.000Z"
   }
 ]

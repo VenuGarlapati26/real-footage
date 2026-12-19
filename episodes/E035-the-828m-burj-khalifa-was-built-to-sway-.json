@@ -1,0 +1,1388 @@
+{
+  "id": "E035",
+  "status": "approved",
+  "topic": "engineering",
+  "title": {
+    "en": "The 828m Burj Khalifa Was Built to Sway 1.5m",
+    "hi": "828 मीटर का बुर्ज ख़लीफ़ा: डेढ़ मीटर झूलने का राज़",
+    "es": "El Burj Khalifa de 828 m se diseñó para oscilar 1,5 m",
+    "pt": "O Burj Khalifa de 828 m foi feito para balançar 1,5 m"
+  },
+  "thumb": {
+    "en": "BURJ KHALIFA SWAYS",
+    "hi": "बुर्ज ख़लीफ़ा का झूलना",
+    "es": "BURJ KHALIFA OSCILA",
+    "pt": "BURJ KHALIFA BALANÇA"
+  },
+  "look": "documentary",
+  "music": {
+    "mood": "triumph",
+    "styles": [
+      "orchestral brass swell",
+      "pounding industrial percussion",
+      "ethereal synth pads"
+    ],
+    "peak": "s9"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before your eyes reach Burj Khalifa's peak, its top sways one point five metres. But why?",
+        "hi": "बुर्ज ख़लीफ़ा के शिखर पर नज़र पहुँचने से पहले ही उसका शीर्ष डेढ़ मीटर झूल जाता है। पर क्यों?",
+        "es": "Antes de que tus ojos alcancen la cima del Burj Khalifa, su punta oscila uno coma cinco metros. ¿Por qué?",
+        "pt": "Antes dos seus olhos chegarem ao topo do Burj Khalifa, a ponta balança um vírgula cinco metros. Mas por quê?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "establishing shot burj khalifa morning",
+          "id": "35972202",
+          "takes": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "establishing shot burj khalifa morning",
+          "id": "7169064",
+          "takes": [
+            [
+              1,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle aerial skyscraper clouds",
+          "id": "8477677",
+          "takes": [
+            [
+              2,
+              55
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle aerial skyscraper clouds"
+        },
+        {
+          "provider": "pixabay",
+          "q": "drone flight modern mega tower"
+        },
+        {
+          "provider": "pexels",
+          "q": "establishing shot burj khalifa morning"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "map",
+          "geo": {
+            "lat": 25.1972,
+            "lon": 55.2744
+          },
+          "text": {
+            "en": "Dubai, UAE",
+            "hi": "दुबई, यूएई",
+            "es": "Dubái, EAU",
+            "pt": "Dubai, EAU"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "Rising eight hundred and twenty-eight metres above the desert sand, the Burj Khalifa is the tallest skyscraper on Earth.",
+        "hi": "रेगिस्तान की ज़मीन से आठ सौ अट्ठाईस मीटर ऊँचा, बुर्ज ख़लीफ़ा धरती का सबसे ऊँचा गगनचुंबी भवन है।",
+        "es": "Elevándose ochocientos veintiocho metros sobre la arena del desierto, el Burj Khalifa es el rascacielos más alto de la Tierra.",
+        "pt": "Erguendo-se oitocentos e vinte e oito metros sobre a areia do deserto, o Burj Khalifa é o arranha-céu mais alto da Terra."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial rising shot giant skyscraper",
+          "id": "4514361",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial rising shot giant skyscraper",
+          "id": "36613693",
+          "takes": [
+            [
+              6,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle looking up spire",
+          "id": "30845425",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial rising shot giant skyscraper"
+        },
+        {
+          "provider": "pixabay",
+          "q": "hyperlapse vertical tilt glass tower"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle looking up spire"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "828",
+            "hi": "828",
+            "es": "828",
+            "pt": "828"
+          },
+          "sub": {
+            "en": "metres roof height",
+            "hi": "मीटर छत की ऊँचाई",
+            "es": "metros de altura de azotea",
+            "pt": "metros de altura do teto"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "Across its one hundred and sixty-three floors, desert gales slam against the glass. At the peak, the tower actually sways one point five metres.",
+        "hi": "इसकी एक सौ तिरसठ मंज़िलों पर रेगिस्तानी तूफ़ान टकराते हैं। सबसे ऊपरी सिरे पर, यह टॉवर डेढ़ मीटर तक झूलता है।",
+        "es": "A lo largo de sus ciento sesenta y tres pisos, los vientos del desierto azotan el vidrio. En la cima, la torre oscila uno coma cinco metros.",
+        "pt": "Ao longo de seus cento e sessenta e três andares, ventos do deserto atingem o vidro. No topo, a torre balança um vírgula cinco metros."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse stormy desert clouds",
+          "id": "37097891",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse stormy desert clouds",
+          "id": "9442590",
+          "takes": [
+            [
+              8,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "high altitude view city fog",
+          "id": "30009191",
+          "takes": [
+            [
+              30,
+              38
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse stormy desert clouds"
+        },
+        {
+          "provider": "pixabay",
+          "q": "telephoto view skyscraper swaying clouds"
+        },
+        {
+          "provider": "pexels",
+          "q": "high altitude view city fog"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1.5",
+            "hi": "1.5",
+            "es": "1,5",
+            "pt": "1,5"
+          },
+          "sub": {
+            "en": "metres total sway",
+            "hi": "मीटर कुल झुकाव",
+            "es": "metros de oscilación total",
+            "pt": "metros de oscilação total"
+          },
+          "at": 1.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "Inside, double-deck elevators rocket passengers upward at ten metres per second, covering the longest vertical elevator travel distance in the world.",
+        "hi": "इसके भीतर, डबल-डेक लिफ्ट दस मीटर प्रति सेकंड की रफ़्तार से ऊपर जाती हैं, जो दुनिया में लिफ्ट की सबसे लंबी यात्रा तय करती हैं।",
+        "es": "En el interior, ascensores de dos pisos suben a diez metros por segundo, cubriendo la mayor distancia de viaje de ascensor del mundo.",
+        "pt": "No interior, elevadores de dois andares sobem a dez metros por segundo, cobrindo a maior distância de elevador do planeta."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "futuristic elevator shaft motion blur",
+          "id": "32099584",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "futuristic elevator shaft motion blur",
+          "id": "10868346",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "interior modern tower fast moving",
+          "id": "25912733",
+          "takes": [
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "futuristic elevator shaft motion blur"
+        },
+        {
+          "provider": "pixabay",
+          "q": "high speed mechanical elevator cable"
+        },
+        {
+          "provider": "pexels",
+          "q": "interior modern tower fast moving"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "10",
+            "hi": "10",
+            "es": "10",
+            "pt": "10"
+          },
+          "sub": {
+            "en": "m/s elevator speed",
+            "hi": "मी/से लिफ्ट गति",
+            "es": "m/s velocidad del ascensor",
+            "pt": "m/s velocidade do elevador"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "Outside, keeping the glass clean requires thirty-six brave workers and three to four months of non-stop work suspended hundreds of metres high.",
+        "hi": "बाहर, इसके शीशों को साफ़ रखने के लिए छत्तीस जांबाज वर्करों को सैकड़ों मीटर हवा में लटककर तीन से चार महीने लगते हैं।",
+        "es": "Afuera, limpiar los cristales requiere treinta y seis valientes trabajadores y de tres a cuatro meses de trabajo colgados a cientos de metros.",
+        "pt": "Do lado de fora, limpar os vidros exige trinta e seis trabalhadores e de três a quatro meses de trabalho suspensos a centenas de metros."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "window washer high rise building",
+          "id": "35280467",
+          "takes": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "window washer high rise building",
+          "id": "9637424",
+          "takes": [
+            [
+              20,
+              26
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "worker dangling high altitude skyscraper",
+          "id": "28750732",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "window washer high rise building"
+        },
+        {
+          "provider": "pixabay",
+          "q": "extreme high angle looking down"
+        },
+        {
+          "provider": "pexels",
+          "q": "worker dangling high altitude skyscraper"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: SOM / Emaar Engineering Records",
+            "hi": "स्रोत: SOM / एमार इंजीनियरिंग रिकॉर्ड्स",
+            "es": "Fuente: Registros de ingeniería de SOM / Emaar",
+            "pt": "Fonte: Registros de engenharia da SOM / Emaar"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "And every single morning, before your plane even touches the runway, this desert titan catches the first light.",
+        "hi": "और हर सुबह, आपकी फ्लाइट रनवे छूने से पहले, रेगिस्तान का यह दानव सूरज की पहली किरण पकड़ लेता है...",
+        "es": "Y cada mañana, antes de que tu avión toque pista, este coloso del desierto atrapa la primera luz.",
+        "pt": "E todas as manhãs, antes do seu voo tocar a pista, este titã do deserto captura a primeira luz."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "golden sunrise over modern metropolis",
+          "id": "36520650",
+          "takes": [
+            [
+              20,
+              26
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "golden sunrise over modern metropolis",
+          "id": "39087458",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view city silhouette dawn",
+          "id": "40934313",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "golden sunrise over modern metropolis"
+        },
+        {
+          "provider": "pixabay",
+          "q": "sun shining off skyscraper spire"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view city silhouette dawn"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "To understand how this colossal monolith stands on shifting desert ground, you have to rewind to two thousand and four. Architects faced a terrifying physics problem: wind vortices powerful enough to tear a conventional skyscraper apart.",
+        "hi": "यह समझने के लिए कि यह भीमकाय ढांचा रेगिस्तान की रेत पर कैसे खड़ा है, हमें दो हज़ार चार में जाना होगा। इंजीनियरों के सामने तेज़ हवाओं का ऐसा बवंडर था जो किसी भी आम इमारत को उखाड़ फेंक सकता था।",
+        "es": "Para comprender cómo este colosal monolito se sostiene sobre la arena cambiante, debemos retroceder a dos mil cuatro. Los arquitectos enfrentaron un aterrador problema de física: vórtices de viento capaces de destrozar un rascacielos convencional.",
+        "pt": "Para entender como este monólito colossal se sustenta no deserto instável, é preciso voltar a dois mil e quatro. Os arquitetos enfrentavam um desafio assustador da física: vórtices de vento capazes de rasgar um arranha-céu comum."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wind tunnel aerodynamic simulation smoke",
+          "id": "34818523",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "architect drafting blueprint table close",
+          "id": "6615508",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "architect drafting blueprint table close",
+          "id": "6614807",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "architect drafting blueprint table close"
+        },
+        {
+          "provider": "pixabay",
+          "q": "construction crane timelapse desert foundation"
+        },
+        {
+          "provider": "pexels",
+          "q": "wind tunnel aerodynamic simulation smoke"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Taming the Desert Gale",
+            "hi": "रेगिस्तानी आंधी पर विजय",
+            "es": "Domando el viento del desierto",
+            "pt": "Domando o vento do deserto"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "The chief structural engineers devised a buttressed core shaped in a Y-shaped tripartite geometry. Instead of meeting wind head-on, twenty-seven spiral setbacks disorganize vortex currents, confusing the wind so the structure absorbs minimal vibration.",
+        "hi": "मुख्य स्ट्रक्चरल इंजीनियरों ने वाई-आकार का एक केंद्रीय कोर तैयार किया। हवा का सीधा सामना करने के बजाय, सत्ताईस घुमावदार पायदान तेज़ हवाओं के भंवर को बिखेर देते हैं, जिससे इमारत पर खतरनाक कंपन नहीं होता।",
+        "es": "Los ingenieros estructurales idearon un núcleo reforzado con geometría tripartita en forma de Y. En lugar de chocar de frente, veintisiete retranqueos en espiral desorganizan los vórtices de viento, minimizando las vibraciones.",
+        "pt": "Os engenheiros projetaram um núcleo reforçado com geometria tripartida em forma de Y. Em vez de enfrentar o vento de frente, vinte e sete recuos em espiral desorganizam os vórtices, minimizando vibrações destrutivas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro architectural model geometry top",
+          "id": "2835993",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro architectural model geometry top",
+          "id": "18069166",
+          "takes": [
+            [
+              6,
+              13
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "detailed exterior facade architectural fins",
+          "id": "4216715",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro architectural model geometry top"
+        },
+        {
+          "provider": "pixabay",
+          "q": "drone spiral descent around modern tower"
+        },
+        {
+          "provider": "pexels",
+          "q": "detailed exterior facade architectural fins"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "slowmo": true,
+      "vo": {
+        "en": "Building it required pushing concrete higher than anyone had ever dared. Powerful hydraulic pumps forced reinforced concrete to a record height of six hundred and six metres, working primarily at night so the desert heat would not ruin the mix.",
+        "hi": "इसे बनाने के लिए कंक्रीट को उस ऊँचाई तक पंप करना था जहां पहले कोई नहीं पहुंचा था। हाइड्रोलिक पंपों ने छह सौ छह मीटर की रिकॉर्ड ऊँचाई तक कंक्रीट पहुँचाया, और यह काम रात में किया गया ताकि धूप कंक्रीट को सुखा न दे।",
+        "es": "Construirlo exigió bombear hormigón más alto de lo que nadie se había atrevido. Potentes bombas hidráulicas impulsaron hormigón armado hasta un récord de seiscientos seis metros, trabajando de noche para evitar que el calor arruinara la mezcla.",
+        "pt": "Construí-lo exigiu bombear concreto mais alto do que qualquer um já tentou. Bombas hidráulicas impulsionaram concreto armado a um recorde de seiscentos e seis metros, operando à noite para que o calor não estragasse a mistura."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion wet concrete pouring site",
+          "id": "39924253",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion wet concrete pouring site",
+          "id": "34289833",
+          "takes": [
+            [
+              6,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion wet concrete pouring site",
+          "id": "39924269",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion wet concrete pouring site"
+        },
+        {
+          "provider": "pixabay",
+          "q": "heavy construction crane skyline night"
+        },
+        {
+          "provider": "pexels",
+          "q": "sparks flying construction steel welding"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "606",
+            "hi": "606",
+            "es": "606",
+            "pt": "606"
+          },
+          "sub": {
+            "en": "metres concrete pumping record",
+            "hi": "मीटर कंक्रीट पंपिंग रिकॉर्ड",
+            "es": "metros récord de bombeo de hormigón",
+            "pt": "metros recorde de bombeamento de concreto"
+          },
+          "at": 1.3
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "To seal this massive framework, crews installed more than twenty-six thousand reflective glass panels. Designed specifically for Dubai's blistering summers, this exterior shield covers over one hundred and seventy-four thousand square metres of reflective glass.",
+        "hi": "इस विशाल ढांचे को सुरक्षित करने के लिए छब्बीस हज़ार से ज़्यादा रिफ्लेक्टिव ग्लास पैनल लगाए गए। दुबई की भीषण गर्मी को मात देने के लिए तैयार यह सुरक्षा कवच एक लाख चौहत्तर हज़ार वर्ग मीटर से अधिक शीशे से ढका है।",
+        "es": "Para sellar esta enorme estructura, se instalaron más de veintiséis mil paneles de vidrio reflectante. Diseñado para los sofocantes veranos de Dubái, este escudo exterior cubre más de ciento setenta y cuatro mil metros cuadrados.",
+        "pt": "Para vedar esta gigantesca estrutura, instalaram mais de vinte e seis mil painéis de vidro reflexivo. Projetado para os verões escaldantes de Dubai, este escudo exterior cobre mais de cento e setenta e quatro mil metros quadrados."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "sun reflecting intense glass facade",
+          "id": "6775054",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "sun reflecting intense glass facade",
+          "id": "6903979",
+          "takes": [
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up modern architecture metallic panels",
+          "id": "5499006",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "sun reflecting intense glass facade"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot glass skyscrapers reflection"
+        },
+        {
+          "provider": "pexels",
+          "q": "close up modern architecture metallic panels"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "26,000",
+            "hi": "26,000",
+            "es": "26.000",
+            "pt": "26.000"
+          },
+          "sub": {
+            "en": "reflective glass panels",
+            "hi": "परावर्तक ग्लास पैनल",
+            "es": "paneles de vidrio reflectante",
+            "pt": "painéis de vidro reflexivo"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "Because the tower is so extraordinarily tall, the exterior air temperature at the very summit is six degrees Celsius cooler than at ground level, altering how air conditioning engineers designed climate control for the entire tower.",
+        "hi": "यह टॉवर इतना विशाल है कि इसके सबसे ऊपरी सिरे पर बाहरी तापमान ज़मीन के मुक़ाबले छह डिग्री सेल्सियस कम होता है, जिससे इंजीनियरों को पूरी इमारत का कूलिंग सिस्टम बिल्कुल अलग तरीके से बनाना पड़ा।",
+        "es": "Debido a su altura extraordinaria, la temperatura exterior en la cima es seis grados Celsius más fría que en la base, lo que obligó a replantear el diseño de la climatización para toda la torre.",
+        "pt": "Por ser extraordinariamente alta, a temperatura exterior no topo é seis graus Celsius mais fria do que no solo, mudando a forma como os engenheiros projetaram a climatização de toda a torre."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "clouds moving around tower summit",
+          "id": "39054607",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "clouds moving around tower summit",
+          "id": "5447277",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro air ventilation intake machinery",
+          "id": "35069283",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "clouds moving around tower summit"
+        },
+        {
+          "provider": "pixabay",
+          "q": "high altitude view down through clouds"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro air ventilation intake machinery"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "6",
+            "hi": "6",
+            "es": "6",
+            "pt": "6"
+          },
+          "sub": {
+            "en": "°C cooler at summit",
+            "hi": "°C शिखर पर अधिक ठंड",
+            "es": "°C más frío en la cima",
+            "pt": "°C mais frio no topo"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "Cooling a desert mega-structure is a staggering feat. At peak summer demand, the air conditioning system draws forty-six megawatts, equivalent to the cooling power of thirteen thousand short tons of melting ice in a single day.",
+        "hi": "रेगिस्तान में इस विशाल इमारत को ठंडा रखना एक करिश्मा है। भीषण गर्मी में इसका कूलिंग सिस्टम छियालीस मेगावाट ऊर्जा लेता है, जो एक दिन में तेरह हज़ार टन पिघलती बर्फ जितनी ठंडक के बराबर है।",
+        "es": "Climatizar una megaestructura en el desierto es colosal. En pleno verano, el sistema de aire acondicionado consume cuarenta y seis megavatios, equivalente al poder refrigerante de trece mil toneladas de hielo derritiéndose en un día.",
+        "pt": "Resfriar uma megaestrutura no deserto é um feito impressionante. No pico do verão, o ar condicionado demanda quarenta e seis megawatts, equivalente ao poder de treze mil toneladas de gelo derretendo em um único dia."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "ice melting water droplets slow",
+          "id": "36810627",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "modern luxury lobby cool interior",
+          "id": "31751335",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "modern luxury lobby cool interior",
+          "id": "34555902",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "ice melting water droplets slow"
+        },
+        {
+          "provider": "pixabay",
+          "q": "industrial mechanical cooling system pipes"
+        },
+        {
+          "provider": "pexels",
+          "q": "modern luxury lobby cool interior"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Artificial Climate Machine",
+            "hi": "कृत्रिम मौसम की विशाल मशीन",
+            "es": "La máquina de clima artificial",
+            "pt": "A máquina de clima artificial"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "Water management is just as complex. Every day, the tower supplies an average of nine hundred and forty-six thousand litres of water through one hundred kilometres of pipes, plus another thirty-four kilometres dedicated solely to chilled air conditioning water.",
+        "hi": "पानी का इंतज़ाम भी उतना ही पेचीदा है। हर दिन यह टॉवर सौ किलोमीटर लंबी पाइपों से औसतन नौ लाख छियालीस हज़ार लीटर पानी सप्लाई करता है, जबकि चौंतीस किलोमीटर पाइपें सिर्फ एयर कंडीशनिंग के ठंडे पानी के लिए हैं।",
+        "es": "La gestión del agua es igualmente compleja. Cada día, la torre suministra un promedio de novecientos cuarenta y seis mil litros de agua mediante cien kilómetros de tuberías, más otros treinta y cuatro kilómetros para agua helada.",
+        "pt": "A gestão da água é igualmente complexa. Diariamente, a torre fornece uma média de novecentos e quarenta e seis mil litros de água por cem quilômetros de canos, além de trinta e quatro quilômetros exclusivos para resfriamento."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "modern indoor luxury water fountain",
+          "id": "10915202",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "clean water splashing flowing pipe",
+          "id": "28209110",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "modern indoor luxury water fountain",
+          "id": "5049866",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "clean water splashing flowing pipe"
+        },
+        {
+          "provider": "pixabay",
+          "q": "industrial pump room pipes valves"
+        },
+        {
+          "provider": "pexels",
+          "q": "modern indoor luxury water fountain"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "946,000",
+            "hi": "946,000",
+            "es": "946.000",
+            "pt": "946.000"
+          },
+          "sub": {
+            "en": "litres daily water supply",
+            "hi": "लीटर दैनिक पानी आपूर्ति",
+            "es": "litros diarios de agua",
+            "pt": "litros diários de água"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "Yet the most controversial engineering choice sits right at the summit. The soaring spire measures two hundred and forty-four metres tall. Without this steel pinnacle, the building would stand at only five hundred and eighty-five metres.",
+        "hi": "लेकिन सबसे चर्चित इंजीनियरिंग फैसला टॉवर के शिखर पर मौजूद है। इसका नुकीला स्पायर दो सौ चौवालीस मीटर ऊँचा है। इस स्टील के शिखर के बिना, यह इमारत केवल पाँच सौ पचासी मीटर ऊँची रह जाती।",
+        "es": "Sin embargo, la decisión de ingeniería más debatida se encuentra en la cima. Su aguja mide doscientos cuarenta y cuatro metros de altura. Sin este pináculo de acero, el edificio mediría únicamente quinientos ochenta y cinco metros.",
+        "pt": "Contudo, a escolha de engenharia mais debatida está no cume. Sua agulha mede duzentos e quarenta e quatro metros de altura. Sem esse pináculo de aço, o edifício mediria apenas quinhentos e oitenta e cinco metros."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "extreme close up tower spire",
+          "id": "29331107",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up tower spire",
+          "id": "31866919",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle looking up spire",
+          "id": "5814576",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up tower spire"
+        },
+        {
+          "provider": "pixabay",
+          "q": "drone view needle spire clouds"
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle looking up spire"
+        }
+      ],
+      "shots": 3,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "That empty spire contains over four thousand tonnes of structural steel, with a central pipe weighing three hundred and fifty tonnes. Experts point out that the spire alone is taller than most standard skyscrapers across Europe.",
+        "hi": "इस खाली स्पायर में चार हज़ार टन से ज़्यादा स्ट्रक्चरल स्टील लगा है, जिसका मुख्य पाइप साढ़े तीन सौ टन का है। जानकारों का कहना है कि यह अकेला स्पायर ही यूरोप के अधिकांश गगनचुंबी भवनों से ऊँचा है।",
+        "es": "Esa aguja hueca contiene más de cuatro mil toneladas de acero estructural, con un tubo central de trescientas cincuenta toneladas. Los expertos señalan que solo esa aguja supera a la mayoría de los rascacielos de Europa.",
+        "pt": "Essa agulha vazia contém mais de quatro mil toneladas de aço estrutural, com um tubo central de trezentas e cinquenta toneladas. Especialistas destacam que só essa agulha é mais alta que a maioria dos arranha-céus da Europa."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "telephoto view pinnacle sharp tip",
+          "id": "16553856",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "telephoto view pinnacle sharp tip",
+          "id": "16553979",
+          "takes": [
+            [
+              20,
+              26
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "telephoto view pinnacle sharp tip",
+          "id": "16553340",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "telephoto view pinnacle sharp tip"
+        },
+        {
+          "provider": "pixabay",
+          "q": "dramatic sky around steel needle"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial orbit high altitude spire"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "4,000",
+            "hi": "4,000",
+            "es": "4.000",
+            "pt": "4.000"
+          },
+          "sub": {
+            "en": "tonnes steel in spire",
+            "hi": "टन स्टील स्पायर में",
+            "es": "toneladas de acero en aguja",
+            "pt": "toneladas de aço na agulha"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "Down at the base, Dubai constructed an artificial lake featuring the world's largest choreographed fountain. Stretching two hundred and seventy metres long, it launches water one hundred and fifty metres into the air with sixty-six hundred lights.",
+        "hi": "नीचे ज़मीन पर, दुबई ने दुनिया का सबसे बड़ा म्यूजिकल फव्वारा बनाया। दो सौ सत्तर मीटर में फैला यह फव्वारा छियासठ सौ लाइटों के साथ पानी को डेढ़ सौ मीटर ऊपर हवा में फेंकता है।",
+        "es": "En la base, Dubái construyó un lago artificial con la fuente coreografiada más grande del mundo. Con doscientos setenta metros de largo, lanza agua a ciento cincuenta metros con seis mil seiscientas luces.",
+        "pt": "Na base, Dubai construiu um lago artificial com a maior fonte coreografada do planeta. Com duzentos e setenta metros de extensão, ela lança água a cento e cinquenta metros com seis mil e seiscentas luzes."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial view fountain show downtown",
+          "id": "39827854",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view fountain show downtown",
+          "id": "32728845",
+          "takes": [
+            [
+              6,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view fountain show downtown",
+          "id": "32728843",
+          "takes": [
+            [
+              3,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view fountain show downtown"
+        },
+        {
+          "provider": "pixabay",
+          "q": "night illuminated water jets fountain"
+        },
+        {
+          "provider": "pexels",
+          "q": "water shooting high night cityscape"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "150",
+            "hi": "150",
+            "es": "150",
+            "pt": "150"
+          },
+          "sub": {
+            "en": "metres fountain water height",
+            "hi": "मीटर फव्वारे की ऊँचाई",
+            "es": "metros de altura de la fuente",
+            "pt": "metros de altura da fonte"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "From sixty-six hundred fountain lights below to the wind-buffeted spire nearly a kilometre up, the Burj Khalifa remains an astonishing masterclass in structural resilience, proving how human ingenuity can reshape the desert skyline forever.",
+        "hi": "नीचे छियासठ सौ रोशनी वाले फव्वारों से लेकर लगभग एक किलोमीटर ऊपर हवा से बातें करते शिखर तक, बुर्ज ख़लीफ़ा इंजीनियरिंग का एक नायाब अजूबा है, जिसने रेगिस्तान के क्षितिज को हमेशा के लिए बदल दिया।",
+        "es": "Desde las seis mil seiscientas luces de la fuente abajo hasta la aguja azotada por el viento casi a un kilómetro de altura, el Burj Khalifa demuestra cómo el ingenio humano puede transformar el desierto.",
+        "pt": "Das seis mil e seiscentas luzes da fonte abaixo até a agulha a quase um quilômetro de altitude, o Burj Khalifa permanece uma aula magnífica de engenharia, provando como a ousadia humana transformou o deserto."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot dubai skyline",
+          "id": "7169446",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot dubai skyline",
+          "id": "7172076",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "majestic low angle skyscraper sunset",
+          "id": "6890371",
+          "takes": [
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot dubai skyline"
+        },
+        {
+          "provider": "pixabay",
+          "q": "dusk sunset over mega skyscraper"
+        },
+        {
+          "provider": "pexels",
+          "q": "majestic low angle skyscraper sunset"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Council on Tall Buildings and Urban Habitat",
+            "hi": "स्रोत: काउंसिल ऑन टॉल बिल्डिंग्स एंड अर्बन हैबिटेट",
+            "es": "Fuente: Consejo de Edificios Altos y Hábitat Urbano",
+            "pt": "Fonte: Conselho de Edifícios Altos e Hábitat Urbano"
+          },
+          "at": 1.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Would you ever go out on the 160th floor just to wash a window?",
+      "hi": "क्या आप खिड़की साफ़ करने के लिए 160वीं मंज़िल पर बाहर लटकेंगे?",
+      "es": "¿Te colgarías del piso 160 solo para limpiar una ventana?",
+      "pt": "Você teria coragem de limpar uma janela pendurado no 160º andar?"
+    },
+    "hookText": {
+      "en": "DESERT *TITAN* SWAYS",
+      "hi": "झूलता हुआ *दानव*",
+      "es": "EL *TITÁN* OSCILA",
+      "pt": "O *TITÃ* BALANÇA"
+    },
+    "loop": {
+      "en": "And every single morning, before your plane even touches the runway, this desert titan catches the first light...",
+      "hi": "और हर सुबह, आपकी फ्लाइट रनवे छूने से पहले, रेगिस्तान का यह दानव सूरज की पहली किरण पकड़ लेता है...",
+      "es": "Y cada mañana, antes de que tu avión toque pista, este coloso del desierto atrapa la primera luz...",
+      "pt": "E todas as manhãs, antes do seu voo tocar a pista, este titã do deserto captura a primeira luz..."
+    },
+    "share": {
+      "en": "Send this to a friend who hates heights.",
+      "hi": "यह उस दोस्त को भेजो जिसे ऊँचाई से डर लगता है।",
+      "es": "Mándaselo a un amigo que le tenga miedo a las alturas.",
+      "pt": "Manda isso pro seu amigo que morre de medo de altura."
+    }
+  },
+  "youtube": {
+    "summary": {
+      "en": "Explore the extreme engineering behind the Burj Khalifa in Dubai, the world's tallest skyscraper standing at 828 metres. Discover how innovative Y-shaped aerodynamics and record-breaking concrete pumping allow this steel and glass giant to withstand violent desert winds.",
+      "hi": "दुबई के बुर्ज ख़लीफ़ा के पीछे की असाधारण इंजीनियरिंग को जानिए, जो 828 मीटर ऊँचा दुनिया का सबसे ऊँचा गगनचुंबी भवन है। देखिए कैसे अनोखे वाई-आकार और रिकॉर्ड कंक्रीट पंपिंग ने इसे रेगिस्तानी तूफ़ानों में अडिग बनाए रखा।",
+      "es": "Descubre la ingeniería extrema detrás del Burj Khalifa en Dubái, el rascacielos más alto del mundo con 828 metros de altura. Conoce cómo su diseño aerodinámico en Y y el bombeo de hormigón récord le permiten resistir los vientos del desierto.",
+      "pt": "Descubra a engenharia extrema por trás do Burj Khalifa em Dubai, o arranha-céu mais alto do mundo com 828 metros de altura. Veja como a aerodinâmica em Y e o bombeamento recorde de concreto resistem aos fortes ventos do deserto."
+    },
+    "points": [
+      {
+        "en": "The Burj Khalifa has an 828 m roof height and 163 floors.",
+        "hi": "बुर्ज ख़लीफ़ा की छत की ऊँचाई 828 मीटर है और इसमें 163 मंज़िलें हैं।",
+        "es": "El Burj Khalifa tiene una altura de azotea de 828 m y 163 pisos.",
+        "pt": "O Burj Khalifa tem 828 m de altura do teto e 163 andares."
+      },
+      {
+        "en": "At its tallest point, the tower sways a total of 1.5 m.",
+        "hi": "अपने सबसे ऊँचे बिंदु पर, यह टॉवर कुल 1.5 मीटर तक झूलता है।",
+        "es": "En su punto más alto, la torre oscila un total de 1,5 m.",
+        "pt": "No seu ponto mais alto, a torre balança um total de 1,5 m."
+      },
+      {
+        "en": "Concrete was pumped vertically to a record height of 606 m.",
+        "hi": "कंक्रीट को 606 मीटर की रिकॉर्ड ऊँचाई तक लंबवत पंप किया गया था।",
+        "es": "El hormigón se bombeó verticalmente a un récord de 606 m.",
+        "pt": "O concreto foi bombeado verticalmente a um recorde de 606 m."
+      },
+      {
+        "en": "Its double-deck elevators travel at speeds up to 10 m/s.",
+        "hi": "इसकी डबल-डेक लिफ्टें 10 मी/से तक की गति से चलती हैं।",
+        "es": "Sus ascensores de dos pisos viajan a velocidades de hasta 10 m/s.",
+        "pt": "Seus elevadores de dois andares sobem a velocidades de até 10 m/s."
+      },
+      {
+        "en": "The exterior features more than 26,000 reflective glass panels.",
+        "hi": "बाहरी हिस्से में 26,000 से अधिक परावर्तक ग्लास पैनल लगे हैं।",
+        "es": "El exterior cuenta con más de 26.000 paneles de vidrio reflectante.",
+        "pt": "O exterior possui mais de 26.000 painéis de vidro reflexivo."
+      }
+    ],
+    "keywords": [
+      "burjkhalifa",
+      "dubai",
+      "engineering",
+      "skyscraper",
+      "architecture"
+    ]
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Burj Khalifa",
+      "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+      "claims": [
+        "a roof height (excluding the antenna, but including a 242.6 m spire) of 828 m (2,717 ft)",
+        "Building with most floors: 163",
+        "At its tallest point, the tower sways a total of 1.5 m (4.9 ft).",
+        "rising and descending at up to 10 m/s (33 ft/s)",
+        "World's longest travel distance elevators: 504 m (1,654 ft)",
+        "takes 36 workers three to four months to clean the entire exterior.",
+        "Highest vertical concrete pumping (for a building): 606 m (1,988 ft)",
+        "more than 26,000 reflective glass panels",
+        "The glass covers more than 174,000 m2 (1,870,000 sq ft) in area.",
+        "The exterior temperature at the top of the building is thought to be 6 °C (11 °F) cooler than at its base.",
+        "At peak cooling times, the tower's cooling is 46 MW (62,000 hp), equivalent to that provided by 13,000 short tons (26,000,000 lb; 12,000,000 kg) of melting ice in one day.",
+        "The Burj Khalifa's water system supplies an average of 946,000 L (250,000 U.S. gal) of water per day through 100 km (62 mi) of pipes.",
+        "34 km (21 mi) supplies chilled water for the air conditioning system.",
+        "This 244-metre (801 ft) spire is widely considered vanity height, since very little of its space is usable. Without the spire, Burj Khalifa would be 585 metres (1,919 ft) tall.",
+        "The spire of Burj Khalifa is composed of more than 4,000 tonnes (4,400 short tons; 3,900 long tons) of structural steel.",
+        "The central pinnacle pipe weighs 350 tonnes (390 short tons; 340 long tons) and has a height of 200 m (660 ft).",
+        "Illuminated by 6,600 lights and 50 coloured projectors, it is 270 m (900 ft) long and shoots water 150 m (500 ft) into the air"
+      ]
+    }
+  ]
+}
