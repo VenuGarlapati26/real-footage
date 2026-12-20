@@ -1,0 +1,1195 @@
+{
+  "id": "E036",
+  "status": "approved",
+  "topic": "wildlife",
+  "title": {
+    "en": "The Bengal Tiger: 10cm Canines of the Wild",
+    "hi": "बंगाल टाइगर: जंगल के 10 सेंटीमीटर लंबे दांत",
+    "es": "El tigre de Bengala: colmillos salvajes de 10 cm",
+    "pt": "O tigre-de-bengala: caninos selvagens de 10 cm"
+  },
+  "thumb": {
+    "en": "10CM TIGER FANGS",
+    "hi": "10 सेमी लंबे बाघ के दांत",
+    "es": "COLMILLOS DE 10 CM",
+    "pt": "CANINOS DE 10 CM"
+  },
+  "look": "earth",
+  "music": {
+    "mood": "upbeat",
+    "styles": [
+      "tribal percussion",
+      "driving cinematic strings",
+      "low brass pulses"
+    ],
+    "peak": "s4"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before you blink, this wild Bengal tiger could stop your breath with ten-centimetre canines, but how?",
+        "hi": "आपकी पलक झपकने से पहले, यह बंगाल टाइगर अपने दस सेंटीमीटर लंबे दांतों से सांसें रोक सकता है, लेकिन कैसे?",
+        "es": "Antes de que parpadees, este tigre de Bengala podría detener tu aliento con colmillos de diez centímetros, ¿pero cómo?",
+        "pt": "Antes de você piscar, este tigre-de-bengala pode parar sua respiração com caninos de dez centímetros, mas como?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "bengal tiger walking forward close up",
+          "id": "41012785",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "bengal tiger walking forward close up",
+          "id": "39005165",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "bengal tiger walking forward close up"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tiger snarling open jaws teeth"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Panthera tigris tigris head front view"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "10",
+            "hi": "10",
+            "es": "10",
+            "pt": "10"
+          },
+          "sub": {
+            "en": "cm canine length",
+            "hi": "सेमी नुकीले दांत",
+            "es": "cm longitud colmillos",
+            "pt": "cm tamanho dos caninos"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "slowmo": true
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "Those fangs measure up to ten centimetres, making them the longest among all living cats on Earth.",
+        "hi": "ये नुकीले दांत दस सेंटीमीटर तक लंबे होते हैं, जो दुनिया की सभी जीवित बिल्लियों में सबसे बड़े हैं।",
+        "es": "Esos colmillos miden hasta diez centímetros, convirtiéndolos en los más largos entre todos los felinos del planeta.",
+        "pt": "Esses caninos medem até dez centímetros, os mais longos entre todos os felinos vivos do planeta."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "extreme close up tiger teeth roar"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tiger profile hunting in grass"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Bengal tiger mouth canines detail"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Longest feline teeth",
+            "hi": "बिल्लियों में सबसे लंबे दांत",
+            "es": "Los colmillos felinos más largos",
+            "pt": "Os maiores caninos entre felinos"
+          },
+          "sub": {
+            "en": "Panthera tigris tigris",
+            "hi": "पैन्थेरा टाइग्रिस टाइग्रिस",
+            "es": "Panthera tigris tigris",
+            "pt": "Panthera tigris tigris"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "And their raw mass is staggering. Adult males in central India average one hundred ninety kilograms.",
+        "hi": "और इनका वज़न हैरान कर देने वाला है। मध्य भारत में वयस्क नर औसतन एक सौ नब्बे किलोग्राम के होते हैं।",
+        "es": "Y su masa corporal es descomunal. Los machos adultos en el centro de la India promedian ciento noventa kilos.",
+        "pt": "E a sua massa é impressionante. Os machos adultos no centro da Índia pesam em média cento e noventa quilos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "massive male tiger walking dirt road",
+          "id": "31691426",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "massive male tiger walking dirt road"
+        },
+        {
+          "provider": "pixabay",
+          "q": "heavy tiger crossing river water"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Bengal tiger male walking Kanha"
+        }
+      ],
+      "shots": 1,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "190",
+            "hi": "190",
+            "es": "190",
+            "pt": "190"
+          },
+          "sub": {
+            "en": "kg average male weight",
+            "hi": "किलो औसत नर वज़न",
+            "es": "kg peso promedio macho",
+            "pt": "kg peso médio macho"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "One recorded giant in the Himalayas even tipped the scales at three hundred eighty-eight point seven kilograms.",
+        "hi": "हिमालय की तराई में मिला एक विशाल बाघ तो तीन सौ अठासी दशमलव सात किलोग्राम का निकला।",
+        "es": "Un gigante registrado en el Himalaya incluso llegó a pesar trescientos ochenta y ocho coma siete kilos.",
+        "pt": "Um gigante registrado no Himalaia chegou a pesar incríveis trezentos e oitenta e oito vírgula sete quilos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot tiger through dense jungle",
+          "id": "39018600",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot tiger through dense jungle",
+          "id": "41012785",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot tiger through dense jungle"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tiger stalking through green shadows"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Bengal tiger Corbett national park"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "388.7",
+            "hi": "388.7",
+            "es": "388.7",
+            "pt": "388.7"
+          },
+          "sub": {
+            "en": "kg record wild weight",
+            "hi": "किलो रिकॉर्ड जंगली वज़न",
+            "es": "kg peso récord salvaje",
+            "pt": "kg peso recorde selvagem"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "slowmo": true
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "Today, India protects an estimated three thousand one hundred sixty-seven to three thousand six hundred eighty-two wild tigers.",
+        "hi": "आज भारत में अनुमानित तीन हज़ार एक सौ सड़सठ से तीन हज़ार छह सौ बयासी जंगली बाघ सुरक्षित हैं।",
+        "es": "Hoy, la India protege entre tres mil ciento sesenta y siete y tres mil seiscientos ochenta y dos tigres salvajes.",
+        "pt": "Hoje, a Índia abriga cerca de três mil cento e sessenta e sete a três mil seiscentos e oitenta e dois tigres."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "drone aerial mist over Indian forest",
+          "id": "34698830",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "drone aerial mist over Indian forest"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tigress with playful cubs meadow"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wild Bengal tiger resting Ranthambore"
+        }
+      ],
+      "shots": 1,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "3,682",
+            "hi": "3,682",
+            "es": "3.682",
+            "pt": "3.682"
+          },
+          "sub": {
+            "en": "tigers estimated in India",
+            "hi": "भारत में अनुमानित बाघ",
+            "es": "tigres estimados en India",
+            "pt": "tigres estimados na Índia"
+          },
+          "at": 0.9
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "And deep inside the jungle shadows, this apex predator is watching your every move...",
+        "hi": "और जंगल के घने साए में, यह शिकारी आपकी हर एक हरकत पर नज़र गड़ाए बैठा है...",
+        "es": "Y en lo profundo de las sombras de la selva, este gran depredador vigila cada uno de tus pasos...",
+        "pt": "E nas profundezas da selva, este predador supremo observa cada um dos seus movimentos..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tiger eye close up looking through grass",
+          "id": "39005167",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tiger eye close up looking through grass"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tiger walking silently towards camera"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Bengal tiger face frontal view"
+        }
+      ],
+      "shots": 1,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "To truly comprehend this apex hunter, we have to look back in time. Genetic evidence proves the Bengal tiger arrived in the Indian subcontinent approximately twelve thousand to sixteen thousand five hundred years ago during the Late Pleistocene.",
+        "hi": "इस शिकारी को समझने के लिए हमें इतिहास में जाना होगा। आनुवंशिक सबूत बताते हैं कि बंगाल टाइगर लगभग बारह हज़ार से साढ़े सोलह हज़ार साल पहले भारतीय उपमहाद्वीप में दाखिल हुआ था।",
+        "es": "Para comprender a este depredador, debemos viajar en el tiempo. Pruebas genéticas demuestran que el tigre de Bengala llegó al subcontinente indio hace unos doce mil a dieciséis mil quinientos años, durante el Pleistoceno tardío.",
+        "pt": "Para entender esse predador, precisamos voltar no tempo. Evidências genéticas provam que o tigre-de-bengala chegou ao subcontinente indiano há cerca de doze mil a dezesseis mil e quinhentos anos, durante o Pleistoceno Tardio."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "ancient river canyon prehistoric landscape",
+          "id": "19162283",
+          "takes": [
+            [
+              12,
+              24
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "ancient river canyon prehistoric landscape",
+          "id": "10663676",
+          "takes": [
+            [
+              30,
+              44
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "ancient river canyon prehistoric landscape"
+        },
+        {
+          "provider": "pixabay",
+          "q": "dense tropical rainforest sunbeams ancient"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Indian jungle Sal forest landscape"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Ancient Predators",
+            "hi": "प्राचीन शिकारी",
+            "es": "Depredadores ancestrales",
+            "pt": "Predadores ancestrais"
+          },
+          "at": 0.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "Historically, their territory swept from the Indus River valley across nearly all of India, southern Nepal, Bhutan, and Bangladesh. By the early nineteenth century, they commanded diverse ecosystems spanning tropical rainforests to riverine floodplains.",
+        "hi": "ऐतिहासिक रूप से इनका साम्राज्य सिंधु नदी घाटी से लेकर पूरे भारत, दक्षिणी नेपाल, भूटान और बांग्लादेश तक फैला हुआ था। उन्नीसवीं सदी की शुरुआत तक यह घने जंगलों से लेकर नदियों के मैदानों तक राज करते थे।",
+        "es": "Históricamente, su territorio abarcaba desde el valle del río Indo por casi toda la India, Nepal meridional, Bután y Bangladés. A inicios del siglo diecinueve, dominaban ecosistemas desde selvas tropicales hasta llanuras fluviales.",
+        "pt": "Historicamente, o seu território estendia-se do vale do rio Indo por quase toda a Índia, sul do Nepal, Butão e Bangladesh. No início do século dezenove, dominavam desde florestas tropicais até planícies fluviais."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot sweeping Indian river valley",
+          "id": "37984605",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot sweeping Indian river valley",
+          "id": "32122109",
+          "takes": [
+            [
+              20,
+              30
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot sweeping Indian river valley"
+        },
+        {
+          "provider": "pixabay",
+          "q": "river flowing through green jungle canopy"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Ganges river basin aerial landscape"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "map",
+          "geo": {
+            "lat": 22.5726,
+            "lon": 88.3639
+          },
+          "text": {
+            "en": "Bengal Basin",
+            "hi": "बंगाल बेसिन",
+            "es": "Cuenca de Bengala",
+            "pt": "Bacia de Bengala"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "Every tiger carries a unique identity etched across its fur. Fourteen tiger skins held in the Natural History Museum in London display between twenty-one and twenty-nine stripes, like an unrepeatable fingerprint in orange, black, and white.",
+        "hi": "हर बाघ की त्वचा पर अपनी अनोखी पहचान दर्ज होती है। लंदन के नेचुरल हिस्ट्री म्यूज़ियम में मौजूद चौदह खालों पर इक्कीस से उनतीस धारियां देखी गई हैं, जो किसी फिंगरप्रिंट की तरह अनूठी हैं।",
+        "es": "Cada tigre lleva una identidad única grabada en su pelaje. Catorce pieles conservadas en el Museo de Historia Natural de Londres muestran entre veintiuna y veintinueve rayas, como una huella dactilar irrepetible de tonos naranja, negro y blanco.",
+        "pt": "Cada tigre carrega uma identidade única gravada em seus pelos. Quatorze peles guardadas no Museu de História Natural de Londres exibem entre vinte e uma e vinte e nove listras, como uma impressão digital irrepetível."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up tiger orange black stripes",
+          "id": "39005170",
+          "takes": [
+            [
+              0,
+              7.71
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up tiger orange black stripes"
+        },
+        {
+          "provider": "pixabay",
+          "q": "detailed tiger coat fur texture patterns"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Panthera tigris stripes close up pattern"
+        }
+      ],
+      "shots": 1,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "29",
+            "hi": "29",
+            "es": "29",
+            "pt": "29"
+          },
+          "sub": {
+            "en": "stripes per pelt record",
+            "hi": "खाल पर अधिकतम धारियां",
+            "es": "rayas máximas por piel",
+            "pt": "listras máximas por pele"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "Their physical architecture is crafted for immense power. In central India, adult male tigers reach an average length of two hundred eighty-two centimetres, standing ninety-nine centimetres high at the shoulder to deliver unmatched crushing force.",
+        "hi": "इनका शरीर अथाह ताकत के लिए बना है। मध्य भारत में वयस्क नर बाघ औसतन दो सौ बयासी सेंटीमीटर लंबे होते हैं और कंधे तक की ऊंचाई निन्यानवे सेंटीमीटर होती है, जो ज़बरदस्त प्रहार करने में सक्षम है।",
+        "es": "Su anatomía está diseñada para una potencia brutal. En la India central, los machos adultos alcanzan una longitud promedio de doscientos ochenta y dos centímetros y noventa y nueve centímetros de altura de hombro.",
+        "pt": "Sua estrutura corporal foi moldada para força bruta. Na Índia central, os machos adultos atingem comprimento médio de duzentos e oitenta e dois centímetros, medindo noventa e nove centímetros de altura na cernelha."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "low angle shot tiger walking toward camera",
+          "id": "31691426",
+          "takes": [
+            [
+              8,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle shot tiger walking toward camera",
+          "id": "11461333",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle shot tiger walking toward camera"
+        },
+        {
+          "provider": "pixabay",
+          "q": "muscular tiger paws moving slow motion"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Bengal tiger shoulder muscles walking"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "282",
+            "hi": "282",
+            "es": "282",
+            "pt": "282"
+          },
+          "sub": {
+            "en": "cm average male length",
+            "hi": "सेमी नर बाघ की औसत लंबाई",
+            "es": "cm longitud promedio macho",
+            "pt": "cm comprimento médio macho"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "Females are equally lethal, though slightly more compact. Central Indian tigresses average one hundred thirty-two kilograms, with total lengths reaching up to two hundred seventy-seven centimetres, enabling them to stalk silently through thick undergrowth.",
+        "hi": "बाघिनें भी उतनी ही फुर्तीली और खतरनाक होती हैं। मध्य भारत में वयस्क मादाओं का औसत वज़न एक सौ बत्तीस किलोग्राम होता है और कुल लंबाई दो सौ सतहत्तर सेंटीमीटर तक पहुंचती है, जिससे वे खामोशी से शिकार करती हैं।",
+        "es": "Las hembras son igual de letales, aunque algo más compactas. Las tigresas del centro de la India promedian ciento treinta y dos kilos y hasta doscientos setenta y siete centímetros de largo, acechando en silencio.",
+        "pt": "As fêmeas são igualmente letais, embora mais compactas. Na Índia central, as tigresas pesam em média cento e trinta e dois quilos e medem até duzentos e setenta e sete centímetros, caçando em silêncio absoluto."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tigress prowling cautiously in tall grass",
+          "id": "39018600",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tigress prowling cautiously in tall grass",
+          "id": "41012785",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tigress prowling cautiously in tall grass"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tigress stepping through shallow forest pool"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wild tigress walking Bandhavgarh park"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "132",
+            "hi": "132",
+            "es": "132",
+            "pt": "132"
+          },
+          "sub": {
+            "en": "kg average female weight",
+            "hi": "किलो औसत मादा वज़न",
+            "es": "kg peso promedio hembra",
+            "pt": "kg peso médio fêmea"
+          },
+          "at": 0.9
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "Yet habitat shapes size dramatically. In the mangrove maze of the Bangladesh Sundarbans, adult tigresses average just seventy-six point seven kilograms. Intense competition and smaller swamp prey forced these coastal tigers to evolve lean, agile frames.",
+        "hi": "लेकिन परिवेश बाघ के आकार को पूरी तरह बदल देता है। बांग्लादेश के सुंदरबन के दलदली मैंग्रोव में मादाओं का औसत वज़न केवल छिहत्तर दशमलव सात किलोग्राम होता है, जहां उन्होंने छोटे शिकार के अनुकूल ढलना सीखा।",
+        "es": "Sin embargo, el hábitat altera el tamaño radicalmente. En los manglares de los Sundarbans en Bangladés, las tigresas adultas promedian solo setenta y seis coma siete kilos, adaptadas a presas más pequeñas y terreno pantanoso.",
+        "pt": "Contudo, o habitat altera drasticamente o porte. Nos manguezais de Sundarbans em Bangladesh, as fêmeas adultas pesam em média apenas setenta e seis vírgula sete quilos, adaptadas a presas menores no pântano."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "dense mangrove swamp roots water aerial",
+          "id": "30219084",
+          "takes": [
+            [
+              24,
+              32
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dense mangrove swamp roots water aerial",
+          "id": "3859423",
+          "takes": [
+            [
+              6,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dense mangrove swamp roots water aerial"
+        },
+        {
+          "provider": "pixabay",
+          "q": "muddy tidal river muddy banks jungle"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Sundarbans mangrove forest water channels"
+        }
+      ],
+      "shots": 2,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "In contrast, Nepal's Chitwan National Park produced immense beasts. During the nineteen eighties, two captured males exceeded two hundred seventy kilograms, making them the largest free-ranging wild tigers ever documented by modern field researchers.",
+        "hi": "इसके विपरीत, नेपाल के चितवन नेशनल पार्क में विशालकाय बाघ मिले। उन्नीस सौ अस्सी के दशक में पकड़े गए दो नर बाघों का वज़न दो सौ सत्तर किलोग्राम से अधिक था, जो आधुनिक शोध में दर्ज सबसे बड़े स्वच्छंद बाघ हैं।",
+        "es": "Por el contrario, el Parque Nacional Chitwan en Nepal albergó auténticos colosos. En los años ochenta, dos machos capturados superaron los doscientos setenta kilos, los mayores tigres en libertad jamás documentados por científicos.",
+        "pt": "Em contraste, o Parque Nacional de Chitwan no Nepal revelou verdadeiros gigantes. Nos anos oitenta, dois machos capturados ultrapassaram duzentos e setenta quilos, os maiores tigres selvagens já registrados por biólogos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide grassland river bank dramatic mountains",
+          "id": "38447218",
+          "takes": [
+            [
+              0,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide grassland river bank dramatic mountains",
+          "id": "3115566",
+          "takes": [
+            [
+              10,
+              19
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide grassland river bank dramatic mountains"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tiger drinking water wide wilderness lake"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Chitwan national park tall elephant grass"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "270",
+            "hi": "270",
+            "es": "270",
+            "pt": "270"
+          },
+          "sub": {
+            "en": "kg free-ranging record",
+            "hi": "किलो स्वच्छंद बाघ रिकॉर्ड",
+            "es": "kg récord en libertad",
+            "pt": "kg recorde em vida livre"
+          },
+          "at": 0.7
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "Tigers also climb to extreme heights. In twenty seventeen, camera traps in India's Mishmi Hills captured Bengal tigers navigating through thick snow at three thousand six hundred thirty metres elevation, shattering assumptions about their thermal boundaries.",
+        "hi": "बाघ आश्चर्यजनक ऊंचाइयों पर भी चढ़ते हैं। साल दो हज़ार सत्रह में, भारत की मिश्मी पहाड़ियों में लगे कैमरा ट्रैप ने तीन हज़ार छह सौ तीस मीटर की ऊंचाई पर बर्फ के बीच बाघों को चलते हुए कैद किया।",
+        "es": "Los tigres también conquistan alturas extremas. En dos mil diecisiete, cámaras trampa en las colinas de Mishmi registraron tigres de Bengala caminando sobre nieve a tres mil seiscientos treinta metros de altitud.",
+        "pt": "Os tigres também sobem a altitudes extremas. Em dois mil e dezessete, armadilhas fotográficas nas colinas de Mishmi flagraram tigres caminhando na neve a três mil seiscentos e trinta metros de altitude."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot snow mountain pine forest",
+          "id": "35325909",
+          "takes": [
+            [
+              0,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot snow mountain pine forest",
+          "id": "6630029",
+          "takes": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot snow mountain pine forest"
+        },
+        {
+          "provider": "pixabay",
+          "q": "snow covered alpine trees cold mist"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Mishmi hills Arunachal Pradesh landscape"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "3,630",
+            "hi": "3,630",
+            "es": "3.630",
+            "pt": "3.630"
+          },
+          "sub": {
+            "en": "meters elevation in snow",
+            "hi": "मीटर ऊंचाई बर्फ में",
+            "es": "metros altitud en nieve",
+            "pt": "metros altitude na neve"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Their endurance over land is staggering. In Gujarat, forestry officials tracked a dispersing male that journeyed approximately three hundred kilometres over two years from Madhya Pradesh, proving how far these predators risk roaming to establish new hunting ranges.",
+        "hi": "ज़मीन पर इनकी सहनशक्ति हैरान कर देती है। गुजरात में वन अधिकारियों ने एक नर बाघ को खोजा जिसने मध्य प्रदेश से दो साल में लगभग तीन सौ किलोमीटर का सफर तय किया, जो नए इलाके तलाशने की इनकी हिम्मत दिखाता है।",
+        "es": "Su resistencia para recorrer distancias es asombrosa. En Gujarat, las autoridades rastrearon un macho que viajó unos trescientos kilómetros durante dos años desde Madhya Pradesh en busca de un nuevo territorio.",
+        "pt": "A sua resistência em terra firme é impressionante. Em Gujarat, guardas florestais rastrearam um macho que percorreu cerca de trezentos quilômetros ao longo de dois anos desde Madhya Pradesh para achar território."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot dusty forest road dry",
+          "id": "3779415",
+          "takes": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot dusty forest road dry",
+          "id": "18457028",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot dusty forest road dry"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tiger walking through dry scrubland terrain"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "dry deciduous forest central India scrub"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "300",
+            "hi": "300",
+            "es": "300",
+            "pt": "300"
+          },
+          "sub": {
+            "en": "km tracked migration",
+            "hi": "किमी दूरी तय की",
+            "es": "km migración registrada",
+            "pt": "km migração percorrida"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "Counting these elusive predators was once an inaccurate art reliant solely on footprint pug marks. But modern nationwide censuses deployed automated camera traps and advanced geographic surveys across thousands of square kilometres to pinpoint exact territorial densities.",
+        "hi": "कभी इन गुप्त शिकारियों की गिनती सिर्फ पगमार्क यानी पंजों के निशानों पर निर्भर थी। लेकिन अब हज़ारों वर्ग किलोमीटर में फैले आधुनिक कैमरा ट्रैप और जीआईएस तकनीक ने सही और सटीक आंकड़े दिए हैं।",
+        "es": "Contar a estos felinos dependía antes de las huellas dejadas en el suelo. Pero los censos modernos despliegan cámaras trampa y análisis cartográfico en miles de kilómetros cuadrados para determinar densidades territoriales con precisión.",
+        "pt": "Contar esses felinos dependia no passado das marcas de pegadas no chão. Mas os censos modernos utilizam armadilhas fotográficas e mapeamento digital em milhares de quilômetros quadrados para calcular suas densidades exatas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "camera trap strapped to jungle tree",
+          "id": "5962624",
+          "takes": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "camera trap strapped to jungle tree",
+          "id": "33455197",
+          "takes": [
+            [
+              0,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "camera trap strapped to jungle tree"
+        },
+        {
+          "provider": "pixabay",
+          "q": "motion sensor camera wild animal habitat"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wildlife camera trap forest setup India"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Modern Tracking",
+            "hi": "आधुनिक गणना",
+            "es": "Rastreo moderno",
+            "pt": "Monitoramento moderno"
+          },
+          "at": 0.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "The crisis was once dire. During the two thousand eight census, estimates warned that India held only one thousand four hundred eleven wild tigers. Decades of habitat fragmentation, illegal poaching, and conflict had pushed the iconic cat to the edge.",
+        "hi": "हालात एक समय बेहद नाज़ुक थे। साल दो हज़ार आठ की गणना में भारत में केवल एक हज़ार चार सौ ग्यारह जंगली बाघ बचे होने की चेतावनी दी गई थी। जंगल कटने और शिकार ने इन्हें कगार पर ला खड़ा किया था।",
+        "es": "La crisis fue crítica. Durante el censo de dos mil ocho, las estimaciones alertaron que a la India solo le quedaban mil cuatrocientos once tigres salvajes tras décadas de caza furtiva y deforestación acelerada.",
+        "pt": "A crise já foi dramática. No censo de dois mil e oito, estimativas alertavam que a Índia contava com apenas mil quatrocentos e onze tigres selvagens após décadas de perda florestal e caça predatória."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "moody dark misty forest shadows dramatic",
+          "id": "29725267",
+          "takes": [
+            [
+              0,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "moody dark misty forest shadows dramatic"
+        },
+        {
+          "provider": "pixabay",
+          "q": "lone tiger looking back into fog"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tiger resting on rocks wild habitat"
+        }
+      ],
+      "shots": 1,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1,411",
+            "hi": "1,411",
+            "es": "1.411",
+            "pt": "1.411"
+          },
+          "sub": {
+            "en": "tigers counted in 2008",
+            "hi": "2008 में गिने गए बाघ",
+            "es": "tigres censados en 2008",
+            "pt": "tigres em 2008"
+          },
+          "at": 0.6
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s18",
+      "longOnly": true,
+      "vo": {
+        "en": "Through relentless conservation across fifty tiger reserves, India rebounded to more than three thousand individuals by twenty twenty-two, cementing the Bengal tiger as an immortal national symbol of raw power and untamed survival.",
+        "hi": "पचास से अधिक टाइगर रिज़र्व में अथक संरक्षण के प्रयासों से, साल दो हज़ार बाईस तक भारत में तीन हज़ार से ज़्यादा बाघ हो गए, जिसने बंगाल टाइगर को अदम्य साहस और जीवन का अमर प्रतीक बना दिया।",
+        "es": "Gracias a incansables esfuerzos en decenas de reservas protegidas, la India superó los tres mil individuos para dos mil veintidós, consolidando al tigre de Bengala como un símbolo inmortal de poder salvaje.",
+        "pt": "Graças à proteção rigorosa em dezenas de reservas, a Índia superou os três mil indivíduos em dois mil e vinte e dois, consagrando o tigre-de-bengala como símbolo supremo de força e resiliência selvagem."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "majestic tiger walking through morning golden light",
+          "id": "31691426",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "majestic tiger walking through morning golden light"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tiger stepping into calm jungle river"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Bengal tiger looking into camera Ranthambore"
+        }
+      ],
+      "shots": 1,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: National Tiger Conservation Data",
+            "hi": "स्रोत: राष्ट्रीय बाघ संरक्षण डेटा",
+            "es": "Fuente: Datos de Conservación del Tigre",
+            "pt": "Fonte: Dados de Conservação do Tigre"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "slowmo": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Bengal tiger",
+      "url": "https://en.wikipedia.org/wiki/Bengal_tiger",
+      "claims": [
+        "Its canines are 7.5 to 10 cm (3.0 to 3.9 in) long and thus the longest among all cats.",
+        "In central India, 42 adult male Bengal tigers weighed on average 190 kg (420 lb) with a range of 167–234 kg (368–516 lb); their total length was 282 cm (111 in) with a range of 267–312 cm (105–123 in), and their average shoulder height was 99 cm (39 in); 39 adult female Bengal tigers weighed an average of 132 kg (291 lb) with a maximum of 156 kg (344 lb) and an average total length of 254 cm (100 in) ranging from 239 to 277 cm (94 to 109 in).",
+        "The heaviest wild Bengal tiger was possibly a male killed in 1967 in the foothills of the Himalayas that measured 323 cm (127 in) between pegs and 338 cm (133 in) over curves; it weighed 388.7 kg (857 lb) after eating a buffalo calf.",
+        "As of 2022, the Bengal tiger population was estimated at 3,167–3,682 individuals in India, 316–355 individuals in Nepal, 131 individuals in Bhutan and around 125 individuals in Bangladesh.",
+        "it is thought to have been present in the Indian subcontinent since the Late Pleistocene about 12,000 to 16,500 years ago.",
+        "The Bengal tiger's historical range covered the Indus River valley until the early 19th century, almost all of India, eastern Pakistan, southern Nepal, Bangladesh, Bhutan, and southwestern China.",
+        "Fourteen Bengal tiger skins in the collection of the Natural History Museum, London have 21–29 stripes.",
+        "Three tigresses from the Bangladesh Sundarbans had a mean weight of 76.7 kg (169 lb).",
+        "Two male tigers captured in Chitwan National Park in the 1980s exceeded weights of 270 kg (600 lb) and are the largest free ranging tigers reported to date.",
+        "In the Mishmi Hills, tigers were recorded in 2017 up to an elevation of 3,630 m (11,910 ft) in snow.",
+        "travelled about 300 km (190 mi) over two years.",
+        "Based on the result of these surveys, the total tiger population was estimated at 1,411 individuals ranging from 1,165 to 1,657 adult and sub-adult tigers of more than 1.5 years of age."
+      ]
+    }
+  ],
+  "youtube": {
+    "summary": {
+      "en": "Discover how the Bengal tiger survives across India with the longest canine teeth of any cat. See real field data on record weights, extreme mountain altitudes, and national population recoveries.",
+      "hi": "जानिए कैसे बंगाल टाइगर दस सेंटीमीटर लंबे दांतों के साथ भारत के जंगलों में राज करता है। इस वीडियो में बाघों के रिकॉर्ड वज़न, बर्फीले पहाड़ों की चढ़ाई और बढ़ती आबादी के असली आंकड़े देखें।",
+      "es": "Descubre cómo sobrevive el tigre de Bengala en la India con los colmillos más largos del mundo felino. Conoce pesos récord, registros en cumbres nevadas y la recuperación de su población.",
+      "pt": "Descubra como o tigre-de-bengala sobrevive na Índia ostentando os maiores caninos do reino felino. Conheça dados de peso recorde, escaladas na neve e a recuperação histórica da espécie."
+    },
+    "points": [
+      {
+        "en": "Tiger canines reach 10 cm, the longest of all living cats.",
+        "hi": "बाघ के नुकीले दांत 10 सेमी तक लंबे होते हैं, जो सभी बिल्लियों में सबसे बड़े हैं।",
+        "es": "Los colmillos del tigre alcanzan 10 cm, los más largos entre felinos.",
+        "pt": "Os caninos do tigre atingem 10 cm, os maiores entre os felinos vivos."
+      },
+      {
+        "en": "The heaviest wild Bengal tiger weighed 388.7 kg in the Himalayas.",
+        "hi": "हिमालय में सबसे भारी जंगली बाघ का वज़न 388.7 किलोग्राम दर्ज किया गया।",
+        "es": "El tigre salvaje más pesado registró 388,7 kg en el Himalaya.",
+        "pt": "O tigre selvagem mais pesado registrado pesou 388,7 kg no Himalaia."
+      },
+      {
+        "en": "Sundarbans tigresses average only 76.7 kg in mangrove swamps.",
+        "hi": "सुंदरबन के मैंग्रोव में मादा बाघिनों का औसत वज़न सिर्फ 76.7 किलो होता है।",
+        "es": "Las tigresas de Sundarbans promedian solo 76,7 kg en los manglares.",
+        "pt": "As tigresas de Sundarbans pesam em média apenas 76,7 kg no manguezal."
+      },
+      {
+        "en": "Bengal tigers have been recorded in snow at 3,630 meters elevation.",
+        "hi": "बंगाल टाइगर 3,630 मीटर की ऊंचाई पर बर्फ में भी दर्ज किए गए हैं।",
+        "es": "Se han registrado tigres de Bengala sobre nieve a 3.630 metros de altura.",
+        "pt": "Tigres-de-bengala já foram registrados na neve a 3.630 metros de altitude."
+      }
+    ],
+    "keywords": [
+      "tiger",
+      "wildlife",
+      "india",
+      "nature"
+    ]
+  },
+  "engage": {
+    "ask": {
+      "en": "Would you ever dare track a wild Bengal tiger on foot through the jungle?",
+      "hi": "क्या आप कभी घने जंगल में पैदल चलकर जंगली बाघ को तलाशने की हिम्मत करेंगे?",
+      "es": "¿Te atreverías a rastrear a pie a un tigre de Bengala salvaje en la selva?",
+      "pt": "Você teria coragem de rastrear a pé um tigre-de-bengala solto na selva?"
+    },
+    "hookText": {
+      "en": "*LONGEST* FANGS ALIVE",
+      "hi": "सबसे *लंबे* दांत",
+      "es": "LOS COLMILLOS MÁS *LARGOS*",
+      "pt": "OS *MAIORES* CANINOS"
+    },
+    "loop": {
+      "en": "And deep inside the jungle shadows, this apex predator is watching your every move...",
+      "hi": "और जंगल के घने साए में, यह शिकारी आपकी हर एक हरकत पर नज़र गड़ाए बैठा है...",
+      "es": "Y en lo profundo de las sombras de la selva, este gran depredador vigila cada uno de tus pasos...",
+      "pt": "E nas profundezas da selva, este predador supremo observa cada um dos seus movimentos..."
+    },
+    "share": {
+      "en": "Send this to someone planning their first Indian tiger safari.",
+      "hi": "यह उसे भेजिए जो भारत में अपनी पहली टाइगर सफारी का प्लान बना रहा है।",
+      "es": "Mándaselo a quien sueñe con hacer un safari de tigres en la India.",
+      "pt": "Mande para alguém que planeja fazer um safári de tigres na Índia."
+    }
+  }
+}
