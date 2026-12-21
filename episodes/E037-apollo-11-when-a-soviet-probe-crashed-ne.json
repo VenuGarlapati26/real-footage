@@ -1,0 +1,888 @@
+{
+  "id": "E037",
+  "status": "approved",
+  "topic": "history",
+  "look": "golden",
+  "title": {
+    "en": "Apollo 11: When a Soviet Probe Crashed Nearby",
+    "hi": "अपोलो 11: जब पास ही एक सोवियत यान क्रैश हुआ",
+    "es": "Apolo 11: Cuando una sonda soviética chocó cerca",
+    "pt": "Apollo 11: Quando uma sonda soviética caiu perto"
+  },
+  "thumb": {
+    "en": "LUNA 15 IMPACT",
+    "hi": "लूना 15 टक्कर",
+    "es": "IMPACTO DE LUNA 15",
+    "pt": "IMPACTO DA LUNA 15"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "As your world watched Apollo eleven, Luna fifteen was speeding to stop them before... what happened?",
+        "hi": "जब आपकी दुनिया अपोलो ग्यारह को देख रही थी, तब लूना पंद्रह उन्हें रोकने की होड़ में था... फिर क्या हुआ?",
+        "es": "Mientras tu mundo miraba al Apolo once, Luna quince aceleraba para detenerlos antes de que... ¿qué pasó?",
+        "pt": "Enquanto seu mundo assistia à Apollo onze, a Luna quinze acelerava para ultrapassá-los antes de... o que aconteceu?"
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "wide tracking shot Saturn V launch"
+        },
+        {
+          "provider": "nasa",
+          "q": "close up fiery rocket engine exhaust"
+        },
+        {
+          "provider": "nasa",
+          "q": "slow motion command module separating space"
+        }
+      ],
+      "authentic": true,
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "July 1969",
+            "hi": "जुलाई 1969",
+            "es": "Julio de 1969",
+            "pt": "Julho de 1969"
+          },
+          "sub": {
+            "en": "The Race to the Moon",
+            "hi": "चाँद की दौड़",
+            "es": "La carrera a la Luna",
+            "pt": "A corrida para a Lua"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "On July sixteenth, nineteen sixty-nine, three astronauts launched atop a Saturn five rocket from Florida, heading toward the unknown.",
+        "hi": "सोलह जुलाई, उन्नीस सौ उनहत्तर को, तीन अंतरिक्ष यात्री फ्लोरिडा से सैटर्न पाँच रॉकेट पर सवार होकर अनजान की ओर रवाना हुए।",
+        "es": "El dieciséis de julio de mil novecientos sesenta y nueve, tres astronautas despegaron en un cohete Saturno cinco rumbo a lo desconocido.",
+        "pt": "Em dezesseis de julho de mil novecentos e sessenta e nove, três astronautas partiram em um foguete Saturno cinco rumo ao desconhecido."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "medium shot launch control engineers cheering"
+        },
+        {
+          "provider": "nasa",
+          "q": "wide tracking shot rocket climbing skyward"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "static wide shot crowds watching launch"
+        }
+      ],
+      "authentic": true,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Kennedy Space Center, Florida",
+            "hi": "केनेडी स्पेस सेंटर, फ्लोरिडा",
+            "es": "Centro Espacial Kennedy, Florida",
+            "pt": "Centro Espacial Kennedy, Flórida"
+          },
+          "sub": {
+            "en": "Apollo 11 Launch",
+            "hi": "अपोलो 11 प्रक्षेपण",
+            "es": "Lanzamiento del Apolo 11",
+            "pt": "Lançamento da Apollo 11"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "Four days later, Neil Armstrong touched down in the Sea of Tranquility, stepping onto lunar soil approximately six hours after landing.",
+        "hi": "चार दिन बाद, नील आर्मस्ट्रांग सी ऑफ ट्रैंक्विलिटी में उतरे और लैंडिंग के लगभग छह घंटे बाद उन्होंने चंद्रमा की धूल पर कदम रखा।",
+        "es": "Cuatro días después, Neil Armstrong alunizó en el Mar de la Tranquilidad y pisó el suelo lunar unas seis horas tras el aterrizaje.",
+        "pt": "Quatro dias depois, Neil Armstrong pousou no Mar da Tranquilidade, pisando no solo lunar cerca de seis horas após a aterrissagem."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "authentic 16mm footage lunar landing dust"
+        },
+        {
+          "provider": "nasa",
+          "q": "extreme wide shot lunar module surface"
+        },
+        {
+          "provider": "nasa",
+          "q": "slow motion astronaut stepping off ladder"
+        }
+      ],
+      "authentic": true,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Sea of Tranquility",
+            "hi": "सी ऑफ ट्रैंक्विलिटी",
+            "es": "Mar de la Tranquilidad",
+            "pt": "Mar da Tranquilidade"
+          },
+          "sub": {
+            "en": "July 20, 1969",
+            "hi": "20 जुलाई 1969",
+            "es": "20 de julio de 1969",
+            "pt": "20 de julho de 1969"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "Joined nineteen minutes later by Buzz Aldrin, the pair walked for two and a half hours, collecting twenty-one point five kilograms of material.",
+        "hi": "उन्नीस मिनट बाद बज़ एल्ड्रिन भी उनके साथ शामिल हुए, और दोनों ने ढाई घंटे तक चलकर इक्कीस दशमलव पाँच किलोग्राम सामग्री एकत्र की।",
+        "es": "Acompañado diecinueve minutos después por Buzz Aldrin, caminaron dos horas y media, recolectando veintiún coma cinco kilos de material.",
+        "pt": "Acompanhado dezenove minutos depois por Buzz Aldrin, a dupla caminhou por duas horas e meia, recolhendo vinte e um vírgula cinco quilos de material."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "medium tracking shot astronaut deploying flag"
+        },
+        {
+          "provider": "nasa",
+          "q": "close up astronaut glove scooping soil"
+        },
+        {
+          "provider": "nasa",
+          "q": "wide panning shot desolate moon horizon"
+        }
+      ],
+      "authentic": true,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "21.5",
+            "hi": "21.5",
+            "es": "21,5",
+            "pt": "21,5"
+          },
+          "sub": {
+            "en": "kg lunar material collected",
+            "hi": "किग्रा चंद्र सामग्री",
+            "es": "kg de material lunar recolectado",
+            "pt": "kg de material lunar coletado"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "They rested inside the lunar module for more than twenty-one hours, unaware that a rival Soviet probe had just crashed into the surface nearby.",
+        "hi": "वे इक्कीस घंटे से अधिक समय तक मॉड्यूल में आराम करते रहे, इस बात से अनजान कि पास ही एक सोवियत यान दुर्घटनाग्रस्त हो चुका था।",
+        "es": "Descansaron dentro del módulo lunar durante más de veintiún horas, sin saber que una sonda soviética rival acababa de estrellarse muy cerca.",
+        "pt": "Eles descansaram dentro do módulo lunar por mais de vinte e uma horas, sem saber que uma sonda soviética rival tinha acabado de colidir ali perto."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "authentic 16mm interior astronauts inside cabin"
+        },
+        {
+          "provider": "nasa",
+          "q": "wide shot lunar module ascent stage"
+        },
+        {
+          "provider": "nasa",
+          "q": "extreme wide aerial cratered lunar surface"
+        }
+      ],
+      "authentic": true,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: NASA / Apollo 11 Records",
+            "hi": "स्रोत: NASA / अपोलो 11 रिकॉर्ड्स",
+            "es": "Fuente: Registros de NASA / Apolo 11",
+            "pt": "Fonte: Registros da NASA / Apollo 11"
+          },
+          "sub": {
+            "en": "Lunar Surface Phase",
+            "hi": "चंद्र सतह चरण",
+            "es": "Fase en la superficie lunar",
+            "pt": "Fase na superfície lunar"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "And every time you stare up into the night, that silent titanium descent stage is still waiting out there...",
+        "hi": "और हर बार जब आप रात के आसमान में देखते हैं, तो वह शांत लैंडर आज भी वहीं आपका इंतज़ार कर रहा होता है...",
+        "es": "Y cada vez que miras al cielo nocturno, esa silenciosa base de titanio sigue esperando allí arriba...",
+        "pt": "E toda vez que você olha para a noite, aquela base solitária continua lá fora, esperando..."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "time lapse crescent moon setting horizon"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "slow zoom shot full moon craters"
+        },
+        {
+          "provider": "nasa",
+          "q": "extreme telephoto shot lunar terrain sunlight"
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "The journey did not begin on the launchpad in Florida. On October fourth, nineteen fifty-seven, the Soviet Union launched Sputnik one, the first artificial satellite, surprising the world and fueling fears that ignited the intense Space Race to conquer orbit.",
+        "hi": "यह यात्रा फ्लोरिडा के लॉन्चपैड से शुरू नहीं हुई थी। चार अक्टूबर, उन्नीस सौ सत्तावन को सोवियत संघ ने स्पुतनिक एक लॉन्च किया, जिसने अमेरिकी वैज्ञानिकों को चौंका दिया और अंतरिक्ष की इस अभूतपूर्व होड़ को जन्म दिया।",
+        "es": "El viaje no comenzó en la plataforma de Florida. El cuatro de octubre de mil novecientos cincuenta y siete, la Unión Soviética lanzó el Sputnik uno, desconcertando a los estrategas estadounidenses y desatando la carrera espacial.",
+        "pt": "A jornada não começou na plataforma da Flórida. Em quatro de outubro de mil novecentos e cinquenta e sete, a União Soviética lançou o Sputnik um, surpreendendo os americanos e iniciando a corrida espacial."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "archival 16mm tracking shot Sputnik assembly"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide shot radio tracking dish rotating"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "vintage monochrome footage newspaper headlines spinning"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Cold War Spark",
+            "hi": "शीत युद्ध की चिंगारी",
+            "es": "La chispa de la Guerra Fría",
+            "pt": "A faísca da Guerra Fria"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "The Soviets took the lead on April twelfth, nineteen sixty-one, when cosmonaut Yuri Gagarin became the first person in space. Nearly a month later, Alan Shepard answered for the Americans, but his suborbital flight lasted just fifteen minutes.",
+        "hi": "सोवियत संघ ने बारह अप्रैल, उन्नीस सौ इकसठ को एक और झटका दिया, जब यूरी गागरिन अंतरिक्ष में पहुँचने वाले पहले इंसान बने। लगभग एक महीने बाद एलन शेपर्ड ने जवाब तो दिया, पर उनकी उड़ान केवल पंद्रह मिनट की थी।",
+        "es": "Los soviéticos tomaron la delantera el doce de abril de mil novecientos sesenta y uno, cuando Yuri Gagarin fue el primero en el espacio. Un mes después, Alan Shepard respondió, pero su vuelo duró solo quince minutos.",
+        "pt": "Os soviéticos assumiram a liderança em doze de abril de mil novecentos e sessenta e um, quando Yuri Gagarin foi o primeiro homem no espaço. Um mês depois, Alan Shepard respondeu, mas seu voo durou apenas quinze minutos."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "vintage archival footage cosmonaut helmet fastened"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide tracking shot Vostok rocket ascending"
+        },
+        {
+          "provider": "nasa",
+          "q": "medium shot Alan Shepard inside capsule"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "15",
+            "hi": "15",
+            "es": "15",
+            "pt": "15"
+          },
+          "sub": {
+            "en": "minutes of Shepard flight",
+            "hi": "मिनट की शेपर्ड की उड़ान",
+            "es": "minutos de vuelo de Shepard",
+            "pt": "minutos de voo de Shepard"
+          },
+          "at": 1.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "President John F. Kennedy chose a challenge beyond existing rockets. Addressing Congress on May twenty-fifth, nineteen sixty-one, and later speaking before forty thousand people in Houston, he challenged the nation to land a man on the Moon before the decade ended.",
+        "hi": "राष्ट्रपति जॉन एफ कैनेडी ने एक बड़ा कदम उठाया। पच्चीस मई, उन्नीस सौ इकसठ को अमेरिकी कांग्रेस और बाद में ह्यूस्टन में चालीस हज़ार लोगों को संबोधित करते हुए उन्होंने दशक के अंत तक चंद्रमा पर पहुँचने की चुनौती दी।",
+        "es": "El presidente John F. Kennedy eligió un reto mayor. Hablando ante el Congreso el veinticinco de mayo de mil novecientos sesenta y uno, y luego ante cuarenta mil personas en Houston, desafió a la nación a llegar a la Luna.",
+        "pt": "O presidente John F. Kennedy escolheu um desafio além dos foguetes existentes. Discursando no Congresso em vinte e cinco de maio de mil novecentos e sessenta e um e depois para quarenta mil pessoas em Houston, desafiou a nação a ir à Lua."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "medium archival tracking shot Kennedy speech"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "extreme wide panoramic stadium crowd cheering"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "slow zoom vintage black and white microphone"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "map",
+          "text": {
+            "en": "Houston, Texas",
+            "hi": "ह्यूस्टन, टेक्सास",
+            "es": "Houston, Texas",
+            "pt": "Houston, Texas"
+          },
+          "geo": {
+            "lat": 29.7174,
+            "lon": -95.4018
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "In July nineteen sixty-two, NASA announced lunar orbit rendezvous would shape the mission. The Apollo spacecraft was divided into three major parts: the command module, the service module, and a two-stage lunar module, designed to launch aboard a single Saturn five rocket.",
+        "hi": "जुलाई उन्नीस सौ बासठ में, नासा ने चंद्र कक्षा मिलन योजना की घोषणा की। पूरे अंतरिक्ष यान को तीन भागों में बाँटा गया: कमांड मॉड्यूल, सर्विस मॉड्यूल और दो चरणों वाला लूनर लैंडर, जिसे विशाल सैटर्न पाँच रॉकेट पर लॉन्च किया जाना था।",
+        "es": "En julio de mil novecientos sesenta y dos, la NASA adoptó el encuentro en órbita lunar. La nave se dividió en tres partes: módulo de mando, de servicio y el módulo lunar, lanzados por el gigantesco Saturno cinco.",
+        "pt": "Em julho de mil novecentos e sessenta e dois, a NASA definiu o encontro em órbita lunar. O conjunto teria três partes: módulo de comando, módulo de serviço e o módulo lunar, lançados pelo colossal Saturno cinco."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "authentic 35mm time lapse Saturn V assembly"
+        },
+        {
+          "provider": "nasa",
+          "q": "close up blueprint drafting table schematics"
+        },
+        {
+          "provider": "nasa",
+          "q": "slow pan gigantic rocket stage crane"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Building the Machine",
+            "hi": "रॉकेट का निर्माण",
+            "es": "Construyendo la máquina",
+            "pt": "Construindo a máquina"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "The program suffered a devastating setback in January nineteen sixty-seven, when the fatal Apollo one launchpad fire killed three astronauts. Yet engineers pushed forward, testing the command module in lunar orbit during December nineteen sixty-eight, and conducting a dress rehearsal in May.",
+        "hi": "जनवरी उन्नीस सौ सड़सठ में एक भीषण दुर्घटना से यह सपना टूटते-टूटते बचा, जब लॉन्चपैड आग में अपोलो एक के तीनों अंतरिक्ष यात्री मारे गए। लेकिन सुधारे गए यान ने दिसंबर उन्नीस सौ अड़सठ में चंद्रमा की परिक्रमा की।",
+        "es": "El programa sufrió un golpe en enero de mil novecientos sesenta y siete con el incendio del Apolo uno. Pero continuaron, probando el módulo en órbita lunar en diciembre de mil novecientos sesenta y ocho.",
+        "pt": "O projeto sofreu um revés em janeiro de mil novecentos e sessenta e sete com o incêndio da Apollo um. Mas a equipe avançou, testando o módulo em órbita lunar em dezembro de mil novecentos e sessenta e oito."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "somber slow tracking shot scorched launchpad"
+        },
+        {
+          "provider": "nasa",
+          "q": "authentic 70mm earthrise footage moon craters"
+        },
+        {
+          "provider": "nasa",
+          "q": "slow motion command module ocean recovery"
+        }
+      ],
+      "authentic": true,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Apollo 1 Launchpad Fire",
+            "hi": "अपोलो 1 लॉन्चपैड दुर्घटना",
+            "es": "Incendio del Apolo 1",
+            "pt": "Incêndio da Apollo 1"
+          },
+          "sub": {
+            "en": "January 27, 1967",
+            "hi": "27 जनवरी 1967",
+            "es": "27 de enero de 1967",
+            "pt": "27 de janeiro de 1967"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "On July thirteenth, three days before Apollo eleven launched, the Soviet Union launched Luna fifteen. Desperate to return lunar material first, their uncrewed probe entered orbit around the Moon before Apollo eleven even arrived, shadowing the American crew from above.",
+        "hi": "अपोलो ग्यारह के प्रक्षेपण से ठीक तीन दिन पहले, सोवियत संघ ने लूना पंद्रह नामक एक मानवरहित यान भेजा। अंतरिक्ष में तेज़ी से आगे बढ़ते हुए, यह रोबोटिक यान अमेरिकी दल के पहुँचने से पहले ही चंद्रमा की कक्षा में पहुँच गया।",
+        "es": "El trece de julio, tres días antes del Apolo once, la Unión Soviética lanzó la sonda Luna quince. Buscando adelantarse, la sonda entró en órbita lunar antes de que llegaran los estadounidenses.",
+        "pt": "Em treze de julho, três dias antes da Apollo onze, os soviéticos lançaram a Luna quinze. Tentando se antecipar, essa sonda robótica entrou em órbita lunar antes mesmo da chegada dos americanos."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "authentic archival tracking shot Soviet night launch"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "cinematic wide telephoto shot moon darkness"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "macro close up spinning magnetic tape recorder"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Luna 15",
+            "hi": "लूना 15",
+            "es": "Luna 15",
+            "pt": "Luna 15"
+          },
+          "sub": {
+            "en": "Soviet Lunar Probe",
+            "hi": "सोवियत चंद्र जांच",
+            "es": "Sonda lunar soviética",
+            "pt": "Sonda lunar soviética"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "On July twentieth, Armstrong and Aldrin separated inside the lunar module Eagle, leaving Michael Collins in lunar orbit aboard Columbia. Despite sounding alarms and critically low fuel, Armstrong guided the descent stage down manually, touching the surface in the Sea of Tranquility.",
+        "hi": "बीस जुलाई को, आर्मस्ट्रांग और एल्ड्रिन लूनर मॉड्यूल ईगल में अलग हो गए, जबकि माइकल कोलिन्स कोलंबिया में अकेले रहे। कंप्यूटर अलार्म और कम ईंधन के बावजूद, आर्मस्ट्रांग ने लैंडर को शांति के सागर में उतार लिया।",
+        "es": "El veinte de julio, Armstrong y Aldrin se separaron en el módulo lunar Eagle, dejando a Michael Collins en órbita. Pese a las alarmas y poco combustible, Armstrong posó la nave manualmente en el Mar de la Tranquilidad.",
+        "pt": "Em vinte de julho, Armstrong e Aldrin desacoplaram o módulo Eagle, deixando Michael Collins na Columbia. Apesar de alarmes e pouco combustível, Armstrong guiou o pouso manualmente até o Mar da Tranquilidade."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "authentic 16mm cockpit window lunar approaching"
+        },
+        {
+          "provider": "nasa",
+          "q": "close up mission control controllers tense"
+        },
+        {
+          "provider": "nasa",
+          "q": "authentic camera footage module leg touching"
+        }
+      ],
+      "authentic": true,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Descent to Tranquility",
+            "hi": "शांति के सागर में अवतरण",
+            "es": "Descenso a la Tranquilidad",
+            "pt": "Descida à Tranquilidade"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "Approximately six hours after landing, Neil Armstrong stepped down the ladder and declared one small step for man. Joined nineteen minutes later by Buzz Aldrin, the pair walked the alien surface as six hundred million viewers watched live on television across the planet.",
+        "hi": "उतरने के लगभग छह घंटे बाद, नील आर्मस्ट्रांग ने सीढ़ी से नीचे कदम रखा और अपने ऐतिहासिक शब्द कहे। उन्नीस मिनट बाद बज़ एल्ड्रिन भी शामिल हुए, और साठ करोड़ लोगों ने इसे लाइव देखा।",
+        "es": "Unas seis horas tras alunizar, Neil Armstrong bajó la escalera y pronunció sus históricas palabras. Aldrin se unió diecinueve minutos después, mientras seiscientos millones de personas miraban en vivo.",
+        "pt": "Cerca de seis horas após o pouso, Neil Armstrong desceu e declarou seu famoso passo. Aldrin juntou-se a ele dezenove minutos depois, diante de seiscentos milhões de telespectadores ao vivo."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "authentic grainy broadcast moonwalk Armstrong"
+        },
+        {
+          "provider": "nasa",
+          "q": "medium tracking shot astronaut hopping landscape"
+        },
+        {
+          "provider": "nasa",
+          "q": "macro close up boot print lunar dust"
+        }
+      ],
+      "authentic": true,
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Mare Tranquillitatis",
+            "hi": "मारे ट्रैंक्विलिटैटिस",
+            "es": "Mare Tranquillitatis",
+            "pt": "Mare Tranquillitatis"
+          },
+          "sub": {
+            "en": "July 20, 1969",
+            "hi": "20 जुलाई 1969",
+            "es": "20 de julio de 1969",
+            "pt": "20 de julho de 1969"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "They spent two and a half hours on the surface, deploying scientific instruments and gathering twenty-one point five kilograms of lunar material. The precious rocks they brought home later revealed three previously unrecognized minerals, expanding human understanding of solar system history.",
+        "hi": "उन्होंने सतह पर ढाई घंटे बिताए, वैज्ञानिक उपकरण लगाए और इक्कीस दशमलव पाँच किलोग्राम चंद्र सामग्री एकत्र की। उन अनमोल पत्थरों ने बाद में तीन अज्ञात खनिजों की पहचान कराई।",
+        "es": "Pasaron dos horas y media en el exterior instalando experimentos y recogiendo veintiún coma cinco kilos de rocas. Esas muestras revelaron tres minerales antes desconocidos por la ciencia.",
+        "pt": "Eles passaram duas horas e meia na superfície montando experimentos e recolhendo vinte e um vírgula cinco quilos de rochas, que revelaram três minerais inéditos para a ciência."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "authentic 70mm photo astronaut seismic experiment"
+        },
+        {
+          "provider": "nasa",
+          "q": "close up stainless steel sample container"
+        },
+        {
+          "provider": "nasa",
+          "q": "authentic wide shot astronaut beside flag"
+        }
+      ],
+      "authentic": true,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "While Armstrong and Aldrin were still on the lunar surface, the Soviet probe began descending. But a malfunction struck, and Luna fifteen crashed in Mare Crisium about two hours before the American astronauts fired their engine to take off.",
+        "hi": "जब आर्मस्ट्रांग और एल्ड्रिन सतह पर थे, सोवियत यान ने उतरना शुरू किया। लेकिन खराबी आ गई, और अमेरिकी दल के उड़ान भरने से ठीक दो घंटे पहले लूना पंद्रह मारे क्रिशियम में दुर्घटनाग्रस्त हो गया।",
+        "es": "Mientras Armstrong y Aldrin continuaban en la superficie lunar, la sonda soviética inició su descenso. Pero falló y Luna quince se estrelló en Mare Crisium apenas dos horas antes del despegue americano.",
+        "pt": "Enquanto Armstrong e Aldrin ainda estavam na superfície lunar, a sonda soviética começou a descida. Mas uma falha fez a Luna quinze colidir em Mare Crisium duas horas antes da decolagem americana."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "dramatic low angle shot radio dish sky"
+        },
+        {
+          "provider": "nasa",
+          "q": "extreme telephoto shot shadowed moon crater rim"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "authentic archival footage radio operators paper charts"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Luna 15 Crash Site",
+            "hi": "लूना 15 क्रैश स्थल",
+            "es": "Zona de impacto de Luna 15",
+            "pt": "Local da colisão da Luna 15"
+          },
+          "sub": {
+            "en": "Mare Crisium, July 21, 1969",
+            "hi": "मारे क्रिशियम, 21 जुलाई 1969",
+            "es": "Mare Crisium, 21 de julio de 1969",
+            "pt": "Mare Crisium, 21 de julho de 1969"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "After more than twenty-one hours on the surface, the astronauts rejoined Collins in lunar orbit and headed home. On July twenty-fourth, the crew returned safely to Earth, splashing down in the Pacific Ocean after completing mankind's greatest voyage.",
+        "hi": "चंद्र सतह पर इक्कीस घंटे से अधिक समय बिताने के बाद, वे कोलंबिया से जुड़े और घर की ओर बढ़े। चौबीस जुलाई को, चालक दल प्रशांत महासागर में सुरक्षित रूप से उतरा।",
+        "es": "Tras más de veintiún horas en la superficie, se reunieron con Collins en órbita y regresaron a la Tierra. El veinticuatro de julio amerizaron a salvo en el océano Pacífico.",
+        "pt": "Depois de mais de vinte e uma horas na superfície, reencontraram Collins em órbita rumo a casa. Em vinte e quatro de julho, amerissaram no Oceano Pacífico em segurança."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "authentic 16mm aerial shot parachutes ocean"
+        },
+        {
+          "provider": "nasa",
+          "q": "wide shot aircraft carrier recovery zone"
+        },
+        {
+          "provider": "nasa",
+          "q": "medium shot divers securing capsule collar"
+        }
+      ],
+      "authentic": true,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "21",
+            "hi": "21",
+            "es": "21",
+            "pt": "21"
+          },
+          "sub": {
+            "en": "hours on lunar surface",
+            "hi": "घंटे चंद्र सतह पर",
+            "es": "horas en la superficie lunar",
+            "pt": "horas na superfície lunar"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s18",
+      "longOnly": true,
+      "vo": {
+        "en": "Today, the command module Columbia is preserved at the National Air and Space Museum in Washington. But out in the silent dust of Tranquility, the descent stage of Eagle remains on the lunar surface, standing forever in cosmic silence.",
+        "hi": "आज, कोलंबिया कैप्सूल वाशिंगटन के नेशनल एयर एंड स्पेस म्यूज़ियम में सुरक्षित रखा है। लेकिन चंद्रमा के सन्नाटे में, ईगल का बेस आज भी वहीं खड़ा है जहाँ नील आर्मस्ट्रांग उसे छोड़ आए थे।",
+        "es": "Hoy, la cápsula Columbia descansa en el Museo Nacional del Aire y el Espacio en Washington. Pero en la soledad lunar, la base del Eagle permanece intacta, justo donde Neil Armstrong la dejó.",
+        "pt": "Hoje, a cápsula Columbia repousa no Museu Nacional do Ar e Espaço em Washington. Mas no silêncio do Mar da Tranquilidade, a base do Eagle permanece exatamente onde Neil Armstrong a deixou."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "museum interior slow tracking shot capsule"
+        },
+        {
+          "provider": "nasa",
+          "q": "extreme wide lunar surface panorama silence"
+        },
+        {
+          "provider": "nasa",
+          "q": "slow zoom abandoned descent stage stars"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Preserved in Time",
+            "hi": "इतिहास में अमर",
+            "es": "Preservado en el tiempo",
+            "pt": "Preservado no tempo"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "music": {
+    "mood": "melancholy",
+    "styles": [
+      "haunting orchestral strings",
+      "distorted radio static",
+      "deep analog synth"
+    ],
+    "peak": "s16"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Apollo 11",
+      "url": "https://en.wikipedia.org/wiki/Apollo_11",
+      "claims": [
+        "Apollo 11 (July 16–24, 1969) was the American spaceflight that first landed humans on the Moon, and the fifth crewed mission of NASA's Apollo program.",
+        "Launched atop a Saturn V rocket from Kennedy Space Center in Florida on July 16 at 13:32 UTC, the Apollo spacecraft consisted of three parts: the command module (CM), which housed the three astronauts and was the only part to return to Earth; the service module (SM), which provided propulsion, electrical power, oxygen, and water to the command module; and the Lunar Module (LM).",
+        "landing in the Sea of Tranquility (Mare Tranquillitatis) on July 20 at 20:17 UTC while Collins remained in lunar orbit aboard the CM Columbia.",
+        "Armstrong became the first human to walk on the Moon approximately six hours after landing.",
+        "He was joined by Aldrin nineteen minutes later and they spent around two and a half hours walking on the surface, planting an American flag, speaking with President Richard Nixon who was in the White House, deploying scientific instruments, and collecting 21.5 kg (47.5 lb) of lunar material.",
+        "After more than 21 hours on the surface, they rejoined Collins in lunar orbit, and the crew returned safely to Earth on July 24, splashing down in the Pacific Ocean.",
+        "The program overcame a severe setback with the fatal Apollo 1 launchpad fire in January 1967 and drew on technologies developed through the preceding Mercury and Gemini programs.",
+        "its uncrewed lunar probe Luna 15 crashed on the Moon on July 21, while Neil Armstrong and Buzz Aldrin were still on the lunar surface.",
+        "Armstrong's moonwalk was broadcast live to an estimated 600 million viewers, roughly one-fifth of the world's population, making it among the most-watched television events in history.",
+        "Stepping onto the lunar surface, Armstrong declared: \"That's one small step for [a] man, one giant leap for mankind.\"",
+        "Lunar samples returned by the mission led to the identification of three previously unrecognized minerals, and scientific instruments deployed on the surface continued returning data for years afterwards.",
+        "The command module Columbia is preserved at the National Air and Space Museum in Washington, D.C., while the descent stage of Eagle remains on the lunar surface.",
+        "On October 4, 1957, the Soviet Union launched Sputnik 1, the first artificial satellite, surprising the world and fueling fears about Soviet technological and military capabilities.",
+        "The Soviets took the lead on April 12, 1961, when cosmonaut Yuri Gagarin became the first person in space and the first to orbit the Earth.",
+        "Nearly a month later, on May 5, 1961, Alan Shepard became the first American in space; his 15-minute flight was suborbital, not a full orbit.",
+        "On May 25, 1961, Kennedy addressed the United States Congress on \"Urgent National Needs\"",
+        "On September 12, 1962, Kennedy delivered another speech before a crowd of about 40,000 people in the Rice University football stadium in Houston, Texas.",
+        "In July 1962, NASA head James Webb announced that lunar orbit rendezvous would be used and that the Apollo spacecraft would have three major parts: a command module (CM) with a cabin for the three astronauts, and the only part that returned to Earth; a service module (SM), which supported the command module with propulsion, electrical power, oxygen, and water; and a lunar module (LM) that had two stages—a descent stage for landing on the Moon, and an ascent stage to place the astronauts back into lunar orbit.",
+        "in December Apollo 8 tested it in lunar orbit.",
+        "in May Apollo 10 conducted a \"dress rehearsal\" in lunar orbit.",
+        "On July 13, three days before Apollo 11's launch, the Soviet Union launched Luna 15, which reached lunar orbit before Apollo 11.",
+        "During descent, a malfunction caused Luna 15 to crash in Mare Crisium about two hours before Armstrong and Aldrin took off from the Moon's surface to return to earth."
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Did you know a Soviet probe crashed on the Moon during Apollo 11?",
+      "hi": "क्या आप जानते थे कि अपोलो 11 के दौरान एक सोवियत यान चाँद पर दुर्घटनाग्रस्त हुआ था?",
+      "es": "¿Sabías que una sonda soviética se estrelló en la Luna durante el Apolo 11?",
+      "pt": "Você sabia que uma sonda soviética colidiu na Lua durante a Apollo 11?"
+    },
+    "hookText": {
+      "en": "*SECRET* LUNAR CRASH",
+      "hi": "*गुप्त* चंद्र दुर्घटना",
+      "es": "CHOQUE LUNAR *SECRETO*",
+      "pt": "COLISÃO LUNAR *SECRETA*"
+    },
+    "loop": {
+      "en": "And every time you stare up into the night, that silent titanium descent stage is still waiting out there...",
+      "hi": "और हर बार जब आप रात के आसमान में देखते हैं, तो वह शांत लैंडर आज भी वहीं आपका इंतज़ार कर रहा होता है...",
+      "es": "Y cada vez que miras al cielo nocturno, esa silenciosa base de titanio sigue esperando allí arriba...",
+      "pt": "E toda vez que você olha para a noite, aquela base solitária continua lá fora, esperando..."
+    },
+    "share": {
+      "en": "Send this to someone who loves space history.",
+      "hi": "यह उसे भेजें जिसे अंतरिक्ष का इतिहास पसंद है।",
+      "es": "Envía esto a alguien que ame la historia espacial.",
+      "pt": "Envie isto para alguém que ama a história espacial."
+    }
+  },
+  "youtube": {
+    "summary": {
+      "en": "In July 1969, Apollo 11 carried Neil Armstrong and Buzz Aldrin to the lunar surface. This documentary explores their landing in the Sea of Tranquility alongside the crash of Soviet probe Luna 15.",
+      "hi": "जुलाई 1969 में, अपोलो 11 नील आर्मस्ट्रांग और बज़ एल्ड्रिन को चंद्रमा की सतह पर ले गया। यह डॉक्यूमेंट्री सी ऑफ ट्रैंक्विलिटी में लैंडिंग और पास ही क्रैश हुए सोवियत यान लूना 15 की पड़ताल करती है।",
+      "es": "En julio de 1969, el Apolo 11 llevó a Neil Armstrong y Buzz Aldrin a la Luna. Este documental explora su alunizaje en el Mar de la Tranquilidad junto con el choque de la sonda soviética Luna 15.",
+      "pt": "Em julho de 1969, a Apollo 11 levou Neil Armstrong e Buzz Aldrin à superfície lunar. Este documentário revela o pouso no Mar da Tranquilidade e a colisão da sonda soviética Luna 15."
+    },
+    "points": [
+      {
+        "en": "Apollo 11 landed in the Sea of Tranquility on July 20, 1969.",
+        "hi": "अपोलो 11 20 जुलाई 1969 को सी ऑफ ट्रैंक्विलिटी में उतरा।",
+        "es": "El Apolo 11 alunizó en el Mar de la Tranquilidad el 20 de julio de 1969.",
+        "pt": "A Apollo 11 pousou no Mar da Tranquilidade em 20 de julho de 1969."
+      },
+      {
+        "en": "Neil Armstrong and Buzz Aldrin collected 21.5 kg of lunar material.",
+        "hi": "नील आर्मस्ट्रांग और बज़ एल्ड्रिन ने 21.5 किग्रा चंद्र सामग्री एकत्र की।",
+        "es": "Neil Armstrong y Buzz Aldrin recolectaron 21,5 kg de material lunar.",
+        "pt": "Neil Armstrong e Buzz Aldrin coletaram 21,5 kg de material lunar."
+      },
+      {
+        "en": "The moonwalk broadcast reached an estimated 600 million viewers.",
+        "hi": "मूनवॉक प्रसारण लगभग साठ करोड़ दर्शकों तक पहुँचा।",
+        "es": "La transmisión de la caminata lunar alcanzó a 600 millones de personas.",
+        "pt": "A transmissão da caminhada lunar atingiu cerca de 600 milhões de pessoas."
+      },
+      {
+        "en": "Soviet probe Luna 15 crashed on the Moon while astronauts were on the surface.",
+        "hi": "सोवियत यान लूना 15 अंतरिक्ष यात्रियों के सतह पर रहते हुए दुर्घटनाग्रस्त हुआ।",
+        "es": "La sonda Luna 15 se estrelló mientras los astronautas estaban en la Luna.",
+        "pt": "A sonda soviética Luna 15 colidiu na Lua enquanto a tripulação estava lá."
+      },
+      {
+        "en": "The crew splashed down safely in the Pacific Ocean on July 24.",
+        "hi": "चालक दल 24 जुलाई को प्रशांत महासागर में सुरक्षित रूप से उतरा।",
+        "es": "La tripulación amerizó a salvo en el océano Pacífico el 24 de julio.",
+        "pt": "A tripulação pousou em segurança no Oceano Pacífico em 24 de julho."
+      }
+    ],
+    "keywords": [
+      "apollo11",
+      "moonlanding",
+      "spacehistory",
+      "luna15"
+    ]
+  }
+}
