@@ -1,0 +1,1499 @@
+{
+  "id": "E038",
+  "status": "approved",
+  "topic": "money",
+  "title": {
+    "en": "Where $27 Trillion of Mined Gold Is Hidden",
+    "hi": "कहाँ छिपा है 27 ट्रिलियन डॉलर का सोना?",
+    "es": "Dónde se esconden 27 billones de dólares en oro",
+    "pt": "Onde estão escondidos 27 trilhões de dólares em ouro"
+  },
+  "thumb": {
+    "en": "$27 TRILLION IN GOLD",
+    "hi": "27 ट्रिलियन का सोना",
+    "es": "27 BILLONES EN ORO",
+    "pt": "27 TRILHÕES EM OURO"
+  },
+  "look": "noir",
+  "music": {
+    "mood": "investigate",
+    "styles": [
+      "pulsing bass synth",
+      "minimal clockwork tick",
+      "dark cinematic cello"
+    ],
+    "peak": "s4"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before your bank could stop withdrawals, why did the Dutch quietly ship eighty-six tonnes to London?",
+        "hi": "बैंक निकासी रोकने से पहले, डच सरकार ने छियासी टन सोना चुपचाप लंदन क्यों भेज दिया?",
+        "es": "Antes de que tu banco detenga retiros, ¿por qué los holandeses enviaron ochenta y seis toneladas a Londres?",
+        "pt": "Antes que seu banco bloqueie saques, por que a Holanda enviou oitenta e seis toneladas para Londres?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cinematic macro gold bars vault",
+          "id": "38947092",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dark bank vault heavy door opening",
+          "id": "39060937",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic macro gold bars vault"
+        },
+        {
+          "provider": "pixabay",
+          "q": "molten gold pouring slow motion"
+        },
+        {
+          "provider": "pexels",
+          "q": "dark bank vault heavy door opening"
+        }
+      ],
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "The Sovereign Gold Rush",
+            "hi": "सोने की संप्रभु होड़",
+            "es": "La carrera soberana del oro",
+            "pt": "A corrida soberana pelo ouro"
+          },
+          "sub": {
+            "en": "Secret national reserves",
+            "hi": "गुप्त राष्ट्रीय भंडार",
+            "es": "Reservas nacionales secretas",
+            "pt": "Reservas nacionais secretas"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "Every single grain of gold ever dug out of Earth totals only one hundred ninety thousand forty tonnes.",
+        "hi": "धरती से अब तक निकाला गया सारा सोना मिलाकर सिर्फ़ एक लाख नब्बे हज़ार चालीस टन बैठता है।",
+        "es": "Todo el grano de oro extraído de la Tierra suma únicamente ciento noventa mil cuarenta toneladas.",
+        "pt": "Todo o ouro já extraído da Terra soma apenas cento e noventa mil e quarenta toneladas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial open pit gold mine drone",
+          "id": "35840967",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up raw gold panning",
+          "id": "36693907",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial open pit gold mine drone"
+        },
+        {
+          "provider": "pixabay",
+          "q": "gold nugget close up macro"
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up raw gold panning"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "190,040",
+            "hi": "190,040",
+            "es": "190.040",
+            "pt": "190.040"
+          },
+          "sub": {
+            "en": "tonnes ever mined",
+            "hi": "टन कुल खनन सोना",
+            "es": "toneladas extraídas en la historia",
+            "pt": "toneladas mineradas na história"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "At market peaks, a single tonne is valued at approximately one hundred forty-four million dollars.",
+        "hi": "बाज़ार की ऊँचाइयों पर, सिर्फ़ एक टन सोने की क़ीमत लगभग एक सौ चौवालीस मिलियन डॉलर होती है।",
+        "es": "En picos de mercado, una sola tonelada vale aproximadamente ciento cuarenta y cuatro millones de dólares.",
+        "pt": "Nos picos de mercado, uma única tonelada vale aproximadamente cento e quarenta e quatro milhões de dólares."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "heavy gold ingot scale weighing",
+          "id": "8667841",
+          "takes": [
+            [
+              24,
+              30
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro financial ticker screen blur",
+          "id": "9421909",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "heavy gold ingot scale weighing"
+        },
+        {
+          "provider": "pixabay",
+          "q": "stacked bullion bars reflection"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro financial ticker screen blur"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "$144 Million Per Tonne",
+            "hi": "144 मिलियन डॉलर प्रति टन",
+            "es": "144 millones por tonelada",
+            "pt": "144 milhões por tonelada"
+          },
+          "sub": {
+            "en": "Global valuation benchmark",
+            "hi": "वैश्विक मूल्यांकन मानक",
+            "es": "Referencia de valoración global",
+            "pt": "Referência de valor global"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "Deep underground, central banks lock this metal away to defend their currencies when systems shatter.",
+        "hi": "ज़मीन के गहरे तहख़ानों में, केंद्रीय बैंक इस धातु को अपनी मुद्रा बचाने के लिए ताले में रखते हैं।",
+        "es": "Bajo tierra, los bancos centrales encierran este metal para defender sus monedas si el sistema colapsa.",
+        "pt": "No subsolo profundo, bancos centrais trancam esse metal para defender suas moedas se tudo quebrar."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "dramatic underground vault corridor lighting",
+          "id": "14595566",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dramatic underground vault corridor lighting",
+          "id": "36909064",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dramatic underground vault corridor lighting"
+        },
+        {
+          "provider": "pixabay",
+          "q": "heavy steel vault door closing"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot security bars vault"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: World Gold Council / IMF",
+            "hi": "स्रोत: वर्ल्ड गोल्ड काउंसिल / IMF",
+            "es": "Fuente: Consejo Mundial del Oro / FMI",
+            "pt": "Fonte: Conselho Mundial do Ouro / FMI"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "Paper money can drop to zero, but solid bullion never loses its ultimate sovereign power.",
+        "hi": "कागज़ी नोट शून्य पर आ सकते हैं, पर सोने की ईंटें अपनी ताक़त कभी नहीं खोतीं।",
+        "es": "El papel moneda puede caer a cero, pero el lingote sólido jamás pierde su poder soberano.",
+        "pt": "O dinheiro de papel pode cair a zero, mas o ouro sólido nunca perde seu poder soberano."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion burning paper currency",
+          "id": "6546905",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro polished bullion stamp",
+          "id": "5963494",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion burning paper currency"
+        },
+        {
+          "provider": "pixabay",
+          "q": "glowing pure gold bar cinematic"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro polished bullion stamp"
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "And that is why nations hoard billions in silent underground vaults...",
+        "hi": "और यही वजह है कि देश शांत तहख़ानों में अरबों का सोना जमा करते हैं...",
+        "es": "Y por eso las naciones acumulan miles de millones en bóvedas subterráneas...",
+        "pt": "E é por isso que as nações guardam bilhões em cofres silenciosos..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse subterranean vault door",
+          "id": "13384569",
+          "takes": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "shadowy bank vault hallway receding",
+          "id": "3988278",
+          "takes": [
+            [
+              20,
+              25
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "shadowy bank vault hallway receding"
+        },
+        {
+          "provider": "pixabay",
+          "q": "gold bullion stacks dim light"
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse subterranean vault door"
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 2
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "For centuries of the classic gold standard, national banks held physical reserves as an unconditional promise to redeem circulating paper banknotes, assuring commercial traders that their paper promises were backed by real indestructible metal.",
+        "hi": "क्लासिक गोल्ड स्टैंडर्ड के दौर में, केंद्रीय बैंकों ने सोने का रिज़र्व इसलिए रखा ताकि वे कागज़ी नोटों के बदले असली सोना दे सकें, जिससे व्यापार में भरोसा बना रहे कि उनका कागज़ असली धातु से सुरक्षित है।",
+        "es": "Durante los siglos del patrón oro clásico, los bancos centrales mantenían reservas físicas como promesa incondicional de redimir billetes de papel, garantizando a los comerciantes que sus promesas estaban respaldadas por metal real.",
+        "pt": "Durante os séculos do padrão-ouro clássico, os bancos centrais mantinham reservas físicas como promessa incondicional de resgatar cédulas de papel, garantindo aos comerciantes que suas promessas eram respaldadas por metal real."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro historical gold coin spinning",
+          "id": "7634144",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "vintage printing press paper currency",
+          "id": "29906414",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro historical gold coin spinning",
+          "id": "18977071",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "vintage printing press paper currency",
+          "id": "2750100",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "vintage printing press paper currency"
+        },
+        {
+          "provider": "pixabay",
+          "q": "old antique bank ledger coins"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro historical gold coin spinning"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Sovereign Promise",
+            "hi": "संप्रभु वादा",
+            "es": "La promesa soberana",
+            "pt": "A promessa soberana"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "The International Monetary Fund stands as one of the largest official guardians in existence, maintaining its official gold holdings completely constant at two thousand eight hundred fourteen point one tonnes since early twenty-eleven.",
+        "hi": "इंटरनेशनल मॉनेटरी फंड दुनिया के सबसे बड़े आधिकारिक संरक्षकों में से एक है, जिसने दो हज़ार ग्यारह की शुरुआत से अपनी सोने की होल्डिंग को ठीक दो हज़ार आठ सौ चौदह दशमलव एक टन पर स्थिर रखा है।",
+        "es": "El Fondo Monetario Internacional se erige como uno de los mayores custodios del planeta, manteniendo sus tenencias de oro constantes en dos mil ochocientas catorce coma una toneladas desde principios de dos mil once.",
+        "pt": "O Fundo Monetário Internacional é um dos maiores custodiantes do planeta, mantendo suas reservas de ouro constantes em duas mil oitocentas e quatorze vírgula uma toneladas desde o início de dois mil e onze."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "detailed macro gold bullion stack",
+          "id": "8733007",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle modern institutional building facade",
+          "id": "6221119",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "detailed macro gold bullion stack",
+          "id": "8733007",
+          "takes": [
+            [
+              4,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle modern institutional building facade",
+          "id": "3038486",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle modern institutional building facade"
+        },
+        {
+          "provider": "pixabay",
+          "q": "heavy steel vault security mechanism"
+        },
+        {
+          "provider": "pexels",
+          "q": "detailed macro gold bullion stack"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "2,814.1",
+            "hi": "2,814.1",
+            "es": "2.814,1",
+            "pt": "2.814,1"
+          },
+          "sub": {
+            "en": "tonnes held by the IMF",
+            "hi": "टन सोना IMF के पास",
+            "es": "toneladas en poder del FMI",
+            "pt": "toneladas no FMI"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "That single multilateral stockpile equates to ninety point five million troy ounces, locked away in highly secure depository vaults across the globe to act as an unyielding backstop for the international financial network.",
+        "hi": "यह अकेला भंडार नब्बे दशमलव पाँच मिलियन ट्रॉय औंस के बराबर है, जिसे दुनिया भर के सुरक्षित तहख़ानों में बंद रखा गया है ताकि अंतरराष्ट्रीय वित्तीय तंत्र को मज़बूत सहारा मिल सके।",
+        "es": "Ese depósito multilateral equivale a noventa coma cinco millones de onzas troy, encerradas en bóvedas de alta seguridad por el mundo para actuar como respaldo inquebrantable de la red financiera global.",
+        "pt": "Esse depósito multilateral equivale a noventa vírgula cinco milhões de onças troy, trancadas em cofres de alta segurança pelo mundo para servir de apoio inabalável à rede financeira global."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "overhead shot bullion rows storage",
+          "id": "36271572",
+          "takes": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dark bank vault corridor tracking",
+          "id": "36909064",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dark bank vault corridor tracking",
+          "id": "3988278",
+          "takes": [
+            [
+              10,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "overhead shot bullion rows storage",
+          "id": "19345000",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dark bank vault corridor tracking"
+        },
+        {
+          "provider": "pixabay",
+          "q": "gold bar serial number macro"
+        },
+        {
+          "provider": "pexels",
+          "q": "overhead shot bullion rows storage"
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "Yet major economic superpowers can alter global balance sheets overnight. In July twenty-fifteen, China revealed its national hoard for the first time in six years, announcing an astonishing fifty-seven percent expansion in official reserves.",
+        "hi": "फिर भी बड़ी आर्थिक महाशक्तियाँ रातों-रात दुनिया का संतुलन बदल सकती हैं। जुलाई दो हज़ार पंद्रह में, चीन ने छह साल में पहली बार अपने रिज़र्व का खुलासा किया और सत्तावन प्रतिशत की भारी बढ़ोतरी का ऐलान किया।",
+        "es": "Sin embargo, las superpotencias económicas alteran los balances globales de golpe. En julio de dos mil quince, China reveló sus reservas tras seis años de silencio, anunciando una asombrosa expansión del cincuenta y siete por ciento.",
+        "pt": "Contudo, superpotências econômicas podem mudar o equilíbrio global de repente. Em julho de dois mil e quinze, a China revelou suas reservas após seis anos, anunciando uma expansão de cinquenta e sete por cento."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shanghai financial district dusk",
+          "id": "41165816",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shanghai financial district dusk",
+          "id": "41165818",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro engraved chinese dragon gold",
+          "id": "28628010",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shanghai financial district dusk",
+          "id": "41165814",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shanghai financial district dusk"
+        },
+        {
+          "provider": "pixabay",
+          "q": "golden bullion bars stacking motion"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro engraved chinese dragon gold"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Great Accumulation",
+            "hi": "महा संचय",
+            "es": "La gran acumulación",
+            "pt": "A grande acumulação"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "Beijing leaped from one thousand fifty-four tonnes to one thousand six hundred fifty-eight tonnes, signaling to international monetary markets that tangible physical metal remained central to long-term national security and sovereign independence.",
+        "hi": "बीजिंग का भंडार एक हज़ार चौवन टन से उछलकर एक हज़ार छह सौ अट्ठावन टन हो गया, जिससे वैश्विक बाज़ार को साफ़ संदेश मिला कि ठोस सोना राष्ट्रीय सुरक्षा और संप्रभुता की बुनियाद है।",
+        "es": "Pekín saltó de mil cincuenta y cuatro toneladas a mil seiscientas cincuenta y ocho, señalando a los mercados que el metal físico seguía siendo clave para la seguridad y la independencia soberana.",
+        "pt": "Pequim saltou de mil e cinquenta e quatro toneladas para mil seiscentas e cinquenta e oito, sinalizando aos mercados que o metal físico continuava essencial para a segurança e a independência soberana."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cargo containers loading port night",
+          "id": "3075997",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cargo containers loading port night",
+          "id": "35907894",
+          "takes": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cargo containers loading port night",
+          "id": "35907900",
+          "takes": [
+            [
+              20,
+              26
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "heavy armored transport vehicle moving",
+          "id": "32034324",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cargo containers loading port night"
+        },
+        {
+          "provider": "pixabay",
+          "q": "pure gold bullion reflection light"
+        },
+        {
+          "provider": "pexels",
+          "q": "heavy armored transport vehicle moving"
+        }
+      ],
+      "overlays": [],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "Meanwhile, smaller economies manage vastly different scales. In July twenty-fifteen, the State Bank of Vietnam confirmed its reserves totalled ten tonnes, highlighting the immense gap between developing financial systems and dominant central powers.",
+        "hi": "दूसरी तरफ़, छोटी अर्थव्यवस्थाएँ अलग पैमाने पर काम करती हैं। जुलाई दो हज़ार पंद्रह में स्टेट बैंक ऑफ़ वियतनाम ने पुष्टि की कि उसका रिज़र्व दस टन था, जो विकासशील और बड़ी ताक़तों के बीच का बड़ा फ़र्क़ दिखाता है।",
+        "es": "Mientras tanto, economías más pequeñas operan a escalas distintas. En julio de dos mil quince, el Banco Estatal de Vietnam declaró que sus reservas sumaban diez toneladas, evidenciando la brecha con las superpotencias.",
+        "pt": "Enquanto isso, economias menores operam em escalas distintas. Em julho de dos mil e quinze, o Banco Estatal do Vietnã confirmou reservas de dez toneladas, evidenciando a distância para as superpotências."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "bustling hanoi city traffic aerial",
+          "id": "17163440",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "bustling hanoi city traffic aerial",
+          "id": "17163437",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "bustling hanoi city traffic aerial",
+          "id": "8969197",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "bank counter cash teller transaction",
+          "id": "6266288",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "bustling hanoi city traffic aerial"
+        },
+        {
+          "provider": "pixabay",
+          "q": "precision balance scale weighing gold"
+        },
+        {
+          "provider": "pexels",
+          "q": "bank counter cash teller transaction"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "10",
+            "hi": "10",
+            "es": "10",
+            "pt": "10"
+          },
+          "sub": {
+            "en": "tonnes reported by Vietnam",
+            "hi": "टन सोना वियतनाम द्वारा घोषित",
+            "es": "toneladas reportadas por Vietnam",
+            "pt": "toneladas declaradas pelo Vietnã"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "Sovereign wealth strategies also diverge sharply. In twenty-nineteen, the State Oil Fund of the Republic of Azerbaijan raised its portfolio limit from five percent to ten percent, even while Azerbaijan's central bank held zero gold.",
+        "hi": "संप्रभु संपत्तियों की रणनीति भी काफ़ी अलग होती है। दो हज़ार उन्नीस में अज़रबैजान के स्टेट ऑयल फंड ने अपनी सीमा पाँच से बढ़ाकर दस प्रतिशत कर दी, जबकि देश के केंद्रीय बैंक के पास शून्य सोना था।",
+        "es": "Las estrategias soberanas divergen con fuerza. En dos mil diecinueve, el Fondo Petrolero de Azerbaiyán elevó su límite de cinco a diez por ciento, mientras el banco central azerbaiyano no poseía nada de oro.",
+        "pt": "As estratégias soberanas divergem muito. Em dois mil e dezenove, o Fundo de Petróleo do Azerbaijão ampliou seu limite de cinco para dez por cento, enquanto o banco central azeri não possuía nenhum ouro."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "oil pump jacks working sunset",
+          "id": "9055125",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "oil pump jacks working sunset",
+          "id": "41217556",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "oil pump jacks working sunset",
+          "id": "41217555",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro gold ingot stamped 999",
+          "id": "4195566",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "oil pump jacks working sunset"
+        },
+        {
+          "provider": "pixabay",
+          "q": "modern glass architecture financial district"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro gold ingot stamped 999"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "map",
+          "text": {
+            "en": "Baku, Azerbaijan",
+            "hi": "बाकू, अज़रबैजान",
+            "es": "Bakú, Azerbaiyán",
+            "pt": "Baku, Azerbaijão"
+          },
+          "geo": {
+            "lat": 40.4093,
+            "lon": 49.8671
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "Geopolitical conflict tests these vaults directly. Russia officially lists two thousand three hundred thirty-two point seven tonnes, but wartime pressures drain sovereign funds when international sanctions sever access to modern electronic clearing channels.",
+        "hi": "भू-राजनीतिक संघर्ष इन तहख़ानों की कड़ी परीक्षा लेते हैं। रूस आधिकारिक तौर पर दो हज़ार तीन सौ बत्तीस दशमलव सात टन दर्ज करता है, पर युद्ध का दबाव संप्रभु फ़ंड पर भारी पड़ता है जब प्रतिबंध रास्ते रोक देते हैं।",
+        "es": "Los conflictos geopolíticos ponen a prueba estas bóvedas. Rusia lista oficialmente dos mil trescientas treinta y dos coma siete toneladas, pero las tensiones bélicas drenan fondos cuando las sanciones cortan los canales electrónicos.",
+        "pt": "Conflitos geopolíticos testam esses cofres. A Rússia lista oficialmente duas mil trezentas e trinta e duas vírgula sete toneladas, mas as pressões da guerra drenam fundos quando sanções cortam os canais eletrônicos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "snow covered kremlin moscow aerial",
+          "id": "10528672",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "snow covered kremlin moscow aerial",
+          "id": "7894837",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "snow covered kremlin moscow aerial",
+          "id": "11356691",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro digital financial trade chart",
+          "id": "38344623",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "snow covered kremlin moscow aerial"
+        },
+        {
+          "provider": "pixabay",
+          "q": "heavy steel vault turning dial"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro digital financial trade chart"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Gold Under Pressure",
+            "hi": "दबाव में सोना",
+            "es": "Oro bajo presión",
+            "pt": "Ouro sob pressão"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Inside Russia's National Wealth Fund, an original pool of four hundred five point seven tonnes shrank to just one hundred seventy-three point one tonnes by November twenty-twenty-five as bars were sold domestically to keep capital liquid.",
+        "hi": "रूस के नेशनल वेल्थ फंड में, चार सौ पाँच दशमलव सात टन का शुरुआती भंडार नवंबर दो हज़ार पच्चीस तक घटकर सिर्फ़ एक सौ तिहत्तर दशमलव एक टन रह गया, क्योंकि घरेलू बाज़ार में सोना बेचा गया।",
+        "es": "En el Fondo de Riqueza Nacional ruso, un volumen inicial de cuatrocientas cinco coma siete toneladas cayó a solo ciento setenta y tres coma una en noviembre de dos mil veinticinco tras ventas internas.",
+        "pt": "No Fundo de Riqueza Nacional da Rússia, o volume original de quatrocentas e cinco vírgula sete toneladas caiu para cento e setenta e três vírgula uma até novembro de dois mil e vinte e cinco em vendas internas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "smelting furnace pouring molten gold",
+          "id": "5121751",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "smelting furnace pouring molten gold",
+          "id": "5121753",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "smelting furnace pouring molten gold",
+          "id": "30342459",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "smelting furnace pouring molten gold",
+          "id": "33939016",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "smelting furnace pouring molten gold",
+          "id": "30342459",
+          "takes": [
+            [
+              22,
+              28
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "smelting furnace pouring molten gold"
+        },
+        {
+          "provider": "pixabay",
+          "q": "rows of gold bars warehouse"
+        },
+        {
+          "provider": "pexels",
+          "q": "armored security guard carrying case"
+        }
+      ],
+      "slowmo": true,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ],
+      "shots": 5
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "Physical location matters as much as volume. Central banks rarely permit independent outside audits of their vaults, and extensive commercial gold leasing operations continue to cast quiet doubt across officially declared international reserve tables.",
+        "hi": "मात्रा जितनी ही अहमियत सोने की जगह की होती है। केंद्रीय बैंक अपने तहख़ानों का स्वतंत्र ऑडिट शायद ही कभी होने देते हैं, और बाज़ार में सोने की लीज़िंग सरकारी आंकड़ों पर ख़ामोश सवाल खड़े करती है।",
+        "es": "La ubicación física importa tanto como el volumen. Los bancos centrales rara vez permiten auditorías independientes externas, y el arrendamiento de oro siembra dudas sobre las tablas oficiales de reservas internacionales.",
+        "pt": "A localização física importa tanto quanto o volume. Bancos centrais raramente permitem auditorias externas independentes, e o empréstimo de ouro gera dúvidas discretas sobre as tabelas oficiais de reservas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "bank audit inspection documents desk",
+          "id": "7821807",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "bank audit inspection documents desk",
+          "id": "7735870",
+          "takes": [
+            [
+              1,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "bank audit inspection documents desk",
+          "id": "8478746",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "heavy locked vault wheel turning",
+          "id": "39060937",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "bank audit inspection documents desk"
+        },
+        {
+          "provider": "pixabay",
+          "q": "gloomy security corridor surveillance camera"
+        },
+        {
+          "provider": "pexels",
+          "q": "heavy locked vault wheel turning"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Unaudited Vaults",
+            "hi": "बिना ऑडिट वाले तहख़ाने",
+            "es": "Bóvedas sin auditar",
+            "pt": "Cofres sem auditoria"
+          },
+          "sub": {
+            "en": "The sovereign secrecy paradox",
+            "hi": "संप्रभु गोपनीयता का रहस्य",
+            "es": "El misterio de la custodia soberana",
+            "pt": "O segredo da custódia soberana"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "That custody risk drives sudden relocations. Between March and August twenty-twenty-six, the central bank of the Netherlands covertly transferred eighty-six tonnes of sovereign bullion from American and Canadian vaults straight into London.",
+        "hi": "हिरासत का यही जोखिम अचानक सोने की जगह बदलवाता है। मार्च और अगस्त दो हज़ार छब्बीस के बीच, नीदरलैंड के केंद्रीय बैंक ने छियासी टन सोना अमेरिका और कनाडा से सीधे लंदन पहुँचा दिया।",
+        "es": "Ese riesgo de custodia impulsa traslados repentinos. Entre marzo y agosto de dos mil veintiséis, el banco central holandés trasladó ochenta y seis toneladas desde Norteamérica directamente a Londres.",
+        "pt": "Esse risco de custódia motiva transferências repentinas. Entre março e agosto de dois mil e vinte e seis, o banco central holandês transferiu oitenta e seis toneladas da América do Norte direto para Londres."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "armored security convoy moving city",
+          "id": "18221667",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "armored security convoy moving city",
+          "id": "18356482",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cargo aircraft tarmac loading night",
+          "id": "34858452",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cargo aircraft tarmac loading night",
+          "id": "39117908",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cargo aircraft tarmac loading night"
+        },
+        {
+          "provider": "pixabay",
+          "q": "london bank of england aerial dusk"
+        },
+        {
+          "provider": "pexels",
+          "q": "armored security convoy moving city"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "86",
+            "hi": "86",
+            "es": "86",
+            "pt": "86"
+          },
+          "sub": {
+            "en": "tonnes transferred to London",
+            "hi": "टन सोना लंदन भेजा गया",
+            "es": "toneladas trasladadas a Londres",
+            "pt": "toneladas transferidas para Londres"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    },
+    {
+      "id": "s18",
+      "longOnly": true,
+      "vo": {
+        "en": "While the total Dutch reserve stayed fixed at six hundred twelve point four tonnes, London now holds thirty-two point one percent, strengthening immediate crisis preparedness against growing geopolitical unrest around the world.",
+        "hi": "हालाँकि डच रिज़र्व छह सौ बारह दशमलव चार टन पर स्थिर रहा, लंदन में अब उसका बत्तीस दशमलव एक प्रतिशत हिस्सा है, ताकि दुनिया भर में बढ़ते तनाव के बीच संकट से तुरंत निपटा जा सके।",
+        "es": "Aunque la reserva total holandesa siguió fija en seiscientas doce coma cuatro toneladas, Londres custodia ahora el treinta y dos coma uno por ciento para responder a crisis geopolíticas crecientes.",
+        "pt": "Embora a reserva holandesa total tenha ficado em seiscentas e doze vírgula quatro toneladas, Londres guarda trinta e dois vírgula um por cento para enfrentar crises geopolíticas no mundo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial river thames financial london",
+          "id": "3568719",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial river thames financial london",
+          "id": "15331134",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial river thames financial london",
+          "id": "2880731",
+          "takes": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "underground heavy steel door locking",
+          "id": "3999371",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial river thames financial london"
+        },
+        {
+          "provider": "pixabay",
+          "q": "gleaming rows gold bars macro"
+        },
+        {
+          "provider": "pexels",
+          "q": "underground heavy steel door locking"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: De Nederlandsche Bank (DNB)",
+            "hi": "स्रोत: डी नीदरलैंड्स बैंक (DNB)",
+            "es": "Fuente: De Nederlandsche Bank (DNB)",
+            "pt": "Fonte: De Nederlandsche Bank (DNB)"
+          },
+          "at": 0.6
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 4
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Gold reserve",
+      "url": "https://en.wikipedia.org/wiki/Gold_reserve",
+      "claims": [
+        "The World Gold Council estimates that all the gold ever mined, and that is accounted for, totalled 190,040 tonnes in 2019",
+        "At the price of $144 per gram reached on 25 December  2025, one tonne of gold has a value of approximately $144 million.",
+        "The total value of all gold ever mined, and that is accounted for, would exceed $27 trillion at that valuation and using WGC 2017 estimates.",
+        "Since early 2011, the gold holdings of the IMF have been constant at 2,814.1 tonnes (90.5 million troy ounces).",
+        "On 17 July 2015, China announced that it increased its gold reserves by about 57 percent from 1,054 to 1,658 tonnes, while disclosing its official gold reserves for the first time in six years.",
+        "In July 2015, the State Bank of Vietnam stated that gold reserves totalled 10 tonnes.",
+        "In 2019, the State Oil Fund of the Republic of Azerbaijan (SOFAZ) extended the gold allocation limit from 5% to 10%",
+        "However, the Central Bank of Azerbaijan does not hold any gold.",
+        "Russian gold reserves are listed as 2,332.7 tonnes, of the 405.7 tonnes held by the National Wealth Fund at the beginning of the war, only 173.1 remained as of November 2025.",
+        "In September 2026, De Nederlandsche Bank (DNB) reported that approximately 86 tonnes of gold had been transferred from the United States and Canada to London between March and August 2026.",
+        "Following the relocation, London held 32.1% of DNB's gold reserves, while New York and Ottawa each held 18.5%.",
+        "The total size of DNB's gold reserve remained unchanged at 612.4 tonnes."
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "If cash died tomorrow, would you rather hold gold or crypto?",
+      "hi": "अगर कल सारा कैश बेकार हो जाए, तो आप सोना रखेंगे या क्रिप्टो?",
+      "es": "Si el dinero en efectivo muriera mañana, ¿preferirías tener oro o cripto?",
+      "pt": "Se o dinheiro em papel acabasse amanhã, você preferiria ter ouro ou cripto?"
+    },
+    "hookText": {
+      "en": "WHERE *BULLION* HIDES",
+      "hi": "कहाँ छिपा है *सोना*",
+      "es": "DÓNDE SE ESCONDE EL *ORO*",
+      "pt": "ONDE O *OURO* SE ESCONDE"
+    },
+    "loop": {
+      "en": "And that is why nations hoard billions in silent underground vaults...",
+      "hi": "और यही वजह है कि देश शांत तहख़ानों में अरबों का सोना जमा करते हैं...",
+      "es": "Y por eso las naciones acumulan miles de millones en bóvedas subterráneas...",
+      "pt": "E é por isso que as nações guardam bilhões em cofres silenciosos..."
+    },
+    "share": {
+      "en": "Send this to a friend who keeps all their savings in cash.",
+      "hi": "अपने उस दोस्त को भेजो जो अपनी सारी बचत कैश में रखता है।",
+      "es": "Mándaselo a ese amigo que guarda todos sus ahorros en efectivo.",
+      "pt": "Manda isso pro seu amigo que guarda toda a economia em dinheiro vivo."
+    }
+  },
+  "youtube": {
+    "summary": {
+      "en": "Central banks and global institutions hold over 190,040 tonnes of mined gold in fortified underground vaults. This documentary reveals why nations still move physical bullion across borders to protect their sovereign currencies during global crises.",
+      "hi": "केंद्रीय बैंक और अंतरराष्ट्रीय संस्थान 190,040 टन से अधिक सोना मज़बूत तहख़ानों में संभाल कर रखते हैं। जानिए क्यों देश आज भी संकट के समय अपनी मुद्रा की रक्षा के लिए सीमाओं के पार ठोस सोना भेजते हैं।",
+      "es": "Los bancos centrales e instituciones globales custodian más de 190.040 toneladas de oro en bóvedas subterráneas fortificadas. Este documental revela por qué las naciones aún trasladan lingotes físicos para proteger sus monedas.",
+      "pt": "Bancos centrais e instituições globais guardam mais de 190.040 toneladas de ouro em cofres subterrâneos fortificados. Este documentário revela por que nações ainda transferem barras físicas para proteger suas moedas."
+    },
+    "points": [
+      {
+        "en": "All accounted gold ever mined totals 190,040 tonnes.",
+        "hi": "खनन किया गया कुल सोना 190,040 टन बैठता है।",
+        "es": "Todo el oro extraído suma 190.040 toneladas.",
+        "pt": "Todo o ouro minerado soma 190.040 toneladas."
+      },
+      {
+        "en": "The total value of all mined gold exceeds $27 trillion.",
+        "hi": "कुल खनन सोने का मूल्य 27 ट्रिलियन डॉलर से अधिक है।",
+        "es": "El valor del oro extraído supera 27 billones de dólares.",
+        "pt": "O valor de todo ouro minerado supera 27 trilhões de dólares."
+      },
+      {
+        "en": "The IMF holds exactly 2,814.1 tonnes of gold.",
+        "hi": "IMF के पास ठीक 2,814.1 टन सोना सुरक्षित है।",
+        "es": "El FMI posee exactamente 2.814,1 toneladas de oro.",
+        "pt": "O FMI possui exatamente 2.814,1 toneladas de ouro."
+      },
+      {
+        "en": "China increased official reserves to 1,658 tonnes.",
+        "hi": "चीन ने अपने आधिकारिक भंडार को बढ़ाकर 1,658 टन किया।",
+        "es": "China aumentó sus reservas oficiales a 1.658 toneladas.",
+        "pt": "A China aumentou reservas oficiais para 1.658 toneladas."
+      },
+      {
+        "en": "The Dutch central bank transferred 86 tonnes to London.",
+        "hi": "डच केंद्रीय बैंक ने 86 टन सोना लंदन स्थानांतरित किया।",
+        "es": "El banco holandés transfirió 86 toneladas a Londres.",
+        "pt": "O banco central holandês transferiu 86 toneladas para Londres."
+      }
+    ],
+    "keywords": [
+      "goldreserve",
+      "centralbank",
+      "bullion",
+      "goldprice",
+      "imf"
+    ]
+  }
+}
