@@ -391,7 +391,8 @@
     "videoId": "mcWe1M4ospY",
     "url": "https://youtu.be/mcWe1M4ospY",
     "publishAt": "2026-12-02T15:00:00.000Z",
-    "scored": true
+    "scored": true,
+    "commented": true
   },
   {
     "date": "2026-12-03",
@@ -737,7 +738,8 @@
     "slot": "12:30",
     "videoId": "iVaYlRoJDt4",
     "url": "https://youtube.com/shorts/iVaYlRoJDt4",
-    "publishAt": "2026-12-23T07:00:00.000Z"
+    "publishAt": "2026-12-23T07:00:00.000Z",
+    "commented": true
   },
   {
     "date": "2026-12-23",
@@ -752,6 +754,20 @@
     "thumbStyle": "stat",
     "videoId": "YD2Lv4B1rGw",
     "url": "https://youtu.be/YD2Lv4B1rGw",
-    "publishAt": "2026-12-23T14:00:00.000Z"
+    "publishAt": "2026-12-23T14:00:00.000Z",
+    "commented": true
+  },
+  {
+    "date": "2026-12-24",
+    "episode": "E039",
+    "job": "short",
+    "title": "The 82km Canal That Cost 22,000 Lives #Shorts",
+    "status": "scheduled",
+    "topic": "engineering",
+    "voice": "synthetic",
+    "slot": "12:30",
+    "videoId": "DjAbGStwmqE",
+    "url": "https://youtube.com/shorts/DjAbGStwmqE",
+    "publishAt": "2026-12-24T07:00:00.000Z"
   }
 ]

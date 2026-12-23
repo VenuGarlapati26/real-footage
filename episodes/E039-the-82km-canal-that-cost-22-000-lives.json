@@ -1,0 +1,1263 @@
+{
+  "id": "E039",
+  "status": "approved",
+  "topic": "engineering",
+  "title": {
+    "en": "The 82km Canal That Cost 22,000 Lives",
+    "hi": "82 किलोमीटर की नहर जिसने 22,000 जानें लीं",
+    "es": "El canal de 82 km que costó 22.000 vidas",
+    "pt": "O canal de 82 km que custou 22.000 vidas"
+  },
+  "thumb": {
+    "en": "22,000 LIVES LOST",
+    "hi": "22,000 जानें गईं",
+    "es": "22.000 VIDAS PERDIDAS",
+    "pt": "22.000 VIDAS PERDIDAS"
+  },
+  "look": "documentary",
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before your boat sails through Panama, eighty-two kilometers of water cost twenty-two thousand lives. What?",
+        "hi": "इससे पहले कि आपकी नाव पनामा से गुज़रे, 82 किलोमीटर पानी की कीमत 22,000 जानें थीं। क्या?",
+        "es": "Antes de que tu barco navegue por Panamá, ochenta y dos kilómetros de agua costaron veintidós mil vidas. ¿Qué?",
+        "pt": "Antes do seu barco navegar pelo Panamá, oitenta e dois quilômetros de água custaram vinte e duas mil vidas. O quê?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone container ship canal",
+          "id": "35860972",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone container ship canal",
+          "id": "35801365",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone container ship canal",
+          "id": "6190794",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone container ship canal"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide establishing shot cargo vessel"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Panama Canal locks opening video"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Panama Canal",
+            "hi": "पनामा नहर",
+            "es": "Canal de Panamá",
+            "pt": "Canal do Panamá"
+          },
+          "sub": {
+            "en": "Engineering Wonder",
+            "hi": "इंजीनियरिंग का अजूबा",
+            "es": "Maravilla de la ingeniería",
+            "pt": "Maravilha da engenharia"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "This artificial eighty-two-kilometer waterway in Panama connects the Caribbean Sea in the Atlantic Ocean with the Pacific Ocean, cutting through the narrowest point of the land bridge.",
+        "hi": "पनामा में यह 82 किलोमीटर लंबा कृत्रिम जलमार्ग अटलांटिक महासागर के कैरिबियन सागर को प्रशांत महासागर से जोड़ता है।",
+        "es": "Esta vía marítima artificial de ochenta y dos kilómetros en Panamá conecta el mar Caribe en el océano Atlántico con el océano Pacífico.",
+        "pt": "Esta via marítima artificial de oitenta e dois quilômetros no Panamá conecta o mar do Caribe no oceano Atlântico ao oceano Pacífico."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "satellite high altitude earth oceans view",
+          "id": "20481078",
+          "takes": [
+            [
+              20,
+              25
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "satellite high altitude earth oceans view"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot vessel sailing tropical channel"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial view panama isthmus locks"
+        }
+      ],
+      "shots": 1,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "82",
+            "hi": "82",
+            "es": "82",
+            "pt": "82"
+          },
+          "sub": {
+            "en": "kilometers long",
+            "hi": "किलोमीटर लंबाई",
+            "es": "kilómetros de largo",
+            "pt": "quilômetros de extensão"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "Locks at each end lift ships up to Gatun Lake, an artificial fresh water lake twenty-six meters above sea level, created by damming the Chagres River to reduce excavation.",
+        "hi": "दोनों छोर पर बने लॉक जहाजों को समुद्र तल से 26 मीटर ऊपर गार्टन झील तक उठाते हैं, जिसे चाग्रेस नदी पर बांध बनाकर बनाया गया था।",
+        "es": "Las esclusas en cada extremo elevan los barcos hasta el lago Gatún, un lago artificial de agua dulce a veintiséis metros sobre el nivel del mar.",
+        "pt": "As eclusas em cada extremidade elevam os navios até o Lago Gatún, um lago artificial de água doce a vinte e seis metros acima do nível do mar."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse water level rising lock",
+          "id": "35707112",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse water level rising lock",
+          "id": "20754548",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse water level rising lock",
+          "id": "20769623",
+          "takes": [
+            [
+              6,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse water level rising lock"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up massive water gate closing"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide drone Gatun Lake tropical forest"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "An average of two hundred million litres of fresh water is used in a single passing of a ship, making water management the most vital part of the operation.",
+        "hi": "एक ही जहाज़ के गुजरने में औसतन बीस करोड़ लीटर मीठा पानी इस्तेमाल होता है, जिससे जल प्रबंधन बेहद अहम बन जाता है।",
+        "es": "Un promedio de doscientos millones de litros de agua dulce se utiliza en un solo paso de un barco.",
+        "pt": "Uma média de duzentos milhões de litros de água doce é usada em uma única passagem de um navio."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up surging water discharge",
+          "id": "16478029",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up surging water discharge",
+          "id": "5605954",
+          "takes": [
+            [
+              3,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up surging water discharge",
+          "id": "3987691",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up surging water discharge"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion ocean water churning lock"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial shot container ship inside lock"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "200,000,000",
+            "hi": "200,000,000",
+            "es": "200.000.000",
+            "pt": "200.000.000"
+          },
+          "sub": {
+            "en": "litres of water per ship",
+            "hi": "लीटर पानी प्रति जहाज़",
+            "es": "litros de agua por barco",
+            "pt": "litros de água por navio"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "By two thousand twelve, more than eight hundred fifteen thousand vessels had passed through this monumental engineering achievement, permanently transforming global commerce.",
+        "hi": "2012 तक, आठ लाख पंद्रह हज़ार से अधिक जहाज़ इस इंजीनियरिंग उपलब्धि से गुज़र चुके थे, जिसने वैश्विक व्यापार को हमेशा के लिए बदल दिया।",
+        "es": "Para dos mil doce, más de ochocientos quince mil buques habían pasado por este gran logro de la ingeniería.",
+        "pt": "Até dois mil e doze, mais de oitocentos e quinze mil navios tinham passado por esta conquista de engenharia."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse cargo ships line up ocean",
+          "id": "13939665",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "sunset aerial container ship sea",
+          "id": "29541419",
+          "takes": [
+            [
+              26,
+              32
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse cargo ships line up ocean",
+          "id": "11336428",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse cargo ships line up ocean"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot bow wave cargo ship"
+        },
+        {
+          "provider": "pexels",
+          "q": "sunset aerial container ship sea"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "And before any ship could enter this giant channel, thousands paid the ultimate price...",
+        "hi": "और इससे पहले कि कोई जहाज़ इस विशाल नहर में प्रवेश कर पाता, हज़ारो ने अपनी जान देकर इसकी कीमत चुकाई...",
+        "es": "Y antes de que cualquier barco pudiera entrar en este canal gigante, miles pagaron el precio más alto...",
+        "pt": "E antes que qualquer navio pudesse entrar neste canal gigante, milhares pagaram o preço supremo..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion misty rain dark jungle",
+          "id": "18360082",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion misty rain dark jungle",
+          "id": "39621813",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion misty rain dark jungle",
+          "id": "26621651",
+          "takes": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion misty rain dark jungle"
+        },
+        {
+          "provider": "pixabay",
+          "q": "cinematic aerial dense rainforest valley"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "vintage excavation Panama Canal mountain"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "The idea of cutting through Central America dates all the way back to fifteen thirteen, when Spanish conquistador Vasco Núñez de Balboa first crossed the Isthmus of Panama. European powers quickly realized a water passage would change global trade and empire routes forever.",
+        "hi": "मध्य अमेरिका को काटने का विचार 1513 का है, जब स्पेनिश खोजकर्ता वास्को नुनेज़ डी बाल्बोआ ने पहली बार पनामा के थलडमरूमध्य को पार किया था। यूरोपीय शक्तियों को जल्द ही समझ आ गया था कि यह जलमार्ग व्यापार बदल देगा।",
+        "es": "La idea de cortar a través de América Central se remonta a quince trece, cuando el conquistador español Vasco Núñez de Balboa cruzó por primera vez el istmo de Panamá. Las potencias europeas comprendieron rápidamente su valor.",
+        "pt": "A ideia de cortar a América Central remonta a quinze treze, quando o conquistador espanhol Vasco Núñez de Balboa cruzou pela primeira vez o Istmo do Panamá. As potências europeias rapidamente perceberam seu valor."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cinematic drone deep green jungle canopy",
+          "id": "36017391",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic drone deep green jungle canopy",
+          "id": "33884600",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic drone deep green jungle canopy",
+          "id": "13085547",
+          "takes": [
+            [
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic drone deep green jungle canopy"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot river winding through tropical forest"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "map panama isthmus vintage animation"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Golden Route",
+            "hi": "सुनहरा रास्ता",
+            "es": "La ruta dorada",
+            "pt": "A rota dourada"
+          },
+          "sub": {
+            "en": "01",
+            "hi": "01",
+            "es": "01",
+            "pt": "01"
+          },
+          "at": 0.5
+        },
+        {
+          "kind": "map",
+          "geo": {
+            "lat": 9.08,
+            "lon": -79.68
+          },
+          "text": {
+            "en": "Isthmus of Panama",
+            "hi": "पनामा जलडमरूमध्य",
+            "es": "Istmo de Panamá",
+            "pt": "Istmo do Panamá"
+          },
+          "at": 2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "Before the canal existed, sailing between the oceans required a lengthy, hazardous route around the southernmost tip of South America via the Drake Passage. Ships risked catastrophic ocean storms just to transport commercial goods from one side of the Americas to the other.",
+        "hi": "नहर बनने से पहले, महासागरों के बीच यात्रा के लिए दक्षिण अमेरिका के सबसे दक्षिणी छोर ड्रेक पैसेज का लंबा और खतरनाक चक्कर लगाना पड़ता था। जहाज़ों को केवल सामान पहुँचाने के लिए भीषण तूफ़ानों का सामना करना पड़ता था।",
+        "es": "Antes de que existiera el canal, navegar entre los océanos requería una ruta peligrosa alrededor del extremo sur de América del Sur a través del Pasaje de Drake. Los barcos arriesgaban tempestades catastróficas.",
+        "pt": "Antes de o canal existir, navegar entre os oceanos exigia uma rota perigosa ao redor do extremo sul da América do Sul pela Passagem de Drake. Navios arriscavam tempestades catastróficas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "detail shot bow hitting rough ocean waves",
+          "id": "33217320",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion giant stormy ocean waves",
+          "id": "37259189",
+          "takes": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion giant stormy ocean waves",
+          "id": "3987697",
+          "takes": [
+            [
+              6,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion giant stormy ocean waves"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide shot tempest dark sea crashing"
+        },
+        {
+          "provider": "pexels",
+          "q": "detail shot bow hitting rough ocean waves"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "In eighteen eighty-one, France began work on the ambitious canal project across Panama. But unlike the Suez Canal built previously, Panama was covered in dense tropical rainforests, treacherous mountainous terrain, and deadly diseases that severely threatened the entire engineering endeavor.",
+        "hi": "1881 में, फ्रांस ने पनामा में महत्वाकांक्षी नहर परियोजना पर काम शुरू किया। लेकिन स्वेज़ के विपरीत, पनामा घने उष्णकटिबंधीय जंगलों और कठिन पहाड़ों से ढका था।",
+        "es": "En mil ochocientos ochenta y uno, Francia comenzó a trabajar en el proyecto del canal. Pero Panamá era una selva tropical implacable llena de enfermedades mortales.",
+        "pt": "Em mil oitocentos e oitenta e um, a França começou a trabalhar no projeto do canal. Mas o Panamá era coberto por uma selva tropical implacável."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone mountain ridge rainforest",
+          "id": "15502307",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone mountain ridge rainforest",
+          "id": "15502308",
+          "takes": [
+            [
+              3,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone mountain ridge rainforest",
+          "id": "15537654",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone mountain ridge rainforest"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up mud slide pouring hillside"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "Culebra Cut panama excavation vintage photo"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The French Disaster",
+            "hi": "फ़्रांसीसी आपदा",
+            "es": "El desastre francés",
+            "pt": "O desastre francês"
+          },
+          "sub": {
+            "en": "02",
+            "hi": "02",
+            "es": "02",
+            "pt": "02"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "During the French construction effort, workers had to continually dig out the mountain at Culebra while facing raging tropical torrents. The total death toll from eighteen eighty-one to eighteen eighty-nine was estimated at over twenty-two thousand courageous people.",
+        "hi": "फ्रांसीसी निर्माण प्रयास के दौरान, मज़दूरों को उफनती नदियों का सामना करते हुए कुलेब्रा पर्वत को खोदना पड़ा। 1881 से 1889 के बीच मौतों का आंकड़ा 22,000 से अधिक अनुमानित किया गया था।",
+        "es": "Durante el intento de construcción francés, los trabajadores tuvieron que excavar continuamente la montaña en Culebra. La cifra de muertos de mil ochocientos ochenta y uno a ochenta y nueve se estimó en más de veintidós mil personas.",
+        "pt": "Durante a tentativa de construção francesa, os trabalhadores tiveram que escavar continuamente a montanha em Culebra. O número de mortos de mil oitocentos e oitenta e um a oitenta e nove foi estimado em mais de vinte e dois mil."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot muddy torrential river flash flood",
+          "id": "37340358",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot muddy torrential river flash flood",
+          "id": "28836379",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot muddy torrential river flash flood",
+          "id": "37340361",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot muddy torrential river flash flood"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up tropical mosquitoes forest"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "historical panama canal landslide digging"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "22,000",
+            "hi": "22,000",
+            "es": "22.000",
+            "pt": "22.000"
+          },
+          "sub": {
+            "en": "worker deaths",
+            "hi": "मज़दूरों की मौतें",
+            "es": "muertes de trabajadores",
+            "pt": "mortes de trabalhadores"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "Yellow fever and malaria devastated the workforce, causing monthly deaths to exceed two hundred. The French effort went bankrupt in eighteen eighty-nine after reportedly spending two hundred eighty-seven million dollars, leaving behind a disastrous financial and human tragedy.",
+        "hi": "पीले बुखार और मलेरिया ने मज़दूरों को तबाह कर दिया, जहाँ हर महीने 200 से अधिक मौतें हुईं। 28.7 करोड़ डॉलर खर्च करने के बाद 1889 में फ्रांसीसी प्रयास दिवालिया हो गया।",
+        "es": "La fiebre amarilla y la malaria devastaron a los trabajadores, con muertes mensuales superiores a doscientas. El esfuerzo francés quebró en mil ochocientos ochenta y nueve tras gastar doscientos ochenta y siete millones de dólares.",
+        "pt": "A febre amarela e a malária devastaram a força de trabalho, com mortes mensais superiores a duascentas. O esforço francês faliu em mil oitocentos e oitenta e nove após gastar duzentos e oitenta e sete milhões de dólares."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "detail shot decaying rusted heavy machinery",
+          "id": "15552984",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "detail shot decaying rusted heavy machinery",
+          "id": "30146335",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse dark storm clouds over jungle",
+          "id": "13141646",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "detail shot decaying rusted heavy machinery"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide drone abandoned jungle ruins tropical"
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse dark storm clouds over jungle"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "287,000,000",
+            "hi": "287,000,000",
+            "es": "287.000.000",
+            "pt": "287.000.000"
+          },
+          "sub": {
+            "en": "USD spent before bankruptcy",
+            "hi": "डॉलर दिवालिया होने से पहले खर्च हुए",
+            "es": "USD gastados antes de la quiebra",
+            "pt": "USD gastos antes da falência"
+          },
+          "at": 1.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "The United States took over the massive project in nineteen hundred four and opened the canal in nineteen fourteen. American engineers abandoned the sea-level design, choosing instead to dam the Chagres River and construct massive concrete lock systems.",
+        "hi": "अमेरिका ने 1904 में परियोजना को अपने हाथ में लिया और 1914 में नहर खोली। अमेरिकी इंजीनियरों ने समुद्र-स्तरीय डिज़ाइन को छोड़ दिया, और इसके बजाय चाग्रेस नदी को रोककर गार्टन झील बनाई।",
+        "es": "Los Estados Unidos asumieron el proyecto en mil novecientos cuatro y lo abrieron en mil novecientos catorce. Los ingenieros abandonaron el diseño a nivel del mar para construir grandes esclusas.",
+        "pt": "Os Estados Unidos assumiram o projeto em mil novecentos e quatro e abriram o canal em mil novecentos e quatorze. Os engenheiros abandonaram o projeto ao nível do mar."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide aerial concrete dam spillway water",
+          "id": "36034927",
+          "takes": [
+            [
+              48,
+              68
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide aerial concrete dam spillway water",
+          "id": "28963707",
+          "takes": [
+            [
+              0,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide aerial concrete dam spillway water",
+          "id": "4208202",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide aerial concrete dam spillway water"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot massive concrete lock walls"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "construction of panama canal lock gates"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Reengineering the Earth",
+            "hi": "धरती की नई इंजीनियरिंग",
+            "es": "Reingeniería de la Tierra",
+            "pt": "Reengenharia da Terra"
+          },
+          "sub": {
+            "en": "03",
+            "hi": "03",
+            "es": "03",
+            "pt": "03"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "When the canal opened in nineteen fourteen, annual traffic started at about one thousand ships. It decisively influenced global trade patterns, providing a short and relatively inexpensive transit route between the Atlantic and Pacific oceans for nations worldwide.",
+        "hi": "जब 1914 में आखिरकार नहर खोली गई, तो वार्षिक यातायात लगभग 1,000 जहाजों से शुरू हुआ। इसने दोनों महासागरों के बीच एक छोटा और सस्ता रास्ता देकर वैश्विक व्यापार को पूरी तरह बदल दिया।",
+        "es": "Cuando el canal abrió en mil novecientos catorce, el tráfico anual comenzó en unos mil barcos. Transformó drásticamente los patrones del comercio marítimo mundial.",
+        "pt": "Quando o canal abriu em mil novecentos e quatorze, o tráfego anual começou em cerca de mil navios. Transformou drasticamente os padrões do comércio marítimo mundial."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot container terminal port trade",
+          "id": "30281185",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot container terminal port trade",
+          "id": "32747083",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot container terminal port trade",
+          "id": "30524226",
+          "takes": [
+            [
+              15,
+              21
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot container terminal port trade"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot huge freighter ocean horizon"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "SS Ancon Panama Canal opening 1914"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1,000",
+            "hi": "1,000",
+            "es": "1.000",
+            "pt": "1.000"
+          },
+          "sub": {
+            "en": "ships in 1914",
+            "hi": "जहाज़ 1914 में",
+            "es": "barcos en 1914",
+            "pt": "navios em 1914"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "By two thousand eight, annual traffic had risen to fourteen thousand seven hundred two vessels. In two thousand seventeen, it took ships an average of eleven point thirty-eight hours to pass between the canal's two outer locks, moving millions of tons.",
+        "hi": "2008 तक, वार्षिक यातायात बढ़कर 14,702 जहाजों तक पहुँच गया। 2017 में, जहाजों को नहर के दोनों बाहरी लॉकों के बीच से गुज़रने में औसतन 11.38 घंटे का समय लगा।",
+        "es": "Para dos mil ocho, el tráfico anual había aumentado a catorce mil setecientos dos buques. En dos mil diecisiete, los barcos tardaban un promedio de once coma treinta y ocho horas en cruzar.",
+        "pt": "Até dois mil e dois, o tráfego anual tinha subido para quatorze mil setecentos e dois navios. Em dois mil e dezessete, os navios levavam em média onze vírgula trinta e oito horas para passar."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse day to night canal shipping",
+          "id": "11336221",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse day to night canal shipping",
+          "id": "10529628",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "detail close up ship bow cutting water",
+          "id": "35976554",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse day to night canal shipping"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial tracking ship moving through channel"
+        },
+        {
+          "provider": "pexels",
+          "q": "detail close up ship bow cutting water"
+        }
+      ],
+      "shots": 3,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "To accommodate larger Neopanamax ships, an expanded waterway began commercial operation on June twenty-six, twenty-sixteen. However, today the canal faces severe threats from low water levels during droughts, creating new global supply chain vulnerabilities.",
+        "hi": "आधुनिक विशाल जहाजों को संभालने के लिए, 26 जून 2016 को एक तीसरी लेन शुरू की गई। लेकिन आज, सूखे के दौरान पानी के निचले स्तर से यह जलमार्ग खतरे में है।",
+        "es": "Para dar cabida a los megabuques modernos, un tercer carril comenzó a operar en junio de dos mil dieciséis. Pero hoy, la vía navegable está amenazada por sequías.",
+        "pt": "Para acomodar meganavios modernos, uma terceira faixa começou a operar em junho de dois mil e dezesseis. Mas hoje, a rota está ameaçada por secas severas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot giant Neopanamax container ship",
+          "id": "35888030",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot giant Neopanamax container ship",
+          "id": "32747082",
+          "takes": [
+            [
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide drone view expanded panama canal locks",
+          "id": "41329485",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot giant Neopanamax container ship"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot dry cracked earth drought landscape"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide drone view expanded panama canal locks"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Modern Crisis",
+            "hi": "आधुनिक संकट",
+            "es": "La crisis moderna",
+            "pt": "A crisis moderna"
+          },
+          "sub": {
+            "en": "04",
+            "hi": "04",
+            "es": "04",
+            "pt": "04"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "Ranked by civil engineers as one of the Seven Wonders of the Modern World, the Panama Canal remains an enduring triumph of human determination, incredible sacrifice, and planetary-scale engineering.",
+        "hi": "सिविल इंजीनियर्स द्वारा आधुनिक दुनिया के सात अजूबों में से एक माना गया, पनामा नहर मानव महत्वाकांक्षा और महान बलिदान का प्रतीक है।",
+        "es": "Clasificado por ingenieros civiles como una de las Siete Maravillas del Mundo Moderno, el Canal de Panamá sigue siendo un monumento a la ambición humana.",
+        "pt": "Classificado por engenheiros civis como uma das Sete Maravilhas do Mundo Moderno, o Canal do Panamá continua sendo um monumento à ambição humana."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot ocean horizon ship sunset",
+          "id": "28575665",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic sunset aerial panama canal lock",
+          "id": "41329485",
+          "takes": [
+            [
+              20,
+              26
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic sunset aerial panama canal lock"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion ship propeller stirring water"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide establishing shot ocean horizon ship sunset"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Panama Canal Authority / ASCE",
+            "hi": "स्रोत: पनामा नहर प्राधिकरण / ASCE",
+            "es": "Fuente: Autoridad del Canal de Panamá / ASCE",
+            "pt": "Fonte: Autoridade do Canal do Panamá / ASCE"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "music": {
+    "mood": "triumph",
+    "styles": [
+      "cinematic orchestral build",
+      "heavy brass theme",
+      "epic percussion pulse"
+    ],
+    "peak": "s12"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Panama Canal",
+      "url": "https://en.wikipedia.org/wiki/Panama_Canal",
+      "claims": [
+        "The Panama Canal (Spanish: Canal de Panamá) is an artificial 82-kilometer (51-mile) waterway in Panama that connects the Caribbean Sea in the Atlantic Ocean with the Pacific Ocean.",
+        "Locks at each end lift ships up to Gatun Lake, an artificial fresh water lake 26 meters (85 ft) above sea level, created by damming the Chagres River and Lake Alajuela to reduce the amount of excavation work required for the canal.",
+        "An average of 200,000,000 litres (52 million US gallons) of fresh water is used in a single passing of a ship.",
+        "The death toll from 1881 to 1889 was estimated at over 22,000, of whom as many as 5,000 were French citizens.",
+        "The French effort went bankrupt in 1889 after reportedly spending US$287,000,000 ($10.3 billion in 2025); an estimated 22,000 men died from disease and accidents, and the savings of 800,000 investors were lost.",
+        "By 2012, more than 815,000 vessels had passed through the canal.",
+        "In 2017, it took ships an average of 11.38 hours to pass between the canal's two outer locks.",
+        "Annual traffic has risen from about 1,000 ships in 1914, when the canal opened, to 14,702 vessels in 2008, for a total of 333.7 million Panama Canal/Universal Measurement System (PC/UMS) tons.",
+        "The idea of the Panama Canal dates back to 1513, when the Spanish conquistador Vasco Núñez de Balboa (c.1475–1519) first crossed the Isthmus of Panama.",
+        "France began work on the canal in 1881, but stopped in 1889 because of a lack of investors' confidence due to engineering problems and a high worker mortality rate.",
+        "The US took over the project in 1904 and opened the canal in 1914.",
+        "A third, wider lane of locks was constructed between September 2007 and May 2016. The expanded waterway began commercial operation on 26 June 2016."
+      ]
+    }
+  ],
+  "youtube": {
+    "summary": {
+      "en": "Discover how the Panama Canal lifts massive container ships 26 meters above sea level to cross Central America. Learn about the brutal engineering history that cost over 22,000 lives during construction.",
+      "hi": "जानिए कैसे पनामा नहर विशाल जहाजों को समुद्र तल से 26 मीटर ऊपर उठाकर मध्य अमेरिका पार कराती है। उस घातक इंजीनियरिंग इतिहास के बारे में जानें जिसने 22,000 से अधिक जानें लीं।",
+      "es": "Descubre cómo el Canal de Panamá eleva gigantescos portacontenedores a 26 metros sobre el nivel del mar. Conoce la brutal historia de ingeniería que costó más de 22.000 vidas.",
+      "pt": "Descubra como o Canal do Panamá eleva gigantescos navios de contêineres a 26 metros acima do nível do mar. Conheça a história de engenharia que custou mais de 22.000 vidas."
+    },
+    "points": [
+      {
+        "en": "The artificial waterway stretches 82 kilometers across Panama.",
+        "hi": "यह कृत्रिम जलमार्ग पनामा में 82 किलोमीटर तक फैला है।",
+        "es": "La vía navegable artificial se extiende 82 kilómetros a través de Panamá.",
+        "pt": "A via marítima artificial estende-se por 82 quilômetros através do Panamá."
+      },
+      {
+        "en": "Locks raise ships 26 meters up to Gatun Lake.",
+        "hi": "लॉक जहाजों को 26 मीटर ऊपर गार्टन झील तक उठाते हैं।",
+        "es": "Las esclusas elevan los barcos 26 metros hasta el lago Gatún.",
+        "pt": "As eclusas elevam os navios 26 metros até o Lago Gatún."
+      },
+      {
+        "en": "Each ship transit uses 200,000,000 litres of fresh water.",
+        "hi": "प्रत्येक जहाज़ के गुज़रने पर 20,00,00,000 लीटर ताज़ा पानी इस्तेमाल होता है।",
+        "es": "Cada tránsito utiliza 200.000.000 de litros de agua dulce.",
+        "pt": "Cada travessia de navio usa 200.000.000 de litros de água doce."
+      },
+      {
+        "en": "More than 22,000 workers died during French construction between 1881 and 1889.",
+        "hi": "1881 से 1889 के बीच फ्रांसीसी निर्माण के दौरान 22,000 से अधिक मज़दूर मारे गए।",
+        "es": "Más de 22.000 trabajadores murieron durante la construcción francesa.",
+        "pt": "Mais de 22.000 trabalhadores morreram durante a construção francesa."
+      }
+    ],
+    "keywords": [
+      "panamacanal",
+      "engineering",
+      "megastructures",
+      "history"
+    ]
+  },
+  "engage": {
+    "ask": {
+      "en": "Would you ever travel through the Panama Canal locks on a cruise ship?",
+      "hi": "क्या आप कभी क्रूज़ जहाज़ पर पनामा नहर के लॉकों से गुज़रना चाहेंगे?",
+      "es": "¿Viajarías alguna vez a través de las esclusas del Canal de Panamá en un crucero?",
+      "pt": "Você viajaria pelas eclusas do Canal do Panamá em um navio de cruzeiro?"
+    },
+    "hookText": {
+      "en": "EARTH'S GREATEST *SHORTCUT*",
+      "hi": "धरती का सबसे बड़ा *शॉर्टकट*",
+      "es": "EL MAYOR *ATAJO* DEL MUNDO",
+      "pt": "O MAIOR *ATALHO* DA TERRA"
+    },
+    "loop": {
+      "en": "And before any ship could enter this giant channel, thousands paid the ultimate price...",
+      "hi": "और इससे पहले कि कोई जहाज़ इस विशाल नहर में प्रवेश कर पाता, हज़ारो ने अपनी जान देकर इसकी कीमत चुकाई...",
+      "es": "Y antes de que cualquier barco pudiera entrar en este canal gigante, miles pagaron el precio más alto...",
+      "pt": "E antes que qualquer navio pudesse entrar neste canal gigante, milhares pagaram o preço supremo..."
+    },
+    "share": {
+      "en": "Share this with anyone fascinated by human engineering feats.",
+      "hi": "इसे किसी भी ऐसे व्यक्ति के साथ साझा करें जो मानव इंजीनियरिंग से मोहित है।",
+      "es": "Comparte esto con cualquiera que esté fascinado por la ingeniería humana.",
+      "pt": "Compartilhe isso com qualquer pessoa fascinada por engenharia humana."
+    }
+  }
+}
