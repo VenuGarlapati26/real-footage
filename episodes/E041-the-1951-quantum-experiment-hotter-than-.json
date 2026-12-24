@@ -1,0 +1,1271 @@
+{
+  "id": "E041",
+  "status": "approved",
+  "topic": "tech",
+  "angle": "record",
+  "look": "neon",
+  "title": {
+    "en": "The 1951 Quantum Experiment Hotter Than Infinity",
+    "hi": "1951 का क्वांटम प्रयोग जो अनंत से भी अधिक गर्म था",
+    "es": "El experimento cuántico de 1951 más caliente que el infinito",
+    "pt": "O experimento quântico de 1951 mais quente que o infinito"
+  },
+  "thumb": {
+    "en": "BEYOND ABSOLUTE ZERO",
+    "hi": "परम शून्य से परे",
+    "es": "MÁS ALLÁ DEL CERO ABSOLUTO",
+    "pt": "ALÉM DO ZERO ABSOLUTO"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before your physics teacher stops you, in nineteen fifty-one scientists broke absolute zero, but how?",
+        "hi": "इससे पहले कि आपके भौतिकी शिक्षक आपको रोकें, 1951 में वैज्ञानिकों ने परम शून्य को तोड़ दिया, लेकिन कैसे?",
+        "es": "Antes de que tu profesor de física te detenga, en 1951 los científicos rompieron el cero absoluto, ¿pero cómo?",
+        "pt": "Antes que seu professor de física te pare, em 1951 os cientistas quebraram o zero absoluto, mas como?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up laser optics matrix",
+          "id": "34663570",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion glowing particle wave beam",
+          "id": "12920671",
+          "takes": [
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion glowing particle wave beam",
+          "id": "7101912",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up laser optics matrix"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide tracking shot physics laboratory glow"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion glowing particle wave beam"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "BEYOND ABSOLUTE ZERO",
+            "hi": "परम शून्य से परे",
+            "es": "MÁS ALLÁ DEL CERO ABSOLUTO",
+            "pt": "ALÉM DO ZERO ABSOLUTO"
+          },
+          "sub": {
+            "en": "Sub-Absolute Zero Quantum States",
+            "hi": "परम शून्य से नीचे क्वांटम स्थितियां",
+            "es": "Estados cuánticos por debajo del cero absoluto",
+            "pt": "Estados quânticos abaixo do zero absoluto"
+          },
+          "at": 1.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "In quantum physics, absolute zero is not the ultimate stopping point, because negative kelvin temperatures are actually hotter than infinite temperature.",
+        "hi": "क्वांटम भौतिकी में, परम शून्य अंतिम रोक बिंदु नहीं है, क्योंकि ऋणात्मक केल्विन तापमान वास्तव में अनंत तापमान से भी अधिक गर्म होते हैं।",
+        "es": "En física cuántica, el cero absoluto no es el punto final, porque las temperaturas kelvin negativas son en realidad más calientes que la temperatura infinita.",
+        "pt": "Na física quântica, o zero absoluto não é o ponto final, porque temperaturas kelvin negativas são na verdade mais quentes que a temperatura infinita."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse glowing plasma wave energy",
+          "id": "35484445",
+          "takes": [
+            [
+              12,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot liquid nitrogen freezing microchip",
+          "id": "7122684",
+          "takes": [
+            [
+              20,
+              26
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse glowing plasma wave energy",
+          "id": "36284140",
+          "takes": [
+            [
+              104,
+              110
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot liquid nitrogen freezing microchip"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot dark particle accelerator tunnel"
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse glowing plasma wave energy"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "0",
+            "hi": "0",
+            "es": "0",
+            "pt": "0"
+          },
+          "sub": {
+            "en": "Kelvin absolute boundary",
+            "hi": "केल्विन परम सीमा",
+            "es": "Límite absoluto kelvin",
+            "pt": "Limite absoluto kelvin"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "First predicted by Lars Onsager in nineteen forty-nine, researchers observed this phenomenon experimentally in nineteen fifty-one using nuclear spins of a lithium fluoride crystal.",
+        "hi": "1949 में लार्स ऑनसेगर द्वारा पहली बार अनुमान लगाया गया, शोधकर्ताओं ने 1951 में लिथियम फ्लोराइड क्रिस्टल के परमाणु चक्रण का उपयोग करके इस घटना को देखा।",
+        "es": "Predicho por primera vez por Lars Onsager en 1949, los investigadores observaron este fenómeno en 1951 usando espines nucleares de un cristal de fluoruro de litio.",
+        "pt": "Previsto pela primeira vez por Lars Onsager em 1949, pesquisadores observaram esse fenômeno em 1951 usando spins nucleares de um cristal de fluoreto de lítio."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "extreme close up glowing crystal lattice",
+          "id": "3770189",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up glowing crystal lattice",
+          "id": "5936485",
+          "takes": [
+            [
+              68,
+              74
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot quantum research facility night",
+          "id": "41564914",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up glowing crystal lattice"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion magnetic fluid spike alignment"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot quantum research facility night"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1949",
+            "hi": "1949",
+            "es": "1949",
+            "pt": "1949"
+          },
+          "sub": {
+            "en": "first theoretical prediction",
+            "hi": "पहला सैद्धांतिक अनुमान",
+            "es": "primera predicción teórica",
+            "pt": "primeira predição teórica"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "If a system at minus three hundred kelvin touches an identical system at three hundred kelvin, heat flows directly out.",
+        "hi": "यदि माइनस तीन सौ केल्विन वाली प्रणाली तीन सौ केल्विन वाली समान प्रणाली को छूती है, तो ऊष्मा सीधे बाहर बहती है।",
+        "es": "Si un sistema a menos trescientos kelvin toca un sistema idéntico a trescientos kelvin, el calor fluye directamente hacia afuera.",
+        "pt": "Se um sistema a menos trezentos kelvin toca um sistema idêntico a trezentos kelvin, o calor flui diretamente para fora."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion heat wave distortion red",
+          "id": "15431865",
+          "takes": [
+            [
+              0,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up spark dissipation background",
+          "id": "5647310",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up spark dissipation background",
+          "id": "19224470",
+          "takes": [
+            [
+              6,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion heat wave distortion red"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot energy transfer plasma tube"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up spark dissipation background"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "This population inversion turns our standard understanding of thermal energy upside down, proving cold states can become infinitely hot.",
+        "hi": "यह जनसंख्या व्युत्क्रमण तापीय ऊर्जा की हमारी मानक समझ को उलट देता है, यह साबित करता है कि ठंडी स्थितियाँ अत्यंत गर्म हो सकती हैं।",
+        "es": "Esta inversión de población da la vuelta a nuestra comprensión estándar de la energía térmica, demostrando que los estados fríos pueden volverse extremadamente calientes.",
+        "pt": "Esta inversão de população vira nossa compreensão padrão da energia térmica de cabeça para baixo, provando que estados frios podem ficar extremamente quentes."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse glowing circuit board lines",
+          "id": "36387552",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse glowing circuit board lines",
+          "id": "37013442",
+          "takes": [
+            [
+              4,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse glowing circuit board lines"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial drone shot modern physics institute"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia, Negative temperature",
+            "hi": "स्रोत: विकिपीडिया, ऋणात्मक तापमान",
+            "es": "Fuente: Wikipedia, Temperatura negativa",
+            "pt": "Fonte: Wikipedia, Temperatura negativa"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "So before your mind stops trying to grasp quantum limits, remember how cold can turn hot...",
+        "hi": "तो इससे पहले कि आपका दिमाग क्वांटम सीमाओं को समझना बंद कर दे, याद रखें कि ठंड कैसे गर्म में बदल सकती है...",
+        "es": "Así que antes de que tu mente deje de intentar comprender los límites cuánticos, recuerda cómo el frío puede volverse caliente...",
+        "pt": "Então antes que sua mente pare de tentar entender os limites quânticos, lembre-se de como o frio pode virar quente..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up laser optics matrix",
+          "id": "34663570",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up laser optics matrix",
+          "id": "3649581",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up laser optics matrix"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide tracking shot physics laboratory glow"
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "To understand this unexpected phenomenon, we must look at how energy spreads across atomic particles. At ordinary positive temperatures, lower energy states are more likely to be occupied than higher energy states. Most particles simply stay near the bottom.",
+        "hi": "इस अप्रत्याशित घटना को समझने के लिए, हमें यह देखना होगा कि परमाणु कणों में ऊर्जा कैसे फैलती है। सामान्य धनात्मक तापमान पर, उच्च ऊर्जा अवस्थाओं की तुलना में निचली ऊर्जा अवस्थाओं के कब्जे में होने की संभावना अधिक होती है। अधिकांश कण बस नीचे के पास रहते हैं।",
+        "es": "Para comprender este fenómeno inesperado, debemos observar cómo se distribuye la energía entre las partículas atómicas. A temperaturas positivas ordinarias, es más probable que se ocupen los estados de menor energía que los de mayor energía. La mayoría simplemente se queda en el fondo.",
+        "pt": "Para entender esse fenômeno inesperado, devemos observar como a energia se espalha pelas partículas atômicas. Em temperaturas positivas ordinárias, é mais provável que os estados de menor energia sejam ocupados do que os de maior energia. A maioria simplesmente fica perto do fundo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up particle simulation glowing",
+          "id": "40863359",
+          "takes": [
+            [
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot blue energy wave pulse",
+          "id": "29874792",
+          "takes": [
+            [
+              1,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot blue energy wave pulse",
+          "id": "11851037",
+          "takes": [
+            [
+              1,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up particle simulation glowing"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion molecular movement abstract visual"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot blue energy wave pulse"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Particle Energy Distributions",
+            "hi": "कण ऊर्जा वितरण",
+            "es": "Distribución de energía de partículas",
+            "pt": "Distribuição de energia das partículas"
+          },
+          "sub": {
+            "en": "01",
+            "hi": "01",
+            "es": "01",
+            "pt": "01"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "When energy is constantly added into specific quantum systems, particles flip upward into higher states. If more particles populate higher energy states than lower ones, population inversion occurs, causing the system to reach a true negative thermodynamic temperature.",
+        "hi": "जब विशिष्ट क्वांटम प्रणालियों में ऊर्जा लगातार जोड़ी जाती है, तो कण उच्च अवस्थाओं में चले जाते हैं। यदि अधिक कण निचली अवस्थाओं की तुलना में उच्च ऊर्जा अवस्थाओं को आबाद करते हैं, तो जनसंख्या व्युत्क्रमण होता है, जिससे प्रणाली वास्तविक ऋणात्मक थर्मोडायनामिक तापमान तक पहुंच जाती है।",
+        "es": "Cuando se añade energía continuamente a sistemas cuánticos específicos, las partículas cambian a estados superiores. Si más partículas ocupan estados de alta energía que de baja energía, ocurre la inversión de población, haciendo que el sistema alcance una temperatura termodinámica negativa real.",
+        "pt": "Quando a energia é continuamente adicionada a sistemas quânticos específicos, as partículas mudam para estados superiores. Se mais partículas ocupam estados de alta energia do que de baixa energia, ocorre a inversão de população, fazendo o sistema atingir uma temperatura termodinâmica negativa real."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion laser light scatter prism",
+          "id": "29978771",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion laser light scatter prism",
+          "id": "13306930",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot night city glowing grid",
+          "id": "40983292",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion laser light scatter prism"
+        },
+        {
+          "provider": "pixabay",
+          "q": "extreme close up glowing fiber optic"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot night city glowing grid"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "In everyday physical systems like gas or dust, particle kinetic energy can increase without bound. Because there is no upper energy limit, adding heat always increases entropy, making negative temperatures completely impossible for ordinary matter.",
+        "hi": "गैस या धूल जैसी रोजमर्रा की भौतिक प्रणालियों में, कणों की गतिज ऊर्जा बिना किसी सीमा के बढ़ सकती है। क्योंकि कोई ऊपरी ऊर्जा सीमा नहीं है, गर्मी जोड़ने से हमेशा एन्ट्रापी बढ़ती है, जिससे सामान्य पदार्थ के लिए ऋणात्मक तापमान पूरी तरह से असंभव हो जाता है।",
+        "es": "En los sistemas físicos cotidianos como el gas o el polvo, la energía cinética puede aumentar sin límite. Al no haber un límite superior de energía, añadir calor siempre aumenta la entropía, haciendo que las temperaturas negativas sean imposibles para la materia ordinaria.",
+        "pt": "Em sistemas físicos do dia a dia como gás ou poeira, a energia cinética pode aumentar sem limite. Como não há limite superior de energia, adicionar calor sempre aumenta a entropia, tornando temperaturas negativas impossíveis para a matéria ordinária."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion smoke plume dark space",
+          "id": "2324166",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion smoke plume dark space",
+          "id": "10004412",
+          "takes": [
+            [
+              10,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion smoke plume dark space",
+          "id": "6071224",
+          "takes": [
+            [
+              12,
+              22
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion smoke plume dark space"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up dust particles floating"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot high speed fluid motion"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "However, when a quantum system has a strict maximum energy limit, adding extra energy causes entropy to fall. This reversed relationship between entropy and energy is what mathematically defines a system with a negative temperature on the kelvin scale.",
+        "hi": "हालांकि, जब किसी क्वांटम प्रणाली की एक सख्त अधिकतम ऊर्जा सीमा होती है, तो अतिरिक्त ऊर्जा जोड़ने से एन्ट्रापी गिर जाती है। एन्ट्रापी और ऊर्जा के बीच यह उलटा संबंध ही गणितीय रूप से केल्विन पैमाने पर ऋणात्मक तापमान वाली प्रणाली को परिभाषित करता है।",
+        "es": "Sin embargo, cuando un sistema cuántico tiene un límite de energía máximo estricto, añadir energía extra hace que la entropía disminuya. Esta relación invertida entre entropía y energía es lo que define matemáticamente un sistema con temperatura negativa.",
+        "pt": "No entanto, quando um sistema quântico tem um limite de energia máximo estrito, adicionar energia extra faz a entropia diminuir. Esta relação invertida entre entropia e energia é o que define matematicamente um sistema com temperatura negativa."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro shot magnetic levitation superconductor experiment",
+          "id": "41821812",
+          "takes": [
+            [
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up crystal lattice glow",
+          "id": "3770189",
+          "takes": [
+            [
+              3,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up crystal lattice glow",
+          "id": "5936485",
+          "takes": [
+            [
+              70,
+              78
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot magnetic levitation superconductor experiment"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse glowing particle flow tunnel"
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up crystal lattice glow"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "Theoretical physicist Lars Onsager first predicted negative temperatures in nineteen forty-nine while studying two dimensional vortices in a bounded area. He realized bounded phase space forces entropy to peak and then drop at maximum energy.",
+        "hi": "सैद्धांतिक भौतिक विज्ञानी लार्स ऑनसेगर ने 1949 में एक सीमित क्षेत्र में दो-आयामी भंवरों का अध्ययन करते हुए पहली बार ऋणात्मक तापमान का अनुमान लगाया था। उन्होंने महसूस किया कि सीमित चरण स्थान एन्ट्रापी को चरम पर पहुंचने और फिर अधिकतम ऊर्जा पर गिरने के लिए मजबूर करता है।",
+        "es": "El físico teórico Lars Onsager predijo por primera vez las temperaturas negativas en 1949 mientras estudiaba vórtices bidimensionales en un área acotada. Se dio cuenta de que el espacio de fases acotado obliga a la entropía a alcanzar un pico y luego caer.",
+        "pt": "O físico teórico Lars Onsager previu pela primeira vez temperaturas negativas em 1949 enquanto estudava vértices bidimensionais em uma área limitada. Ele percebeu que o espaço de fases limitado força a entropia a atingir um pico e depois cair."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up liquid vortex whirlpool",
+          "id": "2833611",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up liquid vortex whirlpool",
+          "id": "9667989",
+          "takes": [
+            [
+              54,
+              62
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion ink drop spinning water",
+          "id": "4508061",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up liquid vortex whirlpool"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot dark geometric spiral animation"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion ink drop spinning water"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Onsager's Vortex Prediction",
+            "hi": "ऑनसेगर की भंवर भविष्यवाणी",
+            "es": "Predicción de vórtice de Onsager",
+            "pt": "Predição de vórtice de Onsager"
+          },
+          "sub": {
+            "en": "02",
+            "hi": "02",
+            "es": "02",
+            "pt": "02"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "Just two years later in nineteen fifty-one, researchers Purcell and Pound found experimental evidence using nuclear spins in a lithium fluoride crystal. By manipulating magnetic fields, high energy spin states were forced to outnumber lower states.",
+        "hi": "ठीक दो साल बाद 1951 में, शोधकर्ता पर्सेल और पाउंड ने लिथियम फ्लोराइड क्रिस्टल में परमाणु चक्रण का उपयोग करके प्रायोगिक प्रमाण पाया। चुंबकीय क्षेत्रों में हेरफेर करके, उच्च ऊर्जा चक्रण अवस्थाओं को निचली अवस्थाओं से अधिक होने के लिए मजबूर किया गया था।",
+        "es": "Solo dos años después, en 1951, los investigadores Purcell y Pound encontraron evidencia experimental usando espines nucleares en un cristal de fluoruro de litio. Al manipular campos magnéticos, los estados de alta energía superaron a los inferiores.",
+        "pt": "Apenas dois anos depois, em 1951, os pesquisadores Purcell e Pound encontraram evidências experimentais usando spins nucleares em um cristal de fluoreto de lítio. Ao manipular campos magnéticos, estados de alta energia superaram os inferiores."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "extreme close up glowing quartz crystal",
+          "id": "7792946",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up glowing quartz crystal",
+          "id": "7964955",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot laboratory laser optics table",
+          "id": "8325858",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up glowing quartz crystal"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion electromagnetic field visual coil"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot laboratory laser optics table"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1951",
+            "hi": "1951",
+            "es": "1951",
+            "pt": "1951"
+          },
+          "sub": {
+            "en": "first lab proof",
+            "hi": "पहला प्रयोगशाला प्रमाण",
+            "es": "primera prueba de laboratorio",
+            "pt": "primeira prova de laboratório"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "If a system at minus three hundred kelvin is brought into thermal contact with an identical system at three hundred kelvin, the final equilibrium temperature is not zero kelvin, but is plus or minus infinity kelvin.",
+        "hi": "यदि माइनस तीन सौ केल्विन वाले तंत्र को तीन सौ केल्विन वाले समान तंत्र के साथ तापीय संपर्क में लाया जाता है, तो अंतिम संतुलन तापमान शून्य केल्विन नहीं है, बल्कि प्लस या माइनस अनंत केल्विन है।",
+        "es": "Si un sistema a menos trescientos kelvin se pone en contacto térmico con un sistema idéntico a trescientos kelvin, la temperatura de equilibrio final no es cero kelvin, sino más o menos infinito kelvin.",
+        "pt": "Se um sistema a menos trezentos kelvin é colocado em contato térmico com um sistema idêntico a trezentos kelvin, a temperatura de equilíbrio final não é zero kelvin, mas mais ou menos infinito kelvin."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse intense red blue plasma",
+          "id": "35349199",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse intense red blue plasma",
+          "id": "6791694",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot dark electric power grid",
+          "id": "35946782",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse intense red blue plasma"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up energy clash wave"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot dark electric power grid"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "This surprising jump happens because inverse temperature, known as thermodynamic beta, is a continuous scale. Beta moves smoothly from positive infinity down to negative infinity without experiencing sudden mathematical breaks.",
+        "hi": "यह आश्चर्यजनक उछाल इसलिए होता है क्योंकि व्युत्क्रम तापमान, जिसे थर्मोडायनामिक बीटा के रूप में जाना जाता है, एक निरंतर पैमाना है। बीटा बिना किसी अचानक गणितीय रुकावट के धनात्मक अनंत से ऋणात्मक अनंत तक सुचारू रूप से चलता है।",
+        "es": "Este salto sorprendente ocurre porque la temperatura inversa, conocida como beta termodinámica, es una escala continua. Beta se mueve suavemente desde el infinito positivo hasta el infinito negativo sin rupturas matemáticas.",
+        "pt": "Esse salto surpreendente ocorre porque a temperatura inversa, conhecida como beta termodinâmica, é uma escala contínua. Beta se move suavemente do infinito positivo até o infinito negativo sem interrupções matemáticas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot neon oscilloscope line frequency",
+          "id": "40320826",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion wave motion neon fluid",
+          "id": "10827750",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion wave motion neon fluid",
+          "id": "10881640",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot neon oscilloscope line frequency"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro shot digital data pulse server"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion wave motion neon fluid"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Thermodynamic Beta",
+            "hi": "थर्मोडायनामिक बीटा",
+            "es": "Beta termodinámica",
+            "pt": "Beta termodinâmica"
+          },
+          "sub": {
+            "en": "03",
+            "hi": "03",
+            "es": "03",
+            "pt": "03"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "We actually see population inversion in modern quantum technologies like laser physics. Lasers require forcing atoms into higher energy states, creating the exact non equilibrium conditions needed to generate intense coherent beams of light.",
+        "hi": "हम वास्तव में लेजर भौतिकी जैसी आधुनिक क्वांटम तकनीकों में जनसंख्या व्युत्क्रमण देखते हैं। लेजर को परमाणुओं को उच्च ऊर्जा अवस्थाओं में धकेलने की आवश्यकता होती है, जिससे प्रकाश की बीम उत्पन्न करने के लिए आवश्यक स्थिति बनती है।",
+        "es": "Realmente vemos la inversión de población en tecnologías cuánticas modernas como la física de láseres, forzando a los átomos a estados de mayor energía para generar haces intensos de luz.",
+        "pt": "Realmente vemos a inversão de população em tecnologias quânticas modernas como a física de lasers, forçando os átomos a estados de maior energia para gerar feixes intensos de luz."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion laser beam hitting crystal",
+          "id": "13306930",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion laser beam hitting crystal",
+          "id": "13306927",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up green industrial laser",
+          "id": "31011799",
+          "takes": [
+            [
+              20,
+              26
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up green industrial laser"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot high power red laser"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion laser beam hitting crystal"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "A substance with a negative temperature is not colder than absolute zero, but rather it is hotter than infinite temperature. Heat will always flow out from negative temperature systems into positive ones.",
+        "hi": "ऋणात्मक तापमान वाला पदार्थ परम शून्य से अधिक ठंडा नहीं होता, बल्कि अनंत तापमान से अधिक गर्म होता है। ऊष्मा हमेशा ऋणात्मक तापमान प्रणालियों से धनात्मक प्रणालियों में बाहर की ओर बहेगी।",
+        "es": "Una sustancia con temperatura negativa no es más fría que el cero absoluto, sino que es más caliente que la temperatura infinita. El calor siempre fluirá hacia afuera de los sistemas negativos hacia los positivos.",
+        "pt": "Uma substância com temperatura negativa não é mais fria que o zero absoluto, mas sim mais quente que a temperatura infinita. O calor sempre fluirá de sistemas com temperatura negativa para os positivos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up vibrating atom lattice",
+          "id": "35072412",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up vibrating atom lattice",
+          "id": "35063024",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up vibrating atom lattice",
+          "id": "10827751",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up vibrating atom lattice"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot cryogenic research chamber"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion frost forming glass pane"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "In extreme ultracold systems, several hours were reported for silver and rhodium at picokelvin temperatures to return to normal equilibrium, giving physicists ample time to measure these mind bending quantum states.",
+        "hi": "चरम अति-शीतल प्रणालियों में, पिकोकेल्विन तापमान पर चांदी और रोडियम को सामान्य संतुलन में लौटने के लिए कई घंटे की सूचना मिली थी, जिससे भौतिकविदों को इन क्वांटम अवस्थाओं को मापने के लिए पर्याप्त समय मिला।",
+        "es": "En sistemas ultrafríos extremos, se informaron varias horas para que la plata y el rodio a temperaturas picokelvin volvieran al equilibrio normal, dando tiempo a los físicos para medirlos.",
+        "pt": "Em sistemas ultra-frios extremos, foram relatadas várias horas para que a prata e o ródio em temperaturas picokelvin voltassem ao equilíbrio normal, dando tempo aos físicos para medi-los."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse glowing quantum sensor array",
+          "id": "35313484",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up pure silver metallic",
+          "id": "3752520",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse glowing quantum sensor array",
+          "id": "38560813",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up pure silver metallic"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot liquid helium tank vapor"
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse glowing quantum sensor array"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    }
+  ],
+  "music": {
+    "mood": "investigate",
+    "styles": [
+      "ambient quantum drone",
+      "cinematic sub bass",
+      "glitch synth pulses"
+    ],
+    "peak": "s4"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Negative temperature",
+      "url": "https://en.wikipedia.org/wiki/Negative_temperature",
+      "claims": [
+        "The possibility of negative temperatures was first predicted by Lars Onsager in 1949.",
+        "found experimentally in 1951, when Purcell and Pound observed evidence for them in the nuclear spins of a lithium fluoride crystal",
+        "if a system at −300 K is brought into thermal contact with an identical system at 300 K, the final equilibrium temperature is not 0 K, but is ±∞ K.",
+        "several hours were reported for silver and rhodium at picokelvin temperatures.",
+        "A substance with a negative temperature is not colder than absolute zero, but rather it is hotter than infinite temperature.",
+        "population inversion in laser physics"
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Did you know temperatures could go beyond infinity?",
+      "hi": "क्या आपको पता था कि तापमान अनंत से भी आगे जा सकता है?",
+      "es": "¿Sabías que la temperatura podía ir más allá del infinito?",
+      "pt": "Você sabia que a temperatura podia ir além do infinito?"
+    },
+    "hookText": {
+      "en": "BEYOND *ABSOLUTE ZERO*",
+      "hi": "परम *शून्य* से परे",
+      "es": "MÁS ALLÁ DEL *CERO ABSOLUTO*",
+      "pt": "ALÉM DO *ZERO ABSOLUTO*"
+    },
+    "loop": {
+      "en": "So before your mind stops trying to grasp quantum limits, remember how cold can turn hot...",
+      "hi": "तो इससे पहले कि आपका दिमाग क्वांटम सीमाओं को समझना बंद कर दे, याद रखें कि ठंड कैसे गर्म में बदल सकती है...",
+      "es": "Así que antes de que tu mente deje de intentar comprender los límites cuánticos, recuerda cómo el frío puede volverse caliente...",
+      "pt": "Então antes que sua mente pare de tentar entender os limites quânticos, lembre-se de como o frio pode virar quente..."
+    },
+    "share": {
+      "en": "Text this to anyone who loves weird physics.",
+      "hi": "इसे किसी ऐसे व्यक्ति को टेक्स्ट करें जिसे अजीब भौतिकी पसंद है।",
+      "es": "Mándale esto por mensaje a cualquiera que ame la física rara.",
+      "pt": "Mande isso por mensagem para quem adora física estranha."
+    }
+  },
+  "youtube": {
+    "summary": {
+      "en": "Explore how scientists breached absolute zero in 1951 to create sub-absolute zero quantum systems. Learn how negative kelvin temperatures behave hotter than infinity due to population inversion.",
+      "hi": "जानें कि कैसे वैज्ञानिकों ने 1951 में परम शून्य को पार करके ऋणात्मक केल्विन क्वांटम प्रणालियां बनाईं, जो वास्तव में अनंत से भी अधिक गर्म व्यवहार करती हैं।",
+      "es": "Explora cómo los científicos superaron el cero absoluto en 1951 para crear sistemas cuánticos por debajo del cero absoluto. Aprende cómo las temperaturas kelvin negativas son más calientes que el infinito.",
+      "pt": "Explore como os cientistas ultrapassaram o zero absoluto em 1951 para criar sistemas quânticos abaixo do zero absoluto. Saiba como as temperaturas kelvin negativas se comportam de forma mais quente que o infinito."
+    },
+    "points": [
+      {
+        "en": "First predicted by Lars Onsager in 1949.",
+        "hi": "1949 में लार्स ऑनसेगर द्वारा पहली बार अनुमान लगाया गया।",
+        "es": "Predicho por primera vez por Lars Onsager en 1949.",
+        "pt": "Previsto pela primeira vez por Lars Onsager em 1949."
+      },
+      {
+        "en": "Observed in 1951 in nuclear spins of lithium fluoride crystal.",
+        "hi": "1951 में लिथियम फ्लोराइड क्रिस्टल में देखा गया।",
+        "es": "Observado en 1951 en espines nucleares de cristal de fluoruro de litio.",
+        "pt": "Observado em 1951 em spins nucleares de cristal de fluoreto de lítio."
+      },
+      {
+        "en": "A negative temperature system is hotter than infinite temperature.",
+        "hi": "एक ऋणात्मक तापमान प्रणाली अनंत तापमान से अधिक गर्म होती है।",
+        "es": "Un sistema de temperatura negativa es más caliente que la temperatura infinita.",
+        "pt": "Um sistema de temperatura negativa é mais quente que uma temperatura infinita."
+      },
+      {
+        "en": "Several hours were reported for silver and rhodium at picokelvin temperatures.",
+        "hi": "पिकोकेल्विन तापमान पर चांदी और रोडियम के लिए कई घंटे दर्ज किए गए।",
+        "es": "Se informaron varias horas para la plata y el rodio a temperaturas picokelvin.",
+        "pt": "Foram relatadas várias horas para prata e ródio em temperaturas picokelvin."
+      }
+    ],
+    "keywords": [
+      "quantumphysics",
+      "thermodynamics",
+      "absolutezero",
+      "physicsfacts"
+    ]
+  }
+}

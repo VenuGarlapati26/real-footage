@@ -1,0 +1,1311 @@
+{
+  "id": "E042",
+  "status": "approved",
+  "topic": "extreme-earth",
+  "angle": "what-if",
+  "look": "arctic",
+  "title": {
+    "en": "The Peak Farthest From Earth's Center Isn't Everest",
+    "hi": "पृथ्वी के केंद्र से सबसे दूर की चोटी एवरेस्ट नहीं है",
+    "es": "El pico más alejado del centro de la Tierra no es el Everest",
+    "pt": "O pico mais distante do centro da Terra não é o Everest"
+  },
+  "thumb": {
+    "en": "CLOSEST TO SPACE",
+    "hi": "अंतरिक्ष के सबसे करीब",
+    "es": "MÁS CERCA DEL ESPACIO",
+    "pt": "MAIS PERTO DO ESPAÇO"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before your next flight, remember Everest never reaches closest to space. Why?",
+        "hi": "आपकी अगली उड़ान से पहले, याद रखें एवरेस्ट कभी भी अंतरिक्ष के सबसे करीब नहीं पहुँचता। क्यों?",
+        "es": "Antes de tu próximo vuelo, recuerda que el Everest nunca llega lo más cerca del espacio. ¿Por qué?",
+        "pt": "Antes do seu próximo voo, lembre-se de que o Everest nunca chega o mais perto do espaço. Por quê?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot high mountain peak snow",
+          "id": "41843735",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot high mountain peak snow",
+          "id": "31447979",
+          "takes": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot high mountain peak snow",
+          "id": "7064870",
+          "takes": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial drone shot snowy mountain summit"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot high mountain peak snow"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse clouds over mountain peak"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Farthest Point From Earth's Center",
+            "hi": "पृथ्वी के केंद्र से सबसे दूर का बिंदु",
+            "es": "Punto más alejado del centro de la Tierra",
+            "pt": "Ponto mais distante do centro da Terra"
+          },
+          "sub": {
+            "en": "Mount Chimborazo, Ecuador",
+            "hi": "माउंट चिंबोराज़ो, इक्वाडोर",
+            "es": "Monte Chimborazo, Ecuador",
+            "pt": "Monte Chimborazo, Equador"
+          },
+          "at": 1.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "Because Earth bulges at the equator, Mount Chimborazo in Ecuador reaches farther into space.",
+        "hi": "क्योंकि पृथ्वी भूमध्य रेखा पर उभरी हुई है, इक्वाडोर में माउंट चिंबोराज़ो अंतरिक्ष में अधिक दूर तक जाता है।",
+        "es": "Como la Tierra se ensancha en el ecuador, el monte Chimborazo en Ecuador llega más lejos al espacio.",
+        "pt": "Como a Terra se projeta no equador, o Monte Chimborazo no Equador chega mais longe no espaço."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse clouds mountain ridge",
+          "id": "6693764",
+          "takes": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse clouds mountain ridge",
+          "id": "40953610",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse clouds mountain ridge",
+          "id": "7087134",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "nasa",
+          "q": "earth globe view space equator"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide aerial view chimborazo volcano snow"
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse clouds mountain ridge"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "map",
+          "geo": {
+            "lat": -1.4693,
+            "lon": -78.8169
+          },
+          "text": {
+            "en": "Mount Chimborazo",
+            "hi": "माउंट चिंबोराज़ो",
+            "es": "Monte Chimborazo",
+            "pt": "Monte Chimborazo"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "It is six thousand three hundred eighty-four point four kilometers from Earth's center.",
+        "hi": "यह पृथ्वी के केंद्र से छह हज़ार तीन सौ चौरासी दशमलव चार किलोमीटर दूर है।",
+        "es": "Está a seis mil trescientos ochenta y cuatro coma cuatro kilómetros del centro de la Tierra.",
+        "pt": "Está a seis mil trezentos e oitenta e quatro vírgula quatro quilômetros do centro da Terra."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion glacier ice detail",
+          "id": "7122684",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion glacier ice detail",
+          "id": "4174030",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion glacier ice detail",
+          "id": "6255499",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "nasa",
+          "q": "view of earth equatorial bulge space"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "chimborazo summit snowy peak wide"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion glacier ice detail"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "6,384.4",
+            "hi": "6,384.4",
+            "es": "6.384,4",
+            "pt": "6.384,4"
+          },
+          "sub": {
+            "en": "km from Earth's center",
+            "hi": "किमी पृथ्वी के केंद्र से",
+            "es": "km del centro de la Tierra",
+            "pt": "km do centro da Terra"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "That makes it two point one kilometers farther from the center than Everest's summit.",
+        "hi": "यह इसे एवरेस्ट के शिखर की तुलना में केंद्र से दो दशमलव एक किलोमीटर अधिक दूर बनाता है।",
+        "es": "Eso lo sitúa a dos coma un kilómetros más lejos del centro que la cumbre del Everest.",
+        "pt": "Isso o torna dois vírgula um quilômetros mais distante do centro do que o cume do Everest."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "low angle mountain peak clouds",
+          "id": "4802890",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle mountain peak clouds",
+          "id": "8025541",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle mountain peak clouds",
+          "id": "13180793",
+          "takes": [
+            [
+              4,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "panoramic view snowy peak Andes"
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle mountain peak clouds"
+        },
+        {
+          "provider": "pixabay",
+          "q": "sunset glow snow mountain peak"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "2.1",
+            "hi": "2.1",
+            "es": "2,1",
+            "pt": "2,1"
+          },
+          "sub": {
+            "en": "km farther than Everest",
+            "hi": "किमी एवरेस्ट से आगे",
+            "es": "km más lejos que el Everest",
+            "pt": "km mais distante que o Everest"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "At the summit, Earth's gravity is actually reduced by about one percent.",
+        "hi": "शिखर पर, पृथ्वी का गुरुत्वाकर्षण वास्तव में लगभग एक प्रतिशत कम हो जाता है।",
+        "es": "En la cumbre, la gravedad de la Tierra se reduce en realidad cerca de un uno por ciento.",
+        "pt": "No cume, a gravidade da Terra é reduzida em cerca de um por cento."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cinematic shot alpine mountain ridge",
+          "id": "32070087",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic shot alpine mountain ridge",
+          "id": "32070063",
+          "takes": [
+            [
+              28,
+              32
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic shot alpine mountain ridge",
+          "id": "40555557",
+          "takes": [
+            [
+              4,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "nasa",
+          "q": "earth atmosphere space view"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot high mountain climber snow"
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic shot alpine mountain ridge"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1%",
+            "hi": "1%",
+            "es": "1%",
+            "pt": "1%"
+          },
+          "sub": {
+            "en": "less gravity at summit",
+            "hi": "शिखर पर कम गुरुत्वाकर्षण",
+            "es": "menos gravedad en la cumbre",
+            "pt": "menos gravidade no cume"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "If you ever want to stand as close to the stars as possible...",
+        "hi": "यदि आप कभी भी तारों के जितना संभव हो उतना करीब खड़ा होना चाहते हैं...",
+        "es": "Si alguna vez quieres estar lo más cerca posible de las estrellas...",
+        "pt": "Se você quiser ficar o mais perto possível das estrelas..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "night sky milky way mountain silhouette",
+          "id": "5170522",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "night sky milky way mountain silhouette",
+          "id": "30488448",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "night sky milky way mountain silhouette",
+          "id": "39086426",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "time lapse stars over snow mountain peak"
+        },
+        {
+          "provider": "pexels",
+          "q": "night sky milky way mountain silhouette"
+        },
+        {
+          "provider": "pixabay",
+          "q": "starry night over snow mountain peak"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "Welcome to Chapter One: The Equatorial Bulge. Because Earth rotates, centrifugal force pushes the planet outward along its equator, creating a bulge. This structural shape means sea level itself sits farther from the planet's core near the equator.",
+        "hi": "अध्याय एक में आपका स्वागत है: भूमध्यरेखीय उभार। क्योंकि पृथ्वी घूमती है, अपकेंद्रीय बल ग्रह को भूमध्य रेखा के साथ बाहर की ओर धकेलता है, जिससे एक उभार बनता है। इस संरचनात्मक आकार का अर्थ है कि समुद्र तल स्वयं भूमध्य रेखा के पास ग्रह के मूल से दूर स्थित है।",
+        "es": "Bienvenido al Capítulo Uno: El abultamiento ecuatorial. Como la Tierra gira, la fuerza centrífuga empuja al planeta hacia afuera a lo largo de su ecuador. Esta forma estructural significa que el nivel del mar se sitúa más lejos del núcleo cerca del ecuador.",
+        "pt": "Bem-vindo ao Capítulo Um: A protuberância equatorial. Como a Terra gira, a força centrífuga empurra o planeta para fora ao longo do equador, criando uma protuberância. Essa forma estrutural significa que o próprio nível do mar fica mais distante do núcleo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse clouds over mountain range",
+          "id": "5237615",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse clouds over mountain range",
+          "id": "8947317",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse clouds over mountain range",
+          "id": "11532802",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "nasa",
+          "q": "earth spinning space view equator"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "diagram equatorial bulge earth rotation"
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse clouds over mountain range"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Equatorial Bulge",
+            "hi": "भूमध्यरेखीय उभार",
+            "es": "El abultamiento ecuatorial",
+            "pt": "A protuberância equatorial"
+          },
+          "sub": {
+            "en": "01",
+            "hi": "01",
+            "es": "01",
+            "pt": "01"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "In seventeen forty-six, French scientists journeyed to Ecuador to measure this precise curvature. Their historical geodesy work helped prove that our planet is an oblate spheroid, confirming that the equator extends noticeably outward compared to the frozen poles.",
+        "hi": "सत्रह सौ छियालीस में, फ्रांसीसी वैज्ञानिक इस सटीक वक्रता को मापने के लिए इक्वाडोर गए। उनके ऐतिहासिक भूगणित कार्य ने यह साबित करने में मदद की कि हमारा ग्रह एक चपटा गोलाकार है, जिसकी पुष्टि होती है कि ध्रुवों की तुलना में भूमध्य रेखा बाहर की ओर फैली हुई है।",
+        "es": "En diecisiete cuarenta y seis, científicos franceses viajaron a Ecuador para medir esta curvatura precisa. Su trabajo histórico ayudó a demostrar que nuestro planeta es un esferoide oblato, confirmando que el ecuador se extiende hacia afuera en comparación con los polos.",
+        "pt": "Em dezassete quarenta e seis, cientistas franceses viajaram ao Equador para medir esta curvatura precisa. O seu trabalho histórico ajudou a provar que o nosso planeta é um esferoide oblato, confirmando que o equador se estende para fora em comparação com os polos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot rocky mountain landscape snow",
+          "id": "28651219",
+          "takes": [
+            [
+              0,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot rocky mountain landscape snow",
+          "id": "28963344",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot rocky mountain landscape snow",
+          "id": "11254521",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "vintage map south america geodesy mission"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot rocky mountain landscape snow"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide aerial view snow mountain range"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "Decades later, in June eighteen zero two, explorer Alexander von Humboldt attempted to ascend Chimborazo. He reached a point at five thousand eight hundred seventy-five meters before severe altitude sickness forced his team to descend, setting a world record at the time.",
+        "hi": "दशकों बाद, जून अठारह सौ दो में, खोजकर्ता अलेक्जेंड्रा वॉन हमबोल्ट ने चिंबोराज़ो पर चढ़ने का प्रयास किया। गंभीर ऊंचाई की बीमारी के कारण उनकी टीम को नीचे उतरने के लिए मजबूर होने से पहले वह पांच हजार आठ सौ पचहत्तर मीटर के बिंदु पर पहुंचे।",
+        "es": "Décadas más tarde, en junio de dieciocho cero dos, el explorador Alexander von Humboldt intentó ascender al Chimborazo. Llegó a un punto a cinco mil ochocientos setenta y cinco metros antes de que el mal de altura obligara a su equipo a descender.",
+        "pt": "Décadas mais tarde, em junho de dezoito zero dois, o explorador Alexander von Humboldt tentou subir o Chimborazo. Ele atingiu um ponto aos cinco mil oitocentos e setenta e cinco metros antes que a doença da altitude obrigasse a sua equipa a descer."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion climber stepping on steep snow",
+          "id": "35845168",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion climber stepping on steep snow",
+          "id": "12202612",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion climber stepping on steep snow",
+          "id": "36284145",
+          "takes": [
+            [
+              1,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "historical illustration alexander von humboldt mountain"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion climber stepping on steep snow"
+        },
+        {
+          "provider": "pixabay",
+          "q": "extreme high altitude mountain ridge"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "5,875",
+            "hi": "5,875",
+            "es": "5.875",
+            "pt": "5.875"
+          },
+          "sub": {
+            "en": "meters reached in 1802",
+            "hi": "1802 में पहुंचे मीटर",
+            "es": "metros alcanzados en 1802",
+            "pt": "metros atingidos em 1802"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "Now enter Chapter Two: The Volcano's Hidden History. Chimborazo is not just a high mountain; it is a massive double stratovolcano. About thirty-five thousand years ago, a massive structural collapse generated a huge debris avalanche with an average thickness of forty meters.",
+        "hi": "अब अध्याय दो में प्रवेश करें: ज्वालामुखी का छिपा हुआ इतिहास। चिंबोराज़ो केवल एक ऊंचा पर्वत नहीं है; यह एक विशाल दोहरा स्ट्रैटोवोलकैनो है। लगभग पैंतीस हजार साल पहले, एक बड़े संरचनात्मक पतन ने औसतन चालीस मीटर मोटाई वाला मलबे का हिमस्खलन पैदा किया था।",
+        "es": "Entre al Capítulo Dos: La historia oculta del volcán. El Chimborazo es un masivo estratovolcán doble. Hace unos treinta y cinco mil años, un colapso estructural masivo generó una enorme avalancha de escombros con un espesor promedio de cuarenta metros.",
+        "pt": "Entre no Capítulo Dois: A História Oculta do Vulcão. O Chimborazo é um enorme estratovulcão duplo. Há cerca de trinta e cinco mil anos, um colapso estrutural gerou uma enorme avalanche de detritos com uma espessura média de quarenta metros."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "volcanic rock formation high altitude mountain",
+          "id": "35845166",
+          "takes": [
+            [
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "volcanic rock formation high altitude mountain",
+          "id": "30868942",
+          "takes": [
+            [
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "volcanic rock formation high altitude mountain",
+          "id": "16471023",
+          "takes": [
+            [
+              1,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial shot chimborazo crater ice glacier"
+        },
+        {
+          "provider": "pexels",
+          "q": "volcanic rock formation high altitude mountain"
+        },
+        {
+          "provider": "pixabay",
+          "q": "dramatic mountain ridge volcanic ash rock"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Volcano's Hidden History",
+            "hi": "ज्वालामुखी का छिपा इतिहास",
+            "es": "La historia oculta del volcán",
+            "pt": "A História Oculta do Vulcão"
+          },
+          "sub": {
+            "en": "02",
+            "hi": "02",
+            "es": "02",
+            "pt": "02"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "Its last known volcanic eruption occurred around five hundred fifty AD. Centuries later, on four January eighteen eighty, British mountaineer Edward Whymper finally reached the top peak. To silence skeptics who doubted his achievement, Whymper climbed it a second time that same year.",
+        "hi": "इसका अंतिम ज्ञात ज्वालामुखी विस्फोट लगभग पाँच सौ पचास ईस्वी के आसपास हुआ था। सदियों बाद, चार जनवरी अठारह सौ अस्सी को, ब्रिटिश पर्वतारोही एडवर्ड व्हिम्पर आखिरकार शीर्ष शिखर पर पहुंचे। संदेह करने वालों को शांत करने के लिए, व्हिम्पर ने उसी वर्ष दूसरी बार चढ़ाई की।",
+        "es": "Su última erupción volcánica conocida ocurrió alrededor del año quinientos cincuenta d.C. Siglos después, el cuatro de enero de dieciocho ochenta, el montañista británico Edward Whymper alcanzó la cumbre. Para acallar a los escépticos, volvió a subir ese mismo año.",
+        "pt": "A sua última erupção vulcânica conhecida ocorreu por volta de quinhentos e cinquenta d.C. Séculos depois, a quatro de janeiro de dezoito oitenta, o montanhista britânico Edward Whymper alcançou a cume. Para calar os céticos, subiu uma segunda vez no mesmo ano."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot climber walking on snow ridge",
+          "id": "19579754",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot climber walking on snow ridge",
+          "id": "11417061",
+          "takes": [
+            [
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot climber walking on snow ridge",
+          "id": "19579754",
+          "takes": [
+            [
+              14,
+              21
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "edward whymper mountaineer historical climbing"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot climber walking on snow ridge"
+        },
+        {
+          "provider": "pixabay",
+          "q": "dramatic sun flare snow mountain summit"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "This brings us to Chapter Three: Frozen Disasters. The extreme elevation and unstable ice make this peak incredibly dangerous. In August nineteen seventy-six, SAETA Flight two hundred thirty-two carrying fifty-five passengers and four crew members vanished entirely while flying near the mountain.",
+        "hi": "यह हमें अध्याय तीन पर लाता है: जमी हुई आपदाएँ। अत्यधिक ऊंचाई और अस्थिर बर्फ इस चोटी को बेहद खतरनाक बनाती है। अगस्त उन्नीस सौ छिहत्तर में, पचपन यात्रियों और चार चालक दल के सदस्यों को ले जा रहा सैट फ्लाइट दो सौ बत्तीस रहस्यमयी ढंग से गायब हो गया।",
+        "es": "Esto nos lleva al Capítulo Tres: Desastres congelados. La extrema altitud y el hielo inestable hacen que este pico sea peligroso. En agosto de diecinueve setenta y seis, el vuelo doscientos treinta y dos de SAETA con cincuenta y cinco pasajeros desapareció por completo.",
+        "pt": "Isto leva-nos ao Capítulo Três: Desastres Congelados. A extrema altitude e o gelo instável tornam este pico perigoso. Em agosto de dezanove setenta e seis, o voo duzentos e trinta e dois da SAETA com cinquenta e cinco passageiros desapareceu totalmente."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cinematic drone flight over snow mountain blizzard",
+          "id": "37219534",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic drone flight over snow mountain blizzard",
+          "id": "36600572",
+          "takes": [
+            [
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic drone flight over snow mountain blizzard",
+          "id": "35837645",
+          "takes": [
+            [
+              1,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "thick clouds hovering over high mountain peak"
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic drone flight over snow mountain blizzard"
+        },
+        {
+          "provider": "pixabay",
+          "q": "fog and mist engulfing mountain glacier"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Frozen Disasters",
+            "hi": "जमी हुई आपदाएँ",
+            "es": "Desastres congelados",
+            "pt": "Desastres Congelados"
+          },
+          "sub": {
+            "en": "03",
+            "hi": "03",
+            "es": "03",
+            "pt": "03"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "For decades, the plane remained lost in freezing glaciers. In February two thousand three, after almost twenty-seven years, climbers discovered the wreckage and fifty-nine occupants preserved high up on the mountain at five thousand three hundred ten meters elevation.",
+        "hi": "दशकों तक, विमान जमने वाले ग्लेशियरों में खोया रहा। फरवरी दो हज़ार तीन में, लगभग सत्ताईस वर्षों के बाद, पर्वतारोहियों ने पाँच हज़ार तीन सौ दस मीटर की ऊँचाई पर मलबे और उनसठ यात्रियों के अवशेषों की खोज की।",
+        "es": "Durante décadas, el avión permaneció perdido en los glaciares. En febrero de dos mil tres, tras casi veintisiete años, unos montañistas descubrieron los restos y a los cincuenta y nueve ocupantes preservados a cinco mil trescientos diez metros de altitud.",
+        "pt": "Durante décadas, o avião permaneceu perdido nos glaciares. Em fevereiro de dois mil e três, após quase vinte e sete anos, montanhistas descobriram os destroços e os cinquenta e nove ocupantes a cinco mil trezentos e dez metros de altitude."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion rescue team climbing snow mountain",
+          "id": "32138511",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion rescue team climbing snow mountain",
+          "id": "41740572",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion rescue team climbing snow mountain",
+          "id": "35793370",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "snow covered steep mountain slope glacier"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion rescue team climbing snow mountain"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial drone shot icy mountain glacier crevasse"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "27",
+            "hi": "27",
+            "es": "27",
+            "pt": "27"
+          },
+          "sub": {
+            "en": "years plane was lost in ice",
+            "hi": "साल बर्फ में खोया रहा विमान",
+            "es": "años estuvo el avión perdido en hielo",
+            "pt": "anos o avião ficou perdido no gelo"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "Severe avalanches frequently strike these steep ice slopes. In November nineteen ninety-three, an avalanche buried ten climbers in a crevasse at five thousand seven hundred meters. Decades later in twenty twenty-one, another avalanche swept sixteen climbers, tragically killing six.",
+        "hi": "तेज हिमस्खलन अक्सर इन खड़ी बर्फ की ढलानों से टकराते हैं। नवंबर उन्नीस सौ तिरानवे में, एक हिमस्खलन ने पांच हजार सात सौ मीटर की ऊंचाई पर एक दरार में दस पर्वतारोहियों को दफन कर दिया। दो हजार इक्कीस में, एक और हिमस्खलन में छह लोगों की मौत हो गई।",
+        "es": "Graves avalanchas azotan con frecuencia estas laderas. En noviembre de diecinueve noventa y tres, una avalancha sepultó a diez escaladores a cinco mil setecientos metros. En veinte veintiuno, otra avalancha arrastró a dieciséis escaladores, matando a seis.",
+        "pt": "Grandes avalanches atingem frequentemente estas encostas. Em novembro de dezanove noventa e três, uma avalanche sepultou dez escaladores a cinco mil e setecentos metros. Em vinte vinte e um, outra avalanche arrastou dezassete escaladores, matando seis."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot alpine climbers traversing ice ridge",
+          "id": "27461783",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot alpine climbers traversing ice ridge",
+          "id": "11417061",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot alpine climbers traversing ice ridge",
+          "id": "18284722",
+          "takes": [
+            [
+              8,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "snow avalanche rolling down steep mountain slope"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot alpine climbers traversing ice ridge"
+        },
+        {
+          "provider": "pixabay",
+          "q": "extreme close up crampons walking on hard ice"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Yet despite these hazards, local communities maintain a deep bond with the volcano. For generations, traditional ice harvesters known as Hieleros have hiked up the freezing slopes to mine glacial ice, transporting it down to local city markets.",
+        "hi": "फिर भी इन खतरों के बावजूद, स्थानीय समुदायों का ज्वालामुखी के साथ गहरा नाता है। पीढ़ियों से, हीलेरोस के नाम से जाने जाने वाले पारंपरिक बर्फ निकालने वाले हिमनद की बर्फ निकालने और उसे स्थानीय बाजारों में ले जाने के लिए चढ़ाई करते हैं।",
+        "es": "A pesar de estos peligros, las comunidades locales mantienen un vínculo profundo con el volcán. Durante generaciones, cosechadores de hielo conocidos como Hieleros han subido a las heladas laderas para extraer hielo glacial y venderlo en mercados.",
+        "pt": "Apesar destes perigos, as comunidades locais mantêm uma ligação profunda com o vulcão. Durante gerações, colhedores de gelo conhecidos como Hieleros subiram as encostas congeladas para extrair gelo glacial e vendê-lo nos mercados locais."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "close up cutting block of ice glacier",
+          "id": "8318615",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up cutting block of ice glacier",
+          "id": "34492363",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "indigenous ice harvester hiking snow mountain"
+        },
+        {
+          "provider": "pexels",
+          "q": "close up cutting block of ice glacier"
+        },
+        {
+          "provider": "pixabay",
+          "q": "pack horses walking down alpine mountain trail"
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "In local indigenous mythology, the mountain is revered as Taita Chimborazo, meaning Father Chimborazo. Standing proudly over Ecuador's landscape, it remains a majestic symbol of sacred natural power and geographic wonder featured prominently on the national coat of arms.",
+        "hi": "स्थानीय स्वदेशी पौराणिक कथाओं में, पर्वत को ताइता चिंबोराज़ो यानी पिता चिंबोराज़ो के रूप में पूजा जाता है। इक्वाडोर के परिदृश्य पर गर्व से खड़ा, यह पवित्र प्राकृतिक शक्ति का एक शानदार प्रतीक है जो राष्ट्रीय प्रतीक पर प्रमुखता से प्रदर्शित होता है।",
+        "es": "En la mitología indígena local, la montaña es venerada como Taita Chimborazo, que significa Padre Chimborazo. De pie sobre el paisaje de Ecuador, sigue siendo un símbolo majestuoso de poder natural sagrado que figura en el escudo nacional.",
+        "pt": "Na mitologia indígena local, a montanha é reverenciada como Taita Chimborazo, que significa Pai Chimborazo. Erguendo-se sobre a paisagem do Equador, permanece como um símbolo majestoso de poder sagrado presente no brasão nacional."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "dramatic golden hour shot snowy volcano summit",
+          "id": "38883821",
+          "takes": [
+            [
+              0,
+              13
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dramatic golden hour shot snowy volcano summit",
+          "id": "27500688",
+          "takes": [
+            [
+              2,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "wikimedia",
+          "q": "ecuador coat of arms featuring chimborazo volcano"
+        },
+        {
+          "provider": "pexels",
+          "q": "dramatic golden hour shot snowy volcano summit"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide landscape view vicunas grazing near mountain"
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "So while Mount Everest holds the crown for height above sea level, Chimborazo remains Earth's true pinnacle stretching furthest into the cosmos. Standing on its summit, you are closer to the stars than anywhere else on our planet.",
+        "hi": "इसलिए, जबकि माउंट एवरेस्ट समुद्र तल से ऊंचाई का ताज संभालता है, चिंबोराज़ो पृथ्वी का वास्तविक शिखर बना हुआ है जो अंतरिक्ष में सबसे दूर तक फैला हुआ है। इसके शिखर पर खड़े होकर, आप हमारे ग्रह पर किसी भी अन्य स्थान की तुलना में तारों के सबसे करीब होते हैं।",
+        "es": "Así que, aunque el Monte Everest tiene la corona por su altura sobre el nivel del mar, el Chimborazo sigue siendo la verdadera cumbre de la Tierra que más se extiende hacia el cosmos. En su cima, estás más cerca de las estrellas que en cualquier otro lugar.",
+        "pt": "Assim, enquanto o Monte Everest detém a coroa da altura acima do nível do mar, o Chimborazo continua a ser o verdadeiro pico da Terra que se estende mais longe no cosmos. No seu cume, você está mais perto das estrelas do que em qualquer outro lugar."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion night sky starry view over snow mountain",
+          "id": "41244635",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion night sky starry view over snow mountain",
+          "id": "36482776",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion night sky starry view over snow mountain",
+          "id": "35214871",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "nasa",
+          "q": "view of earth curvature space stars background"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "majestic sunset snow mountain peak Andes"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion night sky starry view over snow mountain"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "music": {
+    "mood": "tension",
+    "styles": [
+      "cinematic dark synth",
+      "deep bass drone",
+      "orchestral tension pulse"
+    ],
+    "peak": "s3"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Chimborazo",
+      "url": "https://en.wikipedia.org/wiki/Chimborazo",
+      "claims": [
+        "reaches a height of 6,263 m (20,548 ft), well below that of Mount Everest at 8,849 m (29,032 ft)",
+        "it is 6,384.4 km (3,967.1 mi) from the Earth's center, 2.1 km (1.3 mi) farther than the summit of Everest (6,382.3 km (3,965.8 mi) from the Earth's center)",
+        "The summit of Chimborazo has about one percent less gravity than the point with the highest gravitational force.",
+        "Chimborazo is in the Chimborazo Province of Ecuador, 150 km (93 mi) south-southwest of the city of Quito, Ecuador.",
+        "Under clear conditions, the summit of Chimborazo can be seen from the coastal city Guayaquil, nearly 140 km (87 mi) away.",
+        "The closest mountain peak, Carihuairazo, is 5.8 mi (9.3 km) from Chimborazo.",
+        "About 35,000 years ago a collapse of Chimborazo produced a debris avalanche with an average thickness of forty meters",
+        "last time around 550 AD ± 150 years",
+        "he and his companions had to return suffering from altitude sickness they reached a point at 5,875 m",
+        "On 4 January 1880, the English climber Edward Whymper reached the summit of Chimborazo.",
+        "In August 1976, SAETA Flight 232 carrying 55 passengers and four crew members aboard a Vickers Viscount from Quito to Cuenca disappeared en route.",
+        "In February 2003, after almost 27 years, the aircraft was found with the bodies of its 59 occupants at an elevation of 5,310 meters (17,420 ft)",
+        "This avalanche buried ten climbers in a crevasse at 18,700 feet (5,700 m).",
+        "An avalanche swept 16 climbers at 6,100 m (20,000ft), killing six.",
+        "Chimborazo has a circumference of 78 miles (126 km) and a diameter of 30 miles (48 km)."
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Would you climb Chimborazo to stand closer to space than Everest?",
+      "hi": "क्या आप एवरेस्ट से भी ज़्यादा अंतरिक्ष के करीब खड़े होने के लिए चिंबोराज़ो पर चढ़ना चाहेंगे?",
+      "es": "¿Escalarías el Chimborazo para estar más cerca del espacio que en el Everest?",
+      "pt": "Você escalaria o Chimborazo para ficar mais perto do espaço do que no Everest?"
+    },
+    "hookText": {
+      "en": "NOT *EVEREST*",
+      "hi": "*एवरेस्ट* नहीं",
+      "es": "NO ES *EVEREST*",
+      "pt": "NÃO É O *EVEREST*"
+    },
+    "loop": {
+      "en": "If you ever want to stand as close to the stars as possible...",
+      "hi": "यदि आप कभी भी तारों के जितना संभव हो उतना करीब खड़ा होना चाहते हैं...",
+      "es": "Si alguna vez quieres estar lo más cerca posible de las estrellas...",
+      "pt": "Se você quiser ficar o mais perto possível das estrelas..."
+    },
+    "share": {
+      "en": "Send this to a friend who thinks Everest is the closest point to space.",
+      "hi": "इसे उस दोस्त को भेजें जो सोचता है कि एवरेस्ट अंतरिक्ष का निकटतम बिंदु है।",
+      "es": "Envíaselo a un amigo que piense que el Everest es el punto más cercano al espacio.",
+      "pt": "Envie isso para um amigo que acha que o Everest é o ponto mais próximo do espaço."
+    }
+  },
+  "youtube": {
+    "summary": {
+      "en": "Discover why Mount Chimborazo in Ecuador, not Mount Everest, holds the summit farthest from Earth's center due to the planet's equatorial bulge. Explore the mountain's volcanic history, deadly climbing hazards, and historic discoveries across centuries.",
+      "hi": "जानें कि पृथ्वी के भूमध्यरेखीय उभार के कारण नेपाल का माउंट एवरेस्ट नहीं, बल्कि इक्वाडोर का माउंट चिंबोराज़ो पृथ्वी के केंद्र से सबसे दूर का शिखर क्यों है। पर्वत के ज्वालामुखी इतिहास और खतरनाक हिमस्खलनों की खोज करें।",
+      "es": "Descubre por qué el monte Chimborazo en Ecuador, y no el Everest, posee la cumbre más alejada del centro de la Tierra debido al abultamiento ecuatorial. Explora su historia volcánica y sus mortales peligros.",
+      "pt": "Descubra por que o Monte Chimborazo no Equador, e não o Everest, possui o cume mais distante do centro da Terra devido à protuberância equatorial. Explore a sua história vulcânica e perigos."
+    },
+    "points": [
+      {
+        "en": "Chimborazo is 6,384.4 km from Earth's center, 2.1 km farther than Everest.",
+        "hi": "चिंबोराज़ो पृथ्वी के केंद्र से 6,384.4 किमी दूर है, जो एवरेस्ट से 2.1 किमी अधिक दूर है।",
+        "es": "El Chimborazo está a 6.384,4 km del centro terrestre, 2,1 km más lejos que el Everest.",
+        "pt": "O Chimborazo está a 6.384,4 km do centro da Terra, 2,1 km mais distante que o Everest."
+      },
+      {
+        "en": "The summit of Chimborazo has about one percent less gravity than maximum force.",
+        "hi": "चिंबोराज़ो के शिखर पर अधिकतम बल की तुलना में लगभग एक प्रतिशत कम गुरुत्वाकर्षण है।",
+        "es": "La cumbre del Chimborazo tiene un uno por ciento menos de gravedad que la fuerza máxima.",
+        "pt": "O cume do Chimborazo tem cerca de um por cento menos gravidade do que a força máxima."
+      },
+      {
+        "en": "SAETA Flight 232 vanished in 1976 and was found 27 years later in 2003.",
+        "hi": "सैट फ्लाइट 232 1976 में गायब हो गई थी और 27 साल बाद 2003 में मिली थी।",
+        "es": "El vuelo SAETA 232 desapareció en 1976 y fue hallado 27 años después en 2003.",
+        "pt": "O voo SAETA 232 desapareceu em 1976 e foi encontrado 27 anos depois em 2003."
+      },
+      {
+        "en": "Edward Whymper first reached the summit of Chimborazo on 4 January 1880.",
+        "hi": "एडवर्ड व्हिम्पर 4 जनवरी 1880 को पहली बार चिंबोराज़ो के शिखर पर पहुंचे।",
+        "es": "Edward Whymper alcanzó la cumbre del Chimborazo el 4 de enero de 1880.",
+        "pt": "Edward Whymper atingiu o cume do Chimborazo a 4 de janeiro de 1880."
+      }
+    ],
+    "keywords": [
+      "chimborazo",
+      "ecuador",
+      "everest",
+      "geography",
+      "space"
+    ]
+  }
+}

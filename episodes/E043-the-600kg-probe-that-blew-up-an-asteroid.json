@@ -1,0 +1,857 @@
+{
+  "id": "E043",
+  "status": "approved",
+  "topic": "space",
+  "angle": "scale",
+  "look": "arctic",
+  "title": {
+    "en": "The 600kg Probe That Blew Up an Asteroid",
+    "hi": "600 किग्रा का प्रोब जिसने क्षुद्रग्रह पर धमाका किया",
+    "es": "La sonda de 600 kg que hizo estallar un asteroide",
+    "pt": "A sonda de 600 kg que explodiu um asteroide"
+  },
+  "thumb": {
+    "en": "BLASTING AN ASTEROID",
+    "hi": "अंतरिक्ष में बड़ा धमाका",
+    "es": "EXPLOSIÓN EN EL ESPACIO",
+    "pt": "EXPLOSÃO NO ESPAÇO"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before your species can fail, humans shot a bullet at asteroid Ryugu. But what actually exploded up there?",
+        "hi": "आपकी प्रजाति के असफल होने से पहले, इंसानों ने क्षुद्रग्रह रयुगु पर एक गोली दागी। लेकिन वहाँ क्या विस्फोट हुआ?",
+        "es": "Antes de que tu especie pueda fallar, los humanos dispararon contra el asteroide Ryugu. ¿Pero qué explotó allí?",
+        "pt": "Antes que sua espécie possa falhar, os humanos dispararam contra o asteroide Ryugu. Mas o que realmente explodiu lá?"
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "tracking shot asteroid surface impact explosion"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "close up space probe thruster firing"
+        },
+        {
+          "provider": "nasa",
+          "q": "wide establishing shot asteroid in space"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Deep Space Bombardment",
+            "hi": "गहरे अंतरिक्ष में बमबारी",
+            "es": "Bombardeo en el espacio profundo",
+            "pt": "Bombardeio no espaço profundo"
+          },
+          "sub": {
+            "en": "Asteroid 162173 Ryugu",
+            "hi": "क्षुद्रग्रह 162173 रयुगु",
+            "es": "Asteroide 162173 Ryugu",
+            "pt": "Asteroide 162173 Ryugu"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true,
+      "slowmo": true
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "The robotic probe weighs six hundred kilograms, costing one hundred four million dollars to reach deep space.",
+        "hi": "इस रोबोटिक प्रोब का वजन छह सौ किलोग्राम है, और गहरे अंतरिक्ष तक पहुँचने में एक सौ चार मिलियन डॉलर की लागत आई।",
+        "es": "La sonda robótica pesa seiscientos kilogramos y costó ciento cuatro millones de dólares llegar al espacio profundo.",
+        "pt": "A sonda robótica pesa seiscentos quilos e custou cento e quatro milhões de dólares para chegar ao espaço profundo."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "medium shot spacecraft cleanroom assembly"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "low angle rocket launch lifting off"
+        },
+        {
+          "provider": "nasa",
+          "q": "tracking shot probe in earth orbit"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "600",
+            "hi": "600",
+            "es": "600",
+            "pt": "600"
+          },
+          "sub": {
+            "en": "kg total spacecraft mass",
+            "hi": "किग्रा कुल अंतरिक्ष यान द्रव्यमान",
+            "es": "kg masa total de la nave",
+            "pt": "kg massa total da espaçonave"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "Hovering at a distance of about twenty kilometers, it unleashed a high explosive shaped charge into the surface.",
+        "hi": "लगभग बीस किलोमीटर की दूरी पर मँडराते हुए, इसने सतह पर एक उच्च-विस्फोटक आकार का प्रभार दागा।",
+        "es": "Flotando a una distancia de unos veinte kilómetros, lanzó una carga explosiva contra la superficie.",
+        "pt": "Pairando a uma distância de cerca de vinte quilômetros, ele disparou uma carga explosiva na superfície."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "high angle orbit view dark asteroid"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "animation macro shot kinetic impactor release"
+        },
+        {
+          "provider": "nasa",
+          "q": "wide shot spacecraft hovering over rock"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: JAXA / NASA",
+            "hi": "स्रोत: JAXA / NASA",
+            "es": "Fuente: JAXA / NASA",
+            "pt": "Fonte: JAXA / NASA"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "Tiny landers dropped from fifty-five meters, hopping across alien rock to capture actual footage.",
+        "hi": "पचास मीटर की ऊँचाई से छोटे लैंडर गिराए गए, जो असली फुटेज लेने के लिए चट्टान पर कूद रहे थे।",
+        "es": "Módulos diminutos cayeron desde cincuenta y cinco metros, saltando sobre rocas para capturar video real.",
+        "pt": "Pequenos módulos caíram de cinquenta e cinco metros, saltando pela rocha para capturar imagens reais."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "extreme close up robot landing on rock"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot hopper lander moving terrain"
+        },
+        {
+          "provider": "nasa",
+          "q": "panning shot asteroid surface boulders detail"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "55",
+            "hi": "55",
+            "es": "55",
+            "pt": "55"
+          },
+          "sub": {
+            "en": "meters rover drop altitude",
+            "hi": "मीटर रोवर ड्रॉप ऊँचाई",
+            "es": "metros altitud de caída",
+            "pt": "metros altitude de queda"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true,
+      "slowmo": true
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "The craft returned its untainted cosmic sample to Earth on five December twenty twenty.",
+        "hi": "अंतरिक्ष यान ने पांच दिसंबर दो हजार बीस को अपना अछूता ब्रह्मांडीय नमूना पृथ्वी पर वापस पहुँचाया।",
+        "es": "La nave devolvió su muestra cósmica intacta a la Tierra el cinco de diciembre de veinte veinte.",
+        "pt": "A nave retornou sua amostra cósmica intacta para a Terra em cinco de dezembro de vinte vinte."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "long shot capsule re-entering earth atmosphere"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial view desert landing zone search"
+        },
+        {
+          "provider": "nasa",
+          "q": "close up recovery team holding capsule"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ],
+      "longOnly": true
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "And if you wonder how we touch a moving space rock, remember what happened right here...",
+        "hi": "और अगर आप सोच रहे हैं कि हम किसी चलती अंतरिक्ष चट्टान को कैसे छूते हैं, तो याद रखें यहाँ क्या हुआ था...",
+        "es": "Y si te preguntas cómo tocamos una roca espacial en movimiento, recuerda lo que pasó aquí...",
+        "pt": "E se você se pergunta como tocamos uma rocha espacial em movimento, lembre-se do que aconteceu aqui..."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "tracking shot asteroid surface impact explosion"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide establishing shot asteroid in space"
+        },
+        {
+          "provider": "nasa",
+          "q": "close up space probe thruster firing"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "In December twenty fourteen, Japan launched the probe toward deep space. Its destination was a primitive carbonaceous asteroid millions of kilometers away. Scientists sought pristine minerals that could explain the origin of water and life on Earth.",
+        "hi": "दिसंबर दो हजार चौदह में, जापान ने प्रोब को गहरे अंतरिक्ष की ओर लॉन्च किया। इसका गंतव्य लाखों किलोमीटर दूर एक प्राचीन कार्बनयुक्त क्षुद्रग्रह था। वैज्ञानिक अछूते खनिजों की तलाश में थे जो पृथ्वी पर पानी और जीवन की उत्पत्ति को समझा सकें।",
+        "es": "En diciembre de dos mil catorce, Japón lanzó la sonda hacia el espacio profundo. Su destino era un asteroide primitivo a millones de kilómetros. Los científicos buscaban minerales intactos que pudieran explicar el origen del agua y la vida en la Tierra.",
+        "pt": "Em dezembro de dois mil e quatorze, o Japão lançou a sonda em direção ao espaço profundo. Seu destino era um asteroide primitivo a milhões de quilômetros de distância. Os cientistas buscavam minerais intactos para explicar a origem da água e da vida na Terra."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "low angle launch pad rocket ignition"
+        },
+        {
+          "provider": "nasa",
+          "q": "tracking shot probe separating from booster"
+        },
+        {
+          "provider": "nasa",
+          "q": "wide establishing shot solar system orbit simulation"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Voyage to Ryugu",
+            "hi": "रयुगु की यात्रा",
+            "es": "El viaje a Ryugu",
+            "pt": "A viagem para Ryugu"
+          },
+          "sub": {
+            "en": "01",
+            "hi": "01",
+            "es": "01",
+            "pt": "01"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "To reach its target, the spacecraft relied on solar-electric ion thrusters. Carrying just sixty-six kilograms of xenon reaction mass, these tiny engines could alter the craft speed by up to two kilometers per second with extreme precision.",
+        "hi": "अपने लक्ष्य तक पहुँचने के लिए, अंतरिक्ष यान सौर-इलेक्ट्रिक आयन थ्रस्टर्स पर निर्भर था। केवल छियासठ किलोग्राम ज़ेनॉन प्रतिक्रिया द्रव्यमान ले जाने वाले ये छोटे इंजन अत्यधिक सटीकता के साथ यान की गति को दो किलोमीटर प्रति सेकंड तक बदल सकते थे।",
+        "es": "Para llegar a su objetivo, la nave utilizó propulsores iónicos solares-eléctricos. Con solo sesenta y seis kilogramos de masa de reacción de xenón, estos diminutos motores podían alterar la velocidad de la nave hasta dos kilómetros por segundo con extrema precisión.",
+        "pt": "Para atingir seu alvo, a espaçonave usou propulsores iônicos elétrico-solares. Carregando apenas sessenta e seis quilos de massa de reação de xenônio, esses pequenos motores podiam alterar a velocidade da nave em até dois quilômetros por segundo com extrema precisão."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "extreme close up blue plasma ion beam"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "medium shot ion engine test chamber"
+        },
+        {
+          "provider": "nasa",
+          "q": "tracking shot probe cruising deep space"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "66",
+            "hi": "66",
+            "es": "66",
+            "pt": "66"
+          },
+          "sub": {
+            "en": "kg xenon fuel mass",
+            "hi": "किग्रा ज़ेनॉन ईंधन द्रव्यमान",
+            "es": "kg masa de combustible xenón",
+            "pt": "kg massa de combustível xenônio"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "Operating three thrusters simultaneously generated a tiny force of just twenty-eight millinewtons. That force is lighter than a single sheet of paper in your hand, yet it pushed a heavy probe across interplanetary space over four long years.",
+        "hi": "एक साथ तीन थ्रस्टर्स चलाने से केवल अठ्ठाईस मिलिन्यूटन का छोटा बल उत्पन्न हुआ। वह बल आपके हाथ में कागज की एक शीट से भी हल्का है, फिर भी इसने चार लंबे वर्षों में एक भारी प्रोब को अंतरग्रहीय अंतरिक्ष में धकेल दिया।",
+        "es": "El funcionamiento simultáneo de tres propulsores generaba una diminuta fuerza de solo veintiocho milinewtons. Esa fuerza es más ligera que una hoja de papel en tu mano, pero empujó una pesada sonda por el espacio interplanetario durante cuatro largos años.",
+        "pt": "A operação simultânea de três propulsores gerava uma força minúscula de apenas vinte e oito milinewtons. Essa força é mais leve que uma folha de papel na sua mão, mas empurrou uma sonda pesada pelo espaço interplanetário ao longo de quatro longos anos."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "macro close up paper sheet falling slowmo"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot spacecraft high speed drift"
+        },
+        {
+          "provider": "nasa",
+          "q": "wide shot distant sun deep space"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ],
+      "slowmo": true
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "On twenty-seven June twenty-eighteen, Hayabusa two arrived at asteroid Ryugu. It held position twenty kilometers above the dark, spinning rock. Cameras immediately mapped a violent landscape packed with sharp boulders, lacking soft dust for safe landing.",
+        "hi": "सत्ताईस जून दो हजार अठारह को, हयाबुसा दो क्षुद्रग्रह रयुगु पर पहुँचा। यह अंधेरी, घूमती हुई चट्टान से बीस किलोमीटर ऊपर स्थिर रहा। कैमरों ने तुरंत तेज पत्थरों से भरे एक उबड़-खाबड़ परिदृश्य का नक्शा बनाया, जहाँ सुरक्षित लैंडिंग के लिए नरम धूल नहीं थी।",
+        "es": "El veintisiete de junio de dos mil dieciocho, Hayabusa dos llegó al asteroide Ryugu. Mantuvo su posición a veinte kilómetros sobre la oscura roca en rotación. Las cámaras mapearon de inmediato un paisaje violento lleno de rocas afiladas, sin polvo suave para un aterrizaje seguro.",
+        "pt": "Em vinte e sete de junho de dois mil e dezoito, a Hayabusa dois chegou ao asteroide Ryugu. Ela manteve posição a vinte quilômetros acima da rocha escura em rotação. As câmeras mapearam imediatamente uma paisagem violenta cheia de pedras afiadas, sem poeira macia para um pouso seguro."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "wide establishing shot spinning asteroid dark background"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "close up rough asteroid surface texture"
+        },
+        {
+          "provider": "nasa",
+          "q": "panning shot asteroid jagged boulder landscape"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Touchdown on Ryugu",
+            "hi": "रयुगु पर लैंडिंग",
+            "es": "Aterrizaje en Ryugu",
+            "pt": "Pouso em Ryugu"
+          },
+          "sub": {
+            "en": "02",
+            "hi": "02",
+            "es": "02",
+            "pt": "02"
+          },
+          "at": 0.3
+        },
+        {
+          "kind": "stat",
+          "text": {
+            "en": "20",
+            "hi": "20",
+            "es": "20",
+            "pt": "20"
+          },
+          "sub": {
+            "en": "km mapping hovering altitude",
+            "hi": "किमी मैपिंग हॉवरिंग ऊँचाई",
+            "es": "km altitud de mapeo",
+            "pt": "km altitude de mapeamento"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "To scout the surface, the orbiter dropped two cylindrical rovers named HIBOU and OWL from fifty-five meters altitude. Because Ryugu has almost no gravity, standard wheels were useless, forcing the tiny probes to move entirely by hopping.",
+        "hi": "सतह की जांच के लिए, ऑर्बिटर ने पचास मीटर की ऊँचाई से हिबौ और आउल नाम के दो बेलनाकार रोवर गिराए। क्योंकि रयुगु पर लगभग कोई गुरुत्वाकर्षण नहीं है, मानक पहिए बेकार थे, जिससे छोटे प्रोब को पूरी तरह से कूदकर चलने के लिए मजबूर होना पड़ा।",
+        "es": "Para explorar la superficie, el orbitador soltó dos rovers cilíndricos llamados HIBOU y OWL desde cincuenta y cinco metros de altitud. Como Ryugu casi no tiene gravedad, las ruedas normales eran inútiles, obligando a las diminutas sondas a moverse saltando.",
+        "pt": "Para explorar a superfície, o orbitador soltou dois rovers cilíndricos chamados HIBOU e OWL de cinquenta e cinco metros de altitude. Como Ryugu quase não tem gravidade, rodas normais eram inúteis, forçando os pequenos módulos a se moverem saltando."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "medium shot robotic rover separation mechanism"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot mini rover hopping low gravity"
+        },
+        {
+          "provider": "nasa",
+          "q": "extreme close up metal rover leg touching ground"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "Rover one A operated for thirty-six Earth days across the asteroid terrain, beaming back six hundred nine pristine images. Meanwhile, the German-built MASCOT lander weighed nine point six kilograms and operated for sixteen hours before its battery died.",
+        "hi": "रोवर वन ए ने क्षुद्रग्रह क्षेत्र में छत्तीस पृथ्वी दिनों तक काम किया, और छह सौ नौ प्राचीन छवियों को वापस भेजा। इस बीच, जर्मन निर्मित मैस्कॉट लैंडर का वजन नौ दशमलव छह किलोग्राम था और इसकी बैटरी खत्म होने से पहले इसने सोलह घंटे तक काम किया।",
+        "es": "El Rover uno A operó durante treinta y seis días terrestres en el asteroide, transmitiendo seiscientas nueve imágenes intactas. Mientras tanto, el módulo MASCOT pesaba nueve coma seis kilogramos y operó durante dieciséis horas antes de agotar su batería.",
+        "pt": "O Rover um A operou por trinta e seis dias terrestres no terreno do asteroide, transmitindo seiscentas e nove imagens intactas. Enquanto isso, o módulo MASCOT pesava nove vírgula seis quilos e operou por dezesseis horas antes de a bateria acabar."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "high angle shot mascot lander on asteroid surface"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "panning shot raw image transmission telemetry"
+        },
+        {
+          "provider": "nasa",
+          "q": "close up rocky soil surface sunlight reflection"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "609",
+            "hi": "609",
+            "es": "609",
+            "pt": "609"
+          },
+          "sub": {
+            "en": "images returned by Rover-1A",
+            "hi": "रोवर-1A द्वारा भेजी गई छवियां",
+            "es": "imágenes enviadas por Rover-1A",
+            "pt": "imagens retornadas pelo Rover-1A"
+          },
+          "at": 2.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "To reach pure subterranean rock untainted by solar radiation, mission controllers executed a daring plan. They fired a kinetic penetrator carrying a high-explosive shaped charge directly into the asteroid to blast open an artificial crater.",
+        "hi": "सौर विकिरण से अछूती शुद्ध भूमिगत चट्टान तक पहुँचने के लिए, मिशन नियंत्रकों ने एक साहसिक योजना को अंजाम दिया। उन्होंने एक कृत्रिम गड्ढा बनाने के लिए क्षुद्रग्रह में सीधे उच्च-विस्फोटक आकार का प्रभार ले जाने वाले काइनेटिक पेनिट्रेटर को दागा।",
+        "es": "Para llegar a la roca subterránea pura sin alteración solar, los controladores ejecutaron un plan audaz. Dispararon un penetrador cinético con una carga explosiva directamente al asteroide para crear un cráter artificial.",
+        "pt": "Para alcançar a rocha subterrânea pura e intocada pela radiação solar, os controladores executaram um plano ousado. Eles dispararam um penetrador cinético com carga explosiva diretamente no asteroide para abrir uma cratera artificial."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "tracking shot explosive impactor deployed space"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "macro close up detonation shockwave impact surface"
+        },
+        {
+          "provider": "nasa",
+          "q": "wide shot debris cloud expanding low gravity"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Creating the Crater",
+            "hi": "गड्ढा बनाना",
+            "es": "Creando el cráter",
+            "pt": "Criando a cratera"
+          },
+          "sub": {
+            "en": "03",
+            "hi": "03",
+            "es": "03",
+            "pt": "03"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "To guide the delicate touchdown inside the rubble zone, the probe dropped reflective target markers from nine meters altitude. Optical cameras locked onto the flashing reflectors, guiding the main sampling horn down to touch the asteroid.",
+        "hi": "मलबे वाले क्षेत्र के अंदर नाजुक टचडाउन का मार्गदर्शन करने के लिए, प्रोब ने नौ मीटर की ऊँचाई से परावर्तक लक्ष्य मार्कर गिराए। ऑप्टिकल कैमरों ने चमकते परावर्तकों को लॉक किया, जिससे मुख्य नमूना हॉर्न क्षुद्रग्रह को छूने के लिए नीचे गया।",
+        "es": "Para guiar el delicado aterrizaje en la zona de escombros, la sonda soltó marcadores reflectantes desde nueve metros de altitud. Las cámaras se fijaron en los reflectores, guiando el cuerno de muestreo hacia el asteroide.",
+        "pt": "Para guiar o pouso delicado na zona de escombros, a sonda soltou marcadores reflexivos de nove metros de altitude. Câmeras ópticas travaram nos refletores, guiando o tubo de amostragem até tocar o asteroide."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "tracking shot reflective target marker dropping surface"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "close up sampling horn approaching ground"
+        },
+        {
+          "provider": "nasa",
+          "q": "panning shot crater floor rocky detail"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "9",
+            "hi": "9",
+            "es": "9",
+            "pt": "9"
+          },
+          "sub": {
+            "en": "meters target marker drop height",
+            "hi": "मीटर टारगेट मार्कर ड्रॉप ऊँचाई",
+            "es": "metros altitud de caída de marcador",
+            "pt": "metros altitude do marcador"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "After gathering subterranean dust and rock fragments, the probe departed the asteroid in November twenty-nineteen. It carried the precious cargo inside a sealed thermal container designed to survive a fiery re-entry through Earth atmosphere.",
+        "hi": "भूमिगत धूल और चट्टान के टुकड़ों को इकट्ठा करने के बाद, प्रोब नवंबर दो हजार उन्नीस में क्षुद्रग्रह से रवाना हुआ। यह कीमती सामान को एक सील थर्मल कंटेनर के अंदर ले गया, जिसे पृथ्वी के वायुमंडल के माध्यम से ज्वलंत पुनः प्रवेश से बचने के लिए डिज़ाइन किया गया था।",
+        "es": "Tras recoger polvo subterráneo y fragmentos de roca, la sonda partió del asteroide en noviembre de dos mil diecinueve. Llevaba la valiosa carga en un contenedor térmico sellado para resistir la reentrada a la atmósfera.",
+        "pt": "Após coletar poeira subterrânea e fragmentos de rocha, a sonda partiu do asteroide em novembro de dois mil e dezenove. Ela carregava a preciosa carga em um recipiente térmico selado para resistir à reentrada na atmosfera."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "wide establishing shot spacecraft pulling away asteroid"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "medium shot sample container seal mechanism"
+        },
+        {
+          "provider": "nasa",
+          "q": "tracking shot spacecraft cruising back earth"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "On five December twenty twenty, the return capsule detached and parachuted down into the remote Australian outback. Ground teams retrieved the container intact on the exact same day, delivering untouched space materials to laboratory scientists.",
+        "hi": "पांच दिसंबर दो हजार बीस को, रिटर्न कैप्सूल अलग हो गया और दूरस्थ ऑस्ट्रेलियाई आउटबैक में पैराशूट से नीचे गिरा। जमीनी टीमों ने उसी दिन कंटेनर को सही सलामत बरामद कर लिया, और अछूती अंतरिक्ष सामग्री को प्रयोगशाला वैज्ञानिकों तक पहुँचाया।",
+        "es": "El cinco de diciembre de dos mil veinte, la cápsula se desprendió y bajó en paracaídas al remoto desierto australiano. Los equipos recuperaron el contenedor intacto el mismo día, entregando material espacial intacto a los científicos.",
+        "pt": "Em cinco de dezembro de dois mil e vinte, a cápsula de retorno se desabotoou e desceu de paraquedas no deserto australiano. As equipes recuperaram o recipiente intacto no mesmo dia, entregando materiais espaciais intocados aos cientistas."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "long shot parachute descending clear blue sky"
+        },
+        {
+          "provider": "nasa",
+          "q": "tracking shot helicopter approaching capsule ground"
+        },
+        {
+          "provider": "nasa",
+          "q": "close up scientist holding sample container laboratory"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Earth Return",
+            "hi": "पृथ्वी पर वापसी",
+            "es": "Regreso a la Tierra",
+            "pt": "Retorno à Terra"
+          },
+          "sub": {
+            "en": "04",
+            "hi": "04",
+            "es": "04",
+            "pt": "04"
+          },
+          "at": 0.3
+        },
+        {
+          "kind": "map",
+          "geo": {
+            "lat": -31.1,
+            "lon": 136.8
+          },
+          "text": {
+            "en": "Woomera, Australia",
+            "hi": "वूमेरा, ऑस्ट्रेलिया",
+            "es": "Woomera, Australia",
+            "pt": "Woomera, Austrália"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "The main spacecraft still had remaining xenon propellant in its tanks. Instead of shutting down, JAXA extended the mission through at least twenty-twenty-eight to fly past another binary asteroid called Torifune in July twenty-twenty-six.",
+        "hi": "मुख्य अंतरिक्ष यान के टैंकों में अभी भी ज़ेनॉन प्रणोदक बचा हुआ था। बंद होने के बजाय, JAXA ने जुलाई दो हजार छब्बीस में टोरीफ्यून नामक एक अन्य द्विआधारी क्षुद्रग्रह के पास से गुजरने के लिए मिशन को कम से कम दो हजार अट्ठाईस तक बढ़ा दिया।",
+        "es": "La nave principal aún tenía combustible xenón en sus tanques. En lugar de apagarse, JAXA extendió la misión hasta al menos dos mil veintiocho para sobrevolar otro asteroide llamado Torifune en julio de dos mil veintiséis.",
+        "pt": "A espaçonave principal ainda tinha combustível de xenônio em seus tanques. Em vez de desligar, a JAXA estendeu a missão até pelo menos dois mil e vinte e oito para voar perto de outro asteroide chamado Torifune em julho de dois mil e vinte e seis."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "tracking shot spacecraft firing thrusters deep space"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide establishing shot binary asteroid system orbit"
+        },
+        {
+          "provider": "nasa",
+          "q": "medium shot mission control room screens operational"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s18",
+      "longOnly": true,
+      "vo": {
+        "en": "By physically blasting an asteroid and capturing its debris, humanity proved we can touch ancient cosmic material. What once seemed impossible is now recorded on high-definition video, forever expanding our understanding of the solar system.",
+        "hi": "एक क्षुद्रग्रह पर भौतिक रूप से धमाका करके और उसके मलबे को पकड़कर, मानवता ने साबित कर दिया कि हम प्राचीन ब्रह्मांडीय सामग्री को छू सकते हैं। जो कभी असंभव लगता था वह अब उच्च परिभाषा वाले वीडियो पर रिकॉर्ड किया गया है, जो सौर मंडल की हमारी समझ का विस्तार करता है।",
+        "es": "Al hacer estallar un asteroide y capturar sus escombros, la humanidad demostró que podemos tocar material cósmico antiguo. Lo que antes parecía imposible ahora está grabado en video de alta definición, expandiendo nuestro conocimiento del sistema solar.",
+        "pt": "Ao explodir fisicamente um asteroide e capturar seus detritos, a humanidade provou que podemos tocar material cósmico antigo. O que antes parecia impossível agora está gravado em vídeo de alta definição, expandindo nossa compreensão do sistema solar."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "wide shot stunning solar system planet orbit"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot earth horizon space station camera"
+        },
+        {
+          "provider": "nasa",
+          "q": "extreme close up pristine asteroid rock sample"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    }
+  ],
+  "music": {
+    "mood": "awe",
+    "styles": [
+      "deep cinematic pulse",
+      "shimmering synth arpeggios",
+      "orchestral brass swell"
+    ],
+    "peak": "s13"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Hayabusa2",
+      "url": "https://en.wikipedia.org/wiki/Hayabusa2",
+      "claims": [
+        "Hayabusa2 was launched on 3 December 2014",
+        "rendezvoused in space with near-Earth asteroid 162173 Ryugu on 27 June 2018",
+        "cost of the project estimated in 2010 was 16.4 billion yen (US$104 million)",
+        "mass of 600 kilograms (1,300 lb) including fuel",
+        "distance of about 20 km (12 mi) to study and map the asteroid",
+        "ejected the first two rovers, Rover-1A (HIBOU) and Rover-1B (OWL), from about a 55 m (180 ft) altitude",
+        "kinetic penetrator (a high-explosive shaped charge) was shot into the asteroid surface to expose pristine sample material",
+        "simultaneous operation of three engines generates thrusts of up to 28 mN",
+        "66 kg (146 lb) of xenon reaction mass can change the speed of the spacecraft by up to 2 km/s",
+        "weighs 9.6 kg (21 lb)",
+        "operated for about 16 hours as planned",
+        "dropped one from an altitude of 9 m (30 ft) on 4 June 2019",
+        "Rover-1A operated for 113 asteroid days (36 Earth days) returning 609 images from the surface",
+        "returned the samples to Earth on 5 December 2020 UTC"
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "If you could bring back a piece of any object in space, which one would you choose?",
+      "hi": "यदि आप अंतरिक्ष की किसी भी वस्तु का एक टुकड़ा वापस ला सकते, तो आप किसे चुनते?",
+      "es": "Si pudieras traer un pedazo de cualquier objeto del espacio, ¿cuál elegirías?",
+      "pt": "Se você pudesse trazer uma peça de qualquer objeto no espaço, qual escolheria?"
+    },
+    "hookText": {
+      "en": "THEY *EXPLODED* AN ASTEROID",
+      "hi": "उन्होंने *क्षुद्रग्रह* पर धमाका किया",
+      "es": "HICIERON *EXPLOTAR* UN ASTEROIDE",
+      "pt": "ELES *EXPLODIRAM* UM ASTEROIDE"
+    },
+    "loop": {
+      "en": "And if you wonder how we touch a moving space rock, remember what happened right here...",
+      "hi": "और अगर आप सोच रहे हैं कि हम किसी चलती अंतरिक्ष चट्टान को कैसे छूते हैं, तो याद रखें यहाँ क्या हुआ था...",
+      "es": "Y si te preguntas cómo tocamos una roca espacial en movimiento, recuerda lo que pasó aquí...",
+      "pt": "E se você se pergunta como tocamos uma rocha espacial em movimento, lembre-se do que aconteceu aqui..."
+    },
+    "share": {
+      "en": "Pass this on to anyone curious about how life began on Earth.",
+      "hi": "इसे किसी भी ऐसे व्यक्ति को पास करें जो यह जानने के लिए उत्सुक है कि पृथ्वी पर जीवन कैसे शुरू हुआ।",
+      "es": "Pásalo a cualquiera que sienta curiosidad por cómo comenzó la vida en la Tierra.",
+      "pt": "Passe isso para qualquer pessoa curiosa sobre como a vida começou na Terra."
+    }
+  },
+  "youtube": {
+    "summary": {
+      "en": "Discover how Japan's Hayabusa2 spacecraft traveled millions of kilometers to asteroid Ryugu, detonated an explosive impactor to create an artificial crater, and successfully delivered untouched pristine asteroid samples back to Earth in 2020.",
+      "hi": "जानिए कि कैसे जापान का हयाबुसा2 अंतरिक्ष यान क्षुद्रग्रह रयुगु तक लाखों किलोमीटर की यात्रा कर पहुँचा, एक कृत्रिम गड्ढा बनाने के लिए एक विस्फोटक का विस्फोट किया, और 2020 में पृथ्वी पर अछूते क्षुद्रग्रह के नमूने सफलतापूर्वक वापस लाए।",
+      "es": "Descubre cómo la nave japonesa Hayabusa2 viajó millones de kilómetros hasta el asteroide Ryugu, detonó un impactador explosivo para crear un cráter artificial y trajo muestras intactas a la Tierra en 2020.",
+      "pt": "Descubra como a espaçonave japonesa Hayabusa2 viajou milhões de quilômetros até o asteroide Ryugu, detonou um impactador explosivo para criar uma cratera artificial e trouxe amostras intactas do asteroide para a Terra em 2020."
+    },
+    "points": [
+      {
+        "en": "Hayabusa2 launched on 3 December 2014 toward deep space.",
+        "hi": "हयाबुसा2 को 3 दिसंबर 2014 को गहरे अंतरिक्ष की ओर लॉन्च किया गया था।",
+        "es": "Hayabusa2 se lanzó el 3 de diciembre de 2014 hacia el espacio profundo.",
+        "pt": "A Hayabusa2 foi lançada em 3 de dezembro de 2014 em direção ao espaço profundo."
+      },
+      {
+        "en": "The spacecraft has a total mass of 600 kilograms.",
+        "hi": "अंतरिक्ष यान का कुल द्रव्यमान 600 किलोग्राम है।",
+        "es": "La nave espacial tiene una masa total de 600 kilogramos.",
+        "pt": "A espaçonave tem uma massa total de 600 quilogramas."
+      },
+      {
+        "en": "It dropped small rovers from an altitude of 55 meters.",
+        "hi": "इसने 55 मीटर की ऊँचाई से छोटे रोवर गिराए।",
+        "es": "Soltó pequeños rovers desde una altitud de 55 metros.",
+        "pt": "Ela soltou pequenos rovers de uma altitude de 55 metros."
+      },
+      {
+        "en": "Samples returned safely to Earth on 5 December 2020.",
+        "hi": "नमूने 5 दिसंबर 2020 को सुरक्षित रूप से पृथ्वी पर वापस आ गए।",
+        "es": "Las muestras regresaron a la Tierra el 5 de diciembre de 2020.",
+        "pt": "As amostras retornaram com segurança à Terra em 5 de dezembro de 2020."
+      }
+    ],
+    "keywords": [
+      "hayabusa2",
+      "ryugu",
+      "asteroid",
+      "jaxa",
+      "spacecraft"
+    ]
+  }
+}

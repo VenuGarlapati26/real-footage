@@ -1,18 +1,18 @@
 {
   "topicWeights": {
     "extreme-earth": 1.5,
-    "space": 1.19,
-    "tech": 1.14,
-    "cities": 1.07,
-    "engineering": 1.23,
-    "history": 0.97,
-    "wildlife": 0.64,
-    "money": 0.5,
-    "food": 1.14,
-    "body": 1.13,
-    "ocean": 1.2
+    "space": 0.57,
+    "tech": 0.64,
+    "cities": 0.7,
+    "engineering": 0.5,
+    "history": 0.86,
+    "wildlife": 0.53,
+    "money": 0.55,
+    "food": 0.63,
+    "body": 0.52,
+    "ocean": 0.68
   },
-  "updated": "2026-12-15T03:09:01.799Z",
+  "updated": "2026-12-24T15:00:11.917Z",
   "angles": {
     "mystery": {
       "short": {
@@ -26,8 +26,8 @@
     },
     "what-if": {
       "short": {
-        "n": 5,
-        "score": 2.167
+        "n": 9,
+        "score": 1.95
       },
       "long": {
         "n": 1,
@@ -37,7 +37,7 @@
     "then-now": {
       "short": {
         "n": 1,
-        "score": 0.033
+        "score": 0.025
       },
       "long": {
         "n": 0,
@@ -46,8 +46,8 @@
     },
     "countdown": {
       "short": {
-        "n": 1,
-        "score": 1.833
+        "n": 2,
+        "score": 4.188
       },
       "long": {
         "n": 0,
@@ -56,8 +56,18 @@
     },
     "timeline": {
       "short": {
-        "n": 1,
-        "score": 1
+        "n": 4,
+        "score": 0.525
+      },
+      "long": {
+        "n": 0,
+        "score": 0
+      }
+    },
+    "record": {
+      "short": {
+        "n": 2,
+        "score": 1.487
       },
       "long": {
         "n": 0,
@@ -69,7 +79,7 @@
     "space": {
       "short": {
         "n": 6,
-        "score": 1.648
+        "score": 1.526
       },
       "long": {
         "n": 1,
@@ -78,8 +88,8 @@
     },
     "extreme-earth": {
       "short": {
-        "n": 3,
-        "score": 6.273
+        "n": 5,
+        "score": 5.811
       },
       "long": {
         "n": 1,
@@ -89,7 +99,7 @@
     "body": {
       "short": {
         "n": 2,
-        "score": 0.318
+        "score": 0.295
       },
       "long": {
         "n": 1,
@@ -99,7 +109,7 @@
     "history": {
       "short": {
         "n": 1,
-        "score": 0.432
+        "score": 0.4
       },
       "long": {
         "n": 1,
@@ -108,8 +118,8 @@
     },
     "ocean": {
       "short": {
-        "n": 1,
-        "score": 0.023
+        "n": 3,
+        "score": 0.084
       },
       "long": {
         "n": 0,
@@ -119,7 +129,7 @@
     "wildlife": {
       "short": {
         "n": 3,
-        "score": 1.318
+        "score": 1.221
       },
       "long": {
         "n": 1,
@@ -129,7 +139,7 @@
     "engineering": {
       "short": {
         "n": 1,
-        "score": 0.636
+        "score": 0.589
       },
       "long": {
         "n": 1,
@@ -138,8 +148,8 @@
     },
     "cities": {
       "short": {
-        "n": 1,
-        "score": 8.977
+        "n": 3,
+        "score": 2.211
       },
       "long": {
         "n": 1,
@@ -148,8 +158,8 @@
     },
     "tech": {
       "short": {
-        "n": 1,
-        "score": 4.341
+        "n": 4,
+        "score": 2.147
       },
       "long": {
         "n": 1,
@@ -159,7 +169,7 @@
     "money": {
       "short": {
         "n": 1,
-        "score": 0.205
+        "score": 0.189
       },
       "long": {
         "n": 1,
@@ -168,12 +178,12 @@
     },
     "food": {
       "short": {
-        "n": 2,
-        "score": 0.716
+        "n": 3,
+        "score": 0.695
       },
       "long": {
         "n": 1,
-        "score": 2
+        "score": 4
       }
     }
   }

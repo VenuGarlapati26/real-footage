@@ -1,0 +1,854 @@
+{
+  "id": "E040",
+  "status": "approved",
+  "topic": "space",
+  "angle": "countdown",
+  "look": "arctic",
+  "title": {
+    "en": "Voyager 1: The Most Distant Object in the Universe",
+    "hi": "वॉयेजर 1: ब्रह्मांड में सबसे दूर इंसानी वस्तु",
+    "es": "Voyager 1: El objeto más distante del universo",
+    "pt": "Voyager 1: O objeto mais distante do universo"
+  },
+  "thumb": {
+    "en": "BEYOND THE SUN",
+    "hi": "सूरज के पार",
+    "es": "MÁS ALLÁ DEL SOL",
+    "pt": "ALÉM DO SOL"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before your next breath, Voyager 1 will risk cold vacuum seventeen kilometers further away. But why?",
+        "hi": "आपकी अगली सांस से पहले, वॉयेजर 1 सत्रह किलोमीटर और दूर ठंडे निर्वात का जोखिम उठाएगा। लेकिन क्यों?",
+        "es": "Antes de tu próxima respiración, el Voyager 1 se arriesgará en el vacío frío diecisiete kilómetros más lejos. ¿Pero por qué?",
+        "pt": "Antes da sua próxima respiração, a Voyager 1 arriscará o vácuo frio dezessete quilômetros mais longe. Mas por quê?"
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "tracking shot voyager probe space background"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide establishing view deep space stars"
+        },
+        {
+          "provider": "nasa",
+          "q": "macro close up antenna Voyager probe"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Deepest Human Exploration",
+            "hi": "सबसे दूर की मानव खोज",
+            "es": "La exploración humana más lejana",
+            "pt": "A exploração humana mais distante"
+          },
+          "sub": {
+            "en": "NASA Voyager 1 Mission",
+            "hi": "नासा वॉयेजर 1 मिशन",
+            "es": "Misión Voyager 1 de la NASA",
+            "pt": "Missão Voyager 1 da NASA"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "At rank number three of probe flybys, Voyager 1 approached Titan within six thousand four hundred kilometers before heading outward.",
+        "hi": "प्रोब फ्लाईबाई की रैंक नंबर तीन पर, वॉयेजर 1 बाहर की ओर बढ़ने से पहले छः हजार चार सौ किलोमीटर के भीतर टाइटन के करीब पहुंचा।",
+        "es": "En el puesto número tres de los sobrevuelos, el Voyager 1 se acercó a Titán a seis mil cuatrocientos kilómetros antes de dirigirse hacia afuera.",
+        "pt": "No número três dos sobrevoos, a Voyager 1 se aproximou de Titã a seis mil e quatrocentos quilômetros antes de seguir para fora."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "slow pan view Titan atmosphere haze"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "detail close up Saturn moon atmosphere"
+        },
+        {
+          "provider": "nasa",
+          "q": "aerial orbit view Titan surface hazy"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "No. 3",
+            "hi": "सं. 3",
+            "es": "N.º 3",
+            "pt": "Nº 3"
+          },
+          "sub": {
+            "en": "Titan Flyby Distance",
+            "hi": "टाइटन फ्लाईबाई दूरी",
+            "es": "Distancia de sobrevuelo a Titán",
+            "pt": "Distância do sobrevoo de Titã"
+          },
+          "at": 0.5
+        },
+        {
+          "kind": "stat",
+          "text": {
+            "en": "6,400",
+            "hi": "6,400",
+            "es": "6.400",
+            "pt": "6.400"
+          },
+          "sub": {
+            "en": "km flyby distance",
+            "hi": "किमी फ्लाईबाई दूरी",
+            "es": "km de distancia de sobrevuelo",
+            "pt": "km de distância do sobrevoo"
+          },
+          "at": 1.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "At rank number two, signals from Voyager 1 now take twenty-four hours to reach Earth across billions of kilometers.",
+        "hi": "रैंक नंबर दो पर, वॉयेजर 1 के संकेतों को अरबों किलोमीटर दूर पृथ्वी तक पहुंचने में अब चौबीस घंटे का समय लगता है।",
+        "es": "En el puesto número dos, las señales del Voyager 1 tardan ahora veinticuatro horas en llegar a la Tierra a través de miles de millones de kilómetros.",
+        "pt": "No número dois, os sinais da Voyager 1 agora levam vinte e quatro horas para chegar à Terra através de bilhões de quilômetros."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "tracking shot deep space network dish antenna"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide view starry sky night cosmos"
+        },
+        {
+          "provider": "nasa",
+          "q": "time lapse radio antenna satellite array"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "No. 2",
+            "hi": "सं. 2",
+            "es": "N.º 2",
+            "pt": "Nº 2"
+          },
+          "sub": {
+            "en": "Signal Delay to Earth",
+            "hi": "पृथ्वी तक सिग्नल देरी",
+            "es": "Retraso de la señal a la Tierra",
+            "pt": "Atraso de sinal para a Terra"
+          },
+          "at": 0.4
+        },
+        {
+          "kind": "stat",
+          "text": {
+            "en": "24",
+            "hi": "24",
+            "es": "24",
+            "pt": "24"
+          },
+          "sub": {
+            "en": "hours signal delay",
+            "hi": "घंटे सिग्नल देरी",
+            "es": "horas de retraso de señal",
+            "pt": "horas de atraso de sinal"
+          },
+          "at": 1.6
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "At rank number one, on August twenty-five, twenty-twelve, Voyager 1 officially crossed the heliopause and entered interstellar space forever.",
+        "hi": "रैंक नंबर एक पर, 25 अगस्त 2012 को, वॉयेजर 1 ने आधिकारिक तौर पर हेलियोपॉज़ को पार किया और हमेशा के लिए अंतरतारकीय अंतरिक्ष में प्रवेश किया।",
+        "es": "En el puesto número uno, el veinticinco de agosto de dos mil doce, el Voyager 1 cruzó oficialmente la heliopausa y entró en el espacio interestelar para siempre.",
+        "pt": "No número um, em vinte e cinco de agosto de dois mil e doze, a Voyager 1 cruzou oficialmente a heliopausa e entrou no espaço interestelar para sempre."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "slow motion plasma wave graphic interstellar space"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide render heliosphere boundary solar wind"
+        },
+        {
+          "provider": "nasa",
+          "q": "tracking shot voyager spacecraft floating cosmic rays"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "No. 1",
+            "hi": "सं. 1",
+            "es": "N.º 1",
+            "pt": "Nº 1"
+          },
+          "sub": {
+            "en": "Entered Interstellar Space",
+            "hi": "अंतरतारकीय अंतरिक्ष में प्रवेश",
+            "es": "Entrada al espacio interestelar",
+            "pt": "Entrada no espaço interestelar"
+          },
+          "at": 0.3
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "It is now officially the most distant human-made object from Earth, coasting quietly beyond the reach of our Sun.",
+        "hi": "यह अब आधिकारिक तौर पर पृथ्वी से सबसे दूर की मानव-निर्मित वस्तु है, जो हमारे सूर्य की पहुंच से दूर शांति से बह रही है।",
+        "es": "Ahora es oficialmente el objeto hecho por el hombre más distante de la Tierra, navegando tranquilamente más allá del alcance de nuestro Sol.",
+        "pt": "É agora oficialmente o objeto feito pelo homem mais distante da Terra, navegando silenciosamente além do alcance do nosso Sol."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "wide establishing view distant sun cosmos"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "macro close up gold record voyager probe"
+        },
+        {
+          "provider": "nasa",
+          "q": "tracking shot voyager probe drifting deep space"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: NASA / JPL",
+            "hi": "स्रोत: नासा / जेपीएल",
+            "es": "Fuente: NASA / JPL",
+            "pt": "Fonte: NASA / JPL"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "And every single second, it pushes even farther into the unknown darkness...",
+        "hi": "और हर एक सेकंड, यह अज्ञात अंधेरे में और भी आगे बढ़ता जा रहा है...",
+        "es": "Y cada segundo, se adentra aún más en la oscuridad desconocida...",
+        "pt": "E a cada segundo, ela avança ainda mais na escuridão desconhecida..."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "slow motion dark cosmos background glowing stars"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot deep space background"
+        },
+        {
+          "provider": "nasa",
+          "q": "wide view distant solar system fading"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "Before Voyager one reached the outer boundary of the solar system, it transformed our understanding of planetary worlds. Ranked at number five in our historic countdown of discoveries, Voyager one captured unprecedented views of Jupiter during its closest approach on March fifth, nineteen seventy-nine.",
+        "hi": "वॉयेजर वन के सौरमंडल की बाहरी सीमा तक पहुँचने से पहले, इसने ग्रहों की दुनिया के बारे में हमारी समझ को बदल दिया। खोजों की हमारी ऐतिहासिक उल्टी गिनती में नंबर पांच पर, वॉयेजर वन ने 5 मार्च 1979 को अपने निकटतम दृष्टिकोण के दौरान बृहस्पति के अभूतपूर्व दृश्यों को कैद किया।",
+        "es": "Antes de que el Voyager uno alcanzara el límite exterior del sistema solar, transformó nuestra comprensión de los mundos planetarios. En el puesto número cinco de nuestra cuenta regresiva histórica de descubrimientos, el Voyager uno capturó vistas sin precedentes de Júpiter durante su máximo acercamiento el cinco de marzo de mil novecientos setenta y nueve.",
+        "pt": "Antes de a Voyager um alcançar a fronteira externa do sistema solar, ela transformou nossa compreensão dos mundos planetários. No número cinco da nossa contagem regressiva histórica de descobertas, a Voyager um capturou vistas sem precedentes de Júpiter durante sua maior aproximação em cinco de março de mil novecentos e setenta e nove."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "wide establishing view Jupiter planet rotating"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "detail close up Great Red Spot Jupiter atmosphere"
+        },
+        {
+          "provider": "nasa",
+          "q": "time lapse cloud patterns Jupiter storms"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Jupiter Flyby",
+            "hi": "बृहस्पति फ्लाईबाई",
+            "es": "Sobrevuelo de Júpiter",
+            "pt": "Sobrevoo de Júpiter"
+          },
+          "sub": {
+            "en": "01",
+            "hi": "01",
+            "es": "01",
+            "pt": "01"
+          },
+          "at": 0.5
+        },
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "No. 5",
+            "hi": "सं. 5",
+            "es": "N.º 5",
+            "pt": "Nº 5"
+          },
+          "sub": {
+            "en": "Jupiter Flyby",
+            "hi": "बृहस्पति फ्लाईबाई",
+            "es": "Sobrevuelo de Júpiter",
+            "pt": "Sobrevoo de Júpiter"
+          },
+          "at": 2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "The spacecraft skimmed past Jupiter at a distance of about three hundred forty-nine thousand kilometers from the planet center. Instruments onboard braved intense magnetic fields and extreme radiation belts while gathering high-resolution imagery of swirling atmospheric storms.",
+        "hi": "यह अंतरिक्ष यान ग्रह के केंद्र से लगभग तीन लाख उनचास हजार किलोमीटर की दूरी पर बृहस्पति के पास से गुजरा। बोर्ड पर मौजूद उपकरणों ने घूमते हुए वायुमंडलीय तूफानों की उच्च-रिज़ॉल्यूशन इमेजरी एकत्र करते हुए तीव्र चुंबकीय क्षेत्रों और अत्यधिक विकिरण बेल्ट का सामना किया।",
+        "es": "La nave espacial rozó Júpiter a una distancia de unos trescientos cuarenta y nueve mil kilómetros del centro del planeta. Los instrumentos a bordo desafiaron intensos campos magnéticos y cinturones de radiación extrema mientras recopilaban imágenes de alta resolución de torbellinos de tormentas atmosféricas.",
+        "pt": "A espaçonave passou por Júpiter a uma distância de cerca de trezentos e quarenta e nove mil quilômetros do centro do planeta. Os instrumentos a bordo enfrentaram intensos campos magnéticos e cinturões de radiação extrema enquanto coletavam imagens de alta resolução de tempestades atmosféricas giratórias."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "tracking shot orbital view Jupiter magnetic field animation"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "macro close up swirling gas giant clouds"
+        },
+        {
+          "provider": "nasa",
+          "q": "aerial view planetary magnetosphere graphic"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "349,000",
+            "hi": "349,000",
+            "es": "349.000",
+            "pt": "349.000"
+          },
+          "sub": {
+            "en": "km from Jupiter center",
+            "hi": "किमी बृहस्पति के केंद्र से",
+            "es": "km del centro de Júpiter",
+            "pt": "km do centro de Júpiter"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "While passing near Jupiter's volcanic moon Io, Voyager one received a radiation dosage one thousand times the lethal level for humans. Despite serious degradation to its sensors, the probe revealed active volcanic eruptions on another celestial body for the first time in history.",
+        "hi": "बृहस्पति के ज्वालामुखीय चंद्रमा आईओ के पास से गुजरते समय, वॉयेजर वन को मनुष्यों के लिए घातक स्तर से एक हजार गुना अधिक विकिरण खुराक मिली। इसके सेंसर को गंभीर नुकसान के बावजूद, प्रोब ने इतिहास में पहली बार किसी अन्य खगोलीय पिंड पर सक्रिय ज्वालामुखी विस्फोटों का खुलासा किया।",
+        "es": "Al pasar cerca de Io, la luna volcánica de Júpiter, el Voyager uno recibió una dosis de radiación mil veces superior al nivel letal para los humanos. A pesar de la grave degradación de sus sensores, la sonda reveló erupciones volcánicas activas en otro cuerpo celeste por primera vez en la historia.",
+        "pt": "Ao passar perto da lua vulcânica de Júpiter, Io, a Voyager um recebeu uma dosagem de radiação mil vezes superior ao nível letal para os humanos. Apesar da grave degradação de seus sensores, a sonda revelou erupções vulcânicas ativas em outro corpo celeste pela primeira vez na história."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "slow motion volcanic plume active moon Io"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "detail close up sulfur eruption surface Io"
+        },
+        {
+          "provider": "nasa",
+          "q": "tracking shot radiation belts Jupiter plasma torus"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "Continuing its outward journey toward Saturn, Voyager one arrived in November nineteen eighty. Ranked at number four in our countdown, the probe came within one hundred twenty-four thousand kilometers of Saturn's upper cloud tops to examine its majestic planetary rings.",
+        "hi": "शनि की ओर अपनी बाहरी यात्रा जारी रखते हुए, वॉयेजर वन नवंबर 1980 में पहुंचा। हमारी उल्टी गिनती में नंबर चार पर, प्रोब अपने शानदार ग्रहीय वलयों की जांच करने के लिए शनि के ऊपरी बादलों के शीर्ष से एक लाख चौबीस हजार किलोमीटर के भीतर आया।",
+        "es": "Continuando su viaje hacia el exterior rumbo a Saturno, el Voyager uno llegó en noviembre de mil novecientos ochenta. En el puesto número cuatro de nuestra cuenta regresiva, la sonda llegó a ciento veinticuatro mil kilómetros de la parte superior de las nubes de Saturno para examinar sus majestuosos anillos planetarios.",
+        "pt": "Continuando sua jornada para fora em direção a Saturno, a Voyager um chegou em novembro de mil novecentos e oitenta. No número quatro da nossa contagem regressiva, a sonda chegou a cento e vinte e quatro mil quilômetros do topo das nuvens de Saturno para examinar seus majestosos anéis planetários."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "wide establishing view Saturn rings flyby"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "detail close up ring structure shadow Saturn"
+        },
+        {
+          "provider": "nasa",
+          "q": "tracking shot atmospheric clouds Saturn globe"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Saturn Encounters",
+            "hi": "शनि के दृश्य",
+            "es": "Encuentros en Saturno",
+            "pt": "Encontros em Saturno"
+          },
+          "sub": {
+            "en": "02",
+            "hi": "02",
+            "es": "02",
+            "pt": "02"
+          },
+          "at": 0.4
+        },
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "No. 4",
+            "hi": "सं. 4",
+            "es": "N.º 4",
+            "pt": "Nº 4"
+          },
+          "sub": {
+            "en": "Saturn Approach",
+            "hi": "शनि दृष्टिकोण",
+            "es": "Aproximación a Saturno",
+            "pt": "Aproximação de Saturno"
+          },
+          "at": 1.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "During this encounter, sensors measured extreme upper atmosphere winds blowing at about five hundred meters per second. That equates to over eleven hundred miles per hour, driving massive easterly jet streams across the gas giant.",
+        "hi": "इस मुठभेड़ के दौरान, सेंसर ने लगभग पांच सौ मीटर प्रति सेकंड की गति से बहने वाली अत्यधिक ऊपरी वायुमंडलीय हवाओं को मापा। यह ग्यारह सौ मील प्रति घंटे से अधिक के बराबर है, जो गैस विशाल में विशाल पूर्वी जेट स्ट्रीम चलाती है।",
+        "es": "Durante este encuentro, los sensores midieron vientos extremos en la alta atmósfera que soplaban a unos quinientos metros por segundo. Eso equivale a más de mil cien millas por hora, impulsando masivas corrientes en chorro hacia el este a través del gigante gaseoso.",
+        "pt": "Durante este encontro, os sensores mediram ventos extremos na alta atmosfera soprando a cerca de quinhentos metros por segundo. Isso equivale a mais de mil e cem milhas por hora, impulsionando massivas correntes de jato para o leste através do gigante gasoso."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "time lapse fast moving clouds Saturn equator"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "macro close up storm bands Saturn atmosphere"
+        },
+        {
+          "provider": "nasa",
+          "q": "tracking shot jet stream wind vector graphic"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1,100",
+            "hi": "1,100",
+            "es": "1.100",
+            "pt": "1.100"
+          },
+          "sub": {
+            "en": "mph wind speed",
+            "hi": "मील प्रति घंटे हवा की गति",
+            "es": "mph velocidad del viento",
+            "pt": "mph velocidade do vento"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "Scientific measurements also accurately clocked the rotation of Saturn, establishing the exact length of a day at ten hours, thirty-nine minutes, and twenty-four seconds. This precise timing allowed mission controllers to calculate planetary dynamics with incredible confidence.",
+        "hi": "वैज्ञानिक मापों ने शनि के घूर्णन का सटीक समय भी निर्धारित किया, जिससे एक दिन की सटीक अवधि दस घंटे, उनतालीस मिनट और चौबीस सेकंड स्थापित हुई। इस सटीक समय ने मिशन नियंत्रकों को अविश्वसनीय आत्मविश्वास के साथ ग्रहीय गतिकी की गणना करने की अनुमति दी।",
+        "es": "Las mediciones científicas también registraron con precisión la rotación de Saturno, estableciendo la duración exacta de un día en diez horas, treinta y nueve minutos y veinticuatro segundos. El cálculo preciso permitió a los controladores de la misión analizar la dinámica planetaria.",
+        "pt": "Medições científicas também registraram com precisão a rotação de Saturno, estabelecendo a duração exata de um dia em dez horas, trinta e nove minutos e vinte e quatro segundos. Esse tempo preciso permitiu aos controladores calcular a dinâmica planetária com incrível confiança."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "time lapse full rotation Saturn planet space"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide view polar aurora emissions Saturn"
+        },
+        {
+          "provider": "nasa",
+          "q": "detail close up shadow axis rotation Saturn"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "To inspect Titan's mysterious atmosphere, mission managers made a critical trajectory decision. Passing within four thousand miles of Titan altered Voyager's course, directing the craft below Saturn's south pole and slinging it entirely out of the ecliptic plane.",
+        "hi": "टाइटन के रहस्यमयी माहौल का निरीक्षण करने के लिए मिशन प्रबंधकों ने एक महत्वपूर्ण प्रक्षेपवक्र निर्णय लिया। टाइटन के चार हजार मील के भीतर से गुजरने से वॉयेजर का रास्ता बदल गया, जिससे यान शनि के दक्षिणी ध्रुव के नीचे चला गया और इसे ग्रहण तल से पूरी तरह बाहर कर दिया गया।",
+        "es": "Para inspeccionar la misteriosa atmósfera de Titán, los directores de la misión tomaron una decisión crítica sobre la trayectoria. Pasar a cuatro mil millas de Titán alteró el rumbo del Voyager, dirigiéndolo por debajo del polo sur de Saturno y expulsándolo del plano de la eclíptica.",
+        "pt": "Para inspecionar a misteriosa atmosfera de Titã, os gerentes da missão tomaram uma decisão crítica de trajetória. Passar a quatro mil milhas de Titã alterou o curso da Voyager, direcionando a nave abaixo do pólo sul de Saturno e lançando-a fora do plano da eclíptica."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "tracking shot trajectory trajectory arc out ecliptic plane"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide view south pole Saturn ring plane"
+        },
+        {
+          "provider": "nasa",
+          "q": "aerial orbital view Titan haze layer"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Leaving the Ecliptic",
+            "hi": "क्रान्तिवृत्त को छोड़ना",
+            "es": "Dejando la eclíptica",
+            "pt": "Saindo da eclíptica"
+          },
+          "sub": {
+            "en": "03",
+            "hi": "03",
+            "es": "03",
+            "pt": "03"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "By February seventeenth, nineteen ninety-eight, Voyager one reached a milestone distance of sixty-nine astronomical units from the Sun. Racing outward at seventeen kilometers per second, it overtook Pioneer ten as the fastest heliocentric object created by humankind.",
+        "hi": "17 फरवरी 1998 तक, वॉयेजर वन सूर्य से सत्तर से एक कम यानी गुणहत्तर खगोलीय इकाइयों की मील का पत्थर दूरी तक पहुंच गया। सत्रह किलोमीटर प्रति सेकंड की गति से आगे बढ़ते हुए, इसने पायनियर दस को पीछे छोड़ दिया।",
+        "es": "Para el diecisiete de febrero de mil novecientos noventa y ocho, el Voyager uno alcanzó una distancia hito de sesenta y nueve unidades astronómicas del Sol. Viajando a diecisiete kilómetros por segundo, superó al Pioneer diez como el objeto heliocéntrico más rápido creado por la humanidad.",
+        "pt": "Em dezoito de fevereiro de mil novecentos e noventa e oito, a Voyager um atingiu a distância de sessenta e nove unidades astronômicas do Sol. A dezessete quilômetros por segundo, ultrapassou a Pioneer dez como o objeto heliocêntrico mais rápido da humanidade."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "tracking shot voyager speed trajectory deep space"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide view distant sun solar wind particles"
+        },
+        {
+          "provider": "nasa",
+          "q": "macro close up plasma wave instrument boom"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "69",
+            "hi": "69",
+            "es": "69",
+            "pt": "69"
+          },
+          "sub": {
+            "en": "AU distance reached",
+            "hi": "एयू दूरी तक पहुँचे",
+            "es": "UA de distancia alcanzada",
+            "pt": "UA de distância atingida"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Even at extreme distances, radio communication relies on a three point seven meter high gain Cassegrain antenna. Power is supplied by radioisotope generators fueled by plutonium oxide, keeping instruments active as the probe journeys through interstellar vacuum.",
+        "hi": "अत्यधिक दूरियों पर भी, रेडियो संचार तीन दशमलव सात मीटर उच्च गेन वाले कैसग्रेन एंटीना पर निर्भर करता है। शक्ति प्लूटोनियम ऑक्साइड द्वारा ईंधन वाले रेडियोआइसोटोप जनरेटर द्वारा आपूर्ति की जाती है, जिससे उपकरण सक्रिय रहते हैं।",
+        "es": "Incluso a distancias extremas, la radiocomunicación se basa en una antena Cassegrain de alta ganancia de tres coma siete metros. La energía la suministran generadores de radioisótopos alimentados por óxido de plutonio, manteniendo activos los instrumentos mientras la sonda viaja.",
+        "pt": "Mesmo a distâncias extremas, a radiocomunicação depende de uma antena Cassegrain de alto ganho de três vírgula sete metros. A energia é fornecida por geradores de radioisótopos alimentados por óxido de plutônio, mantendo os instrumentos ativos."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "macro close up Cassegrain antenna reflector Voyager"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "detail close up radioisotope thermoelectric generator boom"
+        },
+        {
+          "provider": "nasa",
+          "q": "tracking shot probe silhouette cold interstellar space"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Powering Interstellar Flight",
+            "hi": "अंतरतारकीय उड़ान को ऊर्जा देना",
+            "es": "Impulsando el vuelo interestelar",
+            "pt": "Alimentando o voo interstelare"
+          },
+          "sub": {
+            "en": "04",
+            "hi": "04",
+            "es": "04",
+            "pt": "04"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "Though launched back on September fifth, nineteen seventy-seven, Voyager one will continue returning magnetic and plasma data for years to come. It stands as an enduring monument to human curiosity, traveling endlessly among the stars.",
+        "hi": "हालांकि 5 सितंबर 1977 को लॉन्च किया गया था, वॉयेजर वन आने वाले वर्षों तक चुंबकीय और प्लाज्मा डेटा वापस भेजना जारी रखेगा। यह मानव जिज्ञासा के एक स्थायी स्मारक के रूप में खड़ा है, जो सितारों के बीच अंतहीन यात्रा कर रहा है।",
+        "es": "Aunque fue lanzado el cinco de septiembre de mil novecientos setenta y siete, el Voyager uno continuará devolviendo datos magnéticos y de plasma en los próximos años. Se erige como un monumento duradero a la curiosidad humana, viajando sin fin entre las estrellas.",
+        "pt": "Embora lançada em cinco de setembro de mil novecentos e setenta e sete, a Voyager um continuará retornando dados magnéticos e de plasma pelos próximos anos. Ela permanece como um monumento duradouro à curiosidade humana, viajando sem fim entre as estrelas."
+      },
+      "footage": [
+        {
+          "provider": "nasa",
+          "q": "wide view starry galaxy deep space panorama"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot golden record emblem outer space"
+        },
+        {
+          "provider": "nasa",
+          "q": "slow motion stars drifting past distant spacecraft"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ],
+      "authentic": true
+    }
+  ],
+  "music": {
+    "mood": "awe",
+    "styles": [
+      "deep cinematic synth pulse",
+      "shimmering space ambient pads",
+      "distant orchestral strings"
+    ],
+    "peak": "s4"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Voyager 1",
+      "url": "https://en.wikipedia.org/wiki/Voyager_1",
+      "claims": [
+        "launched by NASA on September 5, 1977",
+        "most distant human-made object from Earth",
+        "crossed the heliopause and entered interstellar space on August 25, 2012",
+        "closest approach to Jupiter was on March 5, 1979, at a distance of about 349,000 kilometers (217,000 miles)",
+        "received a radiation dosage one thousand times the lethal level for humans",
+        "Voyager 1 encountered Saturn in November 1980, with the closest approach on November 12, 1980, when the space probe came within 124,000 kilometers (77,000 mi) of Saturn's cloud-tops.",
+        "measured winds about 500 m/s (1,100 mph)",
+        "Both Voyagers measured the rotation of Saturn (the length of a day) at 10 hours, 39 minutes, 24 seconds.",
+        "approached to within 6,400 km (4,000 mi)",
+        "signals from Voyager 1 take 24 hours to reach Earth",
+        "on February 17, 1998, Voyager 1 reached a distance of 69 AU",
+        "traveling at about 17 km/s (11 mi/s)",
+        "3.7-meter (12 ft) diameter high-gain Cassegrain antenna"
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "If you could place a message on Voyager 1 today, what would you write?",
+      "hi": "यदि आप आज वॉयेजर 1 पर कोई संदेश रख सकते, तो आप क्या लिखते?",
+      "es": "Si pudieras poner un mensaje en el Voyager 1 hoy, ¿qué escribirías?",
+      "pt": "Se você pudesse colocar uma mensagem na Voyager 1 hoje, o que escreveria?"
+    },
+    "hookText": {
+      "en": "*BEYOND* OUR SOLAR SYSTEM",
+      "hi": "*हमारे* सौरमंडल के पार",
+      "es": "*MÁS ALLÁ* DEL SISTEMA SOLAR",
+      "pt": "*ALÉM* DO SISTEMA SOLAR"
+    },
+    "loop": {
+      "en": "And every single second, it pushes even farther into the unknown darkness...",
+      "hi": "और हर एक सेकंड, यह अज्ञात अंधेरे में और भी आगे बढ़ता जा रहा है...",
+      "es": "Y cada segundo, se adentra aún más en la oscuridad desconocida...",
+      "pt": "E a cada segundo, ela avança ainda mais na escuridão desconhecida..."
+    },
+    "share": {
+      "en": "Pass this along to anyone fascinated by NASA's longest space mission.",
+      "hi": "इसे नासा के सबसे लंबे अंतरिक्ष मिशन से मंत्रमुग्ध किसी भी व्यक्ति को भेजें।",
+      "es": "Comparte esto con cualquiera que esté fascinado por la misión espacial más larga de la NASA.",
+      "pt": "Passe isso para qualquer pessoa fascinada pela missão espacial mais longa da NASA."
+    }
+  },
+  "youtube": {
+    "summary": {
+      "en": "See how NASA's Voyager 1 probe flew past Jupiter and Saturn before breaking out of the heliosphere. You will discover the milestones of the most distant human-made object in interstellar space.",
+      "hi": "देखें कि कैसे नासा का वॉयेजर 1 प्रोब हेलियोपॉज़ से बाहर निकलने से पहले बृहस्पति और शनि के पास से गुज़रा। आप अंतरतारकीय अंतरिक्ष में सबसे दूर की मानव-निर्मित वस्तु के मील के पत्थर की खोज करेंगे।",
+      "es": "Descubre cómo la sonda Voyager 1 de la NASA voló junto a Júpiter y Saturno antes de salir de la heliosfera. Descubrirás los hitos del objeto hecho por el hombre más distante en el espacio interestelar.",
+      "pt": "Veja como a sonda Voyager 1 da NASA voou por Júpiter e Saturno antes de sair da heliosfera. Você descobrirá os marcos do objeto feito pelo homem mais distante no espaço interestelar."
+    },
+    "points": [
+      {
+        "en": "Voyager 1 was launched by NASA on September 5, 1977.",
+        "hi": "वॉयेजर 1 को नासा द्वारा 5 सितंबर 1977 को लॉन्च किया गया था।",
+        "es": "El Voyager 1 fue lanzado por la NASA el 5 de septiembre de 1977.",
+        "pt": "A Voyager 1 foi lançada pela NASA em 5 de setembro de 1977."
+      },
+      {
+        "en": "Signals from Voyager 1 take 24 hours to reach Earth.",
+        "hi": "वॉयेजर 1 के संकेतों को पृथ्वी तक पहुंचने में 24 घंटे लगते हैं।",
+        "es": "Las señales del Voyager 1 tardan 24 horas en llegar a la Tierra.",
+        "pt": "Os sinais da Voyager 1 levam 24 horas para chegar à Terra."
+      },
+      {
+        "en": "The probe entered interstellar space on August 25, 2012.",
+        "hi": "प्रोब ने 25 अगस्त 2012 को अंतरतारकीय अंतरिक्ष में प्रवेश किया।",
+        "es": "La sonda entró en el espacio interestelar el 25 de agosto de 2012.",
+        "pt": "A sonda entrou no espaço interestelar em 25 de agosto de 2012."
+      },
+      {
+        "en": "Voyager 1 is the most distant human-made object from Earth.",
+        "hi": "वॉयेजर 1 पृथ्वी से सबसे दूर की मानव निर्मित वस्तु है।",
+        "es": "El Voyager 1 es el objeto hecho por el hombre más distante de la Tierra.",
+        "pt": "A Voyager 1 é o objeto feito pelo homem mais distante da Terra."
+      }
+    ],
+    "keywords": [
+      "voyager1",
+      "nasa",
+      "interstellar",
+      "space",
+      "astronomy"
+    ]
+  }
+}

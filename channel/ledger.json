@@ -534,7 +534,8 @@
     "videoId": "VOaIlvgU6xc",
     "url": "https://youtube.com/shorts/VOaIlvgU6xc",
     "publishAt": "2026-12-12T07:00:00.000Z",
-    "commented": true
+    "commented": true,
+    "scored": true
   },
   {
     "date": "2026-12-12",
@@ -549,7 +550,8 @@
     "videoId": "v56kqBVgAjY",
     "url": "https://youtube.com/shorts/v56kqBVgAjY",
     "publishAt": "2026-12-13T07:00:00.000Z",
-    "commented": true
+    "commented": true,
+    "scored": true
   },
   {
     "date": "2026-12-13",
@@ -564,7 +566,8 @@
     "videoId": "XCC33HOarAI",
     "url": "https://youtube.com/shorts/XCC33HOarAI",
     "publishAt": "2026-12-13T07:00:00.000Z",
-    "commented": true
+    "commented": true,
+    "scored": true
   },
   {
     "date": "2026-12-14",
@@ -579,7 +582,8 @@
     "videoId": "jYXlMvb0Nnw",
     "url": "https://youtube.com/shorts/jYXlMvb0Nnw",
     "publishAt": "2026-12-14T07:00:00.000Z",
-    "commented": true
+    "commented": true,
+    "scored": true
   },
   {
     "date": "2026-12-15",
@@ -593,7 +597,8 @@
     "slot": "12:30",
     "videoId": "a--HSZrg-YM",
     "url": "https://youtube.com/shorts/a--HSZrg-YM",
-    "publishAt": "2026-12-16T07:00:00.000Z"
+    "publishAt": "2026-12-16T07:00:00.000Z",
+    "scored": true
   },
   {
     "date": "2026-12-16",
@@ -608,7 +613,8 @@
     "videoId": "qond6c7zNVE",
     "url": "https://youtube.com/shorts/qond6c7zNVE",
     "publishAt": "2026-12-16T07:00:00.000Z",
-    "commented": true
+    "commented": true,
+    "scored": true
   },
   {
     "date": "2026-12-17",
@@ -622,7 +628,8 @@
     "slot": "12:30",
     "videoId": "jeqDXrRM3_g",
     "url": "https://youtube.com/shorts/jeqDXrRM3_g",
-    "publishAt": "2026-12-17T07:00:00.000Z"
+    "publishAt": "2026-12-17T07:00:00.000Z",
+    "scored": true
   },
   {
     "date": "2026-12-18",
@@ -637,7 +644,8 @@
     "videoId": "QbyI9r_GVjo",
     "url": "https://youtube.com/shorts/QbyI9r_GVjo",
     "publishAt": "2026-12-18T07:00:00.000Z",
-    "commented": true
+    "commented": true,
+    "scored": true
   },
   {
     "date": "2026-12-19",
@@ -652,7 +660,8 @@
     "videoId": "TaXUC_0slPQ",
     "url": "https://youtube.com/shorts/TaXUC_0slPQ",
     "publishAt": "2026-12-19T07:00:00.000Z",
-    "commented": true
+    "commented": true,
+    "scored": true
   },
   {
     "date": "2026-12-20",
@@ -666,7 +675,8 @@
     "videoId": "WXDDSo91AGo",
     "url": "https://youtube.com/shorts/WXDDSo91AGo",
     "publishAt": "2026-12-20T07:00:00.000Z",
-    "commented": true
+    "commented": true,
+    "scored": true
   },
   {
     "date": "2026-12-20",
@@ -681,7 +691,8 @@
     "videoId": "J-t8HASw4Vo",
     "url": "https://youtu.be/J-t8HASw4Vo",
     "publishAt": "2026-12-20T14:00:00.000Z",
-    "commented": true
+    "commented": true,
+    "scored": true
   },
   {
     "date": "2026-12-21",
@@ -695,7 +706,8 @@
     "videoId": "D2VGpJk_hGg",
     "url": "https://youtube.com/shorts/D2VGpJk_hGg",
     "publishAt": "2026-12-21T07:00:00.000Z",
-    "commented": true
+    "commented": true,
+    "scored": true
   },
   {
     "date": "2026-12-21",
@@ -711,7 +723,8 @@
     "videoId": "YHv1Crb9i7s",
     "url": "https://youtu.be/YHv1Crb9i7s",
     "publishAt": "2026-12-21T13:00:00.000Z",
-    "commented": true
+    "commented": true,
+    "scored": true
   },
   {
     "date": "2026-12-22",
