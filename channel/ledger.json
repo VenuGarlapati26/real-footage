@@ -376,7 +376,8 @@
     "videoId": "5eYvPsjXGd0",
     "url": "https://youtube.com/shorts/5eYvPsjXGd0",
     "publishAt": "2026-12-03T02:00:00.000Z",
-    "scored": true
+    "scored": true,
+    "commented": true
   },
   {
     "date": "2026-12-02",
@@ -781,6 +782,36 @@
     "slot": "12:30",
     "videoId": "DjAbGStwmqE",
     "url": "https://youtube.com/shorts/DjAbGStwmqE",
-    "publishAt": "2026-12-24T07:00:00.000Z"
+    "publishAt": "2026-12-24T07:00:00.000Z",
+    "commented": true
+  },
+  {
+    "date": "2026-12-25",
+    "episode": "E041",
+    "job": "short",
+    "title": "The 1951 Quantum Experiment Hotter Than Infinity #Shorts",
+    "status": "scheduled",
+    "topic": "tech",
+    "angle": "record",
+    "voice": "synthetic",
+    "slot": "12:30",
+    "videoId": "I7FQhxC9ILI",
+    "url": "https://youtube.com/shorts/I7FQhxC9ILI",
+    "publishAt": "2026-12-25T07:00:00.000Z"
+  },
+  {
+    "date": "2026-12-25",
+    "episode": "E020",
+    "job": "long",
+    "title": "How a Single Leaf Sparked Global Empires",
+    "status": "scheduled",
+    "topic": "food",
+    "angle": "timeline",
+    "voice": "synthetic",
+    "slot": "19:30",
+    "thumbStyle": "stat",
+    "videoId": "d6TZdxoWd78",
+    "url": "https://youtu.be/d6TZdxoWd78",
+    "publishAt": "2026-12-25T14:00:00.000Z"
   }
 ]
