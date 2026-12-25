@@ -797,7 +797,8 @@
     "slot": "12:30",
     "videoId": "I7FQhxC9ILI",
     "url": "https://youtube.com/shorts/I7FQhxC9ILI",
-    "publishAt": "2026-12-25T07:00:00.000Z"
+    "publishAt": "2026-12-25T07:00:00.000Z",
+    "commented": true
   },
   {
     "date": "2026-12-25",
@@ -812,6 +813,21 @@
     "thumbStyle": "stat",
     "videoId": "d6TZdxoWd78",
     "url": "https://youtu.be/d6TZdxoWd78",
-    "publishAt": "2026-12-25T14:00:00.000Z"
+    "publishAt": "2026-12-25T14:00:00.000Z",
+    "commented": true
+  },
+  {
+    "date": "2026-12-26",
+    "episode": "E042",
+    "job": "short",
+    "title": "The Peak Farthest From Earth's Center Isn't Everest #Shorts",
+    "status": "scheduled",
+    "topic": "extreme-earth",
+    "angle": "what-if",
+    "voice": "synthetic",
+    "slot": "19:30",
+    "videoId": "xpcPU-W4TZM",
+    "url": "https://youtube.com/shorts/xpcPU-W4TZM",
+    "publishAt": "2026-12-26T14:00:00.000Z"
   }
 ]
