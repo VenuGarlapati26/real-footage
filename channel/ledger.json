@@ -346,7 +346,8 @@
     "videoId": "fYAgJNdDIgs",
     "url": "https://youtu.be/fYAgJNdDIgs",
     "publishAt": "2026-11-30T14:00:00.000Z",
-    "scored": true
+    "scored": true,
+    "commented": true
   },
   {
     "date": "2026-12-01",
@@ -828,6 +829,36 @@
     "slot": "19:30",
     "videoId": "xpcPU-W4TZM",
     "url": "https://youtube.com/shorts/xpcPU-W4TZM",
-    "publishAt": "2026-12-26T14:00:00.000Z"
+    "publishAt": "2026-12-26T14:00:00.000Z",
+    "commented": true
+  },
+  {
+    "date": "2026-12-27",
+    "episode": "E040",
+    "job": "short",
+    "title": "Voyager 1 #Shorts",
+    "status": "scheduled",
+    "topic": "space",
+    "angle": "countdown",
+    "voice": "synthetic",
+    "slot": "12:30",
+    "videoId": "OW_JdBbh95s",
+    "url": "https://youtube.com/shorts/OW_JdBbh95s",
+    "publishAt": "2026-12-27T07:00:00.000Z"
+  },
+  {
+    "date": "2026-12-27",
+    "episode": "E021",
+    "job": "long",
+    "title": "What Happens When a 10-Million-Ton Iceberg Flips?",
+    "status": "scheduled",
+    "topic": "extreme-earth",
+    "angle": "what-if",
+    "voice": "synthetic",
+    "slot": "19:30",
+    "thumbStyle": "stat",
+    "videoId": "2E1hbXP5pOY",
+    "url": "https://youtu.be/2E1hbXP5pOY",
+    "publishAt": "2026-12-27T14:00:00.000Z"
   }
 ]
