@@ -844,7 +844,8 @@
     "slot": "12:30",
     "videoId": "OW_JdBbh95s",
     "url": "https://youtube.com/shorts/OW_JdBbh95s",
-    "publishAt": "2026-12-27T07:00:00.000Z"
+    "publishAt": "2026-12-27T07:00:00.000Z",
+    "commented": true
   },
   {
     "date": "2026-12-27",
@@ -859,6 +860,36 @@
     "thumbStyle": "stat",
     "videoId": "2E1hbXP5pOY",
     "url": "https://youtu.be/2E1hbXP5pOY",
-    "publishAt": "2026-12-27T14:00:00.000Z"
+    "publishAt": "2026-12-27T14:00:00.000Z",
+    "commented": true
+  },
+  {
+    "date": "2026-12-28",
+    "episode": "E043",
+    "job": "short",
+    "title": "The 600kg Probe That Blew Up an Asteroid #Shorts",
+    "status": "scheduled",
+    "topic": "space",
+    "angle": "scale",
+    "voice": "synthetic",
+    "slot": "12:30",
+    "videoId": "CF7hJ_oGwlE",
+    "url": "https://youtube.com/shorts/CF7hJ_oGwlE",
+    "publishAt": "2026-12-28T07:00:00.000Z"
+  },
+  {
+    "date": "2026-12-28",
+    "episode": "E022",
+    "job": "long",
+    "title": "What Happens If an Octopus Loses Its Arm?",
+    "status": "scheduled",
+    "topic": "wildlife",
+    "angle": "what-if",
+    "voice": "synthetic",
+    "slot": "19:30",
+    "thumbStyle": "stat",
+    "videoId": "F-JXlxD6CcY",
+    "url": "https://youtu.be/F-JXlxD6CcY",
+    "publishAt": "2026-12-28T14:00:00.000Z"
   }
 ]
