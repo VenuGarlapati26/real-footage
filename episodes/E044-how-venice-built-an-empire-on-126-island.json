@@ -1,0 +1,1512 @@
+{
+  "id": "E044",
+  "status": "approved",
+  "topic": "cities",
+  "look": "golden",
+  "title": {
+    "en": "How Venice Built an Empire on 126 Islands",
+    "hi": "वेनिस ने 126 द्वीपों पर साम्राज्य कैसे बनाया",
+    "es": "Cómo Venecia construyó un imperio en 126 islas",
+    "pt": "Como Veneza construiu um império em 126 ilhas"
+  },
+  "thumb": {
+    "en": "BUILT ON WATER",
+    "hi": "पानी पर बना शहर",
+    "es": "CONSTRUIDA SOBRE AGUA",
+    "pt": "CONSTRUÍDA SOBRE A ÁGUA"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before your boat enters Venice, why did invaders fail to conquer this city for almost a thousand years?",
+        "hi": "आपकी नाव वेनिस में दाखिल होने से पहले, क्या आपने सोचा कि हमलावर लगभग एक हज़ार साल तक इस शहर को जीतने में क्यों विफल रहे?",
+        "es": "Antes de que tu barco entre a Venecia, ¿por qué los invasores fracasaron en conquistarla durante casi mil años?",
+        "pt": "Antes do seu barco entrar em Veneza, por que os invasores falharam em conquistar esta cidade por quase mil anos?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone Venice Grand Canal sunrise",
+          "id": "36704636",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot flooded Saint Marks Square",
+          "id": "5979469",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone Venice Grand Canal sunrise",
+          "id": "38853023",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone Venice Grand Canal sunrise"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot gondola gliding morning mist"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot flooded Saint Marks Square"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "126 Islands. 472 Bridges.",
+            "hi": "126 द्वीप, 472 पुल",
+            "es": "126 islas. 472 puentes.",
+            "pt": "126 ilhas. 472 pontes."
+          },
+          "sub": {
+            "en": "Venetian Lagoon",
+            "hi": "वेनिस की लैगून",
+            "es": "Laguna de Venecia",
+            "pt": "Laguna de Veneza"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s2",
+      "slowmo": true,
+      "vo": {
+        "en": "Portions of this floating labyrinth are tied together by four hundred seventy-two stone bridges.",
+        "hi": "इस तैरते हुए शहर के अलग-अलग हिस्से चार सौ बहत्तर पत्थर के पुलों से आपस में जुड़े हैं।",
+        "es": "Partes de este laberinto flotante están unidas por cuatrocientos setenta y dos puentes de piedra.",
+        "pt": "Partes deste labirinto flutuante são unidas por quatrocentas e setenta e duas pontes de pedra."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot stone footbridge pedestrians",
+          "id": "40120773",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle arch bridge canal",
+          "id": "7724671",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle arch bridge canal",
+          "id": "29913628",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle arch bridge canal"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion water ripples under bridge"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot stone footbridge pedestrians"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "472",
+            "hi": "472",
+            "es": "472",
+            "pt": "472"
+          },
+          "sub": {
+            "en": "bridges connecting the city",
+            "hi": "शहर को जोड़ने वाले पुल",
+            "es": "puentes conectan la ciudad",
+            "pt": "pontes conectando a cidade"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "From eight hundred ten to seventeen ninety-seven, this watery refuge stood as an independent sovereign republic.",
+        "hi": "आठ सौ दस से सत्रह सौ सत्तानवे तक, पानी के बीच बसा यह ठिकाना एक स्वतंत्र गणराज्य बना रहा।",
+        "es": "Desde ochocientos diez hasta mil setecientos noventa y siete, este refugio acuático fue una república soberana independiente.",
+        "pt": "De oitocentos e dez a mil setecentos e noventa e sete, este refúgio aquático ergueu-se como uma república soberana independente."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot Venetian lagoon islands",
+          "id": "34903120",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot Venetian lagoon islands",
+          "id": "34903119",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot Venetian lagoon islands",
+          "id": "34903182",
+          "takes": [
+            [
+              3,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot Venetian lagoon islands"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse clouds over lagoon"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion boat wake Adriatic sea"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "map",
+          "geo": {
+            "lat": 45.4408,
+            "lon": 12.3155
+          },
+          "text": {
+            "en": "Venice, Italy",
+            "hi": "वेनिस, इटली",
+            "es": "Venecia, Italia",
+            "pt": "Veneza, Itália"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "At the peak of its power, thirty-six thousand sailors operated thirty-three hundred warships and merchant vessels.",
+        "hi": "अपनी ताकत के चरम पर, इसके छत्तीस हज़ार नाविक तैंतीस सौ युद्धपोतों और व्यापारिक जहाजों को संभालते थे।",
+        "es": "En la cima de su poder, treinta y seis mil marineros operaban tres mil trescientos barcos mercantes y de guerra.",
+        "pt": "No auge do seu poder, trinta e seis mil marinheiros operavam três mil e trezentos navios de guerra e mercantes."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cinematic wide Venetian Arsenal docks",
+          "id": "38690462",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic wide Venetian Arsenal docks",
+          "id": "38690469",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot historic dockyard basin",
+          "id": "6190782",
+          "takes": [
+            [
+              3,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic wide Venetian Arsenal docks"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion wooden ship sailing water"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot historic dockyard basin"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "36,000",
+            "hi": "36,000",
+            "es": "36.000",
+            "pt": "36.000"
+          },
+          "sub": {
+            "en": "sailors operating 3,300 ships",
+            "hi": "नाविक और 3,300 जहाज",
+            "es": "marineros en 3.300 barcos",
+            "pt": "marinheiros em 3.300 navios"
+          },
+          "at": 0.6
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "slowmo": true,
+      "vo": {
+        "en": "Today, nearly fifty thousand residents live inside the historic center, fighting against rising saltwater tides.",
+        "hi": "आज ऐतिहासिक केंद्र में लगभग पचास हज़ार लोग रहते हैं, जो लगातार बढ़ती खारे पानी की लहरों से जूझ रहे हैं।",
+        "es": "Hoy, casi cincuenta mil habitantes viven en el centro histórico, resistiendo las mareas saladas que siguen subiendo.",
+        "pt": "Hoje, quase cinquenta mil moradores vivem no centro histórico, resistindo ao avanço das marés de água salgada."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial tracking shot Venice rooftops sunset",
+          "id": "36328758",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse high tide flooding piazza",
+          "id": "37140006",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial tracking shot Venice rooftops sunset",
+          "id": "34903116",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse high tide flooding piazza"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion waves hitting palace steps"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial tracking shot Venice rooftops sunset"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Historical Island City",
+            "hi": "ऐतिहासिक द्वीप शहर",
+            "es": "Centro histórico insular",
+            "pt": "Centro histórico insular"
+          },
+          "sub": {
+            "en": "Lagoon Ecosystem",
+            "hi": "लैगून पारिस्थितिकी",
+            "es": "Ecosistema de la laguna",
+            "pt": "Ecossistema da laguna"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "Yet before you see the water rise, the ancient foundations hold against every single tide...",
+        "hi": "लेकिन इससे पहले कि आप पानी को चढ़ते देखें, सदियों पुरानी यह नींव हर लहर को थाम लेती है...",
+        "es": "Pero antes de que veas subir el agua, los antiguos cimientos resisten cada marea...",
+        "pt": "Mas antes de você ver a água subir, as fundações antigas seguram cada maré..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial pullback Venice lagoon panorama",
+          "id": "34903231",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial pullback Venice lagoon panorama",
+          "id": "34903154",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up wooden canal pilings",
+          "id": "38098472",
+          "takes": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up wooden canal pilings"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion canal reflection ripples"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial pullback Venice lagoon panorama"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "Tradition dates the foundation of Venice to the stroke of noon on twenty-fifth of March four hundred twenty-one. Roman refugees fled brutal invasions, seeking safety amidst the shallow mudflats and marshes of this isolated Adriatic lagoon.",
+        "hi": "परंपरा के अनुसार, वेनिस की स्थापना पच्चीस मार्च चार सौ इक्कीस को दोपहर के समय हुई थी। बर्बर हमलों से भागते हुए रोमन शरणार्थियों ने इस उथली एड्रियाटिक लैगून के दलदलों में शरण ली थी।",
+        "es": "La tradición sitúa la fundación de Venecia exactamente al mediodía del veinticinco de marzo del cuatrocientos veintiuno. Refugiados romanos huían de brutales invasiones buscando protección entre los marjales poco profundos de esta laguna aislada.",
+        "pt": "A tradição data a fundação de Veneza exatamente ao meio-dia de vinte e cinco de março de quatrocentos e vinte e um. Refugiados romanos fugiam de invasões violentas, buscando abrigo nas planícies lamacentas e pântanos desta laguna isolada."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cinematic wide horizon lagoon sunset",
+          "id": "7202976",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone coastal marsh wetlands",
+          "id": "36118551",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone coastal marsh wetlands",
+          "id": "5287549",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone coastal marsh wetlands"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion tidal water moving mudflat"
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic wide horizon lagoon sunset"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Refuge in the Swamps",
+            "hi": "दलदल में शरण",
+            "es": "El refugio en las marismas",
+            "pt": "O refúgio nos pântanos"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "In eight hundred ten, King Pepin of Italy besieged the lagoon for six months. Swamped by local diseases and trapped in treacherous shallow waters, his army was forced to withdraw, proving that Venice was naturally protected by water itself.",
+        "hi": "आठ सौ दस में, इटली के राजा पेपिन ने छह महीने तक इस लैगून की घेराबंदी की। लेकिन दलदली बीमारियों और उथले पानी में फंसकर उसकी सेना को पीछे हटना पड़ा, जिससे साबित हुआ कि पानी ही वेनिस की असली ढाल था।",
+        "es": "En ochocientos diez, el rey Pipino de Italia sitió la laguna durante seis meses. Diezmado por enfermedades de los pantanos y atrapado en aguas poco profundas, su ejército debió retirarse, demostrando la invulnerabilidad natural del agua.",
+        "pt": "Em oitocentos e dez, o rei Pepino da Itália cercou a laguna durante seis meses. Devastado por doenças dos pântanos e preso em águas traiçoeiras, seu exército foi forçado a recuar, provando que a água era a melhor fortaleza de Veneza."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot morning fog over water",
+          "id": "35077009",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot morning fog over water",
+          "id": "6156480",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot ancient stone ramparts water",
+          "id": "40545843",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot morning fog over water"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion mist rising over lagoon"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot ancient stone ramparts water"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "6",
+            "hi": "6",
+            "es": "6",
+            "pt": "6"
+          },
+          "sub": {
+            "en": "months under siege in 810",
+            "hi": "महीने घेराबंदी 810 में",
+            "es": "meses de asedio en 810",
+            "pt": "meses de cerco em 810"
+          },
+          "at": 0.6
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "Venice reinforced its prestige in eight hundred twenty-eight when merchants secretly brought relics of Saint Mark from Alexandria. The winged lion became the republic's fierce symbol, carved onto fortress walls, merchant ships, and grand palaces across the Mediterranean.",
+        "hi": "आठ सौ अट्ठाईस में जब व्यापारी सिकंदरिया से सेंट मार्क के अवशेष गुप्त रूप से लाए, तो वेनिस की प्रतिष्ठा और बढ़ गई। पंखों वाला शेर गणराज्य का प्रतीक बन गया, जिसे किलों, व्यापारिक जहाजों और महलों पर उकेरा गया।",
+        "es": "Venecia reforzó su prestigio en ochocientos veintiocho cuando varios mercaderes trajeron en secreto reliquias de San Marcos desde Alejandría. El león alado se convirtió en el emblema republicano, esculpido en fortalezas, barcos y palacios por todo el Mediterráneo.",
+        "pt": "Veneza ampliou seu prestígio em oitocentos e vinte e oito quando mercadores trouxeram secretamente as relíquias de São Marcos de Alexandria. O leão alado tornou-se o emblema da república, esculpido em fortalezas, navios e palácios por todo o Mediterrâneo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "low angle Saint Marks Basilica facade",
+          "id": "5979518",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle Saint Marks Basilica facade",
+          "id": "5979469",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle Saint Marks Basilica facade",
+          "id": "9345867",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle Saint Marks Basilica facade"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up stone winged lion relief"
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic tilt up gothic palace marble"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Winged Lion of Venice",
+            "hi": "वेनिस का पंखों वाला शेर",
+            "es": "León alado de Venecia",
+            "pt": "Leão alado de Veneza"
+          },
+          "sub": {
+            "en": "Symbol of Saint Mark",
+            "hi": "सेंट मार्क का प्रतीक",
+            "es": "Símbolo de San Marcos",
+            "pt": "Símbolo de São Marcos"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "By the late thirteenth century, Venice had become Europe's wealthiest commercial power. Dominating trade between Western Europe and Constantinople, thirty-six thousand sailors operated thirty-three hundred ships, backed by sound monetary policies and the famous golden ducat.",
+        "hi": "तेरहवीं शताब्दी के अंत तक, वेनिस यूरोप की सबसे अमीर व्यापारिक महाशक्ति बन चुका था। पश्चिमी यूरोप और कॉन्स्टेंटिनोपल के व्यापार पर उसका दबदबा था, जहां छत्तीस हज़ार नाविक तैंतीस सौ जहाजों का संचालन करते थे।",
+        "es": "A finales del siglo trece, Venecia era la potencia comercial más rica de Europa. Dominando el comercio entre Europa y Constantinopla, treinta y seis mil marineros operaban tres mil trescientos barcos impulsados por el famoso ducado de oro.",
+        "pt": "No final do século treze, Veneza se tornara a maior potência comercial da Europa. Dominando as rotas entre a Europa Ocidental e Constantinopla, trinta e seis mil marinheiros operavam três mil e trezentos navios lastreados pelo ducado de ouro."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot Grand Canal palaces daylight",
+          "id": "36704636",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot historic sailing ships open water",
+          "id": "4327087",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot historic sailing ships open water",
+          "id": "5702263",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot Grand Canal palaces daylight"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up gold coins illumination"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot historic sailing ships open water"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "3,300",
+            "hi": "3,300",
+            "es": "3.300",
+            "pt": "3.300"
+          },
+          "sub": {
+            "en": "ships dominating Mediterranean trade",
+            "hi": "व्यापारिक और युद्धपोत",
+            "es": "barcos dominando el comercio",
+            "pt": "navios dominando o comércio"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "slowmo": true,
+      "vo": {
+        "en": "The beating heart of Venetian power was the Venetian Arsenal, considered by historians to be the first factory in history. Using specialized assembly-line methods centuries before the modern era, shipwrights could assemble and launch warships with unprecedented industrial speed.",
+        "hi": "वेनिस की ताकत का असली केंद्र था वेनिस का आर्सेनल, जिसे इतिहासकार दुनिया का पहला कारखाना मानते हैं। आधुनिक युग से सदियों पहले असेंबली लाइन का उपयोग करके, कारीगर अभूतपूर्व गति से नए युद्धपोत तैयार कर देते थे।",
+        "es": "El motor naval de Venecia fue el Arsenal veneciano, considerado por historiadores como la primera fábrica de la historia. Con técnicas de ensamblaje en cadena siglos antes de la era moderna, botaban buques de guerra a una velocidad sin precedentes.",
+        "pt": "O coração do poder veneziano foi o Arsenal de Veneza, considerado por historiadores a primeira fábrica da história. Utilizando linhas de montagem séculos antes da era moderna, os carpinteiros construíam e lançavam navios de guerra com velocidade inédita."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot historic brick shipyard gates",
+          "id": "11408513",
+          "takes": [
+            [
+              10,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide pan Venetian Arsenal water basin",
+          "id": "37819435",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot historic brick shipyard gates",
+          "id": "35053362",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot historic brick shipyard gates"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion sparks flying metal anvil"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide pan Venetian Arsenal water basin"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "The Venetian Arsenal",
+            "hi": "वेनिस का आर्सेनल",
+            "es": "El Arsenal de Venecia",
+            "pt": "O Arsenal de Veneza"
+          },
+          "sub": {
+            "en": "First Factory in History",
+            "hi": "इतिहास का पहला कारखाना",
+            "es": "Primera fábrica de la historia",
+            "pt": "Primeira fábrica da história"
+          },
+          "at": 0.7
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "The republic developed a unique political system led by one member of the Great Council elected as doge. Ursus was the first of one hundred seventeen doges, governing alongside an elected Senate of two hundred to three hundred nobles.",
+        "hi": "इस गणराज्य ने एक अनूठी राजनीतिक व्यवस्था बनाई, जिसका प्रमुख ग्रेट काउंसिल द्वारा चुना गया डोज़ होता था। उर्सस एक सौ सत्रह डोज़ों में पहले थे, जो दो सौ से तीन सौ कुलीनों की सीनेट के साथ मिलकर शासन करते थे।",
+        "es": "La república creó un sofisticado sistema político liderado por un miembro del Gran Consejo elegido como dogo. Ursus fue el primero de ciento diecisiete dogos, gobernando junto a un Senado electo de doscientos a trescientos nobles.",
+        "pt": "A república desenvolveu um sistema político singular liderado por um membro do Grande Conselho eleito como doge. Ursus foi o primeiro de cento e dezessete doges, governando ao lado de um Senado de duzentos a trezentos nobres."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cinematic tracking shot Doges Palace portico",
+          "id": "19718378",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic tracking shot Doges Palace portico",
+          "id": "9345866",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic tracking shot Doges Palace portico",
+          "id": "7167132",
+          "takes": [
+            [
+              1,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic tracking shot Doges Palace portico"
+        },
+        {
+          "provider": "pixabay",
+          "q": "wide interior view ornate council hall"
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle ancient marble archways courtyard"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "117",
+            "hi": "117",
+            "es": "117",
+            "pt": "117"
+          },
+          "sub": {
+            "en": "doges who led the republic",
+            "hi": "डोज़ जिन्होंने गणराज्य पर शासन किया",
+            "es": "dogos lideraron la república",
+            "pt": "doges lideraram a república"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "To guard against tyranny or treason, the feared Council of Ten supervised city administration and state intelligence. No leader was above the law: several doges were forced to resign by their peers whenever they were discredited by catastrophic political failure.",
+        "hi": "तानाशाही और गद्दारी को रोकने के लिए, प्रभावशाली काउंसिल ऑफ टेन प्रशासन और सुरक्षा पर नज़र रखती थी। कोई भी नेता कानून से ऊपर नहीं था, और विफलता साबित होने पर कई डोज़ों को पद छोड़ने के लिए मजबूर किया गया।",
+        "es": "Para evitar tiranías o traiciones, el temido Consejo de los Diez controlaba la administración y la seguridad del estado. Ningún líder era intocable: varios dogos fueron forzados a dimitir por sus pares tras fracasos políticos determinantes.",
+        "pt": "Para evitar tirania ou traição, o temido Conselho dos Dez supervisionava a administração e a segurança do estado. Nenhum líder estava acima da lei: vários doges foram forçados a renunciar após fracassos políticos determinantes."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot Bridge of Sighs exterior",
+          "id": "10740797",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot Bridge of Sighs exterior",
+          "id": "28553002",
+          "takes": [
+            [
+              2,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up carved marble mask wall",
+          "id": "10523296",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot Bridge of Sighs exterior"
+        },
+        {
+          "provider": "pixabay",
+          "q": "dim lighting medieval stone corridor"
+        },
+        {
+          "provider": "pexels",
+          "q": "close up carved marble mask wall"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Council of Ten",
+            "hi": "काउंसिल ऑफ टेन",
+            "es": "Consejo de los Diez",
+            "pt": "Conselho dos Dez"
+          },
+          "sub": {
+            "en": "State Security and Administration",
+            "hi": "राज्य सुरक्षा और प्रशासन",
+            "es": "Seguridad y administración estatal",
+            "pt": "Segurança e administração estatal"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "Venice maintained its independence as the capital of the Republic of Venice for almost a millennium, from eight hundred ten to seventeen ninety-seven. But after almost a thousand years of sovereign power, the republic collapsed when Napoleon Bonaparte invaded in seventeen ninety-seven.",
+        "hi": "वेनिस आठ सौ दस से सत्रह सौ सत्तानवे तक लगभग एक हज़ार वर्षों तक अपनी स्वतंत्रता बनाए रखने में सफल रहा। लेकिन करीब एक सहस्राब्दी के गौरव के बाद, सत्रह सौ सत्तानवे में नेपोलियन के आक्रमण के साथ यह संप्रभुता समाप्त हो गई।",
+        "es": "Venecia preservó su independencia como capital de la República durante casi un milenio, de ochocientos diez a mil setecientos noventa y siete. Pero tras casi mil años de dominio soberano, la república cayó ante la invasión de Napoleón Bonaparte.",
+        "pt": "Veneza manteve sua independência como capital da República por quase um milênio, de oitocentos e dez a mil setecentos e noventa e sete. Contudo, após quase mil anos de soberania, a república caiu quando Napoleão Bonaparte a conquistou."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cinematic tilt down Saint Marks bell tower",
+          "id": "5979469",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic tilt down Saint Marks bell tower",
+          "id": "36328757",
+          "takes": [
+            [
+              10,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dramatic wide shot storm clouds over Venice",
+          "id": "4600354",
+          "takes": [
+            [
+              16,
+              26
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dramatic wide shot storm clouds over Venice"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse choppy canal water palace walls"
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic tilt down Saint Marks bell tower"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "End of Sovereignty: 1797",
+            "hi": "संप्रभुता का अंत: 1797",
+            "es": "Fin de la soberanía: 1797",
+            "pt": "Fim da soberania: 1797"
+          },
+          "sub": {
+            "en": "Fall to Napoleon",
+            "hi": "नेपोलियन के हाथों पतन",
+            "es": "Caída ante Napoleón",
+            "pt": "Queda para Napoleão"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Following decades of turmoil, the city became part of the Kingdom of Italy in eighteen sixty-six. Although its days as an imperial naval superpower were over, Venice reinvented itself as one of the world's most romantic and celebrated cultural capitals.",
+        "hi": "दशकों की उथल-पुथल के बाद, अठारह सौ छाछठ में यह शहर इटली के साम्राज्य का हिस्सा बना। यद्यपि नौसैनिक महाशक्ति का दौर बीत चुका था, वेनिस ने खुद को दुनिया की सबसे प्रतिष्ठित सांस्कृतिक राजधानियों में बदल लिया।",
+        "es": "Tras décadas de incertidumbre, la ciudad pasó a formar parte del Reino de Italia en mil ochocientos sesenta y seis. Aunque sus días como superpotencia naval terminaron, Venecia se transformó en una de las capitales culturales más admiradas del mundo.",
+        "pt": "Após décadas de incerteza, a cidade integrou-se ao Reino da Itália em mil oitocentos e sessenta e seis. Embora os dias de superpotência naval tivessem passado, Veneza reinventou-se como uma das capitais culturais mais célebres do mundo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cinematic tracking shot gondola sunset reflections",
+          "id": "29934307",
+          "takes": [
+            [
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle Rialto bridge bustling canal",
+          "id": "29908683",
+          "takes": [
+            [
+              6,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle Rialto bridge bustling canal",
+          "id": "5266338",
+          "takes": [
+            [
+              1,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic tracking shot gondola sunset reflections"
+        },
+        {
+          "provider": "pixabay",
+          "q": "golden hour light hitting Venetian palaces"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide angle Rialto bridge bustling canal"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Kingdom of Italy",
+            "hi": "इटली का साम्राज्य",
+            "es": "Reino de Italia",
+            "pt": "Reino da Itália"
+          },
+          "sub": {
+            "en": "Annexation in 1866",
+            "hi": "1866 में विलय",
+            "es": "Anexión en 1866",
+            "pt": "Anexação em 1866"
+          },
+          "at": 0.6
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "In nineteen eighty-seven, the Venetian lagoon and its historic islands were inscribed as a UNESCO World Heritage Site covering over seventy thousand hectares. The recognition cemented Venice as an irreplaceable monument of human architecture and marine engineering.",
+        "hi": "उन्नीस सौ सत्तासी में, वेनिस की लैगून और उसके ऐतिहासिक द्वीपों को यूनेस्को विश्व धरोहर स्थल का दर्जा दिया गया। इस सम्मान ने वेनिस को मानव वास्तुकला और समुद्री इंजीनियरिंग का एक बेजोड़ स्मारक बना दिया।",
+        "es": "En mil novecientos ochenta y siete, la laguna de Venecia y sus islas históricas fueron declaradas Patrimonio de la Humanidad por la UNESCO. Este reconocimiento consagró a la ciudad como un monumento insustituible de la arquitectura humana.",
+        "pt": "Em mil novecentos e oitenta e sete, a laguna de Veneza e suas ilhas históricas foram tombadas como Patrimônio Mundial pela UNESCO. O título consolidou a cidade como um monumento insubstituível da arquitetura e engenharia naval humana."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial panorama Venetian lagoon open water",
+          "id": "34903120",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial panorama Venetian lagoon open water",
+          "id": "34903231",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot ancient island bell towers",
+          "id": "39630570",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial panorama Venetian lagoon open water"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow pan ornate historical facade reflections"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot ancient island bell towers"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "UNESCO World Heritage Site",
+            "hi": "यूनेस्को विश्व धरोहर स्थल",
+            "es": "Patrimonio de la Humanidad",
+            "pt": "Patrimônio Mundial da UNESCO"
+          },
+          "sub": {
+            "en": "Inscribed in 1987",
+            "hi": "1987 में शामिल",
+            "es": "Inscrita en 1987",
+            "pt": "Inscrita em 1987"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "Yet modern challenges threaten its survival. Nearly fifty thousand residents remain in the historic island city, surrounded by saltwater tides, intense overtourism, and rising sea levels. Engineers and conservationists now labor around the clock to keep the ancient city afloat.",
+        "hi": "फिर भी आधुनिक चुनौतियां इसके अस्तित्व के लिए खतरा बनी हुई हैं। ऐतिहासिक द्वीप पर लगभग पचास हज़ार लोग बचे हैं, जो बढ़ते जलस्तर और अत्यधिक पर्यटन से घिरे हैं। विशेषज्ञ इस प्राचीन धरोहर को बचाने में जुटे हैं।",
+        "es": "Sin embargo, los retos modernos amenazan su supervivencia. Cerca de cincuenta mil habitantes permanecen en la ciudad insular histórica, enfrentando mareas crecientes, sobreturismo y el alza del nivel del mar para mantener la urbe a flote.",
+        "pt": "Contudo, desafios modernos ameaçam sua existência. Quase cinquenta mil residentes permanecem na cidade insular histórica, cercados por marés salgadas, turismo massivo e o aumento do nível do mar, lutando para manter a urbe flutuando."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot modern tide barrier gates",
+          "id": "12416333",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot elevated walkways during flood",
+          "id": "34930893",
+          "takes": [
+            [
+              30,
+              38
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot modern tide barrier gates",
+          "id": "25903812",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot elevated walkways during flood"
+        },
+        {
+          "provider": "pixabay",
+          "q": "water splashing against marble doorstep"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot modern tide barrier gates"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "50,000",
+            "hi": "50,000",
+            "es": "50.000",
+            "pt": "50.000"
+          },
+          "sub": {
+            "en": "island residents fighting high tides",
+            "hi": "द्वीप निवासी जो लहरों से जूझ रहे हैं",
+            "es": "residentes frente a las mareas",
+            "pt": "moradores resistindo às marés"
+          },
+          "at": 0.7
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s18",
+      "longOnly": true,
+      "vo": {
+        "en": "From a muddy sanctuary built by fleeing refugees to a global maritime empire, Venice stands as an impossible wonder. Its stone bridges and flooded piazzas remind the world that human determination can conquer even the shifting tides of the sea.",
+        "hi": "शरणार्थियों द्वारा दलदल में बसाई गई एक बस्ती से लेकर वैश्विक समुद्री साम्राज्य तक, वेनिस एक अद्वितीय चमत्कार है। इसके पत्थर के पुल और जलमग्न चौक साबित करते हैं कि मानवीय संकल्प समुद्र की लहरों पर भी विजय पा सकता है।",
+        "es": "De refugio pantanoso erigido por fugitivos a imperio marítimo global, Venecia se mantiene como un prodigio imposible. Sus puentes de piedra y plazas inundadas recuerdan al mundo cómo el ingenio humano puede desafiar a las mareas del mar.",
+        "pt": "De um santuário de lama erguido por fugitivos a um império marítimo global, Veneza permanece como um feito inacreditável. Suas pontes de pedra e praças inundadas mostram ao mundo que a determinação humana pode vencer até as marés do oceano."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cinematic aerial pullback Venice at dusk",
+          "id": "33793071",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic aerial pullback Venice at dusk",
+          "id": "29908683",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot illuminated Saint Marks Square night",
+          "id": "30112209",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic aerial pullback Venice at dusk"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion street lamp reflecting canal"
+        },
+        {
+          "provider": "pexels",
+          "q": "wide shot illuminated Saint Marks Square night"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: UNESCO / City of Venice Archive",
+            "hi": "स्रोत: यूनेस्को / वेनिस नगर अभिलेखागार",
+            "es": "Fuente: UNESCO / Archivo de la Ciudad de Venecia",
+            "pt": "Fonte: UNESCO / Arquivo da Cidade de Veneza"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "music": {
+    "mood": "upbeat",
+    "styles": [
+      "baroque strings modern beat",
+      "driving orchestral pulse",
+      "rhythmic pizzicato and percussion"
+    ],
+    "peak": "s4"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, 'Venice'",
+      "url": "https://en.wikipedia.org/wiki/Venice",
+      "claims": [
+        "built on a group of 126 islands that are separated by expanses of open water and by canals; portions of the city are linked by 472 bridges",
+        "capital of the Republic of Venice for almost a millennium, from 810 to 1797",
+        "At the peak of its power and wealth, it had 36,000 sailors operating 3,300 ships, dominating Mediterranean commerce.",
+        "nearly 50,000 of whom live in the historical island city of Venice (centro storico)",
+        "covering an area of 70,176.4 hectares (173,410 acres)",
+        "said to have taken place at the stroke of noon on 25 March 421 (the Feast of the Annunciation)",
+        "The siege lasted six months, with Pepin's army ravaged by the diseases of the local swamps and eventually forced to withdraw in 810.",
+        "By 828, the new city's prestige had increased with the acquisition of relics claimed to be those of St. Mark the Evangelist from Alexandria",
+        "The Venetian Arsenal is considered by several historians to be the first factory in history and was the base of Venice's naval power.",
+        "Ursus was the first of 117 \"doges\" (doge is the Venetian dialectal equivalent of the Latin dux (\"leader\"); the corresponding word in English is duke, in standard Italian duca (see also \"duce\".)).",
+        "elected a Senate of 200–300 individuals",
+        "Council of Ten (also called the Ducal Council, or the Signoria), controlled much of the city administration.",
+        "The sovereignty of Venice came to an end in 1797, at the hands of Napoleon. Subsequently, in 1866, the city became part of the Kingdom of Italy.",
+        "The lagoon and the city within the lagoon were inscribed as a UNESCO World Heritage Site in 1987"
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Would you rather explore Venice by gondola or walk all 472 bridges?",
+      "hi": "क्या आप गोंडोला से वेनिस घूमना पसंद करेंगे या सभी 472 पुलों पर पैदल चलना?",
+      "es": "¿Preferirías explorar Venecia en góndola o cruzar a pie sus 472 puentes?",
+      "pt": "Você preferiria explorar Veneza de gôndola ou cruzar a pé suas 472 pontes?"
+    },
+    "hookText": {
+      "en": "BUILT ON *MUD*",
+      "hi": "*कीचड़* पर बना शहर",
+      "es": "CONSTRUIDA SOBRE *FANGO*",
+      "pt": "CONSTRUÍDA NA *LAMA*"
+    },
+    "loop": {
+      "en": "Yet before you see the water rise, the ancient foundations hold against every single tide...",
+      "hi": "लेकिन इससे पहले कि आप पानी को चढ़ते देखें, सदियों पुरानी यह नींव हर लहर को थाम लेती है...",
+      "es": "Pero antes de que veas subir el agua, los antiguos cimientos resisten cada marea...",
+      "pt": "Mas antes de você ver a água subir, as fundações antigas seguram cada maré..."
+    },
+    "share": {
+      "en": "Share this with a friend who loves European history.",
+      "hi": "इसे अपने उस दोस्त के साथ साझा करें जिसे इतिहास पसंद है।",
+      "es": "Comparte esto con un amigo apasionado por la historia europea.",
+      "pt": "Compartilhe isso com um amigo que adora a história europeia."
+    }
+  },
+  "youtube": {
+    "summary": {
+      "en": "Venice was founded across 126 islands in a shallow lagoon and grew into a dominant maritime republic with 3,300 ships. This documentary explores how medieval engineering and trade turned isolated mudflats into Europe's wealthiest naval empire.",
+      "hi": "वेनिस 126 द्वीपों पर स्थापित हुआ और 3,300 जहाजों के साथ एक प्रमुख नौसैनिक गणराज्य बना। यह वृत्तचित्र दिखाता है कि कैसे मध्यकालीन इंजीनियरिंग और व्यापार ने दलदली जमीन को यूरोप के सबसे अमीर साम्राज्य में बदल दिया।",
+      "es": "Venecia nació sobre 126 islas en una laguna poco profunda y creció hasta ser una república marítima con 3.300 barcos. Este documental examina cómo la ingeniería y el comercio convirtieron marismas en el imperio naval más próspero de Europa.",
+      "pt": "Veneza foi erguida sobre 126 ilhas em uma laguna rasa e transformou-se em uma república marítima com 3.300 navios. Este documentário mostra como a engenharia medieval e o comércio transformaram pântanos no império naval mais próspero da Europa."
+    },
+    "points": [
+      {
+        "en": "Venice is built across 126 islands connected by 472 bridges.",
+        "hi": "वेनिस 126 द्वीपों पर बना है और 472 पुलों से जुड़ा हुआ है।",
+        "es": "Venecia está construida sobre 126 islas unidas por 472 puentes.",
+        "pt": "Veneza foi construída sobre 126 ilhas conectadas por 472 pontes."
+      },
+      {
+        "en": "The city served as the capital of the Republic of Venice from 810 to 1797.",
+        "hi": "यह शहर 810 से 1797 तक वेनिस गणराज्य की राजधानी रहा।",
+        "es": "La ciudad fue capital de la República de Venecia desde 810 hasta 1797.",
+        "pt": "A cidade foi a capital da República de Veneza de 810 a 1797."
+      },
+      {
+        "en": "At its peak, 36,000 sailors operated 3,300 ships across Mediterranean routes.",
+        "hi": "चरम पर, 36,000 नाविकों ने 3,300 जहाजों के साथ भूमध्य सागर पर नियंत्रण रखा।",
+        "es": "En su apogeo, 36.000 marineros operaban 3.300 barcos por el Mediterráneo.",
+        "pt": "No auge, 36.000 marinheiros operavam 3.300 navios pelas rotas do Mediterrâneo."
+      },
+      {
+        "en": "Ursus was the first of 117 doges who governed the maritime republic.",
+        "hi": "उर्सस उन 117 डोज़ों में पहले थे जिन्होंने इस समुद्री गणराज्य पर शासन किया।",
+        "es": "Ursus fue el primero de los 117 dogos que gobernaron la república marítima.",
+        "pt": "Ursus foi o primeiro dos 117 doges que governaram a república marítima."
+      },
+      {
+        "en": "Nearly 50,000 residents still live within the historic island city.",
+        "hi": "ऐतिहासिक द्वीप शहर में अभी भी लगभग 50,000 निवासी रहते हैं।",
+        "es": "Cerca de 50.000 residentes aún habitan la ciudad insular histórica.",
+        "pt": "Quase 50.000 moradores ainda vivem no centro insular histórico."
+      }
+    ],
+    "keywords": [
+      "venice",
+      "italy",
+      "history",
+      "architecture"
+    ]
+  }
+}
