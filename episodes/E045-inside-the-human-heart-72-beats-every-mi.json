@@ -1,0 +1,1291 @@
+{
+  "id": "E045",
+  "status": "approved",
+  "topic": "body",
+  "title": {
+    "en": "Inside the Human Heart: 72 Beats Every Minute",
+    "hi": "मानव हृदय के भीतर: 72 धड़कन प्रति मिनट",
+    "es": "Dentro del corazón humano: 72 latidos por minuto",
+    "pt": "Dentro do coração humano: 72 batimentos por minuto"
+  },
+  "thumb": {
+    "en": "72 BEATS PER MINUTE",
+    "hi": "72 धड़कन प्रति मिनट",
+    "es": "72 LATIDOS POR MINUTO",
+    "pt": "72 BATIMENTOS POR MINUTO"
+  },
+  "look": "earth",
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before your chest rises again, seventy-two rapid beats keep you from dying, but how?",
+        "hi": "आपका सीना दोबारा फूलने से पहले, बहत्तर तेज धड़कनें आपको मरने से बचाती हैं, लेकिन कैसे?",
+        "es": "Antes de que tu pecho vuelva a subir, setenta y dos latidos rápidos evitan que mueras, ¿pero cómo?",
+        "pt": "Antes do seu peito subir de novo, setenta e dois batimentos rápidos evitam sua morte, mas como?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up beating heart model",
+          "id": "15424866",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up beating heart model"
+        },
+        {
+          "provider": "pixabay",
+          "q": "medical animation human heart pumping"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "cardiac cycle ultrasound scan"
+        }
+      ],
+      "shots": 1,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "72 Beats Every Minute",
+            "hi": "72 धड़कन प्रति मिनट",
+            "es": "72 latidos por minuto",
+            "pt": "72 batimentos por minuto"
+          },
+          "sub": {
+            "en": "Human Resting Rate",
+            "hi": "विश्राम दर",
+            "es": "Frecuencia en reposo",
+            "pt": "Frequência em repouso"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "Tucked inside your chest, this compact muscular pump weighs between two hundred fifty and three hundred fifty grams.",
+        "hi": "आपके सीने में सुरक्षित, इस कॉम्पैक्ट पेशी पंप का वजन केवल ढाई सौ से साढ़े तीन सौ ग्राम होता है।",
+        "es": "Ubicada en tu pecho, esta compacta bomba muscular pesa entre doscientos cincuenta y trescientos cincuenta gramos.",
+        "pt": "Acomodada no seu peito, essa bomba muscular compacta pesa entre duzentos e cinquenta e trezentos e cinquenta gramas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "anatomical model human chest organs",
+          "id": "5575580",
+          "takes": [
+            [
+              4,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "anatomical model human chest organs"
+        },
+        {
+          "provider": "pixabay",
+          "q": "rotating 3d human heart anatomy"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "human thorax mediastinum diagram"
+        }
+      ],
+      "shots": 1,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "250–350",
+            "hi": "250–350",
+            "es": "250–350",
+            "pt": "250–350"
+          },
+          "sub": {
+            "en": "grams average mass",
+            "hi": "ग्राम औसत वजन",
+            "es": "gramos de masa media",
+            "pt": "gramas de massa média"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "Engineered with four separate chambers, it contracts rhythmically to drive vital blood through every single capillary.",
+        "hi": "चार अलग-अलग कक्षों से बना यह अंग, शरीर की हर नस में जीवनदायिनी रक्त पहुँचाने के लिए लगातार सिकुड़ता है।",
+        "es": "Diseñado con cuatro cámaras separadas, se contrae rítmicamente para impulsar sangre vital por cada capilar.",
+        "pt": "Projetado com quatro câmaras separadas, ele se contrai ritmicamente para impulsionar o sangue por cada capilar."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "microscopic view red blood cells",
+          "id": "35211221",
+          "takes": [
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "microscopic view red blood cells",
+          "id": "35210851",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "microscopic view red blood cells",
+          "id": "35218024",
+          "takes": [
+            [
+              4,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion blood flow capillaries"
+        },
+        {
+          "provider": "pexels",
+          "q": "microscopic view red blood cells"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "heart chambers blood flow animation"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "Remarkably, only one percent of its cells act as pacemakers, generating the electrical spark of life.",
+        "hi": "हैरानी की बात यह है कि इसकी सिर्फ एक प्रतिशत कोशिकाएँ पेसमेकर बनकर जीवन की बिजली पैदा करती हैं।",
+        "es": "Sorprendentemente, solo el uno por ciento de sus células actúa como marcapasos, generando la chispa vital.",
+        "pt": "Incrivelmente, apenas um por cento das suas células atua como marca-passo, gerando a faísca da vida."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "abstract electrical pulse energy wave",
+          "id": "34908014",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "abstract electrical pulse energy wave",
+          "id": "34906235",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "abstract electrical pulse energy wave",
+          "id": "35048185",
+          "takes": [
+            [
+              1,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "abstract electrical pulse energy wave"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro heart muscle fiber contraction"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "cardiac conduction system electrical impulse"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1%",
+            "hi": "1%",
+            "es": "1%",
+            "pt": "1%"
+          },
+          "sub": {
+            "en": "pacemaker cells",
+            "hi": "पेसमेकर कोशिकाएं",
+            "es": "células marcapasos",
+            "pt": "células marca-passo"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "Day and night, this tireless engine protects you without taking a single second off.",
+        "hi": "दिन हो या रात, यह अथक इंजन बिना एक पल रुके आपकी रक्षा करता है।",
+        "es": "Día y noche, este motor incansable te protege sin tomarse jamás un segundo libre.",
+        "pt": "Dia e noite, esse motor incansável protege você sem tirar um único segundo de descanso."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "silhouette person breathing at sunrise",
+          "id": "13152714",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "silhouette person breathing at sunrise",
+          "id": "6152610",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "silhouette person breathing at sunrise",
+          "id": "10048045",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "silhouette person breathing at sunrise"
+        },
+        {
+          "provider": "pixabay",
+          "q": "warm sunlight reflecting off skin"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "human circulatory system anatomical overview"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia",
+            "hi": "स्रोत: विकिपीडिया",
+            "es": "Fuente: Wikipedia",
+            "pt": "Fonte: Wikipédia"
+          },
+          "at": 0.6
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "Feel your pulse right now, because another beat is already surging through you...",
+        "hi": "अभी अपनी नब्ज़ महसूस कीजिए, क्योंकि अगली धड़कन आपके भीतर दौड़ रही है...",
+        "es": "Siente tu pulso ahora mismo, porque otro latido ya está surgiendo en ti...",
+        "pt": "Sinta seu pulso agora mesmo, porque outro batimento já está correndo por você..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "close up fingers checking wrist pulse",
+          "id": "5998344",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up fingers checking wrist pulse",
+          "id": "8944424",
+          "takes": [
+            [
+              12,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up fingers checking wrist pulse",
+          "id": "8088979",
+          "takes": [
+            [
+              18,
+              22
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "close up fingers checking wrist pulse"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro camera tracking pulsating artery"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "cardiac cycle wave monitor graph"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "Protected deep inside the mediastinum between your lungs, the human heart rests behind the sternum and rib cartilages. Because it leans slightly toward the left side, your left lung actually has a dedicated cardiac notch carved out just to make room.",
+        "hi": "फेफड़ों के बीच मीडिएस्टिनम में गहराई से सुरक्षित, मानव हृदय पसलियों और उरोस्थि के पीछे स्थित होता है। यह बाईं ओर थोड़ा झुका होता है, इसलिए जगह देने के लिए बाएं फेफड़े में एक विशेष खांचा बना होता है।",
+        "es": "Protegido en el mediastino entre los pulmones, el corazón descansa tras el esternón y los cartílagos costales. Al inclinarse hacia la izquierda, el pulmón izquierdo posee una escotadura cardíaca especialmente formada para hacerle espacio.",
+        "pt": "Protegido no mediastino entre os pulmões, o coração repousa atrás do esterno e das cartilagens costais. Por inclinar-se para a esquerda, o pulmão esquerdo possui uma incisura cardíaca esculpida exclusivamente para lhe dar espaço."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro 3d camera rotating ribcage",
+          "id": "41916213",
+          "takes": [
+            [
+              6,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro 3d camera rotating ribcage",
+          "id": "41893905",
+          "takes": [
+            [
+              6,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro 3d camera rotating ribcage",
+          "id": "36538696",
+          "takes": [
+            [
+              1,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro 3d camera rotating ribcage"
+        },
+        {
+          "provider": "pixabay",
+          "q": "cinematic human chest cavity rendering"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "thoracic cavity organs anatomical model"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Protected Engine",
+            "hi": "संरक्षित इंजन",
+            "es": "El motor protegido",
+            "pt": "O motor protegido"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "For an average adult, this organ has a mass of two hundred fifty to three hundred fifty grams. While often compared to the size of a fist, well-trained athletes develop substantially larger hearts as the muscular walls adapt to intense physical demands.",
+        "hi": "एक वयस्क में इस अंग का द्रव्यमान ढाई सौ से साढ़े तीन सौ ग्राम होता है। हालांकि इसकी तुलना मुट्ठी के आकार से की जाती है, लेकिन एथलीटों के दिल भारी शारीरिक मेहनत के कारण काफी बड़े हो जाते हैं।",
+        "es": "Para un adulto, este órgano tiene una masa de doscientos cincuenta a trescientos cincuenta gramos. Aunque se compara con un puño, atletas entrenados desarrollan corazones más grandes por la adaptación muscular a exigencias físicas intensas.",
+        "pt": "Para um adulto comum, este órgão tem uma massa de duzentos e cinquenta a trezentos e cinquenta gramas. Embora comparado a um punho, atletas desenvolvem corações maiores devido à adaptação muscular a intensas demandas físicas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot athlete sprinting track",
+          "id": "8456204",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot athlete sprinting track",
+          "id": "8456641",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot athlete sprinting track"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up realistic anatomical heart"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "human heart mass volume comparison"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "250–350",
+            "hi": "250–350",
+            "es": "250–350",
+            "pt": "250–350"
+          },
+          "sub": {
+            "en": "grams adult mass",
+            "hi": "ग्राम वयस्क वजन",
+            "es": "gramos de masa adulta",
+            "pt": "gramas de massa adulta"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "The interior architecture is split cleanly into four distinct compartments. Two upper atria act as the receiving chambers, taking in continuous flow from major veins, while two muscular lower ventricles generate the powerful pressure needed to discharge blood across the entire circulatory system.",
+        "hi": "आंतरिक संरचना चार अलग कक्षों में विभाजित है। ऊपरी दो अलिंद रक्त प्राप्त करने वाले कक्ष हैं, जो प्रमुख नसों से प्रवाह लेते हैं, जबकि निचले दो निलय पूरे शरीर में रक्त पहुंचाने के लिए भारी दबाव उत्पन्न करते हैं।",
+        "es": "La arquitectura interior se divide limpiamente en cuatro compartimentos. Dos aurículas superiores reciben el flujo continuo de las venas principales, mientras que dos ventrículos inferiores generan la presión necesaria para expulsar la sangre a todo el organismo.",
+        "pt": "A arquitetura interna divide-se em quatro compartimentos distintos. Dois átrios superiores atuam como câmaras receptoras do fluxo contínuo das grandes veias, enquanto dois ventrículos inferiores geram a pressão necessária para ejetar o sangue por todo o corpo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro camera flythrough heart chambers",
+          "id": "41648407",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro camera flythrough heart chambers",
+          "id": "41647521",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro camera flythrough heart chambers",
+          "id": "15375104",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pixabay",
+          "q": "cross section 3d human heart"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro camera flythrough heart chambers"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "cardiac atrium ventricle cross section"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "Deoxygenated blood returns from the body through the venae cavae directly into the right atrium. It then moves through the tricuspid valve into the right ventricle, which pumps it outward toward the lungs to pick up fresh oxygen and release carbon dioxide.",
+        "hi": "ऑक्सीजन रहित रक्त वेना कावा के माध्यम से सीधे दाएं अलिंद में लौटता है। फिर यह ट्राइकसपिड वाल्व से होकर दाएं निलय में जाता है, जो इसे ताजा ऑक्सीजन लेने और कार्बन डाइऑक्साइड छोड़ने के लिए फेफड़ों में भेजता है।",
+        "es": "La sangre desoxigenada regresa del cuerpo por las venas cavas directamente a la aurícula derecha. Luego pasa por la válvula tricúspide al ventrículo derecho, que la bombea hacia los pulmones para captar oxígeno fresco y liberar dióxido de carbono.",
+        "pt": "O sangue desoxigenado retorna do corpo pelas veias cavas direto ao átrio direito. Em seguida, passa pela válvula tricúspide até o ventrículo direito, que o bombeia aos pulmões para receber oxigênio e liberar dióxido de carbono."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro blue oxygen depleted fluid",
+          "id": "10801598",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro blue oxygen depleted fluid",
+          "id": "10188154",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro blue oxygen depleted fluid",
+          "id": "7565456",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro blue oxygen depleted fluid"
+        },
+        {
+          "provider": "pixabay",
+          "q": "pulmonary circulation animation lungs heart"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "blood deoxygenation diagram pulmonary circuit"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "Once oxygenated, the blood travels into the left atrium and down into the left ventricle. Because the left ventricle must pump blood throughout your entire systemic circulation, its muscular wall is built significantly thicker than the right side to withstand tremendous pumping pressures.",
+        "hi": "ऑक्सीजन मिलने के बाद, रक्त बाएं अलिंद और फिर बाएं निलय में जाता है। चूंकि बाएं निलय को पूरे शरीर में रक्त पंप करना होता है, इसलिए अत्यधिक दबाव झेलने के लिए इसकी दीवारें दाईं ओर की तुलना में काफी मोटी होती हैं।",
+        "es": "Una vez oxigenada, la sangre viaja a la aurícula izquierda y al ventrículo izquierdo. Como este ventrículo debe impulsar la sangre por toda la circulación sistémica, su pared muscular es mucho más gruesa para soportar una enorme presión.",
+        "pt": "Uma vez oxigenado, o sangue viaja para o átrio esquerdo e desce ao ventrículo esquerdo. Como ele deve bombear o sangue por toda a circulação sistêmica, sua parede muscular é muito mais espessa para suportar enormes pressões."
+      },
+      "footage": [
+        {
+          "provider": "pixabay",
+          "q": "bright red oxygenated blood flow"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro thick cardiac muscle wall"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "left ventricle thick myocardium view"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "High Pressure Chamber",
+            "hi": "उच्च दबाव कक्ष",
+            "es": "Cámara de alta presión",
+            "pt": "Câmara de alta pressão"
+          },
+          "sub": {
+            "en": "Left Ventricular Wall",
+            "hi": "बायाँ निलय",
+            "es": "Pared ventricular izquierda",
+            "pt": "Parede ventricular esquerda"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "To prevent dangerous backflow, four mechanical valves maintain strict one-way traffic inside the heart. Fibrous chordae tendineae act like microscopic parachute cords, anchoring the valve cusps to papillary muscles so the rushing blood cannot blow the doors backward during forceful contractions.",
+        "hi": "रक्त को पीछे लौटने से रोकने के लिए, चार वाल्व अंदर केवल एकतरफा प्रवाह सुनिश्चित करते हैं। रेशेदार कॉर्डे टेंडिनी पैराशूट की डोरियों की तरह काम करते हैं, जो जोरदार संकुचन के दौरान वाल्व के पर्दों को पीछे मुड़ने नहीं देते।",
+        "es": "Para evitar el reflujo, cuatro válvulas mantienen un flujo unidireccional estricto. Las cuerdas tendinosas actúan como cordones de paracaídas microscópicos, anclando las valvas a los músculos papilares para que la sangre no las abra hacia atrás durante las contracciones.",
+        "pt": "Para evitar refluxo perigoso, quatro válvulas mantêm fluxo unidirecional rigoroso. Cordas tendíneas atuam como cordões de paraquedas microscópicos, ancorando as cúspides aos músculos papilares para que o sangue não as empurre para trás durante contrações fortes."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up opening heart valve",
+          "id": "38286597",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up opening heart valve"
+        },
+        {
+          "provider": "pixabay",
+          "q": "medical ultrasound heart valve motion"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "heart tricuspid and mitral valves diagram"
+        }
+      ],
+      "shots": 1,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "One-Way Heart Valves",
+            "hi": "एकतरफा हृदय वाल्व",
+            "es": "Válvulas cardíacas unidireccionales",
+            "pt": "Válvulas cardíacas unidirecionais"
+          },
+          "sub": {
+            "en": "Prevent Blood Backflow",
+            "hi": "रक्त प्रवाह को रोकते हैं",
+            "es": "Evitan el reflujo sanguíneo",
+            "pt": "Evitam o refluxo sanguíneo"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "The exterior of the heart is wrapped in a double-membraned sac called the pericardium, lubricated with fluid to eliminate chest friction. Beneath it lie three specialized tissue layers: the outer epicardium, the thick muscular myocardium, and the ultra-smooth inner endocardium lining every chamber.",
+        "hi": "हृदय का बाहरी हिस्सा पेरीकार्डियम नामक दोहरी झिल्ली वाली थैली में लिपटा होता है, जिसमें घर्षण रोकने वाला तरल भरा होता है। इसके नीचे तीन परतें होती हैं: बाहरी एपिकार्डियम, मध्य मायोकार्डियम और कक्षों को ढकने वाला एंडोकार्डियम।",
+        "es": "El exterior está envuelto en el pericardio, un saco de doble membrana con líquido lubricante que elimina la fricción en el pecho. Debajo yacen tres capas de tejido: el epicardio exterior, el grueso miocardio muscular y el endocardio liso interior.",
+        "pt": "O exterior é envolvido pelo pericárdio, um saco de dupla membrana lubrificado com fluido para eliminar o atrito no tórax. Abaixo dele repousam três camadas: o epicárdio externo, o espesso miocárdio muscular e o liso endocárdio interno."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro focus biological cellular tissue",
+          "id": "34734065",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro focus biological cellular tissue",
+          "id": "33840761",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro focus biological cellular tissue",
+          "id": "29851224",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pixabay",
+          "q": "microscopic membrane histology tissue view"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro focus biological cellular tissue"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "pericardium and heart wall histology"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Layers of Muscle",
+            "hi": "मांसपेशियों की परतें",
+            "es": "Capas de músculo",
+            "pt": "Camadas de músculo"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "The cardiac muscle fibers of the myocardium form an extraordinary spiral architecture. Outer muscle layers wrap in a figure eight around the upper atria, while inner fibers twist toward the pointed apex, wringing the ventricles like a wet towel to maximize pumping efficiency.",
+        "hi": "मायोकार्डियम के पेशी तंतु एक असाधारण सर्पिल संरचना बनाते हैं। बाहरी मांसपेशियां ऊपरी अलिंद के चारों ओर आठ के आकार में लिपटती हैं, जबकि आंतरिक तंतु निचले सिरे की ओर मुड़ते हैं, जो अधिकतम दक्षता से रक्त निचोड़ते हैं।",
+        "es": "Las fibras musculares del miocardio forman una espiral extraordinaria. Las capas externas forman un ocho alrededor de las aurículas, mientras las fibras internas se retuercen hacia el vértice, exprimiendo los ventrículos para maximizar la eficiencia del bombeo.",
+        "pt": "As fibras musculares do miocárdio formam uma extraordinária espiral. As camadas externas formam um oito ao redor dos átrios, enquanto as internas se torcem em direção ao ápice, torcendo os ventrículos para maximizar a eficiência do bombeamento."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion twisting spiral fabric",
+          "id": "27806875",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion twisting spiral fabric",
+          "id": "35683206",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion twisting spiral fabric",
+          "id": "35113263",
+          "takes": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion twisting spiral fabric"
+        },
+        {
+          "provider": "pixabay",
+          "q": "abstract spiral geometric motion 3d"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "myocardium muscle fiber orientation pattern"
+        }
+      ],
+      "shots": 3,
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Spiral Pumping Motion",
+            "hi": "सर्पिल पंपिंग गति",
+            "es": "Movimiento espiral de bombeo",
+            "pt": "Movimento espiral de bombeamento"
+          },
+          "sub": {
+            "en": "Figure 8 Architecture",
+            "hi": "आठ के आकार की संरचना",
+            "es": "Arquitectura en figura de 8",
+            "pt": "Arquitetura em forma de 8"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Ninety-nine percent of heart cells are specialized contractile muscle units, but just one percent function as natural pacemakers. Clustered in the sinoatrial node, these microscopic generators spontaneously trigger action potentials, firing electrical currents across intercalated discs to synchronize every single heartbeat.",
+        "hi": "हृदय की निन्यानवे प्रतिशत कोशिकाएँ संकुचनशील पेशी इकाइयाँ हैं, लेकिन केवल एक प्रतिशत प्राकृतिक पेसमेकर के रूप में काम करती हैं। सिनोएट्रियल नोड में स्थित, ये सूक्ष्म जनरेटर विद्युत प्रवाह शुरू करके हर धड़कन का तालमेल बनाए रखते हैं।",
+        "es": "El noventa y nueve por ciento de las células son unidades musculares contráctiles, pero solo el uno por ciento funciona como marcapasos natural. Agrupadas en el nódulo sinoauricular, disparan potenciales de acción para sincronizar cada latido cardíaco.",
+        "pt": "Noventa e nove por cento das células cardíacas são unidades musculares contráteis, mas apenas um por cento atua como marca-passo natural. Agrupadas no nó sinoatrial, disparam potenciais de ação para sincronizar cada batimento cardíaco."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "glowing blue network connection nodes",
+          "id": "34997552",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "glowing blue network connection nodes",
+          "id": "35008786",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "glowing blue network connection nodes",
+          "id": "35002190",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro neon electricity synapse firing"
+        },
+        {
+          "provider": "pexels",
+          "q": "glowing blue network connection nodes"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "sinoatrial node pacemaker cells histology"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "99%",
+            "hi": "99%",
+            "es": "99%",
+            "pt": "99%"
+          },
+          "sub": {
+            "en": "contractile muscle cells",
+            "hi": "संकुचनशील मांसपेशी कोशिकाएं",
+            "es": "células musculares contráctiles",
+            "pt": "células musculares contráteis"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "At a typical resting rate close to seventy-two beats per minute, your cardiac conduction system coordinates thousands of contractions every single hour. This intrinsic autorhythmicity means the heart generates its own electric impulse independently, beating steadily through waking hours and deep sleep.",
+        "hi": "लगभग बहत्तर धड़कन प्रति मिनट की सामान्य विश्राम दर पर, यह प्रणाली हर घंटे हजारों संकुचनों का समन्वय करती है। इसका मतलब है कि दिल अपना विद्युत आवेग खुद पैदा करता है, जो जागते और सोते समय लगातार धड़कता रहता है।",
+        "es": "A una frecuencia en reposo cercana a setenta y dos latidos por minuto, el sistema de conducción coordina miles de contracciones cada hora. Esta autorritmicidad intrínseca genera su propio impulso eléctrico, latiendo con constancia en vigilia y sueño profundo.",
+        "pt": "A uma frequência de repouso próxima a setenta e dois batimentos por minuto, o sistema de condução coordena milhares de contrações a cada hora. Essa autorritmicidade intrínseca gera seu próprio impulso elétrico, batendo com constância na vigília e no sono."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse sleeping person night",
+          "id": "8486619",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse sleeping person night",
+          "id": "7505574",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse sleeping person night",
+          "id": "30285723",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse sleeping person night"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro green electrocardiogram rhythm wave"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "normal sinus rhythm ecg trace"
+        }
+      ],
+      "shots": 3,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "Despite its remarkable durability, the cardiovascular network remains vulnerable to lifestyle strains and arterial disease. Cardiovascular diseases account for thirty percent of all global deaths, making heart health one of the single most critical biological battles fought across the human lifespan.",
+        "hi": "अपनी उल्लेखनीय मजबूती के बावजूद, यह प्रणाली तनाव और धमनी रोगों के प्रति संवेदनशील है। हृदय संबंधी बीमारियाँ दुनिया भर में होने वाली कुल मौतों में तीस प्रतिशत के लिए जिम्मेदार हैं, जो इसे स्वास्थ्य की सबसे बड़ी चुनौतियों में से एक बनाती हैं।",
+        "es": "A pesar de su notable resistencia, el sistema cardiovascular es vulnerable a tensiones y enfermedades arteriales. Las enfermedades cardiovasculares representan el treinta por ciento de las muertes mundiales, siendo una de las batallas biológicas más críticas de la vida humana.",
+        "pt": "Apesar de sua notável resistência, a rede cardiovascular permanece vulnerável a tensões e doenças arteriais. As doenças cardiovasculares respondem por trinta por cento de todas as mortes mundiais, tornando-se uma batalha biológica essencial da vida humana."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot cardiologist examining angiogram",
+          "id": "8460283",
+          "takes": [
+            [
+              2,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot cardiologist examining angiogram"
+        },
+        {
+          "provider": "pixabay",
+          "q": "medical laboratory research blood testing"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "atherosclerosis coronary artery disease specimen"
+        }
+      ],
+      "shots": 1,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "30%",
+            "hi": "30%",
+            "es": "30%",
+            "pt": "30%"
+          },
+          "sub": {
+            "en": "of global human deaths",
+            "hi": "वैश्विक मौतों का हिस्सा",
+            "es": "de muertes globales humanas",
+            "pt": "das mortes humanas globais"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s18",
+      "longOnly": true,
+      "vo": {
+        "en": "From the first embryonic flutter until your final breath, this tireless engine never pauses to rest. It silently recalibrates for every sprint, every scare, and every quiet breath, circulating the liquid fuel that keeps your entire conscious existence running every single second.",
+        "hi": "जीवन की पहली हलचल से लेकर अंतिम सांस तक, यह अथक इंजन कभी आराम करने के लिए नहीं रुकता। यह हर दौड़, हर डर और हर शांत सांस के साथ खुद को ढालता है, और आपके पूरे अस्तित्व को हर सेकंड जीवित रखता है।",
+        "es": "Desde el primer aleteo embrionario hasta el último aliento, este motor incansable nunca se detiene a descansar. Se recalibra silenciosamente para cada esfuerzo o susto, haciendo circular el combustible líquido que sostiene tu existencia cada segundo.",
+        "pt": "Do primeiro pulsar embrionário até o último suspiro, este motor incansável nunca para para descansar. Ele se recalibra silenciosamente a cada esforço ou susto, circulando o combustível líquido que mantém sua existência ativa a cada segundo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion runner inhaling deeply",
+          "id": "4065475",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion runner inhaling deeply",
+          "id": "8520621",
+          "takes": [
+            [
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion runner inhaling deeply",
+          "id": "8533117",
+          "takes": [
+            [
+              28,
+              36
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion runner inhaling deeply"
+        },
+        {
+          "provider": "pixabay",
+          "q": "warm golden light flowing silhouette"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "whole body cardiovascular network diagram"
+        }
+      ],
+      "shots": 3,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Unbroken Biological Rhythm",
+            "hi": "अखंड जैविक लय",
+            "es": "Ritmo biológico ininterrumpido",
+            "pt": "Ritmo biológico ininterrupto"
+          },
+          "sub": {
+            "en": "Human Circulatory Core",
+            "hi": "मानव परिसंचरण तंत्र",
+            "es": "Núcleo circulatorio humano",
+            "pt": "Núcleo circulatório humano"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "music": {
+    "mood": "investigate",
+    "styles": [
+      "deep biological pulse",
+      "rhythmic acoustic textures",
+      "curious string ostinato"
+    ],
+    "peak": "s15"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Heart",
+      "url": "https://en.wikipedia.org/wiki/Heart",
+      "claims": [
+        "The adult heart beats at a resting rate close to 72 beats per minute.",
+        "An adult heart has a mass of 250–350 grams (9–12 oz).",
+        "The heart has four chambers, two upper atria, the receiving chambers, and two lower ventricles, the discharging chambers.",
+        "The heart has four valves, which separate its chambers.",
+        "The heart wall is made up of three layers: the inner endocardium, middle myocardium and outer epicardium.",
+        "The muscle cells make up the bulk (99%) of cells in the atria and ventricles.",
+        "The pacemaker cells make up 1% of cells and form the conduction system of the heart.",
+        "Cardiovascular diseases were the most common cause of death globally as of 2008, accounting for 30% of all human deaths."
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Have you ever checked your resting heart rate to see if it is close to seventy-two?",
+      "hi": "क्या आपने कभी अपनी विश्राम हृदय गति की जांच की है कि क्या यह बहत्तर के करीब है?",
+      "es": "¿Alguna vez has medido tu frecuencia cardíaca en reposo para ver si ronda los setenta y dos?",
+      "pt": "Você já mediu sua frequência cardíaca em repouso para ver se fica perto de setenta e dois?"
+    },
+    "hookText": {
+      "en": "*TIRELESS* ENGINE",
+      "hi": "*अथक* इंजन",
+      "es": "MOTOR *INCANSABLE*",
+      "pt": "MOTOR *INCANSÁVEL*"
+    },
+    "loop": {
+      "en": "Feel your pulse right now, because another beat is already surging through you...",
+      "hi": "अभी अपनी नब्ज़ महसूस कीजिए, क्योंकि अगली धड़कन आपके भीतर दौड़ रही है...",
+      "es": "Siente tu pulso ahora mismo, porque otro latido ya está surgiendo en ti...",
+      "pt": "Sinta seu pulso agora mesmo, porque outro batimento já está correndo por você..."
+    },
+    "share": {
+      "en": "Send this to a friend who loves human biology facts.",
+      "hi": "इसे किसी ऐसे दोस्त को भेजें जो जीव विज्ञान के तथ्य पसंद करता है।",
+      "es": "Envíaselo a un amigo al que le encanten los datos curiosos de biología.",
+      "pt": "Envie isso para um amigo que adora fatos de biologia humana."
+    }
+  },
+  "youtube": {
+    "summary": {
+      "en": "Explore the muscular architecture and electrical conduction system of the human heart. Discover how four chambers and specialized pacemaker cells maintain continuous circulation throughout your life.",
+      "hi": "मानव हृदय की पेशीय संरचना और विद्युत संचालन प्रणाली का अन्वेषण करें। जानें कि कैसे चार कक्ष और विशेष पेसमेकर कोशिकाएँ आपके पूरे जीवन में निरंतर परिसंचरण बनाए रखती हैं।",
+      "es": "Explora la arquitectura muscular y el sistema de conducción eléctrica del corazón humano. Descubre cómo cuatro cámaras y células marcapasos especializadas mantienen la circulación continua a lo largo de tu vida.",
+      "pt": "Explore a arquitetura muscular e o sistema de condução elétrica do coração humano. Descubra como quatro câmaras e células marca-passo especializadas mantêm a circulação contínua durante toda a sua vida."
+    },
+    "points": [
+      {
+        "en": "The adult heart beats at a resting rate close to 72 beats per minute.",
+        "hi": "वयस्क हृदय विश्राम की अवस्था में लगभग 72 धड़कन प्रति मिनट की दर से धड़कता है।",
+        "es": "El corazón adulto late a una frecuencia en reposo cercana a 72 latidos por minuto.",
+        "pt": "O coração adulto bate a uma taxa de repouso próxima a 72 batimentos por minuto."
+      },
+      {
+        "en": "An adult heart has a mass of 250–350 grams.",
+        "hi": "एक वयस्क हृदय का द्रव्यमान 250-350 ग्राम होता है।",
+        "es": "Un corazón adulto tiene una masa de 250 a 350 gramos.",
+        "pt": "Um coração adulto tem uma massa de 250 a 350 gramas."
+      },
+      {
+        "en": "The heart has four valves, which separate its chambers.",
+        "hi": "हृदय में चार वाल्व होते हैं, जो इसके कक्षों को अलग करते हैं।",
+        "es": "El corazón tiene cuatro válvulas, que separan sus cámaras.",
+        "pt": "O coração tem quatro válvulas, que separam suas câmaras."
+      },
+      {
+        "en": "Pacemaker cells make up 1% of cells and form the conduction system of the heart.",
+        "hi": "पेसमेकर कोशिकाएं 1% कोशिकाएं बनाती हैं और हृदय की संचालन प्रणाली बनाती हैं।",
+        "es": "Las células marcapasos componen el 1% de las células y forman el sistema de conducción.",
+        "pt": "As células marca-passo compõem 1% das células e formam o sistema de condução."
+      }
+    ],
+    "keywords": [
+      "heart",
+      "cardiology",
+      "anatomy",
+      "circulation"
+    ]
+  }
+}

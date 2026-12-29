@@ -331,7 +331,8 @@
     "videoId": "sbDFgg32q0E",
     "url": "https://youtube.com/shorts/sbDFgg32q0E",
     "publishAt": "2026-11-30T02:00:00.000Z",
-    "scored": true
+    "scored": true,
+    "commented": true
   },
   {
     "date": "2026-11-30",
@@ -905,6 +906,35 @@
     "slot": "12:30",
     "videoId": "jtnAUd3EbgM",
     "url": "https://youtube.com/shorts/jtnAUd3EbgM",
-    "publishAt": "2026-12-29T07:00:00.000Z"
+    "publishAt": "2026-12-29T07:00:00.000Z",
+    "commented": true
+  },
+  {
+    "date": "2026-12-30",
+    "episode": "E045",
+    "job": "short",
+    "title": "Inside the Human Heart #Shorts",
+    "status": "scheduled",
+    "topic": "body",
+    "voice": "synthetic",
+    "slot": "12:30",
+    "videoId": "NZJWO_kNUb8",
+    "url": "https://youtube.com/shorts/NZJWO_kNUb8",
+    "publishAt": "2026-12-30T07:00:00.000Z"
+  },
+  {
+    "date": "2026-12-30",
+    "episode": "E023",
+    "job": "long",
+    "title": "How a 5,300-Year-Old Seed Conquered Earth",
+    "status": "scheduled",
+    "topic": "food",
+    "angle": "timeline",
+    "voice": "synthetic",
+    "slot": "19:30",
+    "thumbStyle": "stat",
+    "videoId": "yX3Oa_bikB8",
+    "url": "https://youtu.be/yX3Oa_bikB8",
+    "publishAt": "2026-12-30T14:00:00.000Z"
   }
 ]
