@@ -920,7 +920,8 @@
     "slot": "12:30",
     "videoId": "NZJWO_kNUb8",
     "url": "https://youtube.com/shorts/NZJWO_kNUb8",
-    "publishAt": "2026-12-30T07:00:00.000Z"
+    "publishAt": "2026-12-30T07:00:00.000Z",
+    "commented": true
   },
   {
     "date": "2026-12-30",
@@ -935,6 +936,20 @@
     "thumbStyle": "stat",
     "videoId": "yX3Oa_bikB8",
     "url": "https://youtu.be/yX3Oa_bikB8",
-    "publishAt": "2026-12-30T14:00:00.000Z"
+    "publishAt": "2026-12-30T14:00:00.000Z",
+    "commented": true
+  },
+  {
+    "date": "2026-12-31",
+    "episode": "E046",
+    "job": "short",
+    "title": "Inside the Elephant Trunk That Lifts 350 kg #Shorts",
+    "status": "scheduled",
+    "topic": "wildlife",
+    "voice": "synthetic",
+    "slot": "12:30",
+    "videoId": "NTOlGA8CXDw",
+    "url": "https://youtube.com/shorts/NTOlGA8CXDw",
+    "publishAt": "2026-12-31T07:00:00.000Z"
   }
 ]

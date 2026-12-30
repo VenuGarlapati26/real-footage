@@ -1,0 +1,1292 @@
+{
+  "id": "E046",
+  "status": "approved",
+  "topic": "wildlife",
+  "look": "earth",
+  "title": {
+    "en": "Inside the Elephant Trunk That Lifts 350 kg",
+    "hi": "हाथी की सूंड: बिना हड्डी 350 किलो का वजन",
+    "es": "La trompa del elefante que levanta 350 kg",
+    "pt": "A tromba de elefante que levanta 350 kg"
+  },
+  "thumb": {
+    "en": "150,000 PURE MUSCLES",
+    "hi": "150,000 शुद्ध मांसपेशियां",
+    "es": "150.000 MÚSCULOS PUROS",
+    "pt": "150.000 MÚSCULOS PUROS"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "slowmo": true,
+      "vo": {
+        "en": "Before your lungs finish one breath, an elephant inhales thirty times faster, but nobody knows what...?",
+        "hi": "आपकी एक सांस पूरी होने से पहले हाथी तीस गुना तेज सांस खींचता है, पर कोई नहीं जानता कि क्या...?",
+        "es": "Antes de que tus pulmones tomen aire, un elefante inhala treinta veces más rápido, pero nadie sabe qué...?",
+        "pt": "Antes dos seus pulmões terminarem de respirar, um elefante inala trinta vezes mais rápido, mas ninguém sabe o que...?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "extreme close up elephant trunk grasping",
+          "id": "17842218",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up elephant trunk grasping",
+          "id": "3842819",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up elephant trunk grasping"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion elephant lifting heavy log"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "elephant using trunk in wild"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "350 kg Lift Capacity",
+            "hi": "350 किलो उठाने की क्षमता",
+            "es": "Capacidad de carga 350 kg",
+            "pt": "Capacidade de carga 350 kg"
+          },
+          "sub": {
+            "en": "Zero Bones Inside",
+            "hi": "अंदर एक भी हड्डी नहीं",
+            "es": "Cero huesos dentro",
+            "pt": "Zero ossos por dentro"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "Inside that nose, there is not a single bone. Instead, nature packed up to one hundred and fifty thousand muscle fascicles.",
+        "hi": "उस सूंड में एक भी हड्डी नहीं होती। इसके बजाय, प्रकृति ने उसमें एक लाख पचास हज़ार मांसपेशी तंतु भरे हैं।",
+        "es": "Dentro de esa nariz no hay un solo hueso. En su lugar, la naturaleza empaquetó hasta ciento cincuenta mil fascículos musculares.",
+        "pt": "Dentro desse nariz não há um único osso. Em vez disso, a natureza reuniu até cento e cinquenta mil fascículos musculares."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up elephant trunk tip",
+          "id": "17842218",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up elephant trunk tip",
+          "id": "40525111",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up elephant trunk tip"
+        },
+        {
+          "provider": "pixabay",
+          "q": "african elephant curling flexible trunk"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "elephant trunk muscle movement anatomy"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "150,000",
+            "hi": "150,000",
+            "es": "150.000",
+            "pt": "150.000"
+          },
+          "sub": {
+            "en": "muscle fascicles",
+            "hi": "मांसपेशी तंतु",
+            "es": "fascículos musculares",
+            "pt": "fascículos musculares"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "That muscular engine lets an elephant suck in air at over one hundred and fifty metres per second.",
+        "hi": "यह मांसपेशी इंजन हाथी को एक सौ पचास मीटर प्रति सेकंड से भी अधिक की गति से हवा खींचने देता है।",
+        "es": "Ese motor muscular le permite a un elefante aspirar aire a más de ciento cincuenta metros por segundo.",
+        "pt": "Esse motor muscular permite que o elefante aspire ar a mais de cento e cinquenta metros por segundo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot bull elephant breathing dust",
+          "id": "20741731",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot bull elephant breathing dust",
+          "id": "13683090",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot bull elephant breathing dust"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up elephant nostrils expanding"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wild elephant snorting dust air"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "150 m/s Air Intake",
+            "hi": "150 मी/से हवा का प्रवाह",
+            "es": "Entrada de aire 150 m/s",
+            "pt": "Entrada de ar 150 m/s"
+          },
+          "sub": {
+            "en": "30x Faster Than a Sneeze",
+            "hi": "छींक से 30 गुना तेज़",
+            "es": "30 veces más rápido que un estornudo",
+            "pt": "30 vezes mais rápido que um espirro"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s4",
+      "slowmo": true,
+      "vo": {
+        "en": "It can vacuum up eight point five litres of water in seconds, then drink or spray it across its back.",
+        "hi": "यह कुछ ही पलों में साढ़े आठ लीटर पानी खींच सकता है, फिर उसे पी सकता है या अपनी पीठ पर छिड़क सकता है।",
+        "es": "Puede absorber ocho coma cinco litros de agua en segundos, para luego beberla o rociarla sobre su lomo.",
+        "pt": "Pode sugar oito vírgula cinco litros de água em segundos, para beber ou espirrar nas costas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion elephant spraying water river",
+          "id": "39464669",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion elephant spraying water river",
+          "id": "4173995",
+          "takes": [
+            [
+              16,
+              22
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion elephant spraying water river"
+        },
+        {
+          "provider": "pixabay",
+          "q": "medium shot elephant drinking at waterhole"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "asian elephant siphoning water trunk"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "8.5",
+            "hi": "8.5",
+            "es": "8,5",
+            "pt": "8,5"
+          },
+          "sub": {
+            "en": "litres of water held",
+            "hi": "लीटर पानी की क्षमता",
+            "es": "litros de agua retenidos",
+            "pt": "litros de água retidos"
+          },
+          "at": 0.6
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "These giants wander the wild for up to seventy years, surviving entirely through the power of this living multi-tool.",
+        "hi": "ये विशाल जीव सत्तर साल तक जंगलों में घूमते हैं, और पूरी तरह इसी जीवित बहु-उपकरण के दम पर जीवित रहते हैं।",
+        "es": "Estos gigantes recorren la naturaleza hasta por setenta años, sobreviviendo gracias a esta multiherramienta viva.",
+        "pt": "Esses gigantes caminham pela natureza por até setenta anos, sobrevivendo graças a essa ferramenta viva."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide aerial elephant herd savannah sunset",
+          "id": "11434040",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide aerial elephant herd savannah sunset",
+          "id": "12419429",
+          "takes": [
+            [
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide aerial elephant herd savannah sunset"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot old matriarch elephant walking"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "elephant herd walking landscape plains"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia / Elephant",
+            "hi": "स्रोत: विकिपीडिया / हाथी",
+            "es": "Fuente: Wikipedia / Elephant",
+            "pt": "Fonte: Wikipedia / Elephant"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "Yet behind that immense strength lies an engineering feat that defies everything you thought you knew about muscle...",
+        "hi": "फिर भी उस अपार शक्ति के पीछे एक ऐसा जैविक चमत्कार है जो मांसपेशियों के हर नियम को चुनौती देता है...",
+        "es": "Pero detrás de esa inmensa fuerza hay una proeza biológica que desafía todo lo que creías saber sobre los músculos...",
+        "pt": "Mas por trás dessa imensa força existe uma proeza biológica que desafia tudo o que você sabia sobre músculos..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "cinematic macro elephant eye and skin",
+          "id": "7298045",
+          "takes": [
+            [
+              6,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic macro elephant eye and skin",
+          "id": "7298048",
+          "takes": [
+            [
+              8,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "cinematic macro elephant eye and skin"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion elephant herd dust savannah"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "african elephant head close up profile"
+        }
+      ],
+      "shots": 2,
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "To grasp how this appendage works, imagine a human hand stretched into an entire arm made purely of muscle. Up to one hundred and fifty thousand individual muscle bundles cross and wrap around each other, giving the trunk near unlimited flexibility without a skeletal frame.",
+        "hi": "यह समझने के लिए कि यह कैसे काम करता है, एक ऐसे इंसानी हाथ की कल्पना करें जो पूरी तरह से मांसपेशियों से बना हो। एक लाख पचास हज़ार मांसपेशी बंडल एक-दूसरे को लपेटते हैं, जिससे इसे बिना किसी कंकाल के असीमित लचीलापन मिलता है।",
+        "es": "Para entender cómo funciona este apéndice, imagina una mano humana convertida en un brazo hecho enteramente de músculo. Hasta ciento cincuenta mil paquetes musculares se entrecruzan y envuelven, otorgándole una flexibilidad casi ilimitada sin necesidad de una estructura ósea.",
+        "pt": "Para entender como funciona esse apêndice, imagine uma mão humana transformada em um braço inteiro feito puramente de músculo. Até cento e cinquenta mil feixes musculares se cruzam e envolvem, dando à tromba flexibilidade quase ilimitada sem qualquer suporte ósseo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up elephant trunk coiling",
+          "id": "17842218",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up elephant trunk coiling"
+        },
+        {
+          "provider": "pixabay",
+          "q": "elephant grasping tree branch with trunk"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "proboscis muscular hydrostat elephant feeding"
+        }
+      ],
+      "shots": 1,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Super-Trunk Anatomy",
+            "hi": "सूंड की आंतरिक रचना",
+            "es": "Anatomía de la súper trompa",
+            "pt": "Anatomia da super tromba"
+          },
+          "sub": {
+            "en": "01",
+            "hi": "01",
+            "es": "01",
+            "pt": "01"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "This muscular hydrostat can bend, twist, and elongate with surgical precision. It can pluck delicate leaves or crack a peanut shell without harming the seed. When breathing, the nostrils expand by thirty percent, creating sixty-four percent more volume to draw air thirty times faster than a human sneeze.",
+        "hi": "यह सूंड अविश्वसनीय सटीकता से मुड़ सकती है और फैल सकती है। यह नाजुक पत्तियों को तोड़ सकती है या बीज को नुकसान पहुंचाए बिना मूंगफली का छिलका फोड़ सकती है। सांस लेते समय, नथुने तीस प्रतिशत फैलते हैं, जिससे हवा छींक से तीस गुना तेजी से अंदर खिंचती है।",
+        "es": "Este hidrostato muscular puede doblarse y estirarse con precisión quirúrgica. Puede arrancar hojas diminutas o quebrar la cáscara de un maní sin dañar la semilla. Al respirar, los orificios nasales se expanden un treinta por ciento, absorbiendo aire treinta veces más rápido que un estornudo.",
+        "pt": "Este hidrostato muscular pode dobrar e alongar com precisão cirúrgica. Consegue colher folhas delicadas ou quebrar a casca de um amendoim sem danificar a semente. Ao respirar, as narinas expandem trinta por cento, aspirando ar trinta vezes mais rápido que um espirro humano."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "extreme close up elephant picking food",
+          "id": "35023065",
+          "takes": [
+            [
+              0,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up elephant picking food",
+          "id": "17842218",
+          "takes": [
+            [
+              0,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up elephant picking food"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro elephant trunk tip two fingers"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "african bush elephant foraging precision trunk"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "64% Volume Boost",
+            "hi": "64% अधिक आयतन",
+            "es": "64% más volumen",
+            "pt": "64% mais volume"
+          },
+          "sub": {
+            "en": "Nostrils Expand by 30%",
+            "hi": "नथुने 30% तक फैलते हैं",
+            "es": "Fosas nasales expanden 30%",
+            "pt": "Narinas expandem 30%"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "The trunk is also a sensory powerhouse. Its sense of smell is estimated to be four times greater than a bloodhound's nose. Thousands of stiff whiskers line the skin, while a massive infraorbital nerve delivers tactile feedback thicker than the optic and auditory nerves combined.",
+        "hi": "सूंड एक संवेदी केंद्र भी है। इसकी सूंघने की क्षमता शिकारी कुत्ते से चार गुना अधिक मानी जाती है। हजारों संवेदनशील बाल त्वचा पर होते हैं, जबकि एक विशाल तंत्रिका आंख और कान की संयुक्त नसों से भी अधिक संवेदनशीलता प्रदान करती है।",
+        "es": "La trompa es también un portento sensorial. Se calcula que su olfato cuadruplica al de un sabueso. Miles de cerdas rígidas cubren la piel, mientras un enorme nervio infraorbitario transmite información táctil, siendo más grueso que los nervios óptico y auditivo combinados.",
+        "pt": "A tromba é também uma potência sensorial. Seu olfato é quatro vezes superior ao de um cão farejador. Milhares de pelos rígidos recobrem a pele, enquanto um nervo infraorbital massivo conduz sinais táteis, sendo mais espesso que os nervos óptico e auditivo juntos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "detail shot elephant whiskers trunk skin",
+          "id": "17842218",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "detail shot elephant whiskers trunk skin",
+          "id": "7723642",
+          "takes": [
+            [
+              1,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "detail shot elephant whiskers trunk skin"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro elephant trunk smelling the air"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "elephant trunk sensory whiskers close up"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "4x",
+            "hi": "4x",
+            "es": "4x",
+            "pt": "4x"
+          },
+          "sub": {
+            "en": "bloodhound smell power",
+            "hi": "खोजी कुत्ते से अधिक सूंघने की शक्ति",
+            "es": "olfato respecto al sabueso",
+            "pt": "olfato em relação ao cão"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "Supporting this massive apparatus requires extraordinary skeletal engineering. An elephant skeleton contains between three hundred and twenty-six and three hundred and fifty-one bones. The skull is honeycombed with air cavities to shed immense weight while maintaining structural strength against crushing stresses during combat.",
+        "hi": "इस विशाल शरीर को संभालने के लिए असाधारण कंकाल की आवश्यकता होती है। हाथी के कंकाल में 326 से 351 हड्डियां होती हैं। भारी वजन को कम करने के लिए खोपड़ी के अंदर हवा के छिद्र होते हैं, जो लड़ाई के दौरान भी इसे बेहद मजबूत बनाए रखते हैं।",
+        "es": "Sostener este inmenso aparato requiere una ingeniería ósea descomunal. El esqueleto de un elefante contiene entre trescientos veintiséis y trescientos cincuenta y un huesos. El cráneo tiene cavidades de aire internas para reducir peso sin perder fuerza estructural durante los combates.",
+        "pt": "Sustentar esse imenso aparelho exige uma estrutura óssea espetacular. O esqueleto de um elefante contém entre trezentos e vinte e seis e trezentos e cinquenta e um ossos. O crânio possui cavidades de ar para aliviar peso mantendo alta resistência estrutural durante disputas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot elephants sparring savanna",
+          "id": "11760747",
+          "takes": [
+            [
+              0,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot elephants sparring savanna",
+          "id": "20741731",
+          "takes": [
+            [
+              5,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide tracking shot elephants sparring savanna"
+        },
+        {
+          "provider": "pixabay",
+          "q": "two bull elephants fighting with tusks"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "elephant skull honeycomb sinuses bone anatomy"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Skeletal Engineering",
+            "hi": "कंकाल का निर्माण",
+            "es": "Ingeniería del esqueleto",
+            "pt": "Engenharia do esqueleto"
+          },
+          "sub": {
+            "en": "02",
+            "hi": "02",
+            "es": "02",
+            "pt": "02"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s11",
+      "slowmo": true,
+      "vo": {
+        "en": "Surviving in blistering heat requires a built-in radiator. Elephant ear flaps are only one to two millimetres thick across their centres, packed with dense capillary networks. By flapping them constantly, elephants dump excess body heat into the air, keeping their core temperature steady near thirty-six degrees Celsius.",
+        "hi": "भीषण गर्मी में जीवित रहने के लिए एक प्राकृतिक रेडिएटर की जरूरत होती है। हाथी के कान बीच में केवल एक से दो मिलीमीटर पतले होते हैं, जिनमें रक्त वाहिकाओं का घना जाल होता है। इन्हें हिलाकर हाथी अतिरिक्त गर्मी बाहर निकालता है और शरीर का तापमान छत्तीस डिग्री पर रखता है।",
+        "es": "Sobrevivir al calor abrasador exige un radiador biológico. Las orejas tienen solo uno o dos milímetros de grosor en el centro, repletas de capilares. Al aletearlas constantemente, los elefantes liberan calor al entorno, manteniendo su temperatura corporal en torno a los treinta y seis grados Celsius.",
+        "pt": "Sobreviver ao calor extremo exige um radiador biológico. As orelhas têm apenas um a dois milímetros de espessura no centro, repletas de capilares. Ao abaná-las constantemente, os elefantes dissipam calor, mantendo sua temperatura estável em torno de trinta e seis graus Celsius."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "slow motion african elephant flapping ears",
+          "id": "13683090",
+          "takes": [
+            [
+              20,
+              32
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion african elephant flapping ears",
+          "id": "12596723",
+          "takes": [
+            [
+              10,
+              22
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion african elephant flapping ears"
+        },
+        {
+          "provider": "pixabay",
+          "q": "backlit elephant ear showing blood vessels"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "african bush elephant ear pinna heat regulation"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "36",
+            "hi": "36",
+            "es": "36",
+            "pt": "36"
+          },
+          "sub": {
+            "en": "°C core temperature",
+            "hi": "°C शरीर का तापमान",
+            "es": "°C temperatura corporal",
+            "pt": "°C temperatura corporal"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "Their hearing is tuned to a hidden acoustic world. While their middle ear ossicles are most sensitive at one kilohertz, elephants produce deep infrasound rumbles. These low frequencies travel through the air and ground as seismic waves, allowing herds to coordinate movements across vast savannah distances.",
+        "hi": "उनकी सुनने की क्षमता एक छिपी हुई दुनिया से जुड़ी है। कान की हड्डियाँ एक किलोहर्ट्ज़ पर सबसे संवेदनशील होती हैं, फिर भी हाथी गहरी इन्फ्रासाउंड आवाजें निकालते हैं। ये तरंगे जमीन में भूकंपीय कंपन बनकर दूर-दूर तक साथी हाथियों को संदेश भेजती हैं।",
+        "es": "Su oído está afinado a un mundo acústico oculto. Aunque sus huesecillos son más sensibles a un kilohercio, emiten profundos retumbos de infrasonido. Estas bajas frecuencias viajan por el aire y el suelo como ondas sísmicas, permitiendo coordinar manadas a través de inmensas distancias.",
+        "pt": "Sua audição está sintonizada em um mundo acústico oculto. Embora seus ossículos sejam mais sensíveis a um quilohertz, os elefantes produzem bramidos graves de infrassom. Essas baixas frequências viajam pelo ar e pelo solo como ondas sísmicas, coordenando manadas por imensas distâncias."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "low angle elephant herd walking grassland",
+          "id": "11434040",
+          "takes": [
+            [
+              0,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle elephant herd walking grassland",
+          "id": "7499056",
+          "takes": [
+            [
+              0,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle elephant herd walking grassland"
+        },
+        {
+          "provider": "pixabay",
+          "q": "close up elephant foot touching ground seismic"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "elephants communicating infrasound savannah plains"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Seismic Rumble",
+            "hi": "भूकंपीय तरंगे",
+            "es": "Retumbo sísmico",
+            "pt": "Rugido sísmico"
+          },
+          "sub": {
+            "en": "1 kHz Peak Sensitivity",
+            "hi": "1 kHz पर उच्चतम संवेदनशीलता",
+            "es": "Sensibilidad máxima a 1 kHz",
+            "pt": "Sensibilidade máxima a 1 kHz"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "This communication binds complex family groups led by an experienced matriarch. Calves depend entirely on their mothers for up to three years, learning migration routes and social etiquette. Their empathy runs deep: herds recognise distress and have even been observed showing apparent grief around their dead.",
+        "hi": "यह संवाद एक अनुभवी मातृसत्ता द्वारा संचालित परिवार को जोड़ता है। बच्चे तीन साल तक अपनी मां पर निर्भर रहते हैं और प्रवास के रास्ते सीखते हैं। उनकी संवेदनशीलता गहरी है: झुंड मुसीबत पहचानते हैं और अपने मृत साथियों के पास शोक मनाते भी देखे गए हैं।",
+        "es": "Esta comunicación une clanes familiares liderados por una matriarca veterana. Las crías dependen de sus madres hasta por tres años, aprendiendo rutas y normas sociales. Su empatía es profunda: reconocen la angustia e incluso muestran aparente duelo ante sus propios muertos.",
+        "pt": "Essa comunicação sustenta famílias lideradas por uma matriarca experiente. Os filhotes dependem da mãe por até três anos, aprendendo rotas de migração e convivência. Sua empatía é profunda: reconhecem a angústia alheia e demonstram luto evidente diante de seus mortos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "medium shot elephant calf nursing mother",
+          "id": "33385117",
+          "takes": [
+            [
+              0,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "medium shot elephant calf nursing mother",
+          "id": "34502668",
+          "takes": [
+            [
+              12,
+              22
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "medium shot elephant calf nursing mother"
+        },
+        {
+          "provider": "pixabay",
+          "q": "elephant family surrounding baby calf gently"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "elephant herd matriarch leading family savannah"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Social Minds",
+            "hi": "पारिवारिक बुद्धिमत्ता",
+            "es": "Mentes sociales",
+            "pt": "Mentes sociais"
+          },
+          "sub": {
+            "en": "03",
+            "hi": "03",
+            "es": "03",
+            "pt": "03"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "Male elephants leave the family herd upon reaching puberty. As adult bulls, they enter periodic states of surging testosterone known as musth. During musth, elevated aggression and physical stamina allow bulls to assert dominance over rival males and secure mating access with receptive family groups.",
+        "hi": "नर हाथी वयस्क होने पर परिवार का झुंड छोड़ देते हैं। बड़े होने पर वे 'मस्त' नामक अवस्था में आते हैं, जहाँ टेस्टोस्टेरोन तेजी से बढ़ता है। इस दौरान अत्यधिक आक्रामकता उन्हें प्रतिद्वंद्वी नर हाथियों पर हावी होने और वंश आगे बढ़ाने का मौका देती है।",
+        "es": "Los machos abandonan la manada familiar al llegar a la pubertad. Ya adultos, entran en estados periódicos de testosterona extrema conocidos como musth. Durante el musth, una gran agresividad les permite imponer dominio sobre otros machos y reproducirse con éxito.",
+        "pt": "Os machos deixam o grupo familiar ao atingir a puberdade. Na fase adulta, entram em períodos de testosterona extrema chamados musth. Durante o musth, a alta agressividade permite que eles dominem rivais e garantam sucesso reprodutivo com outros grupos."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot solitary bull elephant walking",
+          "id": "20741731",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot solitary bull elephant walking",
+          "id": "33660357",
+          "takes": [
+            [
+              4,
+              14
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot solitary bull elephant walking"
+        },
+        {
+          "provider": "pixabay",
+          "q": "large bull elephant aggressive display savanna"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "african elephant bull temporal gland musth"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "3",
+            "hi": "3",
+            "es": "3",
+            "pt": "3"
+          },
+          "sub": {
+            "en": "years calf maternal care",
+            "hi": "साल तक मां की देखभाल",
+            "es": "años de cuidado materno",
+            "pt": "anos de cuidado materno"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Yet these titans began as tiny creatures sixty million years ago. The earliest known proboscidean, Eritherium, weighed only three to eight kilograms. By the late Eocene epoch, ancestors like Barytherium had grown to two tonnes, beginning an unprecedented evolutionary arms race toward giant terrestrial body sizes.",
+        "hi": "लेकिन ये दैत्य साठ मिलियन वर्ष पहले नन्हे जीवों से शुरू हुए थे। सबसे पहला ज्ञात पूर्वज एरिथेरियम केवल तीन से आठ किलोग्राम का था। इओसीन काल के अंत तक, बैरीथेरियम जैसे पूर्वज दो टन तक पहुंच गए, जिसने विशाल आकार की दौड़ शुरू की।",
+        "es": "Sin embargo, estos titanes comenzaron como seres diminutos hace sesenta millones de años. El proboscídeo más antiguo conocido, Eritherium, pesaba solo de tres a ocho kilos. Hacia finales del Eoceno, ancestros como Barytherium alcanzaron dos toneladas, iniciando una carrera hacia el gigantismo.",
+        "pt": "No entanto, esses gigantes começaram como criaturas minúsculas há sessenta milhões de anos. O proboscídeo mais antigo conhecido, Eritherium, pesava apenas de três a oito quilos. No final do Eoceno, ancestrais como o Barytherium atingiram duas toneladas, iniciando a corrida para o gigantismo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "drone shot ancient african rift valley",
+          "id": "27349838",
+          "takes": [
+            [
+              10,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "drone shot ancient african rift valley",
+          "id": "5091091",
+          "takes": [
+            [
+              5,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "drone shot ancient african rift valley"
+        },
+        {
+          "provider": "pixabay",
+          "q": "dramatic dry savanna canyon landscape morning"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "proboscidea evolution fossil museum exhibit skeleton"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Evolutionary Giants",
+            "hi": "विकास के दैत्य",
+            "es": "Gigantes evolutivos",
+            "pt": "Gigantes evolutivos"
+          },
+          "sub": {
+            "en": "04",
+            "hi": "04",
+            "es": "04",
+            "pt": "04"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "Roughly eighteen to nineteen million years ago, tectonic collisions connected Afro-Arabia to Eurasia. Proboscideans surged across continents, later crossing into North America fifteen to sixteen million years ago. Shovel-tusked gomphotheres, massive mastodons, and towering deinotheres adapted their molars to devour tough grasses across sprawling landscapes.",
+        "hi": "लगभग अठारह से उन्नीस मिलियन साल पहले, टेक्टोनिक टकराव ने अफ्रीका-अरब को यूरेशिया से जोड़ दिया। इसके बाद हाथी महाद्वीपों में फैल गए और पंद्रह से सोलह मिलियन वर्ष पहले उत्तरी अमेरिका पहुंचे। फावड़े जैसे दांतों वाले गोम्फोथेरेस और मैस्टोडन ने सख्त घास चबाने के लिए अपने दांत ढाल लिए।",
+        "es": "Hace unos dieciocho o diecinueve millones de años, choques tectónicos unieron Afro-Arabia con Eurasia. Los proboscídeos se dispersaron por continentes, llegando a Norteamérica hace quince o dieciséis millones de años. Mastodontes y gomfotéridos adaptaron sus molares para devorar pastos duros en llanuras abiertas.",
+        "pt": "Há cerca de dezoito a dezenove milhões de anos, colisões tectônicas uniram a Afro-Arábia à Eurásia. Os proboscídeos se espalharam por continentes, cruzando para a América do Norte há quinze ou dezesseis milhões de anos. Mastodontes e gonfoterídeos adaptaram seus molares para devorar vegetação resistente."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "wide scenic red rock desert migration",
+          "id": "7624532",
+          "takes": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide scenic red rock desert migration",
+          "id": "41164306",
+          "takes": [
+            [
+              0,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "wide scenic red rock desert migration"
+        },
+        {
+          "provider": "pixabay",
+          "q": "aerial vast dry grassland landscape sunset"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "prehistoric proboscidean skeleton gomphothere museum"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "map",
+          "text": {
+            "en": "Afro-Arabian Collision",
+            "hi": "अफ्रीका-अरब टकराव",
+            "es": "Colisión Afro-Árabe",
+            "pt": "Colisão Afro-Árabe"
+          },
+          "geo": {
+            "lat": 15,
+            "lon": 40
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "Ice ages forged both giants and miniatures. The colossal Palaeoloxodon stood over four metres tall and weighed more than ten tonnes. Conversely, isolated island populations evolved through insular dwarfism into miniature species like Palaeoloxodon falconeri, which stood merely one metre tall on Mediterranean shores.",
+        "hi": "हिमयुग ने विशाल दैत्यों और बौनों दोनों को जन्म दिया। विशाल पैलियोलोक्सोडोन चार मीटर से अधिक ऊंचा था और इसका वजन दस टन से ज्यादा था। इसके विपरीत, द्वीपों पर फंसे हाथियों का आकार घटकर पैलियोलोक्सोडोन फाल्कोनेरी जैसा हो गया, जो मात्र एक मीटर ऊंचा था।",
+        "es": "Las glaciaciones forjaron colosos y enanos. El colosal Palaeoloxodon superaba los cuatro metros de altura y diez toneladas de peso. En contraste, poblaciones aisladas en islas sufrieron enanismo insular, como Palaeoloxodon falconeri, que medía apenas un metro de altura.",
+        "pt": "As eras do gelo forjaram gigantes e miniaturas. O colossal Palaeoloxodon ultrapassava quatro metros de altura e dez toneladas. Em contrapartida, populações isoladas em ilhas evoluíram por nanismo insular para espécies como o Palaeoloxodon falconeri, que media apenas um metro de altura."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "dramatic rugged mediterranean island coastline",
+          "id": "14638583",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dramatic rugged mediterranean island coastline",
+          "id": "31993925",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "dramatic rugged mediterranean island coastline"
+        },
+        {
+          "provider": "pixabay",
+          "q": "ice age snowy tundra mountain panorama"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "palaeoloxodon fossil skeleton mount museum"
+        }
+      ],
+      "shots": 2,
+      "overlays": [],
+      "sources": [
+        "S1"
+      ]
+    },
+    {
+      "id": "s18",
+      "longOnly": true,
+      "vo": {
+        "en": "The last woolly mammoths survived on Wrangel Island until just four thousand years ago. Today, only three species remain: African bush elephants, African forest elephants, and Asian elephants. As poaching for ivory and habitat loss mount, preserving these magnificent living links to prehistoric Earth is our shared responsibility.",
+        "hi": "अंतिम वूली मैमथ केवल चार हजार साल पहले तक रैंगल द्वीप पर जीवित रहे। आज केवल तीन प्रजातियां बची हैं: अफ्रीकी बुश हाथी, अफ्रीकी वन हाथी और एशियाई हाथी। हाथी दांत के शिकार और आवास के विनाश के बीच, धरती की इस प्राचीन धरोहर को बचाना हम सबकी जिम्मेदारी है।",
+        "es": "Los últimos mamuts lanudos resistieron en la isla de Wrangel hasta hace cuatro mil años. Hoy solo sobreviven tres especies: los elefantes africanos de sabana y de bosque, y el asiático. Frente a la caza furtiva y la pérdida de hábitat, protegerlos es nuestro deber compartido.",
+        "pt": "Os últimos mamutes-lanosos resistiram na ilha de Wrangel até apenas quatro mil anos atrás. Hoje restam apenas três espécies: elefantes-africanos da savana e da floresta, e o elefante-asiático. Conforme a caça e o desmatamento avançam, proteger essa ponte viva com o passado é nosso dever."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial view elephant family walking golden hour",
+          "id": "11434040",
+          "takes": [
+            [
+              2,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view elephant family walking golden hour",
+          "id": "37402113",
+          "takes": [
+            [
+              10,
+              22
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial view elephant family walking golden hour"
+        },
+        {
+          "provider": "pixabay",
+          "q": "dramatic silhouette elephant herd sunset savannah"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "asian elephant herd wild national park jungle"
+        }
+      ],
+      "shots": 2,
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: IUCN Red List / Wikipedia",
+            "hi": "स्रोत: IUCN रेड लिस्ट / विकिपीडिया",
+            "es": "Fuente: Lista Roja UICN / Wikipedia",
+            "pt": "Fonte: Lista Vermelha IUCN / Wikipedia"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ]
+    }
+  ],
+  "music": {
+    "mood": "upbeat",
+    "styles": [
+      "organic percussion pulse",
+      "cinematic marimba groove",
+      "sweeping orchestral brass"
+    ],
+    "peak": "s4"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Elephant",
+      "url": "https://en.wikipedia.org/wiki/Elephant",
+      "claims": [
+        "It is powerful enough to lift up to 350 kg (770 lb), but it also has the precision to crack a peanut shell without breaking the seed.",
+        "This versatile appendage contains up to 150,000 separate muscle fascicles, with no bone and little fat.",
+        "They can expand their nostrils by 30%, leading to a 64% greater nasal volume, and can breathe in almost 30 times faster than a human sneeze, at over 150 m/s (490 ft/s).",
+        "The trunk of an adult Asian elephant is capable of retaining 8.5 L (2.2 US gal) of water.",
+        "Elephants can live up to 70 years in the wild.",
+        "Its sense of smell may be four times greater than a bloodhound's nose.",
+        "The skeleton is made up of 326–351 bones.",
+        "Elephant ear flaps, or pinnae, are 1–2 mm (0.039–0.079 in) thick in the middle with a thinner tip and supported by a thicker base.",
+        "Elephants are homeotherms and maintain their average body temperature at ~ 36 °C (97 °F), with a minimum of 35.2 °C (95.4 °F) during the cool season, and a maximum of 38.0 °C (100.4 °F) during the hot dry season.",
+        "The ossicles are adapted for hearing low frequencies, but are most sensitive at 1 kHz.",
+        "Calves are the centre of attention in their family groups and rely on their mothers for as long as three years.",
+        "They enter a state of increased testosterone and aggression known as musth, which helps them gain dominance over other males as well as reproductive success.",
+        "The earliest members of Proboscidea like Eritherium are known from the Paleocene of Africa, about 60 million years ago, the earliest proboscideans were much smaller than living elephants, with Eritherium having a body mass of about 3–8 kg (6.6–17.6 lb).",
+        "By the late Eocene, some members of Proboscidea like Barytherium had reached considerable size, with an estimated mass of about 2 tonnes, while others like Moeritherium are suggested to have been semi-aquatic.",
+        "collision of Afro-Arabia with Eurasia, during the Early Miocene, about 18–19 million years ago, allowing proboscideans to disperse from their African homeland across Eurasia and later, about 16–15 million years ago into North America across the Bering Land Bridge.",
+        "Palaeoloxodon was even larger than modern species, all exceeding 4 metres in height and 10 tonnes in body mass, with P. namadicus being a contender for the largest land mammal to have ever existed.",
+        "1 m (3 ft 3 in) tall dwarf elephant species Palaeoloxodon falconeri.",
+        "Wrangel Island, where they persisted until about 4,000 years ago.",
+        "Three living species are currently recognised: the African bush elephant (Loxodonta africana), the African forest elephant (L. cyclotis), and the Asian elephant (Elephas maximus).",
+        "The infraorbital nerve, which makes the trunk sensitive to touch, is thicker than both the optic and auditory nerves.",
+        "Whiskers grow all along the trunk, and are particularly packed at the tip, where they contribute to its tactile sensitivity."
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "If you had a trunk with 150,000 muscles, what is the first thing you would lift?",
+      "hi": "अगर आपके पास 150,000 मांसपेशियों वाली सूंड होती, तो आप सबसे पहले क्या उठाते?",
+      "es": "Si tuvieras una trompa con 150.000 músculos, ¿qué sería lo primero que levantarías?",
+      "pt": "Se você tivesse uma tromba com 150.000 músculos, o que levantaria primeiro?"
+    },
+    "hookText": {
+      "en": "NO *BONES* AT ALL",
+      "hi": "एक भी *हड्डी* नहीं",
+      "es": "SIN *HUESOS* DENTRO",
+      "pt": "SEM *OSSOS* DENTRO"
+    },
+    "loop": {
+      "en": "Yet behind that immense strength lies an engineering feat that defies everything you thought you knew about muscle...",
+      "hi": "फिर भी उस अपार शक्ति के पीछे एक ऐसा जैविक चमत्कार है जो मांसपेशियों के हर नियम को चुनौती देता है...",
+      "es": "Pero detrás de esa inmensa fuerza hay una proeza biológica que desafía todo lo que creías saber sobre los músculos...",
+      "pt": "Mas por trás dessa imensa força existe uma proeza biológica que desafia tudo o que você sabia sobre músculos..."
+    },
+    "share": {
+      "en": "Send this to someone who loves wild animals.",
+      "hi": "यह उसे भेजिए जिसे जंगली जानवरों से प्यार है।",
+      "es": "Envíaselo a alguien que ame a los animales salvajes.",
+      "pt": "Envie para alguém que ama animais selvagens."
+    }
+  },
+  "youtube": {
+    "summary": {
+      "en": "Elephants rely on a boneless trunk packed with 150,000 muscle fascicles to lift 350 kilograms and inhale at extreme speeds. This film explores the evolutionary history, acoustic communication, and anatomy of Earth's largest living terrestrial animals.",
+      "hi": "हाथी बिना हड्डी वाली सूंड पर निर्भर रहते हैं जिसमें 350 किलोग्राम वजन उठाने और अत्यधिक गति से सांस लेने के लिए 150,000 मांसपेशी तंतु होते हैं। यह वृत्तचित्र पृथ्वी के सबसे बड़े जीवित स्थलीय जानवरों के विकासवादी इतिहास, संचार और शरीर रचना की पड़ताल करता है।",
+      "es": "Los elefantes dependen de una trompa sin huesos con 150.000 fascículos musculares para levantar 350 kilogramos y respirar a gran velocidad. Este documental explora la evolución, comunicación acústica y anatomía de los animales terrestres vivos más grandes de la Tierra.",
+      "pt": "Os elefantes dependem de uma tromba sem ossos com 150.000 fascículos musculares para levantar 350 quilos e respirar em alta velocidade. Este documentário explora a evolução, a comunicação acústica e a anatomia dos maiores animais terrestres vivos da Terra."
+    },
+    "points": [
+      {
+        "en": "The elephant trunk contains up to 150,000 separate muscle fascicles.",
+        "hi": "हाथी की सूंड में 150,000 तक अलग-अलग मांसपेशी तंतु होते हैं।",
+        "es": "La trompa del elefante contiene hasta 150.000 fascículos musculares.",
+        "pt": "A tromba do elefante contém até 150.000 fascículos musculares distintos."
+      },
+      {
+        "en": "The trunk is powerful enough to lift loads of up to 350 kg.",
+        "hi": "सूंड में 350 किलोग्राम तक वजन उठाने की पर्याप्त ताकत होती है।",
+        "es": "La trompa tiene fuerza suficiente para levantar cargas de hasta 350 kg.",
+        "pt": "A tromba é forte o bastante para erguer cargas de até 350 kg."
+      },
+      {
+        "en": "Elephants inhale air at speeds exceeding 150 m/s.",
+        "hi": "हाथी 150 मी/से से अधिक की तेज गति से हवा खींच सकते हैं।",
+        "es": "Los elefantes inhalan aire a velocidades superiores a 150 m/s.",
+        "pt": "Os elefantes aspiram ar a velocidades superiores a 150 m/s."
+      },
+      {
+        "en": "An adult Asian elephant can hold 8.5 litres of water in its trunk.",
+        "hi": "एक वयस्क एशियाई हाथी अपनी सूंड में 8.5 लीटर पानी रोक सकता है।",
+        "es": "Un elefante asiático adulto puede retener 8,5 litros de agua en su trompa.",
+        "pt": "Um elefante-asiático adulto pode reter 8,5 litros de água na tromba."
+      },
+      {
+        "en": "Elephants can survive for up to 70 years in the wild.",
+        "hi": "हाथी जंगल में 70 साल तक जीवित रह सकते हैं।",
+        "es": "Los elefantes pueden vivir hasta 70 años en libertad.",
+        "pt": "Os elefantes podem viver até 70 anos em estado selvagem."
+      }
+    ],
+    "keywords": [
+      "elephants",
+      "wildlife",
+      "nature",
+      "zoology"
+    ]
+  }
+}
