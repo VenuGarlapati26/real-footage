@@ -1,0 +1,893 @@
+{
+  "id": "E047",
+  "status": "approved",
+  "topic": "history",
+  "look": "golden",
+  "title": {
+    "en": "Titanic: The 52,310-Tonne Giant Powered by 159 Furnaces",
+    "hi": "टाइटेनिक: 52,310 टन का विशालकाय जहाज़ और 159 भट्ठियाँ",
+    "es": "Titanic: El gigante de 52.310 toneladas y 159 calderas",
+    "pt": "Titanic: O gigante de 52.310 toneladas e 159 fornalhas"
+  },
+  "thumb": {
+    "en": "TITANIC'S HIDDEN POWER",
+    "hi": "टाइटेनिक की छिपी ताकत",
+    "es": "EL PODER OCULTO DEL TITANIC",
+    "pt": "O PODER OCULTO DO TITANIC"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "If you boarded Titanic before nineteen twelve, twenty lifeboats cost White Star millions, but failed how?",
+        "hi": "यदि आप उन्नीस सौ बारह से पहले टाइटेनिक पर चढ़ते, तो बीस लाइफबोट्स पर लाखों खर्च हुए, पर वे कैसे विफल रहीं?",
+        "es": "Si abordaras el Titanic antes de mil novecientos doce, veinte botes costaron millones, ¿pero cómo fallaron?",
+        "pt": "Se você embarcasse no Titanic antes de mil novecentos e doze, vinte botes custaram milhões, mas como falharam?"
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "historical archival footage steamship sailing"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial wide ocean waves rolling"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "close up burning coal furnace"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "600 tonnes burned daily",
+            "hi": "रोज़ 600 टन कोयला जला",
+            "es": "600 toneladas quemadas al día",
+            "pt": "600 toneladas queimadas por dia"
+          },
+          "sub": {
+            "en": "RMS Titanic propulsion",
+            "hi": "आरएमएस टाइटेनिक प्रोपल्शन",
+            "es": "Propulsión del RMS Titanic",
+            "pt": "Propulsão do RMS Titanic"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "Down in the hull, one hundred and seventy-six firemen shoveled fuel into one hundred and fifty-nine blazing furnaces.",
+        "hi": "जहाज़ के निचले हिस्से में, एक सौ छिहत्तर फायरमैन एक सौ उनसठ धधकती भट्ठियों में ईंधन झोंक रहे थे।",
+        "es": "En las profundidades del casco, ciento setenta y seis fogoneros paleaban carbón en ciento cincuenta y nueve hornos ardientes.",
+        "pt": "No fundo do casco, cento e setenta e seis foguistas jogavam carvão em cento e cinquenta e nove fornalhas ardentes."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "dolly tracking shot boiler room"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "macro close up coal shovel"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "medium shot steam valve pressure"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "176",
+            "hi": "176",
+            "es": "176",
+            "pt": "176"
+          },
+          "sub": {
+            "en": "firemen shoveling coal",
+            "hi": "कोयला झोंकने वाले फायरमैन",
+            "es": "fogoneros paleando carbón",
+            "pt": "foguistas trabalhando"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "Twenty-nine giant boilers produced steam, burning through mountains of coal to turn three massive bronze propellers.",
+        "hi": "उनतीस विशालकाय बॉयलरों ने भाप पैदा की, जिसने पहाड़ों जितना कोयला जलाकर तीन भारी कांस्य प्रोपेलरों को घुमाया।",
+        "es": "Veintinueve calderas gigantes producían vapor, quemando montañas de carbón para hacer girar tres hélices de bronce masivas.",
+        "pt": "Vinte e nove caldeiras gigantes geravam vapor, queimando montanhas de carvão para girar três enormes hélices de bronze."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "pan shot giant ship engine"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "low angle shipyard propeller bronze"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot churning wake water"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "29 steam boilers",
+            "hi": "29 विशाल स्टीम बॉयलर",
+            "es": "29 calderas de vapor",
+            "pt": "29 caldeiras a vapor"
+          },
+          "sub": {
+            "en": "Triple-screw propulsion",
+            "hi": "तीन प्रोपेलर सिस्टम",
+            "es": "Propulsión de tres hélices",
+            "pt": "Propulsão de três hélices"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s4",
+      "slowmo": true,
+      "vo": {
+        "en": "Yet when disaster struck in nineteen twelve, eighteen lifeboats carried survivors away, leaving approximately fifteen hundred souls to die.",
+        "hi": "फिर भी उन्नीस सौ बारह में जब तबाही आई, तो अठारह लाइफबोट्स ही निकल सकीं, और लगभग पंद्रह सौ लोग मारे गए।",
+        "es": "Sin embargo, cuando llegó el desastre en mil novecientos doce, dieciocho botes salvaron a pocos, dejando morir a unas mil quinientas almas.",
+        "pt": "Mas quando a tragédia ocorreu em mil novecentos e doze, dezoito botes levaram sobreviventes, deixando cerca de mil e quinhentas almas para trás."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "slow motion dark ocean swells"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide tilt wooden lifeboat davits"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "historical pan passengers deck boarding"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "1,500",
+            "hi": "1,500",
+            "es": "1.500",
+            "pt": "1.500"
+          },
+          "sub": {
+            "en": "lives lost in the freezing sea",
+            "hi": "बर्फीले समंदर में जान गंवाई",
+            "es": "vidas perdidas en el mar helado",
+            "pt": "vidas perdidas no mar congelante"
+          },
+          "at": 1.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s5",
+      "slowmo": true,
+      "vo": {
+        "en": "The ship deemed unsinkable plunged into the freezing North Atlantic, carrying the greatest feat of Edwardian engineering to the abyss.",
+        "hi": "अमर माना जाने वाला यह जहाज़ बर्फीले उत्तरी अटलांटिक में समा गया, और अपने साथ इंजीनियरिंग का सबसे बड़ा कमाल ले डूबा।",
+        "es": "El barco considerado insumergible se hundió en el Atlántico Norte, llevando la mayor proeza de su época al abismo.",
+        "pt": "O navio considerado inafundável mergulhou no Atlântico Norte, levando ao abismo a maior proeza da engenharia de sua época."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "aerial wide iceberg arctic sea"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "slow motion water surface freeze"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "historical slow pan ocean liner"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Historical records / Wikipedia",
+            "hi": "स्रोत: ऐतिहासिक रिकॉर्ड / विकिपीडिया",
+            "es": "Fuente: Registros históricos / Wikipedia",
+            "pt": "Fonte: Registros históricos / Wikipedia"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "And deep beneath the dark Atlantic waves, the wreckage still holds secrets of how it all began...",
+        "hi": "और अटलांटिक की गहरी लहरों के नीचे, मलबा आज भी उन रहस्यों को समेटे हुए है...",
+        "es": "Y en las profundidades del Atlántico, los restos aún guardan secretos de cómo empezó todo...",
+        "pt": "E no fundo das ondas do Atlântico, os destroços ainda guardam segredos de como tudo começou..."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "underwater tracking shot deep abyss"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tilt shot dark ocean horizon"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "slow motion surface ocean waves"
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "In nineteen hundred and eight, the White Star Line approved plans for hull number four hundred and one in Belfast. Harland and Wolff were authorized to build two colossal sister ships for three million pounds, prioritizing peerless luxury and immense size over raw racing speed.",
+        "hi": "उन्नीस सौ आठ में, बेलफ़ास्ट में व्हाइट स्टार लाइन ने हल नंबर चार सौ एक की मंज़ूरी दी। हार्लैंड एंड वोल्फ को तीन मिलियन पाउंड में दो विशाल जहाज़ बनाने की छूट मिली, जहाँ रफ़्तार से ज़्यादा आराम और भारी आकार को तरजीह दी गई।",
+        "es": "En mil novecientos ocho, la White Star Line aprobó los planos del casco número cuatrocientos uno en Belfast. Harland and Wolff fueron autorizados a construir dos naves colosales por tres millones de libras, priorizando el lujo extremo sobre la velocidad.",
+        "pt": "Em mil novecentos e oito, a White Star Line aprovou o projeto do casco número quatrocentos e um em Belfast. A Harland and Wolff recebeu autorização para construir dois navios colossais por três milhões de libras, priorizando luxo e tamanho sobre velocidade."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "aerial tilt belfast harland wolff"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "historical pan shipyard gantry crane"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "close up blueprint ship drafting"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Belfast Dream",
+            "hi": "बेलफ़ास्ट का सपना",
+            "es": "El sueño de Belfast",
+            "pt": "O sonho de Belfast"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "Titanic stretched eight hundred and eighty-two feet nine inches from bow to stern, displacing fifty-two thousand three hundred and ten tonnes. Standing one hundred and four feet from keel to bridge, her sheer scale made her the largest floating structure on Earth upon entering service.",
+        "hi": "टाइटेनिक की लंबाई आठ सौ बयासी फीट नौ इंच थी और इसका विस्थापन बावन हज़ार तीन सौ दस टन था। कील से ब्रिज तक एक सौ चार फीट ऊँचा, यह जहाज़ सेवा में आते ही दुनिया का सबसे विशाल तैरता हुआ ढाँचा बन गया।",
+        "es": "El Titanic medía ochocientos ochenta y dos pies y nueve pulgadas de eslora, desplazando cincuenta y dos mil trescientas diez toneladas. Con ciento cuatro pies de altura hasta el puente, fue la mayor estructura flotante al entrar en servicio.",
+        "pt": "O Titanic media oitocentos e oitenta e dois pés e nove polegadas de comprimento, deslocando cinquenta e duas mil trezentas e dez toneladas. Com cento e quatro pés de altura, tornou-se a maior estrutura flutuante do planeta ao entrar em serviço."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "wide tracking shot ocean liner"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "historical low angle ship bow"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial pan giant ship hull"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "52,310",
+            "hi": "52,310",
+            "es": "52.310",
+            "pt": "52.310"
+          },
+          "sub": {
+            "en": "tonnes displacement",
+            "hi": "टन कुल विस्थापन",
+            "es": "toneladas de desplazamiento",
+            "pt": "toneladas de deslocamento"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "Across ten massive decks, eight were dedicated to passengers. The upper promenade on A Deck ran five hundred and forty-six feet along the superstructure, reserved exclusively for first-class travelers who strolled past opulent lounges, the Palm Court, and lavish Victorian Turkish baths.",
+        "hi": "दस विशाल डेकों में से आठ यात्रियों के लिए थीं। ए डेक पर पाँच सौ छियालीस फीट लंबी सैरगाह विशेष रूप से प्रथम श्रेणी के यात्रियों के लिए थी, जो भव्य लाउंज, पाम कोर्ट और विक्टोरियन तुर्की स्नानगृहों के पास टहलते थे।",
+        "es": "De sus diez cubiertas, ocho estaban dedicadas a los pasajeros. El paseo de la cubierta A se extendía por quinientos cuarenta y seis pies, reservado para primera clase junto a salones lujosos, el Palm Court y opulentos baños turcos.",
+        "pt": "Dos seus dez conveses, oito eram destinados a passageiros. O passeio do convés A estendia-se por quinhentos e quarenta e seis pés, exclusivo para a primeira classe, repleto de salões suntuosos, o Palm Court e luxuosos banhos turcos."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "dolly forward first class promenade"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide interior luxury grand staircase"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "macro tilt ornate ballroom wood"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Ten colossal decks",
+            "hi": "दस मंज़िलों का विशालकाय ढाँचा",
+            "es": "Diez cubiertas colosales",
+            "pt": "Dez conveses colossais"
+          },
+          "sub": {
+            "en": "546 ft superstructure promenade",
+            "hi": "546 फीट लंबी ए-डेक सैरगाह",
+            "es": "Paseo de 546 pies en cubierta A",
+            "pt": "Passeio de 546 pés no convés A"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "Below the waterline sat the true mechanical beast. Two four-cylinder reciprocating engines, each sixty-three feet long and weighing seven hundred and twenty tonnes, produced thirty thousand horsepower, while a central steam turbine delivered another sixteen thousand horsepower across three propeller shafts.",
+        "hi": "पानी की सतह के नीचे असली मशीनी दैत्य छिपा था। दो फोर-सिलेंडर रेसिप्रोकेटिंग इंजन, जो तिरसठ फीट लंबे और सात सौ बीस टन वजनी थे, तीस हज़ार हॉर्सपावर पैदा करते थे, जबकि सेंट्रल स्टीम टरबाइन सोलह हज़ार हॉर्सपावर प्रदान करता था।",
+        "es": "Bajo la línea de flotación yacía la bestia mecánica. Dos motores alternativos de cuatro cilindros, cada uno de sesenta y tres pies y setecientas veinte toneladas, generaban treinta mil caballos de fuerza, complementados por una turbina de dieciséis mil caballos.",
+        "pt": "Abaixo da linha d'água ficava o coração mecânico. Dois motores de quatro cilindros, com sessenta e três pés de comprimento e setecentas e vinte toneladas, geravam trinta mil cavalos de potência, somados a uma turbina de dezesseis mil cavalos."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot massive piston engine"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "low angle triple expansion engine"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "close up rotating drive shaft"
+        }
+      ],
+      "overlays": [],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "The wing propellers measured twenty-three point five feet across, forged from manganese-bronze alloy. The middle propeller was seventeen feet in diameter, driven exclusively by exhaust steam from the engines, engineered to stop quickly but built entirely without the ability to run in reverse.",
+        "hi": "किनारे के प्रोपेलरों का व्यास साढ़े तेईस फीट था, जिन्हें मैंगनीज-कांस्य मिश्रधातु से ढाला गया था। बीच का प्रोपेलर सत्रह फीट व्यास का था, जो केवल निकास भाप से चलता था और उसे कभी भी उलटी दिशा में नहीं घुमाया जा सकता था।",
+        "es": "Las hélices laterales medían veintitrés coma cinco pies de diámetro, forjadas en aleación de bronce y manganeso. La hélice central medía diecisiete pies, impulsada por vapor de escape, diseñada para detenerse pero incapaz de dar marcha atrás.",
+        "pt": "As hélices laterais mediam vinte e três vírgula cinco pés de diâmetro, forjadas em bronze-manganês. A hélice central tinha dezessete pés de diâmetro, movida a vapor de exaustão, capaz de parar, mas sem marcha à ré."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "extreme wide bronze ship propeller"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "low angle dry dock hull"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "dolly shot rudder ocean liner"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "23.5 ft wing propellers",
+            "hi": "23.5 फीट चौड़े विशाल प्रोपेलर",
+            "es": "Hélices laterales de 23,5 pies",
+            "pt": "Hélices laterais de 23,5 pés"
+          },
+          "sub": {
+            "en": "Center screw lacked reverse",
+            "hi": "बीच का पंखा पीछे नहीं घूम सकता था",
+            "es": "La hélice central no tenía reversa",
+            "pt": "Hélice central não dava ré"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "Deep inside the lower holds, the boiler rooms were an inferno. Titanic carried over six thousand six hundred and eleven tonnes of coal, which required constant disposal of one hundred tonnes of burnt ash ejected straight into the sea every single day by exhausted firemen.",
+        "hi": "निचले तलों में बॉयलर रूम किसी नरक की तरह जल रहे थे। टाइटेनिक में छह हज़ार छह सौ ग्यारह टन से अधिक कोयला भरा था, जहाँ थके हुए फायरमैन हर दिन एक सौ टन जली हुई राख सीधे समंदर में फेंकते थे।",
+        "es": "En las profundidades, las salas de calderas eran un infierno. El Titanic transportaba más de seis mil seiscientas once toneladas de carbón, lo que requería expulsar cien toneladas de cenizas al mar cada día a manos de exhaustos trabajadores.",
+        "pt": "No fundo do navio, as salas de caldeiras eram um inferno. O Titanic carregava mais de seis mil seiscentas e onze toneladas de carvão, exigindo o descarte diário de cem toneladas de cinzas jogadas diretamente no oceano."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "interior slow pan boiler room"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "close up glowing firebox coals"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot dark cargo hold"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Engine of Fire",
+            "hi": "आग का इंजन",
+            "es": "El motor de fuego",
+            "pt": "O motor de fogo"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "Four massive four hundred kilowatt steam generators produced more electrical power than an average city power station of that era. Placed high in the stern, these generators miraculously kept the ship illuminated until the final minutes before she sank into the ocean.",
+        "hi": "चार विशाल चार सौ किलोवाट के स्टीम जनरेटर उस दौर के एक पूरे शहर के पावर स्टेशन से ज़्यादा बिजली बनाते थे। पिछले हिस्से में स्थित होने के कारण, इन जनरेटरों ने डूबने के आखिरी पलों तक रोशनी जलाए रखी।",
+        "es": "Cuatro generadores de vapor de cuatrocientos kilovatios producían más electricidad que la central de una ciudad de la época. Ubicados en la popa, mantuvieron las luces encendidas casi hasta el final.",
+        "pt": "Quatro geradores a vapor de quatrocentos quilowatts geravam mais eletricidade que a usina de uma cidade da época. Instalados na popa, mantiveram o navio iluminado até os minutos finais."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "dolly past antique electrical generator"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "close up vintage steam dynamo"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide shot glowing vintage lamps"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "400",
+            "hi": "400",
+            "es": "400",
+            "pt": "400"
+          },
+          "sub": {
+            "en": "kW output per generator",
+            "hi": "किलोवाट प्रति जनरेटर क्षमता",
+            "es": "kW de potencia por generador",
+            "pt": "kW de potência por gerador"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "Though celebrated for luxury, Titanic was fundamentally designed to carry around one thousand third-class immigrants seeking new lives across the Atlantic. For them, the raised poop deck, spanning one hundred and six feet aft, served as their open-air promenade.",
+        "hi": "हालाँकि टाइटेनिक को विलासिता के लिए जाना जाता था, लेकिन यह मुख्य रूप से लगभग एक हज़ार तीसरी श्रेणी के प्रवासियों को ले जाने के लिए बना था। उनके लिए जहाज़ के पिछले हिस्से में एक सौ छह फीट लंबा पूप डेक ही खुली हवा का ठिकाना था।",
+        "es": "Aunque célebre por su lujo, el Titanic fue diseñado para transportar a unos mil inmigrantes de tercera clase. Para ellos, la cubierta de popa de ciento seis pies servía como su único paseo al aire libre.",
+        "pt": "Embora famoso pelo luxo, o Titanic foi projetado para transportar cerca de mil imigrantes de terceira classe. Para eles, o convés de popa de cento e seis pés era o único espaço de lazer ao ar livre."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "historical wide shot emigrants deck"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot third class promenade"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "low angle poop deck railing"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "1,000 third-class berths",
+            "hi": "1,000 तीसरी श्रेणी के यात्री",
+            "es": "1.000 plazas de tercera clase",
+            "pt": "1.000 vagas na terceira classe"
+          },
+          "sub": {
+            "en": "106 ft poop deck promenade",
+            "hi": "106 फीट लंबी खुली डेक",
+            "es": "Paseo de popa de 106 pies",
+            "pt": "Convés de popa de 106 pés"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Maritime safety rules at the time were dangerously outdated. Titanic carried four boats over the British Board of Trade regulations, equipping twenty lifeboats in total, including four collapsible boats. Yet this fleet was nowhere near enough to rescue all two thousand two hundred and seven passengers and crew.",
+        "hi": "उस समय के समुद्री सुरक्षा नियम बेहद पुराने थे। टाइटेनिक ने नियमों से चार ज़्यादा नावें रखीं और कुल बीस लाइफबोट्स लगाईं, जिनमें चार बंधने वाली नावें शामिल थीं। फिर भी यह बेड़ा सभी दो हज़ार दो सौ सात लोगों को बचाने के लिए बहुत छोटा था।",
+        "es": "Las normas de seguridad marítima estaban obsoletas. El Titanic llevaba cuatro botes por encima de las regulaciones oficiales, sumando veinte botes en total, con cuatro plegables. Pero no bastaban para salvar a las dos mil doscientas siete personas a bordo.",
+        "pt": "As regras de segurança marítima eram arcaicas. O Titanic levava quatro botes além das normas britânicas, totalizando vinte botes, incluindo quatro desmontáveis. Mas essa frota jamais salvaria todas as duas mil duzentas e sete almas a bordo."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "high angle wooden lifeboat row"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "close up mechanical davit pulleys"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "wide pan empty boat deck"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Fatal Assumptions",
+            "hi": "घातक लापरवाही",
+            "es": "Suposiciones fatales",
+            "pt": "Suposições fatais"
+          },
+          "at": 0.4
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "In the early hours of fifteen April, nineteen twelve, the lookout was hampered by calm waters and the absence of a searchlight. Titanic struck an iceberg on her maiden voyage from Southampton, ripping open watertight compartments below the waterline in minutes.",
+        "hi": "पंद्रह अप्रैल उन्नीस सौ बारह के तड़के, शांत पानी और सर्चलाइट न होने से खतरा समय पर नहीं दिखा। साउथैम्पटन से अपनी पहली यात्रा पर निकले टाइटेनिक ने एक हिमखंड को टक्कर मार दी, जिससे मिनटों में पानी भरने लगा।",
+        "es": "En la madrugada del quince de abril de mil novecientos doce, la calma del mar y la falta de reflectores impidieron ver el peligro. El Titanic colisionó contra un iceberg, inundando compartimentos estancos en cuestión de minutos.",
+        "pt": "Nas primeiras horas de quinze de abril de mil novecentos e doze, a falta de holofotes e o mar calmo mascararam o perigo. O Titanic colidiu com um iceberg em sua viagem inaugural, inundando compartimentos estanques em minutos."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "slow motion iceberg floating night"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "low angle sea ice drift"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "tracking shot cold calm water"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "map",
+          "geo": {
+            "lat": 41.726,
+            "lon": -49.948
+          },
+          "text": {
+            "en": "North Atlantic Ocean",
+            "hi": "उत्तरी अटलांटिक महासागर",
+            "es": "Océano Atlántico Norte",
+            "pt": "Oceano Atlântico Norte"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s17",
+      "slowmo": true,
+      "longOnly": true,
+      "vo": {
+        "en": "In the chaos of evacuation, eighteen of the twenty boats were launched, many carrying far fewer passengers than their rated capacity. As the bow dipped beneath icy swells, approximately fifteen hundred people were left behind in the freezing dark.",
+        "hi": "बचाव कार्य की अफ़रातफ़री में बीस में से सिर्फ अठारह नावें ही उतारी जा सकीं, जिनमें से कई आधी खाली थीं। जैसे ही अगला हिस्सा पानी में डूबा, लगभग पंद्रह सौ लोग बर्फीले अंधेरे में पीछे छूट गए।",
+        "es": "En el caos de la evacuación, dieciocho de los veinte botes fueron lanzados, muchos a media capacidad. Mientras la proa se hundía bajo las olas, unas mil quinientas personas quedaron atrapadas en la oscuridad helada.",
+        "pt": "No caos do resgate, dezoito dos vinte botes foram lançados ao mar, muitos com metade da capacidade. Enquanto a proa afundava, cerca de mil e quinhentas pessoas foram deixadas para trás no escuro congelante."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "wide shot wooden lifeboat lowering"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "slow motion ocean water rising"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "aerial dark cold sea night"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "18 boats launched",
+            "hi": "केवल 18 लाइफबोट्स उतरीं",
+            "es": "18 botes arriados",
+            "pt": "18 botes lançados"
+          },
+          "sub": {
+            "en": "Out of 20 total on board",
+            "hi": "कुल 20 में से",
+            "es": "De un total de 20 a bordo",
+            "pt": "De 20 botes a bordo"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    },
+    {
+      "id": "s18",
+      "longOnly": true,
+      "vo": {
+        "en": "The loss of Titanic transformed maritime safety regulations forever, forcing major changes across international shipping lanes. Today, the resting ocean liner remains history's most poignant reminder of the fragile boundary between human technological ambition and the ruthless power of the open sea.",
+        "hi": "टाइटेनिक की त्रासदी ने समुद्री सुरक्षा नियमों को हमेशा के लिए बदल दिया। आज समंदर की गहराई में सोया यह जहाज़ इंसान के तकनीकी घमंड और प्रकृति की अथाह ताक़त के बीच की नाज़ुक सीमा की सबसे बड़ी याद दिलाता है।",
+        "es": "La pérdida del Titanic transformó para siempre las normas de seguridad marítima mundial. Hoy, el transatlántico en el fondo del mar sigue siendo el recordatorio más elocuente de los límites entre la ambición humana y el océano.",
+        "pt": "O naufrágio do Titanic transformou para sempre as normas internacionais de segurança marítima. Hoje, no fundo do mar, o transatlântico permanece como a lembrança mais marcante da fronteira entre a ambição humana e o poder do oceano."
+      },
+      "footage": [
+        {
+          "provider": "wikimedia",
+          "q": "underwater slow dolly shipwreck bow"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "slow motion ocean floor sediment"
+        },
+        {
+          "provider": "wikimedia",
+          "q": "macro tilt rusted steel rivets"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia / Historical Archives",
+            "hi": "स्रोत: विकिपीडिया / ऐतिहासिक पुरालेख",
+            "es": "Fuente: Wikipedia / Archivos Históricos",
+            "pt": "Fonte: Wikipedia / Archivos Históricos"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "authentic": false
+    }
+  ],
+  "music": {
+    "mood": "melancholy",
+    "styles": [
+      "haunting orchestral strings",
+      "low brass pulse",
+      "somber solitary cello"
+    ],
+    "peak": "s4"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Titanic",
+      "url": "https://en.wikipedia.org/wiki/Titanic",
+      "claims": [
+        "RMS Titanic was a British ocean liner that sank in the early hours of 15 April 1912 after striking an iceberg on her maiden voyage from Southampton, England, to New York City.",
+        "Of the 2,207 passengers and crew aboard, approximately 1,500 died (estimates vary), making the incident one of the deadliest peacetime sinkings of a single ship.",
+        "the ship was equipped with twenty lifeboats: fourteen regular lifeboats, two were emergency cutters, and four collapsible boats, four over the British Board of Trade's regulations.",
+        "Of the twenty boats, eighteen were launched successfully.",
+        "designed to carry around 1,000 third-class passengers.",
+        "a cost of £3 million (£371 million today) for the first two ships was agreed, plus \"extras to contract\" and the usual five per cent fee.",
+        "Titanic was based on a revised version of the same design and was given the number 401.",
+        "Titanic was 882 feet 9 inches (269.06 m) long with a maximum breadth of 92 feet 6 inches (28.19 m).",
+        "The ship's total height, measured from the base of the keel to the top of the bridge, was 104 feet (32 m).",
+        "Titanic measured 46,329 GRT and 21,831 NRT and with a draught of 34 feet 7 inches (10.54 m) and displaced 52,310 tonnes.",
+        "All three of the Olympic-class ships had ten decks (excluding the top of the officers' quarters), eight of which were for passenger use.",
+        "A Deck, also called the promenade deck, extended along the entire 546 feet (166 m) length of the superstructure.",
+        "Aft of the bridge deck was the raised poop deck, 106 feet (32 m) long, used as a promenade by Third Class passengers.",
+        "The two reciprocating engines had a combined output of 30,000 horsepower (22,000 kW).",
+        "The output of the steam turbine was 16,000 horsepower (12,000 kW).",
+        "The two reciprocating engines were each 63 feet (19 m) long and weighed 720 tonnes, with their bedplates contributing a further 195 tonnes.",
+        "They were powered by steam produced in 29 boilers, 24 of which were double-ended and five single-ended, which contained a total of 159 furnaces.",
+        "They were fuelled by burning coal, 6,611 tonnes of which could be carried in Titanic's bunkers, with a further 1,092 tonnes in Hold 3.",
+        "The furnaces required over 600 tonnes of coal a day to be shovelled into them by hand, requiring the services of 176 firemen working around the clock.",
+        "100 tonnes of ash a day had to be disposed of by ejecting it into the sea.",
+        "outer (or wing) propellers were the largest, each carrying three blades of manganese-bronze alloy with a total diameter of 23.5 feet (7.2 m).",
+        "middle propeller, also with three blades, was slightly smaller at 17 feet (5.2 m) in diameter, and could be stopped but not reversed.",
+        "four 400 kW steam-driven electric generators, used to provide electrical power to the ship, plus two 30 kW auxiliary generators for emergency use.",
+        "On 29 July 1908, Harland and Wolff presented the drawings to J. Bruce Ismay and other White Star Line executives."
+      ]
+    }
+  ],
+  "youtube": {
+    "summary": {
+      "en": "Archival footage and historical blueprints uncover the immense engineering scale of RMS Titanic. Discover how twenty-nine boilers and one hundred and seventy-six firemen propelled the fifty-two thousand tonne liner on its fateful maiden voyage.",
+      "hi": "ऐतिहासिक फुटेज और रिकॉर्ड्स आरएमएस टाइटेनिक के विशाल इंजीनियरिंग पैमाने को उजागर करते हैं। जानिए कैसे उनतीस बॉयलरों और एक सौ छिहत्तर फायरमैनों ने बावन हज़ार टन वजनी इस जहाज़ को संचालित किया था।",
+      "es": "Imágenes de archivo y registros históricos revelan la colosal ingeniería del RMS Titanic. Descubre cómo veintinueve calderas y ciento setenta y seis fogoneros propulsaron el transatlántico de cincuenta y dos mil toneladas en su trágico viaje inaugural.",
+      "pt": "Imagens de arquivo e registros históricos revelam a impressionante engenharia do RMS Titanic. Descubra como vinte e nove caldeiras e cento e setenta e seis foguistas impulsionaram o transatlântico de cinquenta e duas mil toneladas em sua viagem inaugural."
+    },
+    "points": [
+      {
+        "en": "Titanic displaced 52,310 tonnes and stretched over 882 feet in length.",
+        "hi": "टाइटेनिक का विस्थापन 52,310 टन था और इसकी लंबाई 882 फीट से अधिक थी।",
+        "es": "El Titanic desplazaba 52.310 toneladas y medía más de 882 pies de eslora.",
+        "pt": "O Titanic deslocava 52.310 toneladas e media mais de 882 pés de comprimento."
+      },
+      {
+        "en": "The ship required over 600 tonnes of coal shoveled by hand each day.",
+        "hi": "जहाज़ में हर दिन 600 टन से अधिक कोयला हाथों से झोंका जाता था।",
+        "es": "El barco requería más de 600 toneladas de carbón paleadas a mano por día.",
+        "pt": "O navio exigia mais de 600 toneladas de carvão lançadas à mão por dia."
+      },
+      {
+        "en": "Twenty-nine boilers and 159 furnaces powered its massive steam engines.",
+        "hi": "उनतीस बॉयलरों और 159 भट्ठियों ने इसके विशाल इंजनों को शक्ति प्रदान की।",
+        "es": "Veintinueve calderas y 159 hornos alimentaban sus enormes motores de vapor.",
+        "pt": "Vinte e nove caldeiras e 159 fornalhas moviam seus potentes motores a vapor."
+      },
+      {
+        "en": "Only eighteen of the ship's twenty lifeboats were launched successfully.",
+        "hi": "जहाज़ की बीस में से केवल अठारह लाइफबोट्स ही सफलतापूर्वक उतारी जा सकीं।",
+        "es": "Solo dieciocho de los veinte botes salvavidas se lanzaron con éxito.",
+        "pt": "Apenas dezoito dos vinte botes salva-vidas foram lançados com sucesso."
+      },
+      {
+        "en": "Approximately 1,500 of the 2,207 passengers and crew died in 1912.",
+        "hi": "1912 में सवार 2,207 यात्रियों और चालक दल में से लगभग 1,500 मारे गए।",
+        "es": "Aproximadamente 1.500 de las 2.207 personas a bordo murieron en 1912.",
+        "pt": "Cerca de 1.500 das 2.207 pessoas a bordo morreram em 1912."
+      }
+    ],
+    "keywords": [
+      "titanic",
+      "history",
+      "shipwreck",
+      "steamship"
+    ]
+  },
+  "engage": {
+    "ask": {
+      "en": "If you were designing Titanic back in 1908, how many lifeboats would you have demanded?",
+      "hi": "अगर आप 1908 में टाइटेनिक को डिज़ाइन कर रहे होते, तो आप कितनी लाइफबोट्स रखने की मांग करते?",
+      "es": "Si estuvieras diseñando el Titanic en 1908, ¿cuántos botes salvavidas habrías exigido?",
+      "pt": "Se você estivesse projetando o Titanic em 1908, quantos botes salva-vidas teria exigido?"
+    },
+    "hookText": {
+      "en": "NEVER *UNSINKABLE*",
+      "hi": "कभी *अमर* नहीं",
+      "es": "NUNCA *INSUMERGIBLE*",
+      "pt": "NUNCA *INAFUNDÁVEL*"
+    },
+    "loop": {
+      "en": "And deep beneath the dark Atlantic waves, the wreckage still holds secrets of how it all began...",
+      "hi": "और अटलांटिक की गहरी लहरों के नीचे, मलबा आज भी उन रहस्यों को समेटे हुए है...",
+      "es": "Y en las profundidades del Atlántico, los restos aún guardan secretos de cómo empezó todo...",
+      "pt": "E no fundo das ondas do Atlântico, os destroços ainda guardam segredos de como tudo começou..."
+    },
+    "share": {
+      "en": "Send this to someone who loves maritime history.",
+      "hi": "इसे उसे भेजें जो समुद्री इतिहास में रुचि रखता है।",
+      "es": "Envía esto a alguien que ame la historia marítima.",
+      "pt": "Envie isto para quem ama história marítima."
+    }
+  }
+}

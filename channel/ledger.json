@@ -317,7 +317,8 @@
     "videoId": "PWxW747D2m0",
     "url": "https://youtu.be/PWxW747D2m0",
     "publishAt": "2026-11-29T15:00:00.000Z",
-    "scored": true
+    "scored": true,
+    "commented": true
   },
   {
     "date": "2026-11-30",
@@ -950,6 +951,35 @@
     "slot": "12:30",
     "videoId": "NTOlGA8CXDw",
     "url": "https://youtube.com/shorts/NTOlGA8CXDw",
-    "publishAt": "2026-12-31T07:00:00.000Z"
+    "publishAt": "2026-12-31T07:00:00.000Z",
+    "commented": true
+  },
+  {
+    "date": "2027-01-01",
+    "episode": "E047",
+    "job": "short",
+    "title": "Titanic #Shorts",
+    "status": "scheduled",
+    "topic": "history",
+    "voice": "synthetic",
+    "slot": "12:30",
+    "videoId": "3GQULLhj_xE",
+    "url": "https://youtube.com/shorts/3GQULLhj_xE",
+    "publishAt": "2027-01-01T07:00:00.000Z"
+  },
+  {
+    "date": "2027-01-01",
+    "episode": "E024",
+    "job": "long",
+    "title": "What If a City Refused to Die for 3,800 Years?",
+    "status": "scheduled",
+    "topic": "cities",
+    "angle": "what-if",
+    "voice": "synthetic",
+    "slot": "19:30",
+    "thumbStyle": "stat",
+    "videoId": "r99D6Rmr0wU",
+    "url": "https://youtu.be/r99D6Rmr0wU",
+    "publishAt": "2027-01-01T14:00:00.000Z"
   }
 ]
