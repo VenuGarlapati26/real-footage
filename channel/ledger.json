@@ -965,7 +965,8 @@
     "slot": "12:30",
     "videoId": "3GQULLhj_xE",
     "url": "https://youtube.com/shorts/3GQULLhj_xE",
-    "publishAt": "2027-01-01T07:00:00.000Z"
+    "publishAt": "2027-01-01T07:00:00.000Z",
+    "commented": true
   },
   {
     "date": "2027-01-01",
@@ -980,6 +981,20 @@
     "thumbStyle": "stat",
     "videoId": "r99D6Rmr0wU",
     "url": "https://youtu.be/r99D6Rmr0wU",
-    "publishAt": "2027-01-01T14:00:00.000Z"
+    "publishAt": "2027-01-01T14:00:00.000Z",
+    "commented": true
+  },
+  {
+    "date": "2027-01-02",
+    "episode": "E048",
+    "job": "short",
+    "title": "16 Exchanges Control 87% of World Stock Wealth #Shorts",
+    "status": "scheduled",
+    "topic": "money",
+    "voice": "synthetic",
+    "slot": "12:30",
+    "videoId": "pAOZgRoJ1Dc",
+    "url": "https://youtube.com/shorts/pAOZgRoJ1Dc",
+    "publishAt": "2027-01-02T07:00:00.000Z"
   }
 ]

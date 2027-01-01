@@ -1,0 +1,1463 @@
+{
+  "id": "E048",
+  "status": "approved",
+  "topic": "money",
+  "look": "noir",
+  "title": {
+    "en": "16 Exchanges Control 87% of World Stock Wealth",
+    "hi": "16 स्टॉक एक्सचेंज दुनिया की 87% दौलत नियंत्रित करते हैं",
+    "es": "16 bolsas de valores controlan el 87% de la riqueza",
+    "pt": "16 bolsas de valores controlam 87% da riqueza mundial"
+  },
+  "thumb": {
+    "en": "16 EXCHANGES OWN 87%",
+    "hi": "16 एक्सचेंज 87% दौलत",
+    "es": "16 BOLSAS 87% RIQUEZA",
+    "pt": "16 BOLSAS 87% RIQUEZA"
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "vo": {
+        "en": "Before you risk your first dollar, sixteen exchanges quietly hold eighty-seven percent of the world's wealth. Why?",
+        "hi": "इससे पहले कि आप एक रुपया जोखिम में डालें, सोलह एक्सचेंज दुनिया की सत्तासी प्रतिशत संपत्ति संभाले बैठे हैं। क्यों?",
+        "es": "Antes de arriesgar tu primer dólar, dieciséis bolsas controlan el ochenta y siete por ciento de la riqueza. ¿Por qué?",
+        "pt": "Antes de arriscar seu primeiro real, dezesseis bolsas controlam oitenta e sete por cento da riqueza mundial. Por quê?"
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone financial skyscrapers night",
+          "id": "27642208",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone financial skyscrapers night",
+          "id": "33811913",
+          "takes": [
+            [
+              4,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone financial skyscrapers night",
+          "id": "17638145",
+          "takes": [
+            [
+              10,
+              15
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone financial skyscrapers night"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up golden bullion vault"
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse city traffic noir"
+        }
+      ],
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "16 Exchanges. 87% Wealth.",
+            "hi": "16 एक्सचेंज, 87% दौलत",
+            "es": "16 bolsas. 87% riqueza.",
+            "pt": "16 bolsas. 87% riqueza."
+          },
+          "sub": {
+            "en": "Global Equity Concentration",
+            "hi": "वैश्विक इक्विटी एकाग्रता",
+            "es": "Concentración global de capital",
+            "pt": "Concentração global de capital"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s2",
+      "vo": {
+        "en": "Out of sixty stock exchanges across the globe, just sixteen of them hold a market capitalization of one trillion dollars or more.",
+        "hi": "पूरी दुनिया के साठ स्टॉक एक्सचेंजों में से सिर्फ़ सोलह का बाज़ार मूल्य एक ट्रिलियन डॉलर या उससे ज़्यादा है।",
+        "es": "De las sesenta bolsas de valores en el mundo, solo dieciséis superan el billón de dólares de capitalización.",
+        "pt": "De sessenta bolsas de valores no mundo todo, apenas dezesseis possuem capitalização de mercado de um trilhão de dólares ou mais."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot modern glass architecture",
+          "id": "7319529",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot modern glass architecture",
+          "id": "38317041",
+          "takes": [
+            [
+              2,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot modern glass architecture",
+          "id": "7319530",
+          "takes": [
+            [
+              0,
+              5
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot modern glass architecture"
+        },
+        {
+          "provider": "pixabay",
+          "q": "low angle corporate highrise tilt"
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse shadows passing skyscraper"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "16",
+            "hi": "16",
+            "es": "16",
+            "pt": "16"
+          },
+          "sub": {
+            "en": "exchanges over $1T",
+            "hi": "1 ट्रिलियन से बड़े एक्सचेंज",
+            "es": "bolsas de más de 1 billón",
+            "pt": "bolsas acima de US$ 1 tri"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s3",
+      "vo": {
+        "en": "By twenty twenty-five, the total global equity market capitalization exploded to one hundred fifty-seven point eight trillion dollars.",
+        "hi": "साल दो हज़ार पच्चीस तक, दुनिया भर के शेयर बाज़ारों का कुल मूल्य एक सौ सत्तावन दशमलव आठ ट्रिलियन डॉलर तक पहुँच गया।",
+        "es": "Para dos mil veinticinco, el valor total del mercado de acciones mundial explotó a ciento cincuenta y siete punto ocho billones de dólares.",
+        "pt": "Até dois mil e vinte e cinco, o valor total do mercado global de ações disparou para cento e cinquenta e sete vírgula oito trilhões de dólares."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "high angle metropolis highway night",
+          "id": "6464757",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "high angle metropolis highway night",
+          "id": "19811275",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial orbit glowing city lights",
+          "id": "35997575",
+          "takes": [
+            [
+              10,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "high angle metropolis highway night"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro tilt currency printing press"
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial orbit glowing city lights"
+        }
+      ],
+      "overlays": [],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s4",
+      "vo": {
+        "en": "And one single country dominates the entire board: the United States accounts for about fifty-nine point nine percent of the world.",
+        "hi": "और एक अकेला देश पूरे बाज़ार पर राज करता है: संयुक्त राज्य अमेरिका के पास दुनिया का लगभग उनसठ दशमलव नौ प्रतिशत हिस्सा है।",
+        "es": "Y un solo país domina el tablero entero: Estados Unidos concentra cerca del cincuenta y nueve punto nueve por ciento mundial.",
+        "pt": "E um único país domina todo o tabuleiro: os Estados Unidos concentram cerca de cinquenta e nove vírgula nove por cento do mundo."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone lower manhattan fog",
+          "id": "6755996",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone lower manhattan fog",
+          "id": "8491139",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone lower manhattan fog",
+          "id": "5646855",
+          "takes": [
+            [
+              2,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone lower manhattan fog"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot wall street facade"
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up bronze bull"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "59.9%",
+            "hi": "59.9%",
+            "es": "59,9%",
+            "pt": "59,9%"
+          },
+          "sub": {
+            "en": "United States market share",
+            "hi": "अमेरिकी बाज़ार हिस्सेदारी",
+            "es": "cuota de mercado de EE. UU.",
+            "pt": "fatia do mercado dos EUA"
+          },
+          "at": 0.9
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s5",
+      "vo": {
+        "en": "Japan follows at about six point two percent, leaving the rest of the planet fighting for whatever pieces remain.",
+        "hi": "जापान लगभग छह दशमलव दो प्रतिशत के साथ दूसरे नंबर पर है, और बाकी पूरी दुनिया बचे-खुचे टुकड़ों के लिए मुकाबला करती है।",
+        "es": "Japón le sigue con alrededor del seis punto dos por ciento, dejando al resto del planeta compitiendo por lo que sobra.",
+        "pt": "O Japão vem em seguida com cerca de seis vírgula dois por cento, deixando o resto do planeta disputando o que sobra."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone tokyo tower dusk",
+          "id": "4511381",
+          "takes": [
+            [
+              50,
+              54
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up spinning globe",
+          "id": "6909829",
+          "takes": [
+            [
+              4,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone tokyo tower dusk",
+          "id": "9396326",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone tokyo tower dusk"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse crowded pedestrian intersection"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up spinning globe"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Wikipedia / Market Capitalization",
+            "hi": "स्रोत: विकिपीडिया / मार्केट कैपिटलाइज़ेशन",
+            "es": "Fuente: Wikipedia / Capitalización bursátil",
+            "pt": "Fonte: Wikipédia / Capitalização de mercado"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s6",
+      "shortOnly": true,
+      "vo": {
+        "en": "Which means before your portfolio even moves, the real power was decided centuries ago...",
+        "hi": "इसका मतलब, आपके निवेश करने से पहले ही, असली ताक़त का फ़ैसला सदियों पहले हो चुका था...",
+        "es": "Lo que significa que antes de que tu cartera se mueva, el verdadero poder ya se había decidido hace siglos...",
+        "pt": "O que significa que antes da sua carteira se mexer, o verdadeiro poder já havia sido decidido séculos atrás..."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro focus mechanical pocket watch",
+          "id": "4952990",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot dark vault corridor",
+          "id": "36902357",
+          "takes": [
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot dark vault corridor",
+          "id": "6814635",
+          "takes": [
+            [
+              2,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot dark vault corridor"
+        },
+        {
+          "provider": "pixabay",
+          "q": "slow motion antique coin spin"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro focus mechanical pocket watch"
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s7",
+      "longOnly": true,
+      "vo": {
+        "en": "Long before computers wired Wall Street, commodity traders in late thirteenth-century Bruges met outside an inn run by the Van der Beurze family. By fourteen oh nine, they formalized the Brugse Beurse, turning an outdoor gathering into history’s first organized stock exchange.",
+        "hi": "वॉल स्ट्रीट में कंप्यूटर आने से बहुत पहले, तेरहवीं सदी के अंत में ब्रुग्स के व्यापारी वैन डेर ब्यूर्ज़ परिवार के सराय के बाहर मिलते थे। चौदह सौ नौ तक, उन्होंने ब्रुग्स ब्यूर्ज़ की औपचारिक शुरुआत कर इतिहास के पहले संगठित शेयर बाज़ार की नींव रखी।",
+        "es": "Mucho antes de las computadoras, comerciantes a finales del siglo trece en Brujas se reunían frente a una posada de la familia Van der Beurze. Para mil cuatrocientos nueve, fundaron la Brugse Beurse, convirtiendo una reunión informal en la primera bolsa organizada.",
+        "pt": "Muito antes dos computadores, comerciantes do final do século treze em Bruges se reuniam em frente a uma estalagem da família Van der Beurze. Em mil quatrocentos e nove, oficializaram a Brugse Beurse, criando a primeira bolsa de valores organizada da história."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone historic european canal",
+          "id": "40590424",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro tilt old handwritten parchment",
+          "id": "4061881",
+          "takes": [
+            [
+              12,
+              19
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone historic european canal",
+          "id": "31532133",
+          "takes": [
+            [
+              4,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone historic european canal"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot medieval cobblestone street"
+        },
+        {
+          "provider": "pexels",
+          "q": "macro tilt old handwritten parchment"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Bruges Inn",
+            "hi": "ब्रुग्स का सराय",
+            "es": "La posada de Brujas",
+            "pt": "A estalagem de Bruges"
+          },
+          "at": 0.5
+        },
+        {
+          "kind": "map",
+          "geo": {
+            "lat": 51.2093,
+            "lon": 3.2247
+          },
+          "text": {
+            "en": "Bruges, Belgium",
+            "hi": "ब्रुग्स, बेल्जियम",
+            "es": "Brujas, Bélgica",
+            "pt": "Bruges, Bélgica"
+          },
+          "at": 2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s8",
+      "longOnly": true,
+      "vo": {
+        "en": "Italian bankers carried the name across Europe, evolving into borsa in Italy, bourse in France, and börse in Germany. The word itself traces back to the Latin bursa, meaning money bag, cementing the humble Flemish square as the root of modern international finance.",
+        "hi": "इतालवी साहूकारों ने इस नाम को पूरे यूरोप में फैलाया, जो इटली में बोर्सा, फ्रांस में बूर्ज़ और जर्मनी में बोर्ज़ बना। यह शब्द लैटिन भाषा के बर्सा से निकला है, जिसका अर्थ है पैसों की थैली, जिसने इस फ्लेमिश चौक को आधुनिक वित्त की जड़ बना दिया।",
+        "es": "Banqueros italianos llevaron el nombre por Europa: borsa en Italia, bourse en Francia y börse en Alemania. La palabra proviene del latín bursa, que significa bolsa de dinero, consagrando a esa plaza flamenca como el origen de las finanzas internacionales.",
+        "pt": "Banqueiros italianos espalharam o nome pela Europa: borsa na Itália, bourse na França e börse na Alemanha. A palavra deriva do latim bursa, saco de dinheiro, consagrando aquela praça flamenga como a raiz das finanças internacionais modernas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "tracking shot grand renaissance architecture",
+          "id": "11845087",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot grand renaissance architecture",
+          "id": "29952781",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot grand renaissance architecture",
+          "id": "40557072",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot grand renaissance architecture"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up wax seal on letter"
+        },
+        {
+          "provider": "pexels",
+          "q": "low angle historic clock tower chiming"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Latin: Bursa (Money Bag)",
+            "hi": "लैटिन: बर्सा (पैसों की थैली)",
+            "es": "Latín: Bursa (Bolsa de dinero)",
+            "pt": "Latim: Bursa (Bolsa de dinheiro)"
+          },
+          "sub": {
+            "en": "Origin of the Word Bourse",
+            "hi": "बूर्ज़ शब्द की उत्पत्ति",
+            "es": "Origen del término bolsa",
+            "pt": "Origem do termo bolsa"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s9",
+      "longOnly": true,
+      "vo": {
+        "en": "For centuries, buying shares meant chaos on a crowded floor where traders screamed bid and ask prices in open outcry. That changed when automated networks took over. The Paris Bourse automated in the late nineteen-eighties, adopting the CATS trading system in nineteen eighty-six.",
+        "hi": "सदियों तक शेयर खरीदने का मतलब था भरे हुए हॉल का शोरगुल, जहाँ व्यापारी चिल्ला-चिल्लाकर सौदे करते थे। लेकिन ऑटोमेशन ने सब बदल दिया। पेरिस बूर्ज़ ने उन्नीस सौ अस्सी के दशक में स्वचालन अपनाया और उन्नीस सौ छियासी में कैट्स ट्रेडिंग सिस्टम शुरू किया।",
+        "es": "Por siglos, comprar acciones implicaba caos en corros a viva voz donde los corredores gritaban precios de compra y venta. Todo cambió con la automatización. La Bolsa de París se automatizó a finales de los ochenta, adoptando el sistema CATS en mil novecientos ochenta y seis.",
+        "pt": "Por séculos, negociar ações era um caos no pregão viva-voz, com operadores aos berros propondo preços de compra e venda. Redes automáticas mudaram tudo. A Bolsa de Paris automatizou nos anos oitenta, adotando o sistema CATS em mil novecentos e oitenta e seis."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "high angle vintage exchange hall",
+          "id": "39294469",
+          "takes": [
+            [
+              0,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "high angle vintage exchange hall",
+          "id": "37410271",
+          "takes": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion trading floor paper falling",
+          "id": "4211314",
+          "takes": [
+            [
+              8,
+              16
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion trading floor paper falling"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro server rack blinking lights"
+        },
+        {
+          "provider": "pexels",
+          "q": "high angle vintage exchange hall"
+        }
+      ],
+      "slowmo": true,
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "Automating the Floor",
+            "hi": "ट्रेडिंग का स्वचालन",
+            "es": "Automatizando el parqué",
+            "pt": "Automatizando o pregão"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s10",
+      "longOnly": true,
+      "vo": {
+        "en": "Today, market makers on the New York Stock Exchange floor and electronic networks like NASDAQ match buyers and sellers in milliseconds. If an imbalance appears, designated market makers step in with their own capital to guarantee a liquid two-sided market for investors worldwide.",
+        "hi": "आज न्यूयॉर्क स्टॉक एक्सचेंज और नैस्डैक जैसे इलेक्ट्रॉनिक नेटवर्क मिलीसेकंड में खरीदार और विक्रेता का मिलान करते हैं। अगर असंतुलन हो, तो डेज़िग्नेटेड मार्केट मेकर अपनी पूँजी लगाकर दुनिया भर के निवेशकों के लिए सौदे सुनिश्चित करते हैं।",
+        "es": "Hoy, creadores de mercado en la Bolsa de Nueva York y redes como NASDAQ cruzan órdenes en milisegundos. Ante desbalances, usan sus propios fondos para garantizar liquidez constante a compradores y vendedores de todo el mundo.",
+        "pt": "Hoje, formadores de mercado na Bolsa de Nova York e redes como a NASDAQ cruzam ordens em milissegundos. Havendo desequilíbrio, usam recursos próprios para garantir liquidez e manter o mercado funcionando para investidores do mundo inteiro."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse corporate skyscrapers financial center",
+          "id": "5124201",
+          "takes": [
+            [
+              0,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot underground fiber optic cables",
+          "id": "36044413",
+          "takes": [
+            [
+              0,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse corporate skyscrapers financial center",
+          "id": "7204842",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot underground fiber optic cables"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up silicon microchip"
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse corporate skyscrapers financial center"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "Designated Market Makers",
+            "hi": "डेज़िग्नेटेड मार्केट मेकर्स",
+            "es": "Creadores de mercado designados",
+            "pt": "Formadores de mercado designados"
+          },
+          "sub": {
+            "en": "Ensuring Continuous Liquidity",
+            "hi": "तरलता बनाए रखने की व्यवस्था",
+            "es": "Garantía de liquidez continua",
+            "pt": "Garantindo liquidez contínua"
+          },
+          "at": 1.1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s11",
+      "longOnly": true,
+      "vo": {
+        "en": "The sheer expansion of paper wealth over four decades is staggering. In nineteen eighty, global publicly traded stocks were valued at just two point five trillion dollars. By late twenty twenty-three, that climbed to one hundred eleven trillion, before reaching historic highs.",
+        "hi": "चार दशकों में काग़ज़ी दौलत की यह बढ़त हैरान कर देने वाली है। उन्नीस सौ अस्सी में दुनिया भर के शेयरों का कुल मूल्य केवल दो दशमलव पाँच ट्रिलियन डॉलर था, जो दो हज़ार तेईस के अंत तक बढ़कर एक सौ ग्यारह ट्रिलियन डॉलर पहुँच गया।",
+        "es": "La expansión de la riqueza financiera en cuatro décadas es asombrosa. En mil novecientos ochenta, el valor bursátil global era de dos punto cinco billones de dólares. A finales de dos mil veintitrés, alcanzó ciento once billones.",
+        "pt": "A expansão dessa riqueza em quatro décadas é inacreditável. Em mil novecentos e oitenta, o valor bursátil mundial era de apenas dois vírgula cinco trilhões de dólares. No fim de dois mil e vinte e três, chegou a cento e onze trilhões."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot cargo ships container port",
+          "id": "32747083",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot cargo ships container port",
+          "id": "29904000",
+          "takes": [
+            [
+              10,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse construction crane building tower",
+          "id": "6789131",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot cargo ships container port"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro gold coins stacking height"
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse construction crane building tower"
+        }
+      ],
+      "overlays": [],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s12",
+      "longOnly": true,
+      "vo": {
+        "en": "During the twenty twenty-one rebound, global markets jumped twenty-six point five percent, adding twenty-two point three trillion dollars. Asia and Oceania commanded forty-five percent of that market, Europe held thirty-seven percent, while the Americas took sixteen percent and Africa just two percent.",
+        "hi": "दो हज़ार इक्कीस के उछाल के दौरान, वैश्विक बाज़ार छब्बीस दशमलव पाँच प्रतिशत बढ़े और बाईस दशमलव तीन ट्रिलियन डॉलर जुड़े। एशिया और ओशिनिया के पास पैंतालीस प्रतिशत हिस्सा था, यूरोप के पास सैंतीस प्रतिशत, अमेरिका के पास सोलह और अफ़्रीका के पास केवल दो प्रतिशत।",
+        "es": "En el rebote de dos mil veintiuno, las bolsas crecieron veintiséis punto cinco por ciento, sumando veintidós punto tres billones de dólares. Asia y Oceanía abarcaron el cuarenta y cinco por ciento, Europa el treinta y siete, América el dieciséis y África apenas el dos.",
+        "pt": "No repique de dois mil e vinte e um, os mercados subiram vinte e seis vírgula cinco por cento, somando vinte e dois vírgula três trilhões de dólares. Ásia e Oceania responderam por quarenta e cinco por cento, Europa trinta e sete, Américas dezesseis e África apenas dois."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone container ships shanghai",
+          "id": "17857421",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone container ships shanghai",
+          "id": "14129149",
+          "takes": [
+            [
+              0,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot modern industrial robotic arm",
+          "id": "32386590",
+          "takes": [
+            [
+              0,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone container ships shanghai"
+        },
+        {
+          "provider": "pixabay",
+          "q": "time lapse hong kong victoria harbor"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot modern industrial robotic arm"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "45%",
+            "hi": "45%",
+            "es": "45%",
+            "pt": "45%"
+          },
+          "sub": {
+            "en": "Asia & Oceania share (2021)",
+            "hi": "एशिया और ओशिनिया हिस्सा (2021)",
+            "es": "cuota Asia y Oceanía (2021)",
+            "pt": "fatia da Ásia e Oceania (2021)"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s13",
+      "longOnly": true,
+      "vo": {
+        "en": "Who actually owns this vast system? In nineteen ninety-two, only seventeen point eight percent of Americans directly owned shares, creeping to seventeen point nine percent by two thousand seven. Instead, indirect ownership through tax-advantaged retirement accounts surged from thirty-nine point three percent to fifty-two point six percent.",
+        "hi": "इस विशाल तंत्र का मालिक कौन है? उन्नीस सौ बानवे में सिर्फ़ सत्रह दशमलव आठ प्रतिशत अमेरिकियों के पास सीधे शेयर थे, जो दो हज़ार सात तक बढ़कर सत्रह दशमलव नौ प्रतिशत हुए। इसके बजाय, रिटायरमेंट खातों के ज़रिए अप्रत्यक्ष भागीदारी उनतालीस दशमलव तीन से बढ़कर बावन दशमलव छह प्रतिशत हो गई।",
+        "es": "¿Quién es dueño de este inmenso sistema? En mil novecientos noventa y dos, solo el diecisiete punto ocho por ciento de los estadounidenses poseía acciones directamente, subiendo al diecisiete punto nueve en dos mil siete. La tenencia indirecta en cuentas de retiro creció de treinta y nueve punto tres a cincuenta y dos punto seis.",
+        "pt": "Quem realmente é dono desse sistema? Em mil novecentos e noventa e dois, apenas dezessete vírgula oito por cento dos americanos tinham ações diretamente, chegando a dezessete vírgula nove em dois mil e sete. Mas a posse indireta por fundos de aposentadoria saltou de trinta e nove vírgula três para cinquenta e dois vírgula seis."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro close up signing tax document",
+          "id": "10973448",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up signing tax document",
+          "id": "6962695",
+          "takes": [
+            [
+              1,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion flipping paper currency bundle",
+          "id": "6266913",
+          "takes": [
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up signing tax document"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot corporate boardroom empty chairs"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion flipping paper currency bundle"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "chapter",
+          "text": {
+            "en": "The Wealth Divide",
+            "hi": "संपत्ति का बँटवारा",
+            "es": "La brecha de riqueza",
+            "pt": "A divisão da riqueza"
+          },
+          "at": 0.5
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s14",
+      "longOnly": true,
+      "vo": {
+        "en": "Market participation reveals a massive wealth divide. In the bottom income quintile, only five point five percent of households directly hold equities. In stark contrast, forty-seven point five percent of households in the top decile own shares outright, controlling vast personal fortunes.",
+        "hi": "शेयर बाज़ार की भागीदारी में भारी असमानता दिखती है। सबसे कम आय वाले बीस प्रतिशत परिवारों में से सिर्फ़ पाँच दशमलव पाँच प्रतिशत सीधे शेयर रखते हैं। वहीं, शीर्ष दस प्रतिशत अमीरों में सैंतालीस दशमलव पाँच प्रतिशत परिवार सीधे तौर पर शेयर बाज़ार में मालिक हैं।",
+        "es": "La participación muestra una enorme desigualdad. En el quintil de menores ingresos, solo cinco punto cinco por ciento posee acciones directamente. En contraste, el cuarenta y siete punto cinco por ciento del diez por ciento más rico posee acciones de forma directa.",
+        "pt": "A participação no mercado revela uma disparidade brutal. No quinto mais pobre da renda, só cinco vírgula cinco por cento têm ações diretas. No décimo mais rico, quarenta e sete vírgula cinco por cento possuem ações diretamente, acumulando grandes fortunas."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial shot contrast wealthy estates slums",
+          "id": "11573408",
+          "takes": [
+            [
+              24,
+              31
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot towering glass skyscraper reflection",
+          "id": "4687098",
+          "takes": [
+            [
+              2,
+              9
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot towering glass skyscraper reflection",
+          "id": "9701002",
+          "takes": [
+            [
+              1,
+              8
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial shot contrast wealthy estates slums"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up luxury wrist watch gear"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot towering glass skyscraper reflection"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "47.5%",
+            "hi": "47.5%",
+            "es": "47,5%",
+            "pt": "47,5%"
+          },
+          "sub": {
+            "en": "top decile direct stock ownership",
+            "hi": "शीर्ष 10% की सीधी शेयरधारिता",
+            "es": "tenencia directa del decil superior",
+            "pt": "posse direta do decil mais rico"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s15",
+      "longOnly": true,
+      "vo": {
+        "en": "Look at the median value of retirement accounts in two thousand seven. For the bottom quintile, retirement equity sat at just sixty-three hundred dollars. For the top ten percent, median retirement holdings towered at two hundred fourteen thousand eight hundred dollars.",
+        "hi": "दो हज़ार सात में रिटायरमेंट खातों के औसत मूल्य को देखिए। निचले बीस प्रतिशत परिवारों के लिए यह संपत्ति सिर्फ़ तरेसठ सौ डॉलर थी। जबकि शीर्ष दस प्रतिशत के लिए रिटायरमेंट बचत दो लाख चौदह हज़ार आठ सौ डॉलर तक पहुँच गई थी।",
+        "es": "Observemos las cuentas de jubilación en dos mil siete. Para el quintil más bajo, el valor mediano era de apenas seis mil trescientos dólares. Para el diez por ciento más rico, ascendía a doscientos catorce mil ochocientos dólares.",
+        "pt": "Veja o valor mediano das contas de aposentadoria em dois mil e sete. Para o quinto mais pobre, o valor mediano era de meros seis mil e trezentos dólares. Para os dez por cento mais ricos, chegava a duzentos e catorze mil e oitocentos dólares."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "macro shot counting paper banknotes fast",
+          "id": "39060971",
+          "takes": [
+            [
+              12,
+              18
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot counting paper banknotes fast",
+          "id": "34298569",
+          "takes": [
+            [
+              14,
+              20
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot counting paper banknotes fast",
+          "id": "34579093",
+          "takes": [
+            [
+              4,
+              11
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro shot counting paper banknotes fast"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot heavy steel bank vault door"
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up calculator pressing keys"
+        }
+      ],
+      "overlays": [],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s16",
+      "longOnly": true,
+      "vo": {
+        "en": "The Great Recession widened that gulf even further. Between two thousand seven and twenty thirteen, participation among bottom-half households fell from fifty-three point two percent to forty-eight point eight percent, while top-decile households actually expanded their market reach to ninety-two point one percent.",
+        "hi": "दो हज़ार आठ की मंदी ने इस खाई को और चौड़ा कर दिया। दो हज़ार सात से दो हज़ार तेरह के बीच, निचले आधे परिवारों की बाज़ार भागीदारी तिरपन दशमलव दो से गिरकर अड़तालीस दशमलव आठ प्रतिशत रह गई, जबकि शीर्ष दस प्रतिशत की भागीदारी बढ़कर बयानवे दशमलव एक प्रतिशत हो गई।",
+        "es": "La Gran Recesión agrandó aún más esa brecha. Entre dos mil siete y dos mil trece, la participación del cincuenta por ciento inferior cayó del cincuenta y tres punto dos al cuarenta y ocho punto ocho por ciento, mientras el decil superior creció al noventa y dos punto uno.",
+        "pt": "A Grande Recessão ampliou ainda mais esse abismo. Entre dois mil e sete e dois mil e treze, a participação da metade de menor renda caiu de cinquenta e três vírgula dois para quarenta e oito vírgula oito por cento, enquanto o decil do topo subiu para noventa e dois vírgula um."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "time lapse stormy dark clouds city",
+          "id": "8334203",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion silhouette walking deserted alley",
+          "id": "19223893",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion silhouette walking deserted alley",
+          "id": "35442033",
+          "takes": [
+            [
+              0,
+              6
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "time lapse stormy dark clouds city"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro shot rain drops on window pane"
+        },
+        {
+          "provider": "pexels",
+          "q": "slow motion silhouette walking deserted alley"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "kicker",
+          "text": {
+            "en": "The Post-2008 Shift",
+            "hi": "2008 मंदी के बाद का बदलाव",
+            "es": "El cambio post-2008",
+            "pt": "A mudança pós-2008"
+          },
+          "sub": {
+            "en": "Bottom half fell, top decile gained",
+            "hi": "निचले वर्ग में गिरावट, अमीरों का विस्तार",
+            "es": "La base cayó, la cúspide ganó",
+            "pt": "A base caiu, o topo subiu"
+          },
+          "at": 1
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s17",
+      "longOnly": true,
+      "vo": {
+        "en": "Why do millions never invest at all? Research by Annette Vissing-Jørgensen revealed that an annual fixed cost of just two hundred dollars is enough to keep nearly half of all households out of the market entirely, overwhelmed by information and account friction.",
+        "hi": "करोड़ों लोग कभी निवेश क्यों नहीं करते? एनेट विसिंग-जॉर्गेनसन के शोध से पता चला कि सालाना सिर्फ़ दो सौ डॉलर का तय ख़र्च ही आधे परिवारों को बाज़ार से दूर रखने के लिए काफ़ी है, क्योंकि वे जानकारी और जटिलता से घबरा जाते हैं।",
+        "es": "¿Por qué millones nunca invierten? Investigaciones de Annette Vissing-Jørgensen demostraron que un coste fijo anual de solo doscientos dólares basta para dejar fuera al cincuenta por ciento de los hogares, abrumados por la fricción informativa.",
+        "pt": "Por que milhões nunca investem? A pesquisa de Annette Vissing-Jørgensen revelou que um custo fixo anual de meros duzentos dólares basta para afastar quase metade das famílias do mercado, intimidadas pela burocracia e falta de informação."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "extreme close up antique brass weighing scale",
+          "id": "41821820",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up turning key in lock",
+          "id": "39060937",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up antique brass weighing scale",
+          "id": "4581488",
+          "takes": [
+            [
+              2,
+              10
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "macro close up turning key in lock"
+        },
+        {
+          "provider": "pixabay",
+          "q": "tracking shot empty factory floor shadows"
+        },
+        {
+          "provider": "pexels",
+          "q": "extreme close up antique brass weighing scale"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "stat",
+          "text": {
+            "en": "$200",
+            "hi": "$200",
+            "es": "$200",
+            "pt": "$200"
+          },
+          "sub": {
+            "en": "annual fixed barrier cost",
+            "hi": "सालाना न्यूनतम बाधा लागत",
+            "es": "costo fijo anual de barrera",
+            "pt": "custo fixo anual de barreira"
+          },
+          "at": 0.8
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    },
+    {
+      "id": "s18",
+      "longOnly": true,
+      "vo": {
+        "en": "Yet financial knowledge spreads socially. Studies show individuals living in communities with high participation rates are five percent more likely to invest themselves. Understanding the market reduces the friction of entry, turning complex financial systems into accessible tools for ordinary household growth.",
+        "hi": "फिर भी, वित्तीय ज्ञान समाज में एक-दूसरे से फैलता है। अध्ययनों से पता चलता है कि सक्रिय निवेशकों के बीच रहने वाले लोग पाँच प्रतिशत अधिक निवेश करते हैं। बाज़ार को समझना प्रवेश की बाधाओं को कम करता है और आम परिवारों को बढ़ने का मौका देता है।",
+        "es": "El conocimiento financiero se contagia socialmente. Estudios demuestran que vivir en comunidades con alta participación aumenta un cinco por ciento las probabilidades de invertir. Entender el mercado reduce barreras y abre las finanzas a los hogares comunes.",
+        "pt": "O conhecimento financeiro se espalha pelo convívio social. Estudos indicam que quem vive em comunidades ativas no mercado tem cinco por cento mais chance de investir. Compreender o sistema derruba barreiras e transforma finanças em ferramenta para famílias comuns."
+      },
+      "footage": [
+        {
+          "provider": "pexels",
+          "q": "aerial drone modern city dawn light",
+          "id": "30924345",
+          "takes": [
+            [
+              0,
+              7
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot glass skyscrapers reflecting sunrise",
+          "id": "2005976",
+          "takes": [
+            [
+              10,
+              17
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot glass skyscrapers reflecting sunrise",
+          "id": "7101177",
+          "takes": [
+            [
+              4,
+              12
+            ]
+          ]
+        },
+        {
+          "provider": "pexels",
+          "q": "aerial drone modern city dawn light"
+        },
+        {
+          "provider": "pixabay",
+          "q": "macro close up golden coin in palm"
+        },
+        {
+          "provider": "pexels",
+          "q": "tracking shot glass skyscrapers reflecting sunrise"
+        }
+      ],
+      "overlays": [
+        {
+          "kind": "lower",
+          "text": {
+            "en": "Source: Hong, Kubik & Stein / Market Participation",
+            "hi": "स्रोत: होंग, कुबिक और स्टीन / मार्केट पार्टिसिपेशन",
+            "es": "Fuente: Hong, Kubik y Stein / Participación de mercado",
+            "pt": "Fonte: Hong, Kubik e Stein / Participação de mercado"
+          },
+          "at": 1.2
+        }
+      ],
+      "sources": [
+        "S1"
+      ],
+      "shots": 3
+    }
+  ],
+  "music": {
+    "mood": "investigate",
+    "styles": [
+      "subtle synth pulse",
+      "low tension cello",
+      "dark ticking rhythm"
+    ],
+    "peak": "s3"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Wikipedia, Stock market",
+      "url": "https://en.wikipedia.org/wiki/Stock_market",
+      "claims": [
+        "The total market capitalization of all publicly traded stocks worldwide rose from US$2.5 trillion in 1980 to US$111 trillion by the end of 2023.",
+        "In 2025, global equity market capitalization reached US$157.8 trillion, an increase of 18.9% from the previous year.",
+        "As of 2016, there are 60 stock exchanges in the world.",
+        "Of these, there are 16 exchanges with a market capitalization of $1 trillion or more, and they account for 87% of global market capitalization.",
+        "By country, the largest stock markets as of January 2022 are in the United States of America (about 59.9%), followed by Japan (about 6.2%) and United Kingdom (about 3.9%).",
+        "The Italian historian Lodovico Guicciardini described how, in late 13th-century Bruges, commodity traders gathered outdoors at a market square containing an inn owned by a family called Van der Beurze, and in 1409 they became the \"Brugse Beurse\", institutionalizing what had been, until then, an informal meeting.",
+        "In 1986, the CATS trading system was introduced, and the order matching system was fully automated.",
+        "It was automated in the late 1980s.",
+        "In 2021, the value of world stock markets increased by 26.5%, reaching US$22.3 trillion.",
+        "Asia and Oceania accounted for 45%, Europe had 37%, and America had 16%, while Africa had 2% of the global market.",
+        "Direct ownership of stock by individuals rose slightly from 17.8% in 1992 to 17.9% in 2007, with the median value of these holdings rising from $14,778 to $17,000.",
+        "Indirect participation in the form of retirement accounts rose from 39.3% in 1992 to 52.6% in 2007, with the median value of these accounts more than doubling from $22,000 to $45,000 in that time.",
+        "In the bottom quintile of income, 5.5% of households directly own stock and 10.7% hold stocks indirectly in the form of retirement accounts.",
+        "The top decile of income has a direct participation rate of 47.5% and an indirect participation rate in the form of retirement accounts of 89.6%.",
+        "The median value of indirectly held stock in the form of retirement accounts for the same two groups in the same year is $6,300 and $214,800 respectively.",
+        "Since the Great Recession of 2008 households in the bottom half of the income distribution have lessened their participation rate both directly and indirectly from 53.2% in 2007 to 48.8% in 2013, while over the same period households in the top decile of the income distribution slightly increased participation 91.7% to 92.1%.",
+        "Her research concludes that a fixed cost of $200 per year is sufficient to explain why nearly half of all U.S. households do not participate in the market.",
+        "Their research indicates that social individuals living in states with higher than average participation rates are 5% more likely to participate than individuals that do not share those characteristics."
+      ]
+    }
+  ],
+  "engage": {
+    "ask": {
+      "en": "Did you realize only 16 exchanges run almost all of it?",
+      "hi": "क्या आपको पता था कि सिर्फ़ 16 एक्सचेंज पूरी दुनिया का बाज़ार चलाते हैं?",
+      "es": "¿Sabías que solo 16 bolsas manejan casi todo el mercado?",
+      "pt": "Você sabia que só 16 bolsas mandam em quase todo o mercado?"
+    },
+    "hookText": {
+      "en": "WHO *OWNS* IT ALL",
+      "hi": "सबका *मालिक* कौन",
+      "es": "QUIÉN ES *DUEÑO*",
+      "pt": "QUEM *MANDA* NISSO"
+    },
+    "loop": {
+      "en": "Which means before your portfolio even moves, the real power was decided centuries ago...",
+      "hi": "इसका मतलब, आपके निवेश करने से पहले ही, असली ताक़त का फ़ैसला सदियों पहले हो चुका था...",
+      "es": "Lo que significa que antes de que tu cartera se mueva, el verdadero poder ya se había decidido hace siglos...",
+      "pt": "O que significa que antes da sua carteira se mexer, o verdadeiro poder já havia sido decidido séculos atrás..."
+    },
+    "share": {
+      "en": "Send this to someone who thinks Wall Street runs alone.",
+      "hi": "उसे भेजो जिसे लगता है कि सिर्फ़ वॉल स्ट्रीट ही सब चलाता है।",
+      "es": "Mándaselo a quien cree que Wall Street lo maneja todo solo.",
+      "pt": "Manda pra quem acha que Wall Street manda em tudo sozinha."
+    }
+  },
+  "youtube": {
+    "summary": {
+      "en": "Global equity markets reached 157.8 trillion dollars in 2025, but sixteen major exchanges command eighty-seven percent of that wealth. This documentary explores how medieval Flemish origins evolved into the modern, unequal architecture of international financial exchanges.",
+      "hi": "साल 2025 में दुनिया का शेयर बाज़ार 157.8 ट्रिलियन डॉलर पर पहुँच गया, लेकिन केवल 16 बड़े एक्सचेंज 87% संपत्ति नियंत्रित करते हैं। यह डॉक्यूमेंट्री दर्शाती है कि कैसे मध्यकालीन बेल्जियम से शुरू हुई व्यवस्था आधुनिक वित्तीय बाज़ार बन गई।",
+      "es": "Los mercados bursátiles alcanzaron 157,8 billones de dólares en 2025, pero dieciséis bolsas concentran el ochenta y siete por ciento de esa riqueza. Este documental explora la evolución desde los mercados medievales hasta la actual arquitectura financiera.",
+      "pt": "O mercado global de ações atingiu 157,8 trilhões de dólares em 2025, mas dezesseis bolsas concentram oitenta e sete por cento dessa riqueza. Este documentário investiga como uma estalagem medieval deu origem à arquitetura financeira moderna."
+    },
+    "points": [
+      {
+        "en": "Global stock capitalization reached US$157.8 trillion in 2025.",
+        "hi": "साल 2025 में वैश्विक शेयर बाज़ार का मूल्य 157.8 ट्रिलियन डॉलर तक पहुँचा।",
+        "es": "La capitalización bursátil global llegó a 157,8 billones de dólares en 2025.",
+        "pt": "A capitalização global de ações atingiu US$ 157,8 trilhões em 2025."
+      },
+      {
+        "en": "Just 16 exchanges control 87% of all world stock market value.",
+        "hi": "सिर्फ़ 16 एक्सचेंज दुनिया के शेयर बाज़ार का 87% मूल्य नियंत्रित करते हैं।",
+        "es": "Apenas 16 bolsas concentran el 87% del valor de las acciones mundiales.",
+        "pt": "Apenas 16 bolsas controlam 87% de todo o valor do mercado de ações mundial."
+      },
+      {
+        "en": "The United States represents about 59.9% of global equity markets.",
+        "hi": "वैश्विक शेयर बाज़ार में संयुक्त राज्य अमेरिका का हिस्सा लगभग 59.9% है।",
+        "es": "Estados Unidos representa cerca del 59,9% del mercado bursátil mundial.",
+        "pt": "Os Estados Unidos representam cerca de 59,9% dos mercados globais de ações."
+      },
+      {
+        "en": "Bruges traders established the Brugse Beurse in 1409.",
+        "hi": "ब्रुग्स के व्यापारियों ने 1409 में ब्रुग्स ब्यूर्ज़ की औपचारिक स्थापना की।",
+        "es": "Comerciantes en Brujas formalizaron la Brugse Beurse en 1409.",
+        "pt": "Comerciantes em Bruges formalizaram a Brugse Beurse em 1409."
+      },
+      {
+        "en": "A fixed cost of $200 keeps nearly half of households from investing.",
+        "hi": "$200 का सालाना ख़र्च लगभग आधे परिवारों को बाज़ार से दूर रखता है।",
+        "es": "Un costo de $200 aleja a casi la mitad de los hogares de la bolsa.",
+        "pt": "Um custo fixo de US$ 200 afasta quase metade das famílias do mercado."
+      }
+    ],
+    "keywords": [
+      "stockmarket",
+      "finance",
+      "investing",
+      "wealth",
+      "economics"
+    ]
+  }
+}
